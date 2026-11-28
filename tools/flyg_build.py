@@ -45,7 +45,13 @@ def main():
         if tid in seen: continue
         seen.add(tid)
         route = p["road"]
-        mins = round(length_m(route) / (60 / 3.6) / 60 + len(p["stops"]) * 0.7)
+        # restid enligt tidtabellen (avgångstiderna i GTFS), annars uppskattad
+        def sec(t):
+            try: h, m, x = map(int, t.split(":")); return h * 3600 + m * 60 + x
+            except Exception: return None
+        t0, t1 = sec(p["stops"][0].get("dep", "")), sec(p["stops"][-1].get("dep", ""))
+        mins = round((t1 - t0) / 60) if t0 is not None and t1 and t1 > t0 else round(length_m(route) / (60 / 3.6) / 60 + len(p["stops"]) * 0.7)
+        speed = max(30, min(90, round(length_m(route) / 1000 / max(mins, 1) * 60)))
         stops = []
         for k, s in enumerate(p["stops"]):
             st = {"name": s["name"], "lat": s["lat"], "lon": s["lon"]}
@@ -62,7 +68,11 @@ def main():
                 story = f"Snart är vi framme vid ändhållplatsen {s['name']}." + (" " + story if story else "") + " Tack för att du åkte med!"
             if story:
                 st.update({"story": story.strip(), "tips": tips, "dur": round(len(story) / 14, 1)})
-                if own and own.get("story_en") and 0 < k < len(p["stops"]) - 1: st["story_en"] = own["story_en"]
+                if own and own.get("story_en"):
+                    en = own["story_en"]
+                    if k == 0: en = f"Welcome aboard airport coach {line} towards {last}! The journey takes about {mins} minutes. " + en
+                    elif k == len(p["stops"]) - 1: en = f"We'll soon reach the final stop, {s['name']}. " + en + " Thank you for riding with us!"
+                    st["story_en"] = en
                 if own and own.get("tips_en"): st["tips_en"] = own["tips_en"]
                 if lib.get("images"): st["images"] = lib["images"][:4]
                 m = more.get(f"{city}|{s['name']}")
@@ -80,7 +90,7 @@ def main():
             looks.append(lk)
         tours.append({"id": tid, "group": f"{slug(city)}-flyg-{line}", "city": city, "mode": "flyg", "line": line,
                       "vehicle": "buss", "vehicleLong": "flygbuss", "operator": "Flygbussarna", "tab": "Flygbussarna",
-                      "guide": None, "speedKmh": 60, "dwellSec": 40, "route": route, "stops": stops, "looks": looks,
+                      "guide": None, "speedKmh": speed, "dwellSec": 30, "route": route, "stops": stops, "looks": looks,
                       "from": first, "to": last, "variant": "Mot " + last, "color": ["#0b5e43", "#ffffff"],
                       "source": "Linjer och hållplatser: Samtrafiken (GTFS Sverige) via Trafiklab. Vägen: © OpenStreetMaps bidragsgivare (ODbL), OSRM."})
     ip = os.path.join(DATA, "index.json"); index = json.load(open(ip, encoding="utf8"))

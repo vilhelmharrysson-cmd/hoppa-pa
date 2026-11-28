@@ -1,0 +1,1242 @@
+{
+ "stops": {
+  "Göteborg|Landvetter flygplats": {
+   "story": "Välkommen till Göteborg-Landvetter flygplats, Sveriges näst största flygplats och en av Nordens tio största räknat i passagerare. Den invigdes den 3 oktober 1977 av kung Carl XVI Gustaf och ersatte Torslanda flygplats. Härifrån går flyg till ett femtiotal destinationer, och över hundra om man räknar med charter.",
+   "story_en": "Welcome to Göteborg Landvetter Airport, Sweden's second-busiest airport and one of the ten largest in the Nordic region by passengers. King Carl XVI Gustaf opened it on 3 October 1977, when it took over from the old airport at Torslanda. From here you can fly to around 50 destinations, or more than 100 if you count charter flights.",
+   "tips": [],
+   "tips_en": []
+  },
+  "Göteborg|Landvetterhotellet": {
+   "story": "Flygplatsen ligger egentligen i Härryda socken, men fick ändå namnet Landvetter. Grannsocknens namn ansågs nämligen lättare att uttala för utlänningar. Bygget startade officiellt i december 1973, när den gamla flygplatsen i Torslanda blivit för liten.",
+   "story_en": "Strictly speaking, the airport sits in Härryda parish, yet it was named after neighbouring Landvetter. The reason? Landvetter was thought to be easier for foreigners to pronounce. Construction officially began in December 1973, once the old airport at Torslanda had grown too small.",
+   "tips": [],
+   "tips_en": []
+  },
+  "Göteborg|Hangarvägen": {
+   "story": "Marken under flygplatsen såg helt annorlunda ut för femtio år sedan. För att få plats med landningsbanan tömdes och fylldes sjöarna Kroksjön och Stenstjärn igen 1974. Sammanlagt sprängdes 3,9 miljoner kubikmeter berg bort med 1 400 ton dynamit.",
+   "story_en": "Fifty-odd years ago this ground looked nothing like it does now. To make room for the runway, two lakes, Kroksjön and Stenstjärn, were drained and filled in back in 1974. All told, 3.9 million cubic metres of rock were blasted away using 1,400 tonnes of dynamite.",
+   "tips": [],
+   "tips_en": []
+  },
+  "Stockholm|Arlanda terminal 5": {
+   "story": "Välkommen till Arlanda! Det höga tornet intill är Arlandatornet, 83 meter högt och ritat av Wingårdh arkitektkontor. Utbyggnaderna högst upp ska symbolisera Odens korpar Hugin och Munin, och en klar dag kan flygledarna se både Globen i Stockholm och domkyrkan i Uppsala. Under flygplatsen går Arlandabanan med tre järnvägsstationer.",
+   "story_en": "Welcome to Arlanda! The tall tower nearby is Arlanda's control tower, 83 metres high and designed by Wingårdh Architects. The bulges at the top stand for Hugin and Munin, the god Odin's ravens in Norse myth – and on a clear day the controllers can see all the way to the Globen arena in Stockholm and Uppsala Cathedral. Beneath the airport runs a railway with three stations.",
+   "tips": [
+    [
+     "Arlanda norra station",
+     "3 min"
+    ],
+    [
+     "Arlanda centralstation",
+     "5 min"
+    ]
+   ],
+   "tips_en": [
+    [
+     "Arlanda North station",
+     "3 min"
+    ],
+    [
+     "Arlanda Central station",
+     "5 min"
+    ]
+   ]
+  },
+  "Stockholm|Arlanda terminal 2 och 3": {
+   "story": "Här vid terminal 2 och 3 ligger Arlanda södra station rakt under dig, Arlanda Express station för terminalerna 2, 3 och 4. Den togs i bruk 1999. En bit bort, vid infarten till flygplatsen, står en Boeing 747 parkerad – mellan 2009 och 2025 var den vandrarhemmet Jumbo Stay.",
+   "story_en": "Right beneath terminals 2 and 3 is Arlanda South station, where the Arlanda Express stops for terminals 2, 3 and 4; it opened in 1999. A little further away, at the airport entrance, sits a parked Boeing 747 that served as the Jumbo Stay hostel from 2009 to 2025.",
+   "tips": [
+    [
+     "Arlanda södra station",
+     "2 min"
+    ],
+    [
+     "Jumbo Stay – flygplanet vid infarten",
+     "11 min"
+    ]
+   ],
+   "tips_en": [
+    [
+     "Arlanda South station",
+     "2 min"
+    ],
+    [
+     "Jumbo Stay – the 747 at the airport entrance",
+     "11 min"
+    ]
+   ]
+  },
+  "Stockholm|Haga Södra": {
+   "story": "Haga Södra ligger vid Hagaparken, precis norr om Stockholms innerstad. Alldeles intill står Haga tingshus, en pampig gul villa i jugendbarock som invigdes 1907. I parken finns Finnstugorna, där Gustav III enligt sägnen roade sig som kronprins, och nära Stallmästaregården står Drottning Kristinas lövsal, ett åttkantigt lusthus bland gamla lindar.",
+   "story_en": "Haga Södra sits by Haga Park, just north of Stockholm's city centre. Right next to the stop is the old Haga courthouse, a grand yellow Art Nouveau villa opened in 1907. In the park you'll find the Finnstugorna cottages, where Gustav III is said to have amused himself as crown prince, and by the old Stallmästaregården inn stands Queen Christina's arbour, an eight-sided pavilion under 18th-century lime trees.",
+   "tips": [
+    [
+     "Haga tingshus",
+     "2 min"
+    ],
+    [
+     "Finnstugorna i Hagaparken",
+     "6 min"
+    ]
+   ],
+   "tips_en": [
+    [
+     "Haga courthouse",
+     "2 min"
+    ],
+    [
+     "Finnstugorna cottages, Haga Park",
+     "6 min"
+    ]
+   ]
+  },
+  "Stockholm|Norgegatan": {
+   "story": "Norgegatan ligger i Kista, en stadsdel som byggdes ut på 1970-talet samtidigt som Akalla och Husby, på det gamla militära övningsfältet Järvafältet. Kista har fått sitt namn efter Kista gård, som förr hette Norgården. Strax öster om gården står Kistastenen, en runsten med ett kors på ovansidan. På den finns kvinnonamnet Jovurfrid, som inte är känt från någon annan runsten.",
+   "story_en": "Norgegatan is in Kista, a district built in the 1970s along with neighbouring Akalla and Husby on Järvafältet, a former army training ground. Kista takes its name from Kista farm, once called Norgården. Just east of the farm stands the Kista Stone, a rune stone with a cross carved on top. It bears the woman's name Jovurfrid, which isn't found on any other rune stone.",
+   "tips": [
+    [
+     "Kistastenen, runsten vid Kista gård",
+     "3 min"
+    ],
+    [
+     "Husbykyrkan",
+     "6 min"
+    ]
+   ],
+   "tips_en": [
+    [
+     "The Kista Stone, a rune stone by Kista farm",
+     "3 min"
+    ],
+    [
+     "Husby Church",
+     "6 min"
+    ]
+   ]
+  },
+  "Stockholm|Gjuteribacken": {
+   "story": "Gjuteribacken ligger i Centrala Sundbyberg, den äldsta delen av en av Stockholms äldsta förstäder. Sundbyberg blev köping 1888 och stad 1927, och kommunen är i dag Sveriges minsta till ytan. Alldeles intill ligger Swedbanks huvudkontor, ritat av den danska byrån 3XN och format som ett dubbel-v. Lite längre bort korsar Bällsta bro Bällstaån, där en träbro byggdes redan 1690 på vägen mot Drottningholm.",
+   "story_en": "Gjuteribacken is in central Sundbyberg, the oldest part of one of Stockholm's oldest suburbs. Sundbyberg became a market town in 1888 and a city in 1927, and today it's Sweden's smallest municipality by area. Right next door is Swedbank's head office, designed by Danish architects 3XN in the shape of a double V. A little further on, Bällsta Bridge crosses the Bällstaån stream, where a wooden bridge was first built in 1690 on the road to Drottningholm Palace.",
+   "tips": [
+    [
+     "Swedbanks huvudkontor, Cirkusängen 6",
+     "1 min"
+    ],
+    [
+     "Bällsta bro och Mariehälls gård",
+     "10 min"
+    ]
+   ],
+   "tips_en": [
+    [
+     "Swedbank's head office, Cirkusängen 6",
+     "1 min"
+    ],
+    [
+     "Bällsta Bridge and Mariehäll Manor",
+     "10 min"
+    ]
+   ]
+  },
+  "Stockholm|Voltavägen": {
+   "story": "Voltavägen ligger i Ulvsunda industriområde, som Stockholms stad köpte 1904 för att ge plats åt industrier nära järnväg och kajer. I södra delen ligger bostadsområdet Johannesfred, byggt i slutet av 1940-talet – många av de första invånarna jobbade på Bromma flygplats och SAS. Här finns också Ulvsundadepån, där Tvärbanans spårvagnar har sin verkstad. Längs Ulvsundavägen står Fructushuset, fabriken där läsken Pommac tillverkades.",
+   "story_en": "Voltavägen is in the Ulvsunda industrial district, which the City of Stockholm bought in 1904 to make room for industries that needed railways and quays. To the south lies Johannesfred, a housing estate from the late 1940s whose first residents often worked at Bromma Airport or for SAS. Nearby is the Ulvsunda depot, where the Tvärbanan light-rail trams are serviced. And along Ulvsundavägen stands the Fructus building, the factory where the Swedish soft drink Pommac was made.",
+   "tips": [
+    [
+     "Johannesfred",
+     "4 min"
+    ],
+    [
+     "Fructushuset, där Pommac tillverkades",
+     "7 min"
+    ]
+   ],
+   "tips_en": [
+    [
+     "Johannesfred housing estate",
+     "4 min"
+    ],
+    [
+     "The Fructus building, once home of Pommac",
+     "7 min"
+    ]
+   ]
+  },
+  "Stockholm|Skavsta flygplats": {
+   "story": "Skavsta flygplats ligger sju kilometer nordväst om Nyköping, ungefär tio mil från Stockholm. Platsen började som flottiljområde för Södermanlands flygflottilj F 11, som i slutet av 1940-talet var Sveriges största. Sedan 1984 är det en civil flygplats, och 1991 fick den namnet Stockholm Skavsta flygplats.",
+   "story_en": "Skavsta airport sits seven kilometres north-west of Nyköping, about 100 km from Stockholm. It began life as the base of the F 11 air wing, which by the late 1940s was the largest in Sweden. It has been a civilian airport since 1984 and took the name Stockholm Skavsta in 1991.",
+   "tips": [
+    [
+     "F11 Museum – flygspaningsmuseum med bland annat Tunnan, Lansen och Draken",
+     "13 min"
+    ]
+   ],
+   "tips_en": [
+    [
+     "F11 Museum – an air reconnaissance museum with classic jets like the Tunnan, Lansen and Draken",
+     "13 min"
+    ]
+   ]
+  }
+ },
+ "looks": {
+  "202": [
+   {
+    "title": "Göteborgsoperan",
+    "lat": 57.711111,
+    "lon": 11.964167,
+    "r": 700,
+    "text": "Till {sida} vid älvkanten ligger Göteborgsoperan, invigd 1994 på Göta älvs södra strand. Huset står ungefär där det gamla länscellfängelset låg en gång.",
+    "text_en": "On your {side}, right on the riverbank, is the Gothenburg Opera House, opened in 1994 on the south shore of the Göta älv river. It stands roughly where the old county jail once was."
+   },
+   {
+    "title": "Götatunneln",
+    "lat": 57.711111,
+    "lon": 11.9675,
+    "r": 800,
+    "text": "Under dina fötter här i centrum löper Götatunneln, 1,6 kilometer lång och en del av E45. Den öppnades för trafik i juni 2006 och är stadens näst längsta trafiktunnel.",
+    "text_en": "Beneath the city centre here runs the Göta Tunnel, 1.6 kilometres long and part of the E45. It opened to traffic in June 2006 and is the second-longest road tunnel in Gothenburg."
+   },
+   {
+    "title": "Kungsparken",
+    "lat": 57.701039,
+    "lon": 11.967458,
+    "r": 700,
+    "text": "Till {sida} breder Kungsparken ut sig längs vallgraven, 13 hektar grönska bakom Stora Teatern. Parken anlades i etapper mellan 1839 och 1861, där stadens befästningar en gång låg.",
+    "text_en": "To your {side} stretches Kungsparken, the King's Park, 13 hectares of green along the old moat behind the Grand Theatre. It was laid out in stages between 1839 and 1861, on ground once taken up by the city's fortifications."
+   },
+   {
+    "title": "Krokslätt",
+    "lat": 57.684353,
+    "lon": 11.993853,
+    "r": 900,
+    "text": "Till {sida} ligger stadsdelen Krokslätt. Namnet finns belagt redan 1397 och tros betyda slätten som går i krok.",
+    "text_en": "Off to your {side} is the Krokslätt district. Its name is on record as far back as 1397 and is thought to mean 'the plain that bends'."
+   },
+   {
+    "title": "Göteborgs pepparkaksbageri",
+    "lat": 57.690472,
+    "lon": 12.005556,
+    "r": 900,
+    "text": "Här i Skår, till {sida}, bakar Göteborgs pepparkaksbageri sedan 1924 bara en sak: pepparkakor med citronsmak efter ett hemligt recept. Tidskriften Gourmet har kallat det Sveriges bästa pepparkaksbageri.",
+    "text_en": "Here in Skår, off to your {side}, Göteborgs pepparkaksbageri has been baking since 1924, and these days it makes just one thing: citrus-scented gingersnaps from a secret recipe. Gourmet magazine has called it the best gingerbread bakery in Sweden."
+   },
+   {
+    "title": "Ostkupan",
+    "lat": 57.682861,
+    "lon": 12.009444,
+    "r": 900,
+    "text": "Det höga huset till {sida} kallas Ostkupan, osthöljet. Det är ett studenthus i 14 våningar från 1964, och gatorna runt omkring har namn som har med mejeriprodukter att göra, som Smörgatan och Gräddgatan.",
+    "text_en": "The tall block to your {side} goes by the nickname Ostkupan, 'the cheese dome'. It's a 14-storey student residence from 1964, and the streets around it are all named after dairy products, like Smörgatan, Butter Street."
+   },
+   {
+    "title": "Kallebäcksbacken",
+    "lat": 57.682778,
+    "lon": 12.016694,
+    "r": 600,
+    "text": "Nu rullar vi upp för Kallebäcksbacken mot Delsjömotet. Motorvägen mellan Göteborg och Landvetter byggdes i slutet av 1970-talet.",
+    "text_en": "We're now climbing Kallebäcksbacken towards the Delsjö interchange. This motorway between Gothenburg and Landvetter was built in the late 1970s."
+   },
+   {
+    "title": "ÖIS-gården",
+    "lat": 57.6748,
+    "lon": 12.028,
+    "r": 700,
+    "text": "Till {sida}, strax söder om vägen vid Delsjömotet, tränar fotbollslaget Örgryte IS på ÖIS-gården. Klubben har haft sin träningsanläggning här sedan 1987.",
+    "text_en": "To your {side}, just south of the road at the Delsjö interchange, is ÖIS-gården, the training ground of the football club Örgryte IS. They've trained here since 1987."
+   },
+   {
+    "title": "Regiondjursjukhuset Blå Stjärnan",
+    "lat": 57.668222,
+    "lon": 12.017806,
+    "r": 1600,
+    "text": "En bit bort till {sida} ligger Blå Stjärnans Djursjukhus, Sveriges största djursjukhus. Det har öppet dygnet runt och syns i SVT:s tv-serie Djursjukhuset.",
+    "text_en": "A little way off to your {side} is Blå Stjärnan, the largest animal hospital in Sweden. It's open around the clock, and viewers may know it from the Swedish TV series Djursjukhuset."
+   },
+   {
+    "title": "Stora Delsjön",
+    "lat": 57.68411,
+    "lon": 12.04632,
+    "r": 1500,
+    "text": "Bakom skogen till {sida} ligger Stora Delsjön, 22,5 meter djup. Delsjöarna är en del av Göteborgs dricksvattenförsörjning, och vatten pumpas hit upp från Göta älv.",
+    "text_en": "Behind the trees to your {side} lies Stora Delsjön, a lake 22.5 metres deep. The Delsjö lakes are part of Gothenburg's drinking water supply, with water pumped up here from the Göta älv river."
+   },
+   {
+    "title": "Delsjöområdets naturreservat",
+    "lat": 57.688192,
+    "lon": 12.063581,
+    "r": 2000,
+    "text": "Skogarna till {sida} hör till Delsjöområdets naturreservat, cirka 760 hektar kring Lilla och Stora Delsjön. Med över en miljon besökare om året är det ett av göteborgarnas mest omtyckta friluftsområden.",
+    "text_en": "The woods to your {side} belong to the Delsjö nature reserve, about 760 hectares around the two Delsjö lakes. With more than a million visitors a year, it's one of the places locals love most for getting outdoors."
+   },
+   {
+    "title": "Rådasjön",
+    "lat": 57.66362,
+    "lon": 12.07964,
+    "r": 1600,
+    "text": "Till {sida} skymtar Rådasjön, en 23 meter djup sjö som Mölndalsån rinner igenom. Sjön är dricksvattentäkt för Mölndal och hela sjön med stränder är naturreservat sedan 2006.",
+    "text_en": "Glimpse to your {side} and you'll catch Rådasjön, a lake 23 metres deep that the Mölndalsån river flows straight through. It supplies Mölndal with drinking water, and the whole lake and its shores have been a nature reserve since 2006."
+   },
+   {
+    "title": "Slottsviken",
+    "lat": 57.660278,
+    "lon": 12.072778,
+    "r": 1800,
+    "text": "Vid Rådasjön till {sida} ligger Slottsviken, en villa byggd som sommarresidens åt köpmannen Wilhelm Denninghoff och invigd 1898. Marken hörde till Gunnebo slott.",
+    "text_en": "By the lake to your {side} stands Slottsviken, a villa built as a summer residence for the merchant Wilhelm Denninghoff and opened in 1898. The land once belonged to Gunnebo Castle."
+   },
+   {
+    "title": "Råda säteri",
+    "lat": 57.66,
+    "lon": 12.090278,
+    "r": 1800,
+    "text": "Vid sjön till {sida} ligger herrgården Råda säteri, med en huvudbyggnad i timmer från 1770-talet. Ritningarna gjordes troligen av hovarkitekten William Chambers, och gården är byggnadsminne.",
+    "text_en": "On the lakeshore to your {side} is Råda säteri, a manor whose timber main house dates from the 1770s. It was probably designed by the court architect Sir William Chambers, and it's now a listed building."
+   },
+   {
+    "title": "Råda kyrka",
+    "lat": 57.660639,
+    "lon": 12.106817,
+    "r": 1600,
+    "text": "I Mölnlycke till {sida} står Råda kyrka, en liten röd träkyrka från 1712. Taket är målat av kyrkomålaren Christian von Schönfeldt 1734.",
+    "text_en": "In Mölnlycke, off to your {side}, is Råda church, a small red wooden church from 1712. Its barrel-vaulted ceiling was painted by Christian von Schönfeldt in 1734."
+   },
+   {
+    "title": "Wallenstam Arena",
+    "lat": 57.660806,
+    "lon": 12.127278,
+    "r": 1700,
+    "text": "Till {sida} i Mölnlycke ligger Wallenstam Arena, där innebandylaget Pixbo Wallenstam spelar sina hemmamatcher. Hallen rymmer 1 600 personer.",
+    "text_en": "Over in Mölnlycke to your {side} is Wallenstam Arena, home ground of the floorball team Pixbo Wallenstam. The hall holds 1,600 people."
+   },
+   {
+    "title": "Stora Bråta",
+    "lat": 57.669118,
+    "lon": 12.126388,
+    "r": 800,
+    "text": "Husen till {sida} är Stora Bråta, strax nordost om Mölnlycke. Det räknas som Göteborgs närmaste småort, bara 9 kilometer från centrum.",
+    "text_en": "The houses to your {side} are Stora Bråta, just northeast of Mölnlycke. It counts as the closest small village to Gothenburg, only 9 kilometres from the centre."
+   },
+   {
+    "title": "Bråtaskogen",
+    "lat": 57.680145,
+    "lon": 12.130704,
+    "r": 1000,
+    "text": "Skogen till {sida} är naturreservatet Bråtaskogen, 151 hektar ek, tall och gran med våtmarker och sjön Lilla Bråtatjärnen.",
+    "text_en": "The forest to your {side} is the Bråtaskogen nature reserve: 151 hectares of oak, pine and spruce, with wetlands and the little lake Lilla Bråtatjärnen."
+   },
+   {
+    "title": "Landvettersjön",
+    "lat": 57.67645,
+    "lon": 12.17477,
+    "r": 1200,
+    "text": "Till {sida} ligger den långsmala Landvettersjön, som förr hette Gröen. Längs södra stranden går järnvägen mot Borås, och sjöns enda ö, Bockön, var på 1800-talet bebodd av en torparfamilj.",
+    "text_en": "To your {side} is the long, narrow Landvettersjön, once known as Gröen. The railway to Borås runs along its southern shore, and its only island, Bockön, was home to a crofter family in the 1800s."
+   },
+   {
+    "title": "Gallhålans naturreservat",
+    "lat": 57.693586,
+    "lon": 12.195736,
+    "r": 1200,
+    "text": "Till {sida} ligger Gallhålans naturreservat, ett kuperat ekskogsområde som stupar brant ned mot Agntjärnen. Här trivs hackspettar, kattugglor och stenknäckar.",
+    "text_en": "Off to your {side} is the Gallhålan nature reserve, hilly oak woodland dropping steeply down to the lake Agntjärnen. Woodpeckers, tawny owls and hawfinches thrive here."
+   },
+   {
+    "title": "Landvetters kyrka",
+    "lat": 57.681444,
+    "lon": 12.208342,
+    "r": 1000,
+    "text": "Vid sjön till {sida} står Landvetters vita kyrka med rött tegeltak. Långhusets murar är till stora delar från 1300-talet, och kyrkogården sluttar ned mot vattnet.",
+    "text_en": "Down by the lake to your {side} stands Landvetter's white church with its red tile roof. Much of the nave walls date back to the 1300s, and the churchyard slopes down to the water."
+   },
+   {
+    "title": "Landvetter",
+    "lat": 57.687087,
+    "lon": 12.218466,
+    "r": 1200,
+    "text": "Nu passerar vi Landvetter, där motorvägen delar orten i två. Den gamla kyrkbyn ligger söder om vägen mot sjön, medan centrum vuxit fram på norra sidan sedan 1970-talet.",
+    "text_en": "We're now passing through Landvetter, which the motorway splits in two. The old church village lies south of the road towards the lake, while the modern centre has grown up on the north side since the 1970s."
+   },
+   {
+    "title": "Snåkered",
+    "lat": 57.688611,
+    "lon": 12.254444,
+    "r": 1000,
+    "text": "Till {sida} ligger Snåkered, en by som nämns redan 1546 som Snokeröd. Järnvägen förbi orten invigdes 1894 som Göteborg–Borås Järnväg.",
+    "text_en": "To your {side} is Snåkered, a village first mentioned in 1546 as Snokeröd. The railway past it opened in 1894 as the Gothenburg–Borås line."
+   },
+   {
+    "title": "Härryda",
+    "lat": 57.693018,
+    "lon": 12.293578,
+    "r": 1500,
+    "text": "Till {sida} ligger Härryda, kyrkbyn som gett namn åt hela kommunen. Här har man genom åren tillverkat allt från tofflor till cykelställ och släpvagnar.",
+    "text_en": "To your {side} is Härryda, the old church village that gave its name to the whole municipality. Over the years it has turned out everything from slippers to bike racks and trailers."
+   },
+   {
+    "title": "Härryda kyrka",
+    "lat": 57.691614,
+    "lon": 12.308383,
+    "r": 1500,
+    "text": "Härryda kyrka till {sida} är en klassicistisk stenkyrka som stod färdig 1850, byggd på grunden av en medeltida kyrka i Mölndalsåns dalgång.",
+    "text_en": "Härryda church, off to your {side}, is a neoclassical stone church completed in 1850, built on the foundations of a medieval church in the Mölndalsån valley."
+   },
+   {
+    "title": "Kroksjön",
+    "lat": 57.6597,
+    "lon": 12.28124,
+    "r": 1500,
+    "text": "Snart framme! Där landningsbanan ligger i dag fanns en gång sjön Kroksjön. Den tömdes och fylldes igen 1974 för att ge plats åt flygplatsen.",
+    "text_en": "Almost there! Where the runway lies today there was once a lake called Kroksjön. It was drained and filled in back in 1974 to make room for the airport."
+   }
+  ],
+  "960": [
+   {
+    "title": "Jumbo Hostel",
+    "lat": 59.639861,
+    "lon": 17.938889,
+    "r": 800,
+    "text": "Titta ut till {sida}! Där står en Boeing 747 parkerad på ett betongfundament. Mellan 2009 och 2025 var flygplanet ett vandrarhem, och förarkabinen var byggd om till en bröllopssvit med rumsnummer 747.",
+    "text_en": "Look out on your {side}! That's a Boeing 747 resting on a concrete base. From 2009 to 2025 it was a hostel, and the old cockpit was turned into a honeymoon suite – room number 747, naturally."
+   },
+   {
+    "title": "Arlandastad",
+    "lat": 59.608333,
+    "lon": 17.895833,
+    "r": 1200,
+    "text": "Till {sida} ligger Arlandastad, en del av flygplatsstaden som växer fram vid Arlanda. Här låg förr shoppinggallerian Eurostop, och i dag växer evenemangsarenan Scandinavian XPO fram på samma plats.",
+    "text_en": "On your {side} is Arlandastad, part of the new airport town taking shape around Arlanda. The old Eurostop shopping mall stood here; now an events arena, Scandinavian XPO, is rising in its place."
+   },
+   {
+    "title": "Fysingens naturreservat",
+    "lat": 59.581616,
+    "lon": 17.912866,
+    "r": 1500,
+    "text": "Till {sida} börjar Fysingens naturreservat, med våtmarker, åkrar och en bit av Stockholmsåsen. På åsen ligger Nordians hög, en av landets största gravhögar – 50 meter bred och 12 meter hög.",
+    "text_en": "To your {side} is the Fysingen nature reserve: wetlands, farmland and a stretch of the Stockholm esker, a long gravel ridge. On it sits Nordian's mound, one of Sweden's biggest burial mounds – 50 metres across and 12 metres high."
+   },
+   {
+    "title": "Rosersberg",
+    "lat": 59.570735,
+    "lon": 17.879225,
+    "r": 1500,
+    "text": "Till {sida} ligger Rosersberg, mellan Märsta och Upplands Väsby. Strax utanför orten finns Rosersbergs slott och ett stort logistikområde med containerterminal.",
+    "text_en": "Off to your {side} is Rosersberg, a small town between Märsta and Upplands Väsby. Just outside it you'll find Rosersberg Palace – and a big logistics hub with a container terminal."
+   },
+   {
+    "title": "Fysingen",
+    "lat": 59.5653,
+    "lon": 17.92388,
+    "r": 2000,
+    "text": "Till {sida} skymtar sjön Fysingen, en flack slättsjö bara två meter över havet. Den räknas till Stockholms läns främsta fågelsjöar, och ön Stora Kyngan är fågelskyddsområde.",
+    "text_en": "Glimpse the lake on your {side}? That's Fysingen, a shallow lowland lake just two metres above sea level and one of the best birdwatching spots in the Stockholm region."
+   },
+   {
+    "title": "Löwenströmska lasarettet",
+    "lat": 59.541025,
+    "lon": 17.914617,
+    "r": 1000,
+    "text": "Till {sida} ligger Löwenströmska lasarettet. Sjukhuset instiftades 1811 av Gustaf Adolf Löwenström – för att gottgöra att hans bror Jacob Johan Anckarström mördade kung Gustav III.",
+    "text_en": "On your {side} is Löwenströmska lasarettet, a hospital founded in 1811 by Gustaf Adolf Löwenström – as atonement for his brother, Jacob Johan Anckarström, who assassinated King Gustav III."
+   },
+   {
+    "title": "Stora Väsby slott",
+    "lat": 59.5325,
+    "lon": 17.9056,
+    "r": 1200,
+    "text": "Till {sida} ligger Stora Wäsby, en slottslik herrgård som släkten De Geer ägt sedan 1600-talet. Den räknas till rokokotidens bäst bevarade byggnader i Uppland – och har gett namn åt hela Upplands Väsby.",
+    "text_en": "To your {side} lies Stora Wäsby, a palace-like manor owned by the De Geer family since the 1600s. It's one of the best-preserved Rococo buildings in the province – and it gave the whole town of Upplands Väsby its name."
+   },
+   {
+    "title": "Renew Arena",
+    "lat": 59.5167,
+    "lon": 17.92,
+    "r": 1000,
+    "text": "Nu är vi i Upplands Väsby. Till {sida} ligger Renew Arena, hemmaplan för Väsby IK Hockey och den fjärde största ishallen i Stockholmsområdet.",
+    "text_en": "We're now passing Upplands Väsby. Over on your {side} is Renew Arena, home ice of Väsby IK Hockey and the fourth-largest ice rink in the Stockholm area."
+   },
+   {
+    "title": "Vikingagården Gunnes gård",
+    "lat": 59.508222,
+    "lon": 17.906833,
+    "r": 1200,
+    "text": "Till {sida}, vid Smedby, ligger Gunnes gård – en rekonstruerad vikingagård. Den byggdes färdig 1991, och namnet kommer från en runsten i närheten.",
+    "text_en": "Off to your {side}, near Smedby, is Gunnes gård, a reconstructed Viking farmstead finished in 1991. It's named after Gunne, someone mentioned on a rune stone nearby."
+   },
+   {
+    "title": "Edsån, Uppland",
+    "lat": 59.480278,
+    "lon": 17.916389,
+    "r": 900,
+    "text": "Här passerar vi Edsån, mellan sjöarna Norrviken och Edssjön. Vid ån stod slaget vid Rotebro 1497, och varje vår leker fisken asp här.",
+    "text_en": "We're crossing Edsån, the little stream linking the lakes Norrviken and Edssjön. The Battle of Rotebro was fought here in 1497 – and every spring the asp, a river fish, come here to spawn."
+   },
+   {
+    "title": "Sollentuna kyrka",
+    "lat": 59.466667,
+    "lon": 17.918333,
+    "r": 1000,
+    "text": "Till {sida}, mot sjön Norrviken, ligger Sollentuna kyrka. Den har funnits i mer än 800 år – den äldsta delen, med tornet, är från slutet av 1100-talet.",
+    "text_en": "To your {side}, towards the lake Norrviken, stands Sollentuna Church. It's been here for more than 800 years; the oldest part, tower included, dates from the late 1100s."
+   },
+   {
+    "title": "Ravalen",
+    "lat": 59.44917,
+    "lon": 17.90867,
+    "r": 1000,
+    "text": "Till {sida} ligger den lilla sjön Ravalen, en näringsrik fågelsjö med två badplatser. Den södra delen hör till Östra Järvafältets naturreservat.",
+    "text_en": "On your {side} is Ravalen, a small lake rich in birdlife with a couple of swimming spots. Its southern end belongs to the East Järvafältet nature reserve."
+   },
+   {
+    "title": "Järvafältet, Sollentuna kommun",
+    "lat": 59.440556,
+    "lon": 17.915278,
+    "r": 1200,
+    "text": "Till {sida} breder Järvafältet ut sig, ett tidigare militärt övningsområde. I dag är det naturreservat och Sollentunas enda kommundel utan tät bebyggelse.",
+    "text_en": "To your {side} stretches Järvafältet, once a military training ground. Today it's a nature reserve – the only part of Sollentuna that's still open countryside."
+   },
+   {
+    "title": "Astrid Lindgrens berg",
+    "lat": 59.430278,
+    "lon": 17.906389,
+    "r": 1300,
+    "text": "Till {sida} ligger Hansta naturreservat med Astrid Lindgrens berg. Berget fick sitt namn 1989, som tack för författarens engagemang för att bevara Hanstas natur.",
+    "text_en": "Off to your {side} is the Hansta nature reserve and a hill named after Astrid Lindgren, the author of Pippi Longstocking. It got the name in 1989, for her part in saving Hansta's nature from development."
+   },
+   {
+    "title": "Victoria Tower",
+    "lat": 59.406667,
+    "lon": 17.9575,
+    "r": 1500,
+    "text": "Till {sida} reser sig Victoria Tower i Kista, 117,6 meter högt och ritat av Wingårdh arkitektkontor. Sedan 2011 är det Nordeuropas högsta hotell, med en skybar högst upp.",
+    "text_en": "Look up on your {side}: that's Victoria Tower in Kista, 117.6 metres tall and since 2011 the tallest hotel in Northern Europe. There's a sky bar on top, and it's named after Crown Princess Victoria."
+   },
+   {
+    "title": "Silverdals griftegård",
+    "lat": 59.406111,
+    "lon": 17.971389,
+    "r": 800,
+    "text": "Till {sida} ligger Silverdals griftegård. Den invigdes 1914 som garnisonskyrkogård för Stockholms garnison och hör i dag till Sollentuna församling.",
+    "text_en": "To your {side} is Silverdal cemetery, opened in 1914 as a burial ground for the Stockholm garrison. Today it belongs to the Sollentuna parish."
+   },
+   {
+    "title": "Ulriksdals naturreservat",
+    "lat": 59.38488,
+    "lon": 18.01108,
+    "r": 1000,
+    "text": "Till {sida} ligger Ulriksdals naturreservat, mellan Brunnsviken och Edsviken. Här går Stockholmsåsen fram, klädd i blandskog med bok och tall.",
+    "text_en": "On your {side} is the Ulriksdal nature reserve, between two inlets, Brunnsviken and Edsviken. The Stockholm esker runs through it, covered in beech and pine."
+   },
+   {
+    "title": "Kungshamra",
+    "lat": 59.381944,
+    "lon": 18.025833,
+    "r": 800,
+    "text": "Till {sida} ligger Kungshamra, ett studentbostadsområde från 1960-talet. Marken donerades av kung Gustaf VI Adolf – därav namnet.",
+    "text_en": "On your {side} is Kungshamra, a student housing area from the 1960s. The land was a gift from King Gustaf VI Adolf, which is where the 'King' in the name comes from."
+   },
+   {
+    "title": "Mall of Scandinavia",
+    "lat": 59.37,
+    "lon": 18.0047,
+    "r": 1500,
+    "text": "Till {sida}, bredvid Strawberry Arena, ligger Mall of Scandinavia – Sveriges och Skandinaviens största galleria, invigd 2015.",
+    "text_en": "Over on your {side}, next to Strawberry Arena, is Mall of Scandinavia, opened in 2015 and the largest shopping centre in Sweden and the whole of Scandinavia."
+   },
+   {
+    "title": "Frösundatoppen",
+    "lat": 59.366111,
+    "lon": 18.024722,
+    "r": 900,
+    "text": "Till {sida} syns Frösundatoppen, en konstgjord kulle i Hagaparken. Den är uppbyggd av bland annat rivningsmassor från Klarakvarteren i Stockholms centrum.",
+    "text_en": "To your {side} rises Frösundatoppen, a man-made hill in Haga Park. Part of it is built from the rubble of Klara, an old city-centre district torn down in the 1960s and 70s."
+   },
+   {
+    "title": "SAS koncernbyggnad",
+    "lat": 59.3717,
+    "lon": 18.0239,
+    "r": 800,
+    "text": "Till {sida}, mellan motorvägen och Brunnsviken, ligger SAS huvudkontor. Byggnaden uppfördes 1985–1987 i Frösundavik.",
+    "text_en": "On your {side}, between the motorway and the Brunnsviken inlet, is the head office of SAS, Scandinavian Airlines, built in 1985–1987."
+   },
+   {
+    "title": "Norra begravningsplatsen",
+    "lat": 59.358441,
+    "lon": 18.025522,
+    "r": 900,
+    "text": "Här passerar vi Norra begravningsplatsen, en av Sveriges största begravningsplatser. Här finns bland annat Carl Milles skulptur Genius vid skådespelaren Gösta Ekmans grav.",
+    "text_en": "We're passing Norra begravningsplatsen, one of Sweden's largest cemeteries. Among its monuments is Carl Milles' bronze angel, Genius, on the grave of actor Gösta Ekman."
+   },
+   {
+    "title": "Hagaparken",
+    "lat": 59.364722,
+    "lon": 18.030556,
+    "r": 900,
+    "text": "Här i närheten ligger Hagaparken, med Koppartälten som Gustav III lät bygga 1787–1790. De ser ut som tält, men är egentligen bara en kuliss mot öster.",
+    "text_en": "Nearby is Haga Park and its Copper Tents, built for King Gustav III in 1787–1790. They look like giant tents, but are really just a stage set facing east."
+   },
+   {
+    "title": "S:t Eriksbron",
+    "lat": 59.337167,
+    "lon": 18.034583,
+    "r": 600,
+    "text": "Nu korsar vi S:t Eriksbron mellan Vasastan och Kungsholmen. Under bilarna går en separat bro för tunnelbanans gröna linje.",
+    "text_en": "We're now crossing S:t Eriksbron, the bridge between the Vasastan and Kungsholmen districts. Underneath the road deck, a separate bridge carries the metro's green line."
+   }
+  ],
+  "984": [
+   {
+    "title": "Arlandatornet",
+    "lat": 59.649306,
+    "lon": 17.933667,
+    "r": 1500,
+    "text": "Titta ut åt {sida}: det höga tornet är Arlandatornet, flygplatsens kontrolltorn. Det är 83 meter högt, och en klar dag ser flygledarna både Globen i Stockholm och Uppsala domkyrka.",
+    "text_en": "Look out to your {side}: that tall slender tower is Arlanda's air traffic control tower. It stands 83 metres high, and on a clear day the controllers can see all the way to the Globe arena in Stockholm and Uppsala Cathedral."
+   },
+   {
+    "title": "Jumbo Hostel",
+    "lat": 59.639861,
+    "lon": 17.938889,
+    "r": 800,
+    "text": "Åt {sida} står en jumbojet parkerad, en Boeing 747 som i många år var vandrarhemmet Jumbo Stay. Cockpiten var bröllopssvit, med rumsnummer 747 förstås.",
+    "text_en": "Over on your {side} sits a parked jumbo jet, a Boeing 747 that spent years as the Jumbo Stay hostel. The cockpit was turned into a honeymoon suite, room number 747, naturally."
+   },
+   {
+    "title": "Arlandastad",
+    "lat": 59.608333,
+    "lon": 17.895833,
+    "r": 1200,
+    "text": "Vi passerar Arlandastad, en del av flygplatsstaden som växer fram vid Arlanda. Här låg förr shoppinggallerian Eurostop, och nu tar mötes- och evenemangsarenan Scandinavian XPO plats.",
+    "text_en": "We're passing Arlandastad, part of the airport city taking shape around Arlanda. The old Eurostop shopping mall used to stand here; now the Scandinavian XPO events and conference arena is taking its place."
+   },
+   {
+    "title": "Nordians hög",
+    "lat": 59.59082,
+    "lon": 17.907104,
+    "r": 1500,
+    "text": "Åt {sida}, på åsen, ligger Nordians hög – en av Upplands större gravhögar, 50 meter bred och 12 meter hög. Runt den finns ett stort gravfält från järnåldern.",
+    "text_en": "Up on the ridge to your {side} is Nordian's Mound, one of the larger burial mounds in the province of Uppland, 50 metres across and 12 metres high. Around it lies a big Iron Age burial ground."
+   },
+   {
+    "title": "Rosersberg",
+    "lat": 59.570735,
+    "lon": 17.879225,
+    "r": 1500,
+    "text": "Åt {sida} ligger Rosersberg, mellan Märsta och Upplands Väsby. Här finns Rosersbergs slott, villaområden och ett stort logistikområde med container- och postterminal.",
+    "text_en": "Off to your {side} is Rosersberg, between Märsta and Upplands Väsby. It's home to Rosersberg Palace, along with leafy suburbs and a big logistics hub with container and postal terminals."
+   },
+   {
+    "title": "Fysingen",
+    "lat": 59.5653,
+    "lon": 17.92388,
+    "r": 2500,
+    "text": "Bortom fälten åt {sida} ligger sjön Fysingen, en grund slättsjö och en av Stockholms läns främsta fågellokaler. Runt sjön har man sett hundratals fågelarter, och på sommaren betar vattenbufflar i naturreservatet.",
+    "text_en": "Beyond the fields to your {side} lies Lake Fysingen, a shallow lowland lake and one of the best birdwatching spots around Stockholm. Hundreds of bird species have been recorded here, and in summer water buffalo graze the nature reserve."
+   },
+   {
+    "title": "Stora Väsby slott",
+    "lat": 59.5325,
+    "lon": 17.9056,
+    "r": 1500,
+    "text": "Åt {sida} ligger Stora Wäsby, en slottsliknande herrgård som ägts av släkten De Geer sedan 1600-talet. Den räknas till rokokotidens bäst bevarade byggnader i Uppland och har gett namn åt Upplands Väsby.",
+    "text_en": "To your {side} is Stora Wäsby, a palace-like manor owned by the De Geer family since the 1600s. It's one of the best-preserved Rococo buildings in Uppland, and it gave its name to the town of Upplands Väsby."
+   },
+   {
+    "title": "Upplands Väsby",
+    "lat": 59.516667,
+    "lon": 17.916667,
+    "r": 1500,
+    "text": "Nu passerar vi Upplands Väsby. Åt {sida} ligger Renew Arena, ishallen där Väsby IK Hockey spelar sina hemmamatcher.",
+    "text_en": "We're now passing Upplands Väsby. On your {side} is Renew Arena, the ice rink where the local team, Väsby IK Hockey, plays its home games."
+   },
+   {
+    "title": "Vikingagården Gunnes gård",
+    "lat": 59.508222,
+    "lon": 17.906833,
+    "r": 1500,
+    "text": "Åt {sida}, i Smedbyparken, ligger Vikingagården Gunnes gård – en rekonstruerad vikingagård. Namnet kommer från en runsten intill som nämner Gunnes dotter.",
+    "text_en": "In Smedby Park to your {side} is Gunnes gård, a reconstructed Viking farmstead. It's named after Gunne, whose daughter is mentioned on a nearby runestone."
+   },
+   {
+    "title": "Edsån, Uppland",
+    "lat": 59.480278,
+    "lon": 17.916389,
+    "r": 1200,
+    "text": "Vi korsar Edsån, som förbinder sjöarna Norrviken och Edssjön. Här stod slaget vid Rotebro 1497, och varje vår leker fisken asp, Upplands landskapsfisk, i ån.",
+    "text_en": "We're crossing the Edsån stream, which links Lake Norrviken and Lake Edssjön. The Battle of Rotebro was fought here in 1497, and every spring the asp, Uppland's provincial fish, comes here to spawn."
+   },
+   {
+    "title": "Sollentuna kyrka",
+    "lat": 59.466667,
+    "lon": 17.918333,
+    "r": 1200,
+    "text": "Åt {sida} ligger Sollentuna kyrka, vid sjön Norrviken. Den har funnits i mer än 800 år, och kanske var den från början en försvarskyrka vid den viktiga vattenleden.",
+    "text_en": "To your {side} is Sollentuna Church by Lake Norrviken. It has stood here for more than 800 years and may once have doubled as a fortified church guarding what was then an important waterway."
+   },
+   {
+    "title": "Ravalen",
+    "lat": 59.44917,
+    "lon": 17.90867,
+    "r": 1000,
+    "text": "Åt {sida} skymtar Ravalen, en liten näringsrik sjö som är bra för fågelskådning. Den har två badplatser, och den södra delen hör till Östra Järvafältets naturreservat.",
+    "text_en": "Off to your {side} is Ravalen, a small, nutrient-rich lake that's good for birdwatching. It has two swimming spots, and its southern end belongs to the East Järva Field nature reserve."
+   },
+   {
+    "title": "Järvafältet, Sollentuna kommun",
+    "lat": 59.440556,
+    "lon": 17.915278,
+    "r": 1500,
+    "text": "Åt {sida} breder Järvafältet ut sig, ett tidigare militärt övningsområde. Sollentunas del är i dag naturreservat, med bara några få invånare.",
+    "text_en": "Stretching out to your {side} is Järvafältet, a former military training ground. Sollentuna's share of it is now a nature reserve with only a handful of residents."
+   },
+   {
+    "title": "Astrid Lindgrens berg",
+    "lat": 59.430278,
+    "lon": 17.906389,
+    "r": 1500,
+    "text": "Åt {sida} ligger Astrid Lindgrens berg i Hansta naturreservat. Det fick sitt namn 1989 efter författaren, som engagerade sig i kampanjen för att rädda Hanstas natur från att bebyggas.",
+    "text_en": "To your {side} is Astrid Lindgren's Hill in the Hansta nature reserve. It was named in 1989 after the children's author Astrid Lindgren, who joined the campaign to save Hansta's countryside from development."
+   },
+   {
+    "title": "Akalla värmeverk",
+    "lat": 59.416389,
+    "lon": 17.927778,
+    "r": 1000,
+    "text": "Åt {sida} ligger Akalla värmeverk, byggt på 1970-talet för att ge fjärrvärme åt de nya stadsdelarna Husby, Akalla och Kista.",
+    "text_en": "On your {side} is the Akalla heating plant, built in the 1970s to supply district heating to the then brand-new suburbs of Husby, Akalla and Kista."
+   },
+   {
+    "title": "Victoria Tower",
+    "lat": 59.406667,
+    "lon": 17.9575,
+    "r": 2000,
+    "text": "Åt {sida} sticker Victoria Tower upp i Kista, 117,6 meter högt och ett av Nordeuropas högsta hotell, med en skybar högst upp. Huset är ihopbyggt med Kistamässan.",
+    "text_en": "Rising up to your {side} in Kista is Victoria Tower, 117.6 metres tall and one of northern Europe's highest hotels, with a sky bar on top. It's joined onto the Kista exhibition centre."
+   },
+   {
+    "title": "Statarmuseet, Överjärva gård",
+    "lat": 59.387967,
+    "lon": 17.992817,
+    "r": 1000,
+    "text": "Åt {sida} ligger Överjärva gård med Statarmuseet. I den gamla statarlängan från 1872 kan man se hur lantarbetarfamiljerna levde och arbetade på 1920-talet.",
+    "text_en": "To your {side} is Överjärva farm and its museum of farm labourers' life. The old workers' longhouse from 1872 shows how the families who worked the land lived in the 1920s."
+   },
+   {
+    "title": "Mellanjärva gravfält",
+    "lat": 59.382498,
+    "lon": 18.009266,
+    "r": 800,
+    "text": "Åt {sida}, på åsens sluttning, ligger Mellanjärva gravfält med cirka 175 synliga gravar från yngre järnåldern. Här har människor bott ända sedan omkring år 500.",
+    "text_en": "On the slope to your {side} is the Mellanjärva burial ground, with around 175 visible Iron Age graves. People have lived on this spot since around the year 500."
+   },
+   {
+    "title": "Hagahuset, Solna",
+    "lat": 59.363111,
+    "lon": 18.023556,
+    "r": 700,
+    "text": "Höghuset åt {sida} är Hagahuset, byggt på 1950-talet för landstingets förvaltning. Det inspirerades av Pirellihuset i Milano.",
+    "text_en": "The tall office block on your {side} is Hagahuset, built in the 1950s for the county council. Its design was inspired by the Pirelli Tower in Milan."
+   },
+   {
+    "title": "Katolska kyrkogården i Stockholm",
+    "lat": 59.357544,
+    "lon": 18.028891,
+    "r": 900,
+    "text": "Åt {sida} ligger Norra begravningsplatsen, en av Sveriges största begravningsplatser. Inom den finns också en katolsk och en judisk begravningsplats.",
+    "text_en": "To your {side} is Norra begravningsplatsen, the Northern Cemetery, one of the largest in Sweden. Within it are separate Catholic and Jewish burial grounds."
+   },
+   {
+    "title": "Astrid Lindgrens barnsjukhus",
+    "lat": 59.353333,
+    "lon": 18.034444,
+    "r": 800,
+    "text": "Åt {sida} ligger Astrid Lindgrens barnsjukhus, en del av Karolinska universitetssjukhuset, uppkallat efter den älskade barnboksförfattaren.",
+    "text_en": "On your {side} is Astrid Lindgren Children's Hospital, part of Karolinska University Hospital and named after the much-loved children's author."
+   },
+   {
+    "title": "Norra tornen",
+    "lat": 59.34586,
+    "lon": 18.03361,
+    "r": 1000,
+    "text": "Titta åt {sida}: tvillingskyskraporna är Norra tornen vid Torsplan, 104 och 120 meter höga. De ritades av nederländska arkitektkontoret OMA och rymmer bostäder.",
+    "text_en": "Look to your {side}: those twin skyscrapers are Norra tornen, the Northern Towers, at Torsplan, 104 and 120 metres tall. Designed by the Dutch firm OMA, they're mostly apartments."
+   },
+   {
+    "title": "S:t Eriksbron",
+    "lat": 59.337167,
+    "lon": 18.034583,
+    "r": 700,
+    "text": "Nu åker vi över S:t Eriksbron mellan Vasastaden och Kungsholmen. Under bron går tunnelbanans gröna linje, och nedanför glittrar Barnhusviken och Karlbergssjön.",
+    "text_en": "We're now crossing S:t Eriksbron, the bridge between Vasastaden and Kungsholmen. The green metro line runs underneath, and below lie the waters of Barnhusviken and Karlbergssjön."
+   },
+   {
+    "title": "Västerbron",
+    "lat": 59.324444,
+    "lon": 18.027222,
+    "r": 900,
+    "text": "Nu bär det ut på Västerbron, den stora bågbron över Riddarfjärden från 1935. Håll utkik åt båda håll – nedanför ligger Långholmen och vattnet.",
+    "text_en": "Here we go onto Västerbron, the great arched bridge over Riddarfjärden from 1935. Look both ways for wide views over the water and the island of Långholmen below."
+   },
+   {
+    "title": "Hornstull",
+    "lat": 59.315556,
+    "lon": 18.033889,
+    "r": 700,
+    "text": "Vi är vid Hornstull på västra Södermalm. Förr låg här en stadstull mot Liljeholmen, och därifrån kommer namnet.",
+    "text_en": "We're at Hornstull on western Södermalm, the island on Stockholm's south side. The name comes from the old city toll gate that once stood here on the road to Liljeholmen."
+   }
+  ],
+  "985": [
+   {
+    "title": "Arlandatornet",
+    "lat": 59.649306,
+    "lon": 17.933667,
+    "r": 800,
+    "text": "Titta {sida} – där reser sig Arlandas flygledartorn, 83 meter högt. Högst upp sitter flygledarna, och en klar dag kan de se både Globen i Stockholm och domkyrkan i Uppsala.",
+    "text_en": "Look {side} for Arlanda's control tower, all 83 metres of it. The air traffic controllers work right at the top, and on a clear day they can see both the Globe arena in Stockholm and Uppsala Cathedral."
+   },
+   {
+    "title": "Jumbo Hostel",
+    "lat": 59.639861,
+    "lon": 17.938889,
+    "r": 800,
+    "text": "Titta {sida} efter en parkerad jumbojet. Boeing 747:an var i många år ett vandrarhem, Jumbo Stay, och förarkabinen gjordes om till en bröllopssvit med rumsnummer 747.",
+    "text_en": "Keep an eye out {side} for a parked jumbo jet. For years this Boeing 747 was a hostel, Jumbo Stay, and its cockpit was turned into a bridal suite – room number 747, naturally."
+   },
+   {
+    "title": "Arlandastad",
+    "lat": 59.608333,
+    "lon": 17.895833,
+    "r": 1000,
+    "text": "Nu passerar vi Arlandastad, flygplatsstaden som växer fram vid E4:an. Där köpcentret Eurostop en gång låg har mötes- och evenemangsarenan Scandinavian XPO tagit över.",
+    "text_en": "We're passing Arlandastad, the airport town taking shape along the E4. Where the Eurostop shopping mall once stood, a big meeting and events venue, Scandinavian XPO, has taken over."
+   },
+   {
+    "title": "Rosersberg",
+    "lat": 59.570735,
+    "lon": 17.879225,
+    "r": 1500,
+    "text": "{sida} ligger Rosersberg, en liten ort mellan Märsta och Upplands Väsby. Här finns Rosersbergs slott och ett stort logistikområde vid järnvägen, med lager för bland andra DHL, Lidl och Postnord.",
+    "text_en": "Off to the {side} is Rosersberg, a small town between Märsta and Upplands Väsby. It has a royal palace, Rosersberg Palace, and a huge logistics hub by the railway where firms like DHL, Lidl and PostNord keep their warehouses."
+   },
+   {
+    "title": "Fysingen",
+    "lat": 59.5653,
+    "lon": 17.92388,
+    "r": 2000,
+    "text": "Bortom fälten till {sida} ligger sjön Fysingen, en grund slättsjö och en av Stockholms läns främsta fågellokaler. På ön Stora Kyngan häckar fåglarna i fred – där råder tillträdesförbud på våren.",
+    "text_en": "Beyond the fields to the {side} lies Fysingen, a shallow lowland lake and one of the best bird-watching spots in the Stockholm region. Its island, Stora Kyngan, is off-limits in spring so the birds can nest in peace."
+   },
+   {
+    "title": "Verkaån (Uppland)",
+    "lat": 59.554444,
+    "lon": 17.880278,
+    "r": 1500,
+    "text": "Vi korsar trakten kring Verkaån, som rinner mellan Fysingen och Oxundasjön. I forntiden var ån en viktig förbindelseled mellan Mälaren och Sigtuna – i dag har både utter, bäver och kungsfiskare spårats här.",
+    "text_en": "We're crossing the valley of the Verkaån, a stream linking Lake Fysingen with Lake Oxundasjön. In prehistoric times it was a key route between Lake Mälaren and Sigtuna; today otters, beavers and kingfishers have been spotted along it."
+   },
+   {
+    "title": "Torsåker slott",
+    "lat": 59.552778,
+    "lon": 17.929944,
+    "r": 2000,
+    "text": "En bit {sida} ligger Torsåker slott, ett av Upplands förnämsta herresäten. Huvudbyggnaden från 1870-talet ser ut som ett slott, och gårdens historia går tillbaka till förhistorisk tid.",
+    "text_en": "A little way off to the {side} is Torsåker, one of the grandest country estates in Uppland. Its main house from the 1870s looks every bit the castle, and the estate's roots reach back to prehistoric times."
+   },
+   {
+    "title": "Stora Väsby slott",
+    "lat": 59.5325,
+    "lon": 17.9056,
+    "r": 1200,
+    "text": "{sida} ligger Stora Wäsby, en slottsliknande herrgård från 1750- och 1760-talen som ägts av familjen De Geer sedan 1600-talet. Det är slottet som gett Upplands Väsby dess namn.",
+    "text_en": "Over on the {side} is Stora Wäsby, a palatial manor built in the 1750s and 60s and owned by the De Geer family since the 1600s. It's the house that gave the town of Upplands Väsby its name."
+   },
+   {
+    "title": "Upplands Väsby",
+    "lat": 59.516667,
+    "lon": 17.916667,
+    "r": 1500,
+    "text": "Nu är vi i Upplands Väsby, halvvägs mellan Stockholm och Uppsala. Orten fick sitt namn när järnvägen drogs över Stora Väsbys ägor och stationen öppnade 1866.",
+    "text_en": "This is Upplands Väsby, roughly halfway between Stockholm and Uppsala. The town took its name from the Stora Väsby estate, whose land the railway had to cross when the station opened in 1866."
+   },
+   {
+    "title": "Renew Arena",
+    "lat": 59.5167,
+    "lon": 17.92,
+    "r": 800,
+    "text": "Titta {sida} mot Vilundaparken, kommunens stora idrottsanläggning. Här ligger ishallen där Väsby IK Hockey spelar, den fjärde största ishallen i Stockholmsområdet.",
+    "text_en": "Look {side} towards Vilundaparken, the town's big sports complex. It's home to the ice rink of local hockey club Väsby IK, the fourth-largest ice arena in the Stockholm area."
+   },
+   {
+    "title": "Bredden",
+    "lat": 59.499639,
+    "lon": 17.928583,
+    "r": 800,
+    "text": "{sida} ligger Bredden, förr kallat InfraCity, en företagspark med hotell, mässhall och butiker. Det 24 våningar höga hotellet invigdes 1991 – byggherren hade sin privata bostad högst upp.",
+    "text_en": "On the {side} is Bredden, formerly known as InfraCity, a business park with a hotel, exhibition hall and shops. Its 24-storey hotel opened in 1991, with the developer's private home on the top floors."
+   },
+   {
+    "title": "Slaget vid Rotebro",
+    "lat": 59.481853,
+    "lon": 17.914208,
+    "r": 1000,
+    "text": "Vi passerar Edsån vid Rotebro. Här, nedanför fornborgen Rotebro skans, stod 1497 slaget mellan Sten Sture den äldres dalkarlar och den danske unionskungen Hans – som vann och sedan kröntes i Stockholm.",
+    "text_en": "We're crossing the Edsån stream at Rotebro. Here, below an ancient hillfort, Sten Sture the Elder's peasant army from Dalarna fought the Danish union king Hans in 1497. Hans won and went on to be crowned in Stockholm."
+   },
+   {
+    "title": "Sollentuna kyrka",
+    "lat": 59.466667,
+    "lon": 17.918333,
+    "r": 1000,
+    "text": "Titta {sida} efter Sollentuna kyrka, som funnits i mer än 800 år. Den byggdes av gråsten i slutet av 1100-talet vid sjön Norrviken, en viktig vattenled på vikingatiden.",
+    "text_en": "Look {side} for Sollentuna Church, which has stood here for more than 800 years. It was built of fieldstone in the late 1100s beside Lake Norrviken, an important waterway in Viking times."
+   },
+   {
+    "title": "Norrvikens villastad",
+    "lat": 59.46,
+    "lon": 17.9269,
+    "r": 1200,
+    "text": "{sida} ligger Norrvikens villastad, en trädgårdsstad som växte fram i början av 1900-talet. Bolaget bakom området byggde själv den första stationen – när Norrviken fick eget tåg tog villaförsäljningen fart.",
+    "text_en": "Over on the {side} is Norrviken's garden suburb, laid out in the early 1900s. The company behind it paid for the first railway station itself – once Norrviken had its own trains, the villas started selling in earnest."
+   },
+   {
+    "title": "Järvafältet, Sollentuna kommun",
+    "lat": 59.440556,
+    "lon": 17.915278,
+    "r": 1500,
+    "text": "{sida} breder Järvafältet ut sig, ett tidigare militärt övningsområde som i dag är naturreservat. Här ligger också den lilla fågelsjön Ravalen med två badplatser.",
+    "text_en": "To the {side} stretches Järvafältet, a former military training ground that's now a nature reserve. It's also home to Ravalen, a small lake that's good for birds and has two swimming spots."
+   },
+   {
+    "title": "Astrid Lindgrens berg",
+    "lat": 59.430278,
+    "lon": 17.906389,
+    "r": 1500,
+    "text": "{sida} ligger Hansta naturreservat med Astrid Lindgrens berg. Det fick sitt namn 1989 efter författaren, som engagerade sig i kampanjen \"Rädda Hansta\" när området skulle bebyggas.",
+    "text_en": "To the {side} is the Hansta nature reserve and Astrid Lindgren's Hill, named in 1989 after the author of Pippi Longstocking. She threw herself into the \"Save Hansta\" campaign when developers wanted to build here."
+   },
+   {
+    "title": "Akalla",
+    "lat": 59.414722,
+    "lon": 17.912778,
+    "r": 1200,
+    "text": "Nu är vi vid Akalla, Stockholms nordvästra utpost på Järvafältet. Namnet nämns redan 1323 och betyder ungefär 'de som bor vid ån' – ån är Igelbäcken.",
+    "text_en": "We're coming up on Akalla, Stockholm's north-western outpost on the Järvafältet fields. The name was first recorded in 1323 and roughly means 'the people who live by the stream'."
+   },
+   {
+    "title": "Kista Science Tower",
+    "lat": 59.402,
+    "lon": 17.947,
+    "r": 1000,
+    "text": "Titta {sida} efter Kista Science Tower, den triangulära glasskyskrapan. Den är knappt 124 meter hög och en av Nordens högsta kontorsbyggnader – Kista är Stockholms stora teknikstadsdel.",
+    "text_en": "Look {side} for Kista Science Tower, the triangular glass skyscraper. At almost 124 metres it's one of the tallest office buildings in the Nordic countries, a landmark for Kista, Stockholm's tech district."
+   },
+   {
+    "title": "Rinkeby kvarnar",
+    "lat": 59.382778,
+    "lon": 17.941111,
+    "r": 800,
+    "text": "{sida} på en skogsklädd kulle står väderkvarnen Stora Stampan, sannolikt en av Storstockholms äldsta bevarade. Den byggdes på 1670-talet inne i stan och flyttades senare hit – och fick nya vingar vintern 2019–2020.",
+    "text_en": "Up on a wooded hill to the {side} stands the Stora Stampan windmill, probably one of the oldest surviving in Greater Stockholm. Built in the 1670s in the city itself, it was later moved here and got new sails in the winter of 2019–20."
+   },
+   {
+    "title": "Solvalla",
+    "lat": 59.3675,
+    "lon": 17.939722,
+    "r": 1000,
+    "text": "{sida} ligger Solvalla, Sveriges nationalarena för travsport och Nordens största travbana. Här körs varje år Elitloppet, ett av världens största travlopp.",
+    "text_en": "On the {side} is Solvalla, Sweden's national trotting stadium and the biggest harness-racing track in the Nordic countries. Every year it hosts the Elitloppet, one of the world's biggest trotting races."
+   },
+   {
+    "title": "Bällsta radartorn",
+    "lat": 59.363333,
+    "lon": 17.9375,
+    "r": 1000,
+    "text": "Titta {sida} efter \"Golfbollen\" – Bällsta radartorn, ett jättelikt vitt klot på en betongpinne. Radarn har sedan 1964 hjälpt till att övervaka flygtrafiken.",
+    "text_en": "Look {side} for the \"Golf Ball\" – the Bällsta radar tower, a giant white sphere perched on a concrete tee. Since 1964 it has helped keep watch over air traffic."
+   },
+   {
+    "title": "Mariehälls gård",
+    "lat": 59.361278,
+    "lon": 17.957583,
+    "r": 600,
+    "text": "{sida} ligger Mariehälls gård, en herrgård från 1790 strax intill Bällsta bro. Den byggdes på uppdrag av en garvaränka och räknas till Stockholms kulturhistoriska pärlor.",
+    "text_en": "On the {side} is Mariehäll Manor, built in 1790 right by Bällsta Bridge. It was commissioned by the widow of a wealthy tanner and is listed as being of exceptional historic value."
+   },
+   {
+    "title": "Centrala Sundbyberg",
+    "lat": 59.360669,
+    "lon": 17.9717,
+    "r": 800,
+    "text": "Nu är vi i Sundbyberg, en av Stockholms äldsta förstäder och Sveriges till ytan minsta kommun – knappt nio kvadratkilometer. Centrum har tät innerstadsbebyggelse.",
+    "text_en": "Welcome to Sundbyberg, one of Stockholm's oldest suburbs and Sweden's smallest municipality by area – under nine square kilometres. Its centre feels like a slice of inner city."
+   },
+   {
+    "title": "Huvudstabron",
+    "lat": 59.350278,
+    "lon": 17.972778,
+    "r": 800,
+    "text": "Vi kör över Huvudstabron, som också kallas Prippsbron. Den invigdes 1967, är 286 meter lång och spänner högt över Bällstaviken, en vik av Mälaren.",
+    "text_en": "We're crossing Huvudsta Bridge, also nicknamed the Pripps Bridge. Opened in 1967, it's 286 metres long and arches high over Bällstaviken, an inlet of Lake Mälaren."
+   },
+   {
+    "title": "Ulvsunda kvarn",
+    "lat": 59.344167,
+    "lon": 17.958333,
+    "r": 600,
+    "text": "Titta {sida} efter Ulvsunda kvarn, en väderkvarn vid foten av Kvarnberget strax söder om Bromma flygplats. Kvarnen byggdes 1855 och flyttades hit från en plats några kilometer bort.",
+    "text_en": "Look {side} for Ulvsunda windmill, standing at the foot of Kvarnberget hill just south of Bromma Airport. It was built in 1855 and moved here from a few kilometres away."
+   },
+   {
+    "title": "Bromma",
+    "lat": 59.3397,
+    "lon": 17.9395,
+    "r": 1200,
+    "text": "Nu är vi i Bromma, känt för sin trädgårdsstad och närheten till Mälaren. Bromma var en egen socken fram till 1916, då den blev en del av Stockholm.",
+    "text_en": "We've reached Bromma, known for its garden-city streets and its closeness to Lake Mälaren. It was a parish of its own until 1916, when it became part of Stockholm."
+   }
+  ],
+  "976": [
+   {
+    "title": "Johanneshovsbron",
+    "lat": 59.303056,
+    "lon": 18.0775,
+    "r": 700,
+    "text": "Nu kör du upp på Johanneshovsbron, högbron som öppnades 1984 och kopplar Söderledstunneln till Nynäsvägen. Under dig ligger Hammarby sluss.",
+    "text_en": "You're climbing onto Johanneshovsbron, the high bridge that opened in 1984 to link the Söderled tunnel with the road south. Hammarby lock lies below."
+   },
+   {
+    "title": "Skanskvarn",
+    "lat": 59.300903,
+    "lon": 18.079606,
+    "r": 700,
+    "text": "Titta ut till {sida} efter Skanskvarn, en gammal väderkvarn från 1850. Den flyttades hit 1859 och har sedan 1930-talet varit restaurang.",
+    "text_en": "Look out to your {side} for Skanskvarn, an old windmill from 1850. It was moved here in 1859 and has served as a restaurant since the 1930s."
+   },
+   {
+    "title": "Årsta kyrka",
+    "lat": 59.295556,
+    "lon": 18.051667,
+    "r": 800,
+    "text": "Till {sida} ligger Årsta kyrka, en av Stockholms nyaste kyrkor. Den ritades av Johan Celsing och invigdes 2011.",
+    "text_en": "Over to your {side} is Årsta church, one of Stockholm's newest. Designed by architect Johan Celsing, it was consecrated in 2011."
+   },
+   {
+    "title": "Årstalänken",
+    "lat": 59.2995,
+    "lon": 18.026639,
+    "r": 700,
+    "text": "Det här är Årstalänken, en motorväg som öppnade 1972. Den östra delen stängdes 2004 när Södra länken lades i tunnel – en så kallad ruinmotorväg.",
+    "text_en": "This stretch is Årstalänken, a motorway that opened in 1972. Its eastern end was closed in 2004 once the Southern Link went underground, leaving a so-called ruin motorway."
+   },
+   {
+    "title": "Fruängen",
+    "lat": 59.286111,
+    "lon": 17.964722,
+    "r": 1000,
+    "text": "Till {sida} ser du Fruängen, en tunnelbaneförort som byggdes från 1950-talet. Namnet kommer från ett gammalt torp som revs när det moderna Fruängen växte fram.",
+    "text_en": "On your {side} is Fruängen, a metro suburb built from the 1950s on. It takes its name from an old croft that was torn down as the new neighbourhood went up."
+   },
+   {
+    "title": "Vårbybron",
+    "lat": 59.254167,
+    "lon": 17.871389,
+    "r": 700,
+    "text": "Nu korsar du Vårbybron över norra Fittjaviken. Bron invigdes 1996 och är 255 meter lång, med bärande betongkonsoler formade som ett ”>”.",
+    "text_en": "You're now crossing Vårbybron over the northern tip of Fittjaviken bay. Opened in 1996, it's 255 metres long, carried on concrete brackets shaped like a '>'."
+   },
+   {
+    "title": "Fittja gård",
+    "lat": 59.2467,
+    "lon": 17.865,
+    "r": 1500,
+    "text": "Till {sida} vid Fittjaviken ligger Fittja gård. Under 1600- och 1700-talen var gårdens värdshus ett av Sveriges största gästgiverier.",
+    "text_en": "To your {side}, by Fittja bay, stands Fittja manor. In the 1600s and 1700s its inn was one of the largest coaching inns in Sweden."
+   },
+   {
+    "title": "Slagsta hällristning",
+    "lat": 59.251,
+    "lon": 17.850167,
+    "r": 800,
+    "text": "Strax till {sida} finns Stockholms läns största hällristning, från bronsåldern. Den hittades av en slump 1971 under ett vägbygge och visar bland annat 18 skepp.",
+    "text_en": "Just to your {side} is the largest rock carving in Stockholm County, from the Bronze Age. Found by chance during roadworks in 1971, it shows 18 ships among other figures."
+   },
+   {
+    "title": "Botkyrka kyrka",
+    "lat": 59.239083,
+    "lon": 17.818389,
+    "r": 800,
+    "text": "Till {sida} ligger Botkyrka kyrka, uppkallad efter helgonet Sankt Botvid. Hans bror Björn byggde en träkyrka här 1129 och stenkyrkan invigdes 1176.",
+    "text_en": "On your {side} is Botkyrka church, named after the local saint Botvid. His brother Björn built a wooden church here in 1129, and the stone church was consecrated in 1176."
+   },
+   {
+    "title": "Ekholmens naturreservat",
+    "lat": 59.22687,
+    "lon": 17.806642,
+    "r": 1200,
+    "text": "Till {sida} vid sjön Aspen ligger Ekholmens naturreservat. Där växer ett 60-tal grova ekar, och hälften av dem är flera hundra år gamla.",
+    "text_en": "To your {side}, on the shore of lake Aspen, lies Ekholmen nature reserve, home to some sixty mighty oaks – half of them several centuries old."
+   },
+   {
+    "title": "Salems kyrka",
+    "lat": 59.21852,
+    "lon": 17.77046,
+    "r": 1200,
+    "text": "Till {sida} på en udde söder om Bornsjön ligger Salems kyrka, inbäddad bland ekar och lindar. Den romanska kyrkan byggdes i början av 1100-talet.",
+    "text_en": "On a headland to your {side}, south of lake Bornsjön, Salem church nestles among oaks and limes. This Romanesque church dates from the early 1100s."
+   },
+   {
+    "title": "Hallingeristningen",
+    "lat": 59.216997,
+    "lon": 17.724936,
+    "r": 1400,
+    "text": "Till {sida} vid Hallinge gård finns en hällristning från bronsåldern med skeppsmotiv. Här var det vatten på den tiden, så man kunde ta sig fram med båt.",
+    "text_en": "To your {side}, at Hallinge farm, is a Bronze Age rock carving full of ships. Back then this was all water, navigable by boat."
+   },
+   {
+    "title": "Tullan",
+    "lat": 59.216111,
+    "lon": 17.688333,
+    "r": 1800,
+    "text": "Till {sida} ligger sjön Tullan. Vid den gamla landsvägen norr om sjön står en milstolpe från 1750-talet med texten ”3 MIL IFRÅN STOCKHOLM”.",
+    "text_en": "To your {side} is lake Tullan. By the old highway north of it stands an 18th-century milestone reading '3 MIL IFRÅN STOCKHOLM' – three Swedish miles from Stockholm."
+   },
+   {
+    "title": "Östertälje",
+    "lat": 59.186389,
+    "lon": 17.661667,
+    "r": 1400,
+    "text": "Till {sida} ligger Östertälje, en stadsdel i Södertälje som klättrar uppför branta, skogiga sluttningar ner mot Södertälje kanal.",
+    "text_en": "Off to your {side} is Östertälje, a district of Södertälje climbing steep, wooded slopes above the Södertälje canal."
+   },
+   {
+    "title": "E4-bron",
+    "lat": 59.185278,
+    "lon": 17.6425,
+    "r": 700,
+    "text": "Nu kör du över Södertälje kanal på E4-bron, en lyftbro från 1965. Mittdelen kan lyftas så att den fria höjden ökar från 26 till 42 meter.",
+    "text_en": "You're crossing the Södertälje canal on the E4 bridge, a lift bridge from 1965. Its centre section can rise, lifting clearance from 26 to 42 metres."
+   },
+   {
+    "title": "Scania",
+    "lat": 59.170556,
+    "lon": 17.640556,
+    "r": 1100,
+    "text": "Till {sida} ligger Scania, lastbils- och busstillverkaren som har sitt huvudkontor här i Södertälje. Föregångaren Vabis startade i staden 1891.",
+    "text_en": "To your {side} is Scania, the truck and bus maker headquartered right here in Södertälje. Its forerunner, Vabis, started in the town in 1891."
+   },
+   {
+    "title": "Igelstabron",
+    "lat": 59.1675,
+    "lon": 17.666944,
+    "r": 1700,
+    "text": "Till {sida} syns Igelstabron, Sveriges näst högsta och näst längsta järnvägsbro. Den är 2 140 meter lång och går som mest 48 meter över kanalen.",
+    "text_en": "Look to your {side} for Igelstabron, Sweden's second highest and second longest railway bridge – 2,140 metres long and up to 48 metres above the canal."
+   },
+   {
+    "title": "Pershagen",
+    "lat": 59.152082,
+    "lon": 17.65741,
+    "r": 1300,
+    "text": "Till {sida} ligger Pershagen vid Hallsfjärden. Namnet kommer från ”Pers hagen”, efter en Per som bodde på Bränninge gårds ägor.",
+    "text_en": "To your {side} is Pershagen on the Hallsfjärden inlet. The name means 'Per's pasture', after a man called Per who lived on the Bränninge estate."
+   },
+   {
+    "title": "Ytterjärna",
+    "lat": 59.080556,
+    "lon": 17.604444,
+    "r": 1200,
+    "text": "Till {sida} ligger Ytterjärna vid Järnafjärden. Här präglas landskapet av antroposofisk arkitektur, bland annat Kulturhuset och Vidarkliniken.",
+    "text_en": "To your {side} is Ytterjärna on the Järna inlet, where anthroposophic architecture shapes the landscape – including the Kulturhuset arts centre and Vidar clinic."
+   },
+   {
+    "title": "Moraåns dalgång naturreservat",
+    "lat": 59.080832,
+    "lon": 17.566497,
+    "r": 2300,
+    "text": "Till {sida} slingrar sig Moraån genom en djup ravin där naturen liknar regnskog. Ån är en av länets viktigaste lekplatser för havsöring.",
+    "text_en": "To your {side} the Moraån river winds through a deep ravine that feels almost like rainforest. It's one of the county's key spawning grounds for sea trout."
+   },
+   {
+    "title": "Överhölö kyrkoruin",
+    "lat": 59.034183,
+    "lon": 17.542105,
+    "r": 1700,
+    "text": "Till {sida} finns ruinen efter Överhölö kyrka från tidig medeltid, helgad åt Sankta Lucia. Den övergavs omkring 1575 när två socknar slogs ihop.",
+    "text_en": "Off to your {side} is the ruin of Överhölö church, an early medieval church dedicated to St Lucia. It was abandoned around 1575 when two parishes merged."
+   },
+   {
+    "title": "Vagnhärad",
+    "lat": 58.946757,
+    "lon": 17.472838,
+    "r": 2200,
+    "text": "Till {sida} ligger Vagnhärad. Enligt en sägen kommer namnet från att diligenskuskarna bytte häst och vagn här på väg mot Stockholm.",
+    "text_en": "Off to your {side} is Vagnhärad. Legend has it the name comes from stagecoach drivers swapping horses and carriages here on the way to Stockholm."
+   },
+   {
+    "title": "Sillekrog",
+    "lat": 58.9175,
+    "lon": 17.368889,
+    "r": 700,
+    "text": "Här vid rastplatsen Sillekrog står Sveriges första motorvägskapell från 1999, byggt av flerhundraårigt virke från en riven arbetarbostad vid Gärdesta.",
+    "text_en": "At the Sillekrog rest stop stands Sweden's first motorway chapel, built in 1999 from centuries-old timber salvaged from a demolished farmworkers' house at Gärdesta."
+   },
+   {
+    "title": "Lästringe kyrka",
+    "lat": 58.902406,
+    "lon": 17.311761,
+    "r": 800,
+    "text": "Till {sida} intill motorvägen ligger Lästringe kyrka, ett av de bästa exemplen på de första stenkyrkorna. Koret är från slutet av 1100-talet och kyrkan saknar torn.",
+    "text_en": "Right by the motorway to your {side} is Lästringe church, a fine example of Sweden's earliest stone churches. Its chancel dates from the late 1100s, and it has no tower."
+   },
+   {
+    "title": "Sättersta kyrka",
+    "lat": 58.89177,
+    "lon": 17.23488,
+    "r": 1900,
+    "text": "Till {sida} ligger Sättersta kyrka, en stenkyrka från 1100- eller 1200-talet. Omkring år 1500 fick kyrkorummet tre stjärnvalv.",
+    "text_en": "To your {side} is Sättersta church, a stone church from the 12th or 13th century. Around 1500 it was given three star-patterned vaults."
+   },
+   {
+    "title": "Förola gruvor",
+    "lat": 58.823611,
+    "lon": 17.131944,
+    "r": 1500,
+    "text": "Till {sida} låg Förola gruvor, där man bröt järnmalm från 1360 ända till 1966. Vid den närbelägna Masugnsjön göts redan på 1600-talet ämnen till kanoner.",
+    "text_en": "Off to your {side} were the Förola mines, worked for iron ore from 1360 right up to 1966. Cannon blanks were cast at nearby Masugnsjön lake as early as the 1600s."
+   },
+   {
+    "title": "Sjösa gård",
+    "lat": 58.774777,
+    "lon": 17.075075,
+    "r": 1900,
+    "text": "Till {sida} ligger Sjösa gård, som omtalas i dokument redan 1385. Under medeltiden hamnade grannbyn Svansta under gården.",
+    "text_en": "To your {side} is the Sjösa estate, first mentioned in records back in 1385. In the Middle Ages the neighbouring village of Svansta came under its control."
+   },
+   {
+    "title": "Nyköping",
+    "lat": 58.758237,
+    "lon": 17.018466,
+    "r": 2100,
+    "text": "Till {sida} ligger Nyköping, residensstad i Södermanland där Nyköpingsån rinner ut i Östersjön. Stadens två kyrkor i centrum har båda funnits sedan 1200-talet.",
+    "text_en": "To your {side} is Nyköping, the county seat of Södermanland, where the Nyköping river meets the Baltic. Both its central churches date back to the 1200s."
+   },
+   {
+    "title": "Släbro",
+    "lat": 58.770278,
+    "lon": 16.971389,
+    "r": 1100,
+    "text": "Till {sida} vid Nyköpingsån ligger Släbro. Under vattenytan döljer sig en 50 meter lång kavelbro, och här finns hällristningar, runstenar och gravfält.",
+    "text_en": "To your {side}, by the Nyköping river, is Släbro. A 50-metre log causeway lies hidden beneath the water, and the area is rich in rock carvings, runestones and burial grounds."
+   },
+   {
+    "title": "Väderbrunn",
+    "lat": 58.758889,
+    "lon": 16.915833,
+    "r": 2300,
+    "text": "Till {sida} ligger Väderbrunn, en kungsgård som ursprungligen var ett befäst slott med vallgravar. Dagens huvudbyggnad från 1841 står på slottets gamla grund.",
+    "text_en": "To your {side} is Väderbrunn, a royal farm that began life as a moated, fortified castle. Today's main house, from 1841, stands on the old castle's foundations."
+   }
+  ]
+ }
+}

@@ -59,10 +59,10 @@ jobs:
               echo "::warning::Kunde inte hämta GTFS från Trafiklab, bygger med senast hämtade filer"
               git checkout -- public/data
               cp ~/.gtfs-prev/*.zip ~/.gtfs/ 2>/dev/null || true
-              python3 tools/gtfs_build.py --cache ~/.gtfs
+              python3 tools/gtfs_build.py --cache ~/.gtfs || { echo "::warning::Inga GTFS-filer – behåller nuvarande turer, resten byggs ändå"; git checkout -- public/data; }
             fi
           else
-            python3 tools/gtfs_build.py --cache ~/.gtfs
+            python3 tools/gtfs_build.py --cache ~/.gtfs || { echo "::warning::GTFS-bygget misslyckades – behåller nuvarande turer"; git checkout -- public/data; }
           fi
           python3 tools/train_build.py
           TRAFIKLAB_SWEDEN3_KEY="${{ secrets.TRAFIKLAB_SWEDEN3_KEY }}" python3 tools/rt_trips.py || echo "::warning::Turtabellen för realtid kunde inte byggas"

@@ -186,6 +186,14 @@ body[data-view="home"] #tourView{display:none}
 .mytrain b{display:block;font-size:15px}
 .mytrain small{display:block;color:var(--muted);font-size:13px}
 .mt-actions{display:flex;gap:6px;flex-shrink:0}
+.stage-label{align-self:flex-start;font-size:11.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;background:var(--accent);color:var(--accent-ink);border-radius:6px;padding:2px 8px}
+.stage[data-kind="way"] .stage-label{background:var(--faint);color:var(--muted)}
+.stage[data-kind="way"] h2{font-size:22px}
+.stage[data-kind="way"] .story{color:var(--muted)}
+.hist-list{list-style:none;margin:0;padding:0 12px 12px;display:flex;flex-direction:column;gap:6px}
+.hist-item details{background:var(--bg);border-radius:12px;padding:8px 12px}
+.hist-item summary{cursor:pointer;font-weight:600;font-size:14.5px}
+.hist-item p{margin:8px 0;font-size:14.5px;line-height:1.55}
 #lookout{display:flex;gap:12px;align-items:flex-start}
 .lookout div b{display:block;margin-bottom:2px}
 #lookoutImg{width:96px;height:72px;object-fit:cover;border-radius:10px;flex-shrink:0}

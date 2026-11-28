@@ -15,7 +15,10 @@ sys.path.insert(0, HERE)
 from train_build import side_left, track_dist, SIDE  # noqa: E402
 
 CITY = {"202": "Göteborg"}            # övriga linjer: Stockholm
-SKIP = {"110", "981", "977"}          # Malmö, Linköping, Västerås – utanför appens städer
+SKIP = {"110", "981", "977"}
+# resenärerna ser flygplatsen och destinationen, inte linjenumret
+LABEL = {"202": "Landvetter ⇄ Göteborg", "960": "Arlanda ⇄ City", "984": "Arlanda ⇄ Liljeholmen",
+         "985": "Arlanda ⇄ Brommaplan", "976": "Skavsta ⇄ City"}          # Malmö, Linköping, Västerås – utanför appens städer
 
 def slug(s):
     import unicodedata
@@ -32,6 +35,7 @@ def main():
     pats = json.load(open(pp, encoding="utf8")); C = json.load(open(cp, encoding="utf8"))
     X = json.load(open(os.path.join(HERE, "places_extra.json"), encoding="utf8"))
     more = json.load(open(os.path.join(HERE, "more.json"), encoding="utf8"))
+    EN = json.load(open(os.path.join(HERE, "en.json"), encoding="utf8"))
     # handskrivna platser (places_gbg.json, content_sthlm.py) gäller före kunskapsbanken, som i gtfs_build
     from content_sthlm import PLACES as STH
     CUR = {"Göteborg": json.load(open(os.path.join(HERE, "places_gbg.json"), encoding="utf8"))["places"], "Stockholm": STH}
@@ -63,16 +67,20 @@ def main():
             story = (own or {}).get("story") or lib.get("story") or ""
             tips = (own or {}).get("tips") or lib.get("tips") or []
             if k == 0:
-                story = f"Välkommen ombord på flygbuss {line} mot {last}! Resan tar ungefär {mins} minuter. " + (story or "Luta dig tillbaka och titta ut genom fönstret.")
+                body = story
+                story = f"Välkommen ombord på flygbussen mot {last}! Resan tar ungefär {mins} minuter. " + (body or "Luta dig tillbaka och titta ut genom fönstret.")
             elif k == len(p["stops"]) - 1:
                 story = f"Snart är vi framme vid ändhållplatsen {s['name']}." + (" " + story if story else "") + " Tack för att du åkte med!"
             if story:
                 st.update({"story": story.strip(), "tips": tips, "dur": round(len(story) / 14, 1)})
                 if own and own.get("story_en"):
                     en = own["story_en"]
-                    if k == 0: en = f"Welcome aboard airport coach {line} towards {last}! The journey takes about {mins} minutes. " + en
+                    if k == 0: en = f"Welcome aboard the airport coach to {last}! The journey takes about {mins} minutes. " + en
                     elif k == len(p["stops"]) - 1: en = f"We'll soon reach the final stop, {s['name']}. " + en + " Thank you for riding with us!"
                     st["story_en"] = en
+                elif k == 0:
+                    b_en = EN.get(body) if body else "Sit back, relax and enjoy the view."
+                    if b_en: st["story_en"] = f"Welcome aboard the airport coach to {last}! The journey takes about {mins} minutes. " + b_en
                 if own and own.get("tips_en"): st["tips_en"] = own["tips_en"]
                 if lib.get("images"): st["images"] = lib["images"][:4]
                 m = more.get(f"{city}|{s['name']}")
@@ -88,7 +96,7 @@ def main():
             if L.get("text_en"): lk["text_en"] = L["text_en"].replace("{side}", SIDE["en"][left])
             if L.get("images"): lk["images"] = L["images"][:1]
             looks.append(lk)
-        tours.append({"id": tid, "group": f"{slug(city)}-flyg-{line}", "city": city, "mode": "flyg", "line": line,
+        tours.append({"id": tid, "group": f"{slug(city)}-flyg-{line}", "city": city, "mode": "flyg", "line": line, "badge": "✈", "label": LABEL.get(line, line),
                       "vehicle": "buss", "vehicleLong": "flygbuss", "operator": "Flygbussarna", "tab": "Flygbussarna",
                       "guide": None, "speedKmh": speed, "dwellSec": 30, "route": route, "stops": stops, "looks": looks,
                       "from": first, "to": last, "variant": "Mot " + last, "color": ["#0b5e43", "#ffffff"],
@@ -97,7 +105,7 @@ def main():
     index["tours"] = [e for e in index["tours"] if e.get("mode") != "flyg"]
     for t in tours:
         json.dump(t, open(os.path.join(DATA, "tours", t["id"] + ".json"), "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
-        index["tours"].append({k: t.get(k) for k in ("id", "group", "city", "mode", "line", "vehicleLong", "from", "to", "variant",
+        index["tours"].append({k: t.get(k) for k in ("id", "group", "city", "mode", "line", "badge", "label", "vehicleLong", "from", "to", "variant",
                                                      "color", "tab", "guide", "operator")} | {"guided": sum(1 for s in t["stops"] if s.get("story"))})
     json.dump(index, open(ip, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
     print("Flygbussarna:", [(t["id"], len(t["stops"]), len(t["looks"])) for t in tours])

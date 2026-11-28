@@ -996,11 +996,12 @@
       if(S.looked.has(k)) return;
       const d=distM(pos,L,R.lat0);
       if(d<=L.r){
-        if(!S.narr || S.narr.kind==="look"){ S.looked.add(k); play("look",k,lookAudio(L),readMs(lookText(L))); showLook(lookText(L),L,k); }
+        if(!S.narr || S.narr.kind==="look"){ S.looked.add(k); if(S.pendingLook===k) S.pendingLook=null; play("look",k,lookAudio(L),readMs(lookText(L))); showLook(lookText(L),L,k); }
         else if(S.pendingLook!==k){ S.pendingLook=k; }   // visas (med pil) när guiden kommer till den
       }else if(S.pendingLook===k && d>L.r){ S.looked.add(k); S.pendingLook=null; }   // passerad: bara text
     });
-    if(S.pendingLook!==null && !S.narr){ const k=S.pendingLook; S.pendingLook=null; S.looked.add(k); play("look",k,lookAudio(T.looks[k]),readMs(lookText(T.looks[k]))); showLook(lookText(T.looks[k]),T.looks[k],k); }
+    if(S.pendingLook!==null && S.looked.has(S.pendingLook)) S.pendingLook=null;
+  if(S.pendingLook!==null && !S.narr){ const k=S.pendingLook; S.pendingLook=null; S.looked.add(k); play("look",k,lookAudio(T.looks[k]),readMs(lookText(T.looks[k]))); showLook(lookText(T.looks[k]),T.looks[k],k); }
     // 2) Berättelse: starta så att den slutar ungefär vid ankomst
     const g=nextGuided();
     if(g>=0 && !S.played.has(g) && !S.narr){

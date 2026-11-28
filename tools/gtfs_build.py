@@ -87,7 +87,8 @@ def rdp(pts, eps):
     dmax, idx = 0, 0
     for i in range(1, len(pts) - 1):
         x, y = pts[i][2:]
-        d = abs(dy * x - dx * y + x2 * y1 - y2 * x1) / L
+        # ringlinje (start = slut): mät mot punkten, annars blir alla avstånd noll och linjen försvinner
+        d = abs(dy * x - dx * y + x2 * y1 - y2 * x1) / L if L > 1 else math.hypot(x - x1, y - y1)
         if d > dmax: dmax, idx = d, i
     if dmax > eps: return rdp(pts[: idx + 1], eps)[:-1] + rdp(pts[idx:], eps)
     return [pts[0], pts[-1]]

@@ -53,7 +53,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:The_facade_of_Stockholms_Centralstation,_seen_from_Centralplan,_Photo_2.jpg",
      "title": "The facade of Stockholms Centralstation, seen from Centralplan, Photo 2"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Välkommen till Centralen, Sveriges största tågstation! Där stationen står låg förr en fabrik som gjorde stearinljus.",
+    "q": "Gissa: vad gjorde fabriken som låg här förr? (Svar: stearinljus)",
+    "t_en": "Welcome to Stockholm Central, Sweden's biggest train station! Where it stands now, there used to be a factory that made candles.",
+    "q_en": "Guess: what did the old factory here make? (Answer: candles)"
+   }
   },
   {
    "title": "Flemingsbergs station",
@@ -90,7 +96,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Flemingsberg_j%C3%A4rnv%C3%A4gstation.jpg",
      "title": "Flemingsberg järnvägstation"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Här i Flemingsberg delar järnvägen på sig, som en gaffel! Pendeltågen åker åt ett håll och de snabba tågen åt ett annat.",
+    "q": "Gissa: vad gör järnvägen här i Flemingsberg? (Svar: den delar på sig)",
+    "t_en": "Here in Flemingsberg the railway splits, like a fork! Commuter trains go one way and the fast trains go another.",
+    "q_en": "Guess: what does the railway do here in Flemingsberg? (Answer: it splits in two)"
+   }
   },
   {
    "title": "Södertälje syd",
@@ -135,7 +147,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Unionsexpresses_at_S%C3%B6dert%C3%A4lje_Syd.jpg",
      "title": "Unionsexpresses at Södertälje Syd"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Vi är högt uppe på en jättelång bro, 48 meter över vattnet! Långt under oss stannar pendeltågen. Stationen har till och med en egen flygplatskod, XEZ!",
+    "q": "Gissa: vilken kod har stationen, precis som en flygplats? (Svar: XEZ)",
+    "t_en": "We're high up on a super-long bridge, 48 metres above the water! Far below us, the local trains stop. This station even has its own airport code, XEZ!",
+    "q_en": "Guess: what code does this station have, just like an airport? (Answer: XEZ)"
+   }
   },
   {
    "title": "Gnesta station",
@@ -180,7 +198,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Gnesta_station.jpg",
      "title": "Gnesta station"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Kungen Oscar II åt så ofta på restaurangen här att den fick en egen matsal med kungliga möbler och porslin! Framför stationen står en vattenhäst, en av få som finns kvar längs banan.",
+    "q": "Spana: ser du vattenhästen framför stationshuset?",
+    "t_en": "King Oscar II ate at the restaurant here so often that it got its own dining room with royal furniture and china! In front of the station stands a 'water horse', one of only a few left along this railway.",
+    "q_en": "Spy: can you see the water horse in front of the station building?"
+   }
   },
   {
    "title": "Flens station",
@@ -225,7 +249,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Flen_railway_station.JPG",
      "title": "Flen railway station"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Flen ligger på en höjd där berget sticker upp ur marken, och namnet betyder ungefär kal berghäll. Orten ligger vid tre sjöar!",
+    "q": "Gissa: vid hur många sjöar ligger Flen? (Svar: tre)",
+    "t_en": "Flen sits on a hill where bare rock pokes up out of the ground – and the name roughly means bare rock. The town is next to three lakes!",
+    "q_en": "Guess: how many lakes is Flen next to? (Answer: three)"
+   }
   },
   {
    "title": "Katrineholms station",
@@ -270,7 +300,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Katrineholms_j%C3%A4rnv%C3%A4gsstation_01.jpg",
      "title": "Katrineholms järnvägsstation 01"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Katrineholm är en riktig tågstad! Stationshuset är från 1862, och här fanns en egen väntsal för kungen. Bron över spåren kallades Himlastegen!",
+    "q": "Gissa: vad kallades gångbron över spåren? (Svar: Himlastegen)",
+    "t_en": "Katrineholm is a real railway town! The station building is from 1862, and there was even a waiting room just for the king. The footbridge over the tracks was nicknamed the Stairway to Heaven!",
+    "q_en": "Guess: what was the footbridge over the tracks nicknamed? (Answer: the Stairway to Heaven, Himlastegen)"
+   }
   },
   {
    "title": "Vingåkers station",
@@ -315,7 +351,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Ving%C3%A5kers_station_sett_fr%C3%A5n_plattformen.jpg",
      "title": "Vingåkers station sett från plattformen"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Kul grej: det har aldrig funnits en by som hette Vingåker! En bit bort står moderträdet till Sävstaholmsäpplet – mammaträdet till en hel äppelsort.",
+    "q": "Gissa: vad hette kyrkbyn egentligen? (Svar: Åsen)",
+    "t_en": "Fun fact: there has never been a village called Vingåker! Not far away stands the mother tree of the Sävstaholm apple – the very first tree of a whole kind of apple.",
+    "q_en": "Guess: what was the church village really called? (Answer: Åsen)"
+   }
   },
   {
    "title": "Hallsbergs station",
@@ -360,7 +402,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Hallsbergs_t%C3%A5gstation_2.jpg",
      "title": "Hallsbergs tågstation 2"
     }
-   ]
+   ],
+   "kids": {
+    "t": "I Hallsberg finns Nordens största bangård för godståg. Här sorteras en halv miljon godsvagnar varje år – som ett gigantiskt tåglego!",
+    "q": "Gissa: hur många godsvagnar kan sorteras här på ett år? (Svar: en halv miljon)",
+    "t_en": "Hallsberg has the biggest freight yard in the Nordic countries. Half a million freight wagons get sorted here every year – like a giant train set!",
+    "q_en": "Guess: how many freight wagons can be sorted here in a year? (Answer: half a million)"
+   }
   },
   {
    "title": "Laxå station",
@@ -405,7 +453,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Lax%C3%A5_station_framifr%C3%A5n.jpg",
      "title": "Laxå station framifrån"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Laxå har fått sitt namn från ån Laxån. 2010 köpte kommunen hela stationshuset för 100 000 kronor! Nära stationen står en kyrka som har flyttats hit från en sjöstrand.",
+    "q": "Gissa: vad hände med kyrkan nära stationen på 1890-talet? (Svar: den flyttades hit)",
+    "t_en": "Laxå is named after the river Laxån! In 2010 the town bought the whole station building for 100,000 kronor. Near the station there's a church that was moved here from a lakeshore.",
+    "q_en": "Guess: what happened to the church near the station in the 1890s? (Answer: it was moved here)"
+   }
   },
   {
    "title": "Töreboda station",
@@ -442,7 +496,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:T%C3%B6reboda_station.jpg",
      "title": "Töreboda station"
     }
-   ]
+   ],
+   "kids": {
+    "t": "I Töreboda möts tåget och Göta kanal! En kung sa att stationen skulle ligga här även om han måste fylla det leriga hålet med femöringar.",
+    "q": "Gissa: vad skulle kungen fylla gyttjehålet med? (Svar: femöringar)",
+    "t_en": "In Töreboda the railway meets the Göta Canal! A king once said the station would be built here even if he had to fill the muddy hole with coins.",
+    "q_en": "Guess: what did the king say he'd fill the muddy hole with? (Answer: coins – five-öre coins)"
+   }
   },
   {
    "title": "Skövde centralstation",
@@ -487,7 +547,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Resecentrum_-_J%C3%A4rnv%C3%A4gsstationen_i_Sk%C3%B6vde,_den_4_april_2007,_bild_1.JPG",
      "title": "Resecentrum - Järnvägsstationen i Skövde, den 4 april 2007, bild 1"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Först skulle järnvägen inte alls gå genom Skövde! Men folk från Skövde åkte till kungen och bad om det, och 1856 bestämdes att tåget skulle komma hit.",
+    "q": "Gissa: vem åkte folket från Skövde till för att få järnvägen hit? (Svar: kungen, Oscar I)",
+    "t_en": "At first the railway wasn't going to go through Skövde at all! But people from Skövde went to see the king and asked, and in 1856 it was decided the train would come here.",
+    "q_en": "Guess: who did the people of Skövde go to see to get the railway? (Answer: the king, Oscar I)"
+   }
   },
   {
    "title": "Stenstorps station",
@@ -524,7 +590,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Stenstorp_station_JvmKDAJ10524.jpg",
      "title": "Stenstorp station JvmKDAJ10524"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Förr möttes massor av tågspår här, både smala och vanliga. Det var så många spår att man byggde en träbro över dem – med jobbigt höga trappor! Här föddes också uppfinnaren Gustaf Dalén.",
+    "q": "Gissa: vem föddes i Stenstorp? (Svar: uppfinnaren Gustaf Dalén)",
+    "t_en": "Lots of railway tracks used to meet here, both narrow and normal ones. There were so many that a wooden bridge was built over them – with annoyingly tall stairs! The inventor Gustaf Dalén was also born here.",
+    "q_en": "Guess: which inventor was born in Stenstorp? (Answer: Gustaf Dalén)"
+   }
   },
   {
    "title": "Falköpings centralstation",
@@ -569,7 +641,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Falk%C3%B6ping_station.JPG",
      "title": "Falköping station"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Förr fick alla som skulle resa mellan Stockholm och Malmö åka via Falköping! Ovanför staden reser sig berget Mösseberg.",
+    "q": "Spana: ser du berget Mösseberg ovanför staden?",
+    "t_en": "Long ago, everyone travelling between Stockholm and Malmö had to go through Falköping! Above the town rises the hill Mösseberg.",
+    "q_en": "Spy: can you see the hill Mösseberg above the town?"
+   }
   },
   {
    "title": "Floby station",
@@ -614,7 +692,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:V%C3%A4gvisarsten_(RA%C3%84-nr_Floby_48-1)_2593.jpg",
      "title": "Vägvisarsten (RAÄ-nr Floby 48-1) 2593"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Nära Floby finns en stor trädsamling. En brevbärare planterade över 300 olika sorters träd under femtio år!",
+    "q": "Gissa: vilket jobb hade mannen som planterade alla träden? (Svar: lantbrevbärare)",
+    "t_en": "Near Floby there's a huge collection of trees. A postman planted more than 300 different kinds of trees over fifty years!",
+    "q_en": "Guess: what job did the man who planted all the trees have? (Answer: a country postman)"
+   }
   },
   {
    "title": "Herrljunga station",
@@ -659,7 +743,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Herrljunga_j%C3%A4rnv%C3%A4gsstation._-_panoramio.jpg",
      "title": "Herrljunga järnvägsstation. - panoramio"
     }
-   ]
+   ],
+   "kids": {
+    "t": "I Herrljunga korsar två järnvägar varandra, och härifrån går tåg mot bland annat Borås och Varberg. Herrljunga är också känt för sin cider!",
+    "q": "Gissa: vilken dryck är Herrljunga känt för? (Svar: cider)",
+    "t_en": "At Herrljunga two railway lines cross, with trains heading to places like Borås and Varberg. Herrljunga is also famous for its cider!",
+    "q_en": "Guess: which drink is Herrljunga famous for? (Answer: cider)"
+   }
   },
   {
    "title": "Vårgårda station",
@@ -704,7 +794,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:V%C3%A4sttrafikt%C3%A5g_i_V%C3%A5rg%C3%A5rda-1.jpg",
      "title": "Västtrafiktåg i Vårgårda-1"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Vårgårda station öppnade 1857. När tågen kom tillbaka efter många år invigdes stationen av en man med smeknamnet Loket – perfekt för en tågstation!",
+    "q": "Gissa: vilket smeknamn hade mannen som invigde stationen? (Svar: Loket)",
+    "t_en": "Vårgårda station opened in 1857. When trains came back after many years, the station was reopened by a man nicknamed 'Loket' – the Locomotive. Perfect for a train station!",
+    "q_en": "Guess: what was the nickname of the man who reopened the station? (Answer: Loket – the Locomotive)"
+   }
   },
   {
    "title": "Alingsås station",
@@ -749,7 +845,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Alings%C3%A5s_station.JPG",
      "title": "Alingsås station"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Stationshuset i Alingsås var bara två tredjedelar färdigt när de första tågen kom 1857! Samma ritning användes sedan i Skövde och Töreboda.",
+    "q": "Gissa: var stationshuset färdigt när de första tågen kom? (Svar: nej, bara till två tredjedelar)",
+    "t_en": "The station building in Alingsås was only two-thirds finished when the first trains arrived in 1857! The same drawings were later used in Skövde and Töreboda.",
+    "q_en": "Guess: was the station building finished when the first trains came? (Answer: no, only two-thirds)"
+   }
   },
   {
    "title": "Göteborgs centralstation",
@@ -794,7 +896,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6teborgs_Centralstation.jpg",
      "title": "Göteborgs Centralstation"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Göteborgs centralstation byggdes för över 150 år sedan. Inne i stationen finns stora målningar av tåg – när många protesterade fick de vara kvar! Förr reste över en miljon svenskar härifrån mot Amerika.",
+    "q": "Gissa: vart var många på väg när de åkte härifrån på 1800-talet? (Svar: till Amerika)",
+    "t_en": "Gothenburg Central Station was built more than 150 years ago. Inside there are big paintings of trains – they were saved when lots of people protested! Long ago, over a million Swedes passed through here on their way to America.",
+    "q_en": "Guess: where were lots of people heading when they left from here in the 1800s? (Answer: America)"
+   }
   }
  ],
  "looks": [
@@ -814,7 +922,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Riddarholmskanalen_1773.jpg",
      "title": "Riddarholmskanalen 1773"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} skymtar en bit av en gammal kanal. Förr var den vatten mellan Gamla stan och Riddarholmen, men det mesta fylldes igen när tunnelbanan byggdes.",
+    "q": "Gissa: vad hände med det mesta av kanalen? (Svar: den fylldes igen)",
+    "t_en": "On the {side} you can glimpse a bit of an old canal. It used to be water between the Old Town and Riddarholmen, but most of it was filled in when the metro was built.",
+    "q_en": "Guess: what happened to most of the canal? (Answer: it was filled in)"
+   }
   },
   {
    "title": "Västberga gård",
@@ -832,7 +946,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Vastberga_gard.jpg",
      "title": "Vastberga gard"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} ligger Västberga gård, en herrgård med jättegamla anor från 1300-talet. Det är gården som har gett namn åt hela området Västberga!",
+    "q": "Spana: ser du herrgården till {sida}?",
+    "t_en": "To the {side} is Västberga gård, a manor whose history goes back to the 1300s. It gave its name to the whole Västberga area!",
+    "q_en": "Spy: can you see the manor to the {side}?"
+   }
   },
   {
    "title": "Brännkyrkasjön",
@@ -850,7 +970,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Sj%C3%B6%C3%A4ngen_2015a.jpg",
      "title": "Sjöängen 2015a"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} fanns det en gång en sjö, men vattnet togs bort. Botten är så djup och mjuk att man inte hittat berget ens 40 meter ner!",
+    "q": "Gissa: vad låg här innan, där det nu är torr mark? (Svar: en sjö – Brännkyrkasjön)",
+    "t_en": "Over to the {side} there used to be a lake, but the water was drained away. The old lake bottom is so deep that people haven't reached solid rock even 40 metres down!",
+    "q_en": "Guess: what used to be here, where the ground is dry now? (Answer: a lake – Brännkyrkasjön)"
+   }
   },
   {
    "title": "Huddinge kyrka",
@@ -868,7 +994,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Huddinge_kyrka_2012a.JPG",
      "title": "Huddinge kyrka 2012a"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Tätt intill spåret till {sida} står Huddinge kyrka, över 800 år gammal. En runsten stod i vägen – så de byggde helt enkelt in den i väggen!",
+    "q": "Spana: ser du den gamla kyrkan vid spåret?",
+    "t_en": "Right next to the track on the {side} is Huddinge Church, more than 800 years old. A rune stone was in the way – so they simply built it into the wall!",
+    "q_en": "Spot it: can you see the old church by the track?"
+   }
   },
   {
    "title": "Grödingebanan",
@@ -887,7 +1019,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:S%C3%B6dert%C3%A4lje_Syd_station.jpg",
      "title": "Södertälje Syd station"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Här börjar en extra rak järnväg som heter Grödingebanan. Den går mycket i tunnlar och på höga broar, och tåget sparar ungefär sju minuter – för att den gamla banan var så krokig!",
+    "q": "Gissa: hur många minuter sparar tåget på den raka banan? (Svar: ungefär sju)",
+    "t_en": "Here starts an extra-straight railway called Grödingebanan. It goes through lots of tunnels and over tall bridges, and saves the train about seven minutes – because the old line was so wiggly!",
+    "q_en": "Guess: how many minutes does the train save on the straight line? (Answer: about seven)"
+   }
   },
   {
    "title": "Norra Riksten",
@@ -905,7 +1043,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Rikstenvillor.JPG",
      "title": "Rikstenvillor"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} byggs nya hus där det förr låg ett flygfält. När flygfältet byggdes fick man fylla igen en hel sjö!",
+    "q": "Gissa: vad fick man fylla igen för att bygga flygfältet? (Svar: en hel sjö, Mörtsjön)",
+    "t_en": "Over to the {side} new homes are being built where an airfield used to be. To build that airfield, they had to fill in a whole lake!",
+    "q_en": "Guess: what did they have to fill in to build the airfield? (Answer: a whole lake, Mörtsjön)"
+   }
   },
   {
    "title": "Nolinge",
@@ -923,7 +1067,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Nolinge_2012a.JPG",
      "title": "Nolinge 2012a"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida}, mellan två sjöar, ligger Nolinge. Där finns ett gammalt hus på en kulle och en runsten från vikingatiden.",
+    "q": "Spana: ser du huset uppe på kullen?",
+    "t_en": "On the {side}, between two lakes, is Nolinge. There's an old house on a hill and a rune stone from Viking times.",
+    "q_en": "Spot it: can you see the house up on the hill?"
+   }
   },
   {
    "title": "Getryggen",
@@ -941,7 +1091,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Wintry_hills_in_Getryggen_(Unsplash).jpg",
      "title": "Wintry hills in Getryggen (Unsplash)"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} ligger Getryggen, en nästan helt rund liten sjö uppe på en kulle. Den blev till när ett stort isblock från istiden smälte – kvar blev en grop som fylldes med vatten!",
+    "q": "Gissa: vad smälte och gjorde gropen där sjön är? (Svar: ett isblock från istiden)",
+    "t_en": "To the {side} is Getryggen, an almost perfectly round little lake on top of a hill. It formed when a giant block of ice from the Ice Age melted – leaving a hole that filled with water!",
+    "q_en": "Guess: what melted and made the hole where the lake is? (Answer: a block of ice from the Ice Age)"
+   }
   },
   {
    "title": "Grödinge kyrka",
@@ -959,7 +1115,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Grodinge_kyrka_sodertorn.jpg",
      "title": "Grodinge kyrka sodertorn"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} skymtar Grödinge kyrka. Den byggdes på 1100-talet – den är nästan 900 år gammal!",
+    "q": "Spana: kan du se kyrkan och dess torn?",
+    "t_en": "Over to the {side} you can glimpse Grödinge church. It was built in the 1100s – it's nearly 900 years old!",
+    "q_en": "Spy: can you see the church and its tower?"
+   }
   },
   {
    "title": "Igelstabron och Södertälje kanal",
@@ -969,7 +1131,13 @@
    "r": 1200,
    "text": "Nu rullar du ut på Igelstabron, 2 140 meter lång och som mest 48 meter över Södertälje kanal – Sveriges näst högsta och näst längsta järnvägsbro. Kanalen under dig förbinder Mälaren med Östersjön och invigdes 1819.",
    "text_en": "You're now rolling onto Igelstabron, a 2,140-metre bridge soaring up to 48 metres above the Södertälje Canal – Sweden's second-highest and second-longest railway bridge. The canal below links Lake Mälaren with the Baltic and opened in 1819.",
-   "landscape": "Södertälje kanal"
+   "landscape": "Södertälje kanal",
+   "kids": {
+    "t": "Nu rullar vi ut på Igelstabron! Den är över två kilometer lång och som högst 48 meter över kanalen – vi åker högt över vattnet!",
+    "q": "Spana: ser du kanalen långt där nere?",
+    "t_en": "Now we're rolling out onto the Igelsta Bridge! It's over two kilometres long and up to 48 metres above the canal – we're riding high above the water!",
+    "q_en": "Spot it: can you see the canal way down below?"
+   }
   },
   {
    "title": "Runstenen Sö 347",
@@ -978,7 +1146,13 @@
    "km": 43.14,
    "r": 600,
    "text": "Helt nära spåret till {sida} står runstenen Sö 347, en 2,35 meter hög sten av rödaktig granit. Ingetora och hennes söner lät resa den efter Frökn och sonen Bjursten – Äsbjörn ristade och Ulv målade.",
-   "text_en": "Right by the tracks on your {side} stands the runestone Sö 347, a reddish granite slab 2.35 metres tall. Ingetora and her sons raised it in memory of Frökn and their son Bjursten – Äsbjörn carved the runes and Ulv painted them."
+   "text_en": "Right by the tracks on your {side} stands the runestone Sö 347, a reddish granite slab 2.35 metres tall. Ingetora and her sons raised it in memory of Frökn and their son Bjursten – Äsbjörn carved the runes and Ulv painted them.",
+   "kids": {
+    "t": "Helt nära spåret till {sida} står en runsten, en sten med vikingarnas bokstäver. Den är 2,35 meter hög – högre än en vuxen! – och en man som hette Ulv målade den.",
+    "q": "Spana: ser du den rödaktiga stenen nära spåret till {sida}?",
+    "t_en": "Right next to the tracks to the {side} stands a rune stone, a stone with Viking letters on it. It's 2.35 metres tall – taller than a grown-up! – and a man called Ulv painted it.",
+    "q_en": "Spy: can you see the reddish stone next to the tracks to the {side}?"
+   }
   },
   {
    "title": "Överjärna kyrka",
@@ -996,7 +1170,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:%C3%96verj%C3%A4rna_kyrka.jpg",
      "title": "Överjärna kyrka"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} ligger Överjärna kyrka. Den byggdes för nästan 900 år sedan, vid en gammal väg där folk reste mellan städerna.",
+    "q": "Spana: ser du kyrkan?",
+    "t_en": "Over to the {side} is Överjärna church. It was built nearly 900 years ago, beside an old road where people travelled between towns.",
+    "q_en": "Spy: can you see the church?"
+   }
   },
   {
    "title": "Moraåns dalgång",
@@ -1005,7 +1185,13 @@
    "km": 47.39,
    "r": 1000,
    "text": "Till {sida} slingrar sig Moraån fram i en djup ravin där naturen påminner om en regnskog. Hit vandrar havsöringen upp från Östersjön för att lägga sin rom, och näktergalen trivs i ravinen.",
-   "text_en": "Off to your {side}, the Moraån river meanders through a deep ravine that feels almost like a rainforest. Sea trout swim up from the Baltic to spawn here, and nightingales love the place."
+   "text_en": "Off to your {side}, the Moraån river meanders through a deep ravine that feels almost like a rainforest. Sea trout swim up from the Baltic to spawn here, and nightingales love the place.",
+   "kids": {
+    "t": "Till {sida} slingrar sig Moraån i en djup dal som liknar en regnskog. Hit simmar havsöringen från havet för att lägga ägg, och fågeln näktergal trivs här.",
+    "q": "Gissa: varifrån simmar havsöringen hit? (Svar: från Östersjön)",
+    "t_en": "On the {side} the Mora stream winds through a deep valley that looks like a rainforest. Sea trout swim here from the sea to lay their eggs, and nightingales love it here.",
+    "q_en": "Guess: where do the sea trout swim here from? (Answer: the Baltic Sea)"
+   }
   },
   {
    "title": "Billsta – banorna delar sig",
@@ -1014,7 +1200,13 @@
    "km": 48.56,
    "r": 1000,
    "text": "Strax väster om Järna, mellan Bankesta och Billsta, delar sig Västra stambanan och Nyköpingsbanan.",
-   "text_en": "Just west of Järna, between Bankesta and Billsta, the Western Main Line and the Nyköping line part ways."
+   "text_en": "Just west of Järna, between Bankesta and Billsta, the Western Main Line and the Nyköping line part ways.",
+   "kids": {
+    "t": "Här delar järnvägen sig, ungefär som en väg som delar sig i två! Det ena heter Västra stambanan och det andra Nyköpingsbanan.",
+    "q": "Gissa: hur många håll delar sig spåren åt här? (Svar: två)",
+    "t_en": "Here the railway splits, a bit like a road forking in two! One line is the Western Main Line and the other heads to Nyköping.",
+    "q_en": "Guess: how many ways do the tracks split here? (Answer: two)"
+   }
   },
   {
    "title": "Långbro gård",
@@ -1032,7 +1224,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Langbro.jpg",
      "title": "Langbro"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} ligger Långbro gård. Förr hade gården en fabrik som gjorde tegel – sådana stenar man bygger hus av.",
+    "q": "Gissa: vad tillverkades vid gården förr? (Svar: tegel)",
+    "t_en": "Over to the {side} is Långbro farm. Long ago it had a brickworks, where they made bricks for building houses.",
+    "q_en": "Guess: what used to be made at the farm? (Answer: bricks)"
+   }
   },
   {
    "title": "Skillötsjön",
@@ -1041,7 +1239,13 @@
    "km": 60.12,
    "r": 900,
    "text": "Nu passerar du Skillötsjön till {sida}, drygt en kvadratkilometer stor och sex och en halv meter djup.",
-   "text_en": "Now you're passing Skillötsjön on your {side}, a lake of just over a square kilometre and six and a half metres deep."
+   "text_en": "Now you're passing Skillötsjön on your {side}, a lake of just over a square kilometre and six and a half metres deep.",
+   "kids": {
+    "t": "Till {sida} ligger Skillötsjön. Den är sex och en halv meter djup – nästan som fyra vuxna som står på varandra!",
+    "q": "Spana: ser du sjön?",
+    "t_en": "On the {side} is Lake Skillöt. It's six and a half metres deep – almost like four grown-ups standing on each other's shoulders!",
+    "q_en": "Spot it: can you see the lake?"
+   }
   },
   {
    "title": "Visbohammar",
@@ -1059,7 +1263,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Wisbohammar.JPG",
      "title": "Wisbohammar"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} ligger herrgården Visbohammar. För länge sedan, 1764, bodde visdiktaren Carl Michael Bellman här ett tag hos sin mamma och pappa.",
+    "q": "Gissa: vem bodde här hos sina föräldrar 1764? (Svar: Carl Michael Bellman)",
+    "t_en": "To the {side} is the manor Visbohammar. Long ago, in 1764, the famous Swedish songwriter Carl Michael Bellman stayed here for a while with his mum and dad.",
+    "q_en": "Guess: who stayed here with his parents in 1764? (Answer: Carl Michael Bellman)"
+   }
   },
   {
    "title": "Frustuna kyrka",
@@ -1077,7 +1287,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Gnesta,_Frustuna_kyrka_-_20240509_-_20.jpg",
      "title": "Gnesta, Frustuna kyrka - 20240509 - 20"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} skymtar Frustuna kyrka, byggd av sten för nästan 900 år sedan. Senare byggde man till den så att den blev större.",
+    "q": "Spana: kan du se stenkyrkan?",
+    "t_en": "Over to the {side} you can glimpse Frustuna church, built of stone nearly 900 years ago. Later on they added more to make it bigger.",
+    "q_en": "Spy: can you spot the stone church?"
+   }
   },
   {
    "title": "Taffsnäs",
@@ -1086,7 +1302,13 @@
    "km": 69.9,
    "r": 2700,
    "text": "En bit bort till {sida} ligger gården Taffsnäs, där det i över ett halvsekel har drivits ridläger med runt 40 fjordhästar.",
-   "text_en": "A little way off to your {side} is the Taffsnäs farm, where riding camps have been held for more than half a century, with around 40 Norwegian Fjord horses."
+   "text_en": "A little way off to your {side} is the Taffsnäs farm, where riding camps have been held for more than half a century, with around 40 Norwegian Fjord horses.",
+   "kids": {
+    "t": "En bit bort till {sida} ligger Taffsnäs. Där har barn haft ridläger i över 50 år, med ungefär 40 fjordhästar!",
+    "q": "Gissa: ungefär hur många hästar finns på ridlägret? (Svar: runt 40)",
+    "t_en": "A bit away on the {side} is Taffsnäs. Kids have gone to riding camp there for over 50 years, with about 40 fjord horses!",
+    "q_en": "Guess: about how many horses are at the riding camp? (Answer: around 40)"
+   }
   },
   {
    "title": "Björnlunda kyrka",
@@ -1113,7 +1335,13 @@
    "km": 76.38,
    "r": 2600,
    "text": "En bit bort till {sida}, på en udde i sjön Lockvattnet, ligger Elghammar – byggt i början av 1800-talet för Curt von Stedingk efter ritningar av Giacomo Quarenghi. Det räknas till Sveriges främsta monument i tidig empirstil.",
-   "text_en": "A little way off to your {side}, on a point jutting into the lake Lockvattnet, stands Elghammar, built in the early 1800s for Curt von Stedingk to designs by Giacomo Quarenghi. It's counted among Sweden's finest examples of early Empire style."
+   "text_en": "A little way off to your {side}, on a point jutting into the lake Lockvattnet, stands Elghammar, built in the early 1800s for Curt von Stedingk to designs by Giacomo Quarenghi. It's counted among Sweden's finest examples of early Empire style.",
+   "kids": {
+    "t": "En bit bort till {sida}, på en udde i en sjö, ligger herrgården Elghammar. Den är över 200 år gammal och räknas som en av Sveriges finaste byggnader i sin stil.",
+    "q": "Gissa: var ligger Elghammar – på en udde eller på ett berg? (Svar: på en udde i sjön Lockvattnet)",
+    "t_en": "A little way off to the {side}, on a point jutting into a lake, is the manor house Elghammar. It's over 200 years old and one of Sweden's finest buildings of its kind.",
+    "q_en": "Guess: is Elghammar on a point in a lake or on top of a mountain? (Answer: on a point in the lake)"
+   }
   },
   {
    "title": "Nässelsta kvarn",
@@ -1131,7 +1359,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:N%C3%A4sselsta_kvarn_febr_2022.jpg",
      "title": "Nässelsta kvarn febr 2022"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} står Nässelsta kvarn, en kvarn som drevs av vatten. Den malde mjöl i nästan 600 år, ända till 1973!",
+    "q": "Spana: ser du kvarnen vid vattnet?",
+    "t_en": "On the {side} is Nässelsta Mill, a mill powered by water. It ground flour for almost 600 years, all the way until 1973!",
+    "q_en": "Spot it: can you see the mill by the water?"
+   }
   },
   {
    "title": "Jordanstorp",
@@ -1140,7 +1374,13 @@
    "km": 86.74,
    "r": 800,
    "text": "Till {sida}, vid Ricksjöns östra strand, ligger herrgården Jordanstorp, omnämnd redan 1562. Här drivs i dag jord- och skogsbruk och hästverksamhet.",
-   "text_en": "To your {side}, on the eastern shore of Ricksjön, is the Jordanstorp manor, first recorded in 1562. Today it's a working farm with forestry and horses."
+   "text_en": "To your {side}, on the eastern shore of Ricksjön, is the Jordanstorp manor, first recorded in 1562. Today it's a working farm with forestry and horses.",
+   "kids": {
+    "t": "Till {sida}, vid sjön Ricksjön, ligger herrgården Jordanstorp. Här finns åkrar, skog och hästar!",
+    "q": "Gissa: vilka djur finns det på gården? (Svar: hästar)",
+    "t_en": "To the {side}, by the lake Ricksjön, is the manor Jordanstorp. There are fields, forest and horses here!",
+    "q_en": "Guess: which animals live on the farm? (Answer: horses)"
+   }
   },
   {
    "title": "Sparreholms slott",
@@ -1158,7 +1398,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Sparreholmsslott.jpg",
      "title": "Sparreholmsslott"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida}, vid sjön Båven, ligger Sparreholms slott. I dag finns det ett museum fullt av bilar här!",
+    "q": "Gissa: vad för slags museum finns på slottet? (Svar: ett bilmuseum)",
+    "t_en": "Over to the {side}, by lake Båven, is Sparreholm castle. Today it has a museum full of cars!",
+    "q_en": "Guess: what kind of museum is at the castle? (Answer: a car museum)"
+   }
   },
   {
    "title": "Skebokvarn",
@@ -1176,7 +1422,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Gamla_mejeriet_Skebokvarn_02.jpg",
      "title": "Gamla mejeriet Skebokvarn 02"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Vi åker förbi Skebokvarn. Förr möttes två järnvägar här, så tågen kunde byta spår och åka åt olika håll.",
+    "q": "Gissa: hur många järnvägar möttes här förr? (Svar: två)",
+    "t_en": "We're passing Skebokvarn. Two railways used to meet here, so trains could switch tracks and head different ways.",
+    "q_en": "Guess: how many railways used to meet here? (Answer: two)"
+   }
   },
   {
    "title": "Stenhammars slott",
@@ -1194,7 +1446,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Swedish_castle_Stenhammar.jpg",
      "title": "Swedish castle Stenhammar"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} ligger Stenhammars slott, ett långt stenhus med flera torn. Staten äger slottet, och kungen hyr det!",
+    "q": "Gissa: vem är det som hyr slottet? (Svar: kungen)",
+    "t_en": "To the {side} is Stenhammar Castle, a long stone building with several towers. It belongs to the state – and the king rents it!",
+    "q_en": "Guess: who rents the castle? (Answer: the king)"
+   }
   },
   {
    "title": "Stenhammar skans och Valdemaren",
@@ -1203,7 +1461,13 @@
    "km": 112.74,
    "r": 900,
    "text": "Till {sida} vid sjön Valdemaren ligger Stenhammar skans, en fornborg från äldre järnåldern. Dess kallmurade murar är drygt en meter tjocka och ungefär lika höga.",
-   "text_en": "On your {side}, beside the lake Valdemaren, is Stenhammar skans, a hillfort from the early Iron Age. Its dry-stone walls are over a metre thick and about as high."
+   "text_en": "On your {side}, beside the lake Valdemaren, is Stenhammar skans, a hillfort from the early Iron Age. Its dry-stone walls are over a metre thick and about as high.",
+   "kids": {
+    "t": "Till {sida} vid sjön Valdemaren ligger en jättegammal borg från järnåldern. Murarna är byggda av stenar staplade utan bruk, och är ungefär lika höga som en vuxen är lång till midjan.",
+    "q": "Gissa: hur tjocka är borgens stenmurar? (Svar: lite mer än en meter)",
+    "t_en": "Over to the {side} by lake Valdemaren is a super-old hill fort from the Iron Age. Its walls are just stones stacked without any mortar, and they're over a metre thick!",
+    "q_en": "Guess: how thick are the fort's stone walls? (Answer: just over a metre)"
+   }
   },
   {
    "title": "Sköldinge kyrka",
@@ -1221,7 +1485,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Sk%C3%B6ldinge_kyrka_Katrineholms_kommun.jpg",
      "title": "Sköldinge kyrka Katrineholms kommun"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} ligger Sköldinge kyrka, byggd av sten på 1100-talet. Inne i taket finns gamla målningar, och klocktornet är byggt av trä.",
+    "q": "Spana: ser du kyrkan och klocktornet av trä?",
+    "t_en": "On the {side} is Sköldinge Church, built of stone in the 1100s. There are old paintings on the ceiling inside, and the bell tower is made of wood.",
+    "q_en": "Spot it: can you see the church and its wooden bell tower?"
+   }
   },
   {
    "title": "Valla kyrka, Södermanland",
@@ -1239,7 +1509,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Valla_kyrka_Katrineholm.jpg",
      "title": "Valla kyrka Katrineholm"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} ligger Valla kyrka med ett brant tak. Arkitekten tänkte på Noaks ark när han ritade den – som ett stort skepp!",
+    "q": "Gissa: vilket berömt skepp fick kyrkan att likna? (Svar: Noaks ark)",
+    "t_en": "To the {side} is Valla church, with a steep roof. The architect was thinking of Noah's Ark when he designed it – like a big ship!",
+    "q_en": "Guess: which famous boat was the church meant to look like? (Answer: Noah's Ark)"
+   }
   },
   {
    "title": "Stor-Jälken",
@@ -1248,7 +1524,13 @@
    "km": 128.68,
    "r": 800,
    "text": "Till {sida} ligger Stor-Jälken, en sjö omgiven av skog – runt nio tiondelar av marken som rinner hit är skogsmark. Vattnet fortsätter via Värnaån.",
-   "text_en": "To your {side} lies Stor-Jälken, a lake wrapped in woodland – around nine tenths of the land that drains into it is forest. Its water flows on through the Värnaån stream."
+   "text_en": "To your {side} lies Stor-Jälken, a lake wrapped in woodland – around nine tenths of the land that drains into it is forest. Its water flows on through the Värnaån stream.",
+   "kids": {
+    "t": "Till {sida} ligger sjön Stor-Jälken, med skog runt omkring. Nästan all mark runt sjön är skog!",
+    "q": "Spana: ser du sjön och all skog runt den?",
+    "t_en": "Over to the {side} is the lake Stor-Jälken, with forest all around. Almost all the land around it is woods!",
+    "q_en": "Spy: can you see the lake and all the forest around it?"
+   }
   },
   {
    "title": "Djulösjön och Stora Djulö",
@@ -1257,7 +1539,13 @@
    "km": 132.24,
    "r": 2500,
    "text": "En bit bort till {sida} ligger Djulösjön med herrgården Stora Djulö, vars huvudbyggnad är från 1720-talet. En ägare på 1700-talet lät ställa upp \"falska\" runstenar i den engelska parken. I dag finns här café och glasscafé mot sjön.",
-   "text_en": "A little way off to your {side} is lake Djulösjön and the manor of Stora Djulö, its main house dating from the 1720s. One 18th-century owner had fake runestones put up in the English-style park. These days there's a café and an ice-cream parlour looking out over the water."
+   "text_en": "A little way off to your {side} is lake Djulösjön and the manor of Stora Djulö, its main house dating from the 1720s. One 18th-century owner had fake runestones put up in the English-style park. These days there's a café and an ice-cream parlour looking out over the water.",
+   "kids": {
+    "t": "En bit bort till {sida} ligger Djulösjön och herrgården Stora Djulö. En ägare för länge sedan ställde upp låtsas-runstenar i parken – och i dag finns här glasscafé!",
+    "q": "Gissa: vad var konstigt med runstenarna i parken? (Svar: de var falska)",
+    "t_en": "A bit away on the {side} is Lake Djulö and the manor Stora Djulö. Long ago an owner put up pretend rune stones in the park – and today there's an ice-cream café!",
+    "q_en": "Guess: what was strange about the rune stones in the park? (Answer: they were fake)"
+   }
   },
   {
    "title": "Katrineholms gård",
@@ -1266,7 +1554,13 @@
    "km": 134.48,
    "r": 1500,
    "text": "Till {sida}, på en udde i Näsnaren, ligger Katrineholms gård. Fram till 1663 hette den Fulbonäs, men ägaren Jacob von der Linde döpte om den efter sin dotter Catharina – och det namnet fick sedan staden.",
-   "text_en": "Out to your {side}, on a headland in lake Näsnaren, is Katrineholm manor. Until 1663 it was called Fulbonäs, but its owner Jacob von der Linde renamed it after his daughter Catharina – a name the town later borrowed."
+   "text_en": "Out to your {side}, on a headland in lake Näsnaren, is Katrineholm manor. Until 1663 it was called Fulbonäs, but its owner Jacob von der Linde renamed it after his daughter Catharina – a name the town later borrowed.",
+   "kids": {
+    "t": "Till {sida}, på en udde i sjön Näsnaren, ligger Katrineholms gård. Ägaren döpte gården efter sin dotter Catharina – och sedan fick hela staden samma namn!",
+    "q": "Gissa: vem är Katrineholm döpt efter? (Svar: ägarens dotter Catharina)",
+    "t_en": "To the {side}, on a point jutting into the lake Näsnaren, is Katrineholm manor. The owner named it after his daughter Catharina – and later the whole town got the same name!",
+    "q_en": "Guess: who is Katrineholm named after? (Answer: the owner's daughter Catharina)"
+   }
   },
   {
    "title": "Näsnaren",
@@ -1275,7 +1569,13 @@
    "km": 135.75,
    "r": 1800,
    "text": "Till {sida} breder Näsnaren ut sig. Sjön sänktes en gång, och stora delar av den gamla vattenytan har vuxit igen med vass – i dag är den en rik fågelsjö. På en holme här låg Sjöholms slottsliknande herrgård.",
-   "text_en": "Spread out to your {side} is Näsnaren. The lake was once lowered, and much of its old surface has grown over with reeds, making it a rich spot for birdlife. A palace-like manor, Sjöholm, once stood on an islet here."
+   "text_en": "Spread out to your {side} is Näsnaren. The lake was once lowered, and much of its old surface has grown over with reeds, making it a rich spot for birdlife. A palace-like manor, Sjöholm, once stood on an islet here.",
+   "kids": {
+    "t": "Till {sida} ligger sjön Näsnaren. Mycket av sjön har vuxit igen med vass, och nu bor massor av fåglar här!",
+    "q": "Spana: ser du vassen? Kan du se några fåglar?",
+    "t_en": "Over to the {side} is the lake Näsnaren. Much of it has grown over with reeds, and now loads of birds live here!",
+    "q_en": "Spy: can you see the reeds? Can you spot any birds?"
+   }
   },
   {
    "title": "Viren",
@@ -1284,7 +1584,13 @@
    "km": 142.17,
    "r": 1200,
    "text": "Till {sida} glittrar Viren, en sjö på över tio kvadratkilometer och upp till 14,5 meter djup. Den sänktes på 1870-talet och står i förbindelse med Kolsnaren i nordväst.",
-   "text_en": "Glinting to your {side} is Viren, a lake of more than ten square kilometres and up to 14.5 metres deep. It was lowered in the 1870s and connects with Kolsnaren to the northwest."
+   "text_en": "Glinting to your {side} is Viren, a lake of more than ten square kilometres and up to 14.5 metres deep. It was lowered in the 1870s and connects with Kolsnaren to the northwest.",
+   "kids": {
+    "t": "Till {sida} glittrar sjön Viren. Den är stor – över tio kvadratkilometer – och upp till 14,5 meter djup!",
+    "q": "Spana: ser du sjön glittra?",
+    "t_en": "On the {side} Lake Viren is sparkling. It's big – more than ten square kilometres – and up to 14.5 metres deep!",
+    "q_en": "Spot it: can you see the lake sparkling?"
+   }
   },
   {
    "title": "Kolsnaren",
@@ -1293,7 +1599,13 @@
    "km": 145.98,
    "r": 1800,
    "text": "Till {sida} ligger Kolsnaren. Namnet är känt sedan 1625 och syftar på mörker, \"den mörka\" – men ingen vet säkert om det var sjön eller omgivningarna som ansågs mörka.",
-   "text_en": "To your {side} is Kolsnaren. The name, on record since 1625, means something like 'the dark one' – though nobody is quite sure whether it was the lake or its surroundings that seemed so gloomy."
+   "text_en": "To your {side} is Kolsnaren. The name, on record since 1625, means something like 'the dark one' – though nobody is quite sure whether it was the lake or its surroundings that seemed so gloomy.",
+   "kids": {
+    "t": "Till {sida} ligger sjön Kolsnaren. Namnet betyder ungefär ”den mörka” – men ingen vet säkert om det var sjön eller skogen runt om som var mörk!",
+    "q": "Gissa: vad betyder namnet Kolsnaren ungefär? (Svar: den mörka)",
+    "t_en": "To the {side} is the lake Kolsnaren. Its name means something like 'the dark one' – but nobody knows for sure if it was the lake or the land around it that seemed dark!",
+    "q_en": "Guess: what does the name Kolsnaren roughly mean? (Answer: the dark one)"
+   }
   },
   {
    "title": "Viala",
@@ -1302,7 +1614,13 @@
    "km": 148.33,
    "r": 700,
    "text": "Banan går rakt igenom Viala, mellan sjöarna Viren och Kolsnaren. Här har människor bott i minst 8000 år, och namnet tros betyda offerplats eller helig plats.",
-   "text_en": "The line runs straight through Viala, squeezed between the lakes Viren and Kolsnaren. People have lived here for at least 8,000 years, and the name is thought to mean a place of sacrifice, a holy site."
+   "text_en": "The line runs straight through Viala, squeezed between the lakes Viren and Kolsnaren. People have lived here for at least 8,000 years, and the name is thought to mean a place of sacrifice, a holy site.",
+   "kids": {
+    "t": "Nu åker tåget rakt igenom Viala, mellan två sjöar. Här har människor bott i minst 8000 år – det är jättejättelänge!",
+    "q": "Gissa: hur länge har människor bott här? (Svar: i minst 8000 år)",
+    "t_en": "The train is going right through Viala, between two lakes. People have lived here for at least 8,000 years – that's a super-duper long time!",
+    "q_en": "Guess: how long have people lived here? (Answer: at least 8,000 years)"
+   }
   },
   {
    "title": "Västra Vingåkers kyrka",
@@ -1320,7 +1638,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Ving%C3%A5kers_kyrka_2021.jpg",
      "title": "Vingåkers kyrka 2021"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} skymtar Västra Vingåkers kyrka. Den är en av Sveriges största kyrkor på landet, och nästan 49 meter hög – som en hög skorsten!",
+    "q": "Spana: ser du den höga kyrkan?",
+    "t_en": "On the {side} you can glimpse Västra Vingåker Church. It's one of the biggest country churches in Sweden, and almost 49 metres tall!",
+    "q_en": "Spot it: can you see the tall church?"
+   }
   },
   {
    "title": "Berga, Vingåker",
@@ -1338,7 +1662,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Berga_herrg%C3%A5rd_framsida.jpg",
      "title": "Berga herrgård framsida"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} ligger Berga herrgård. Huset byggdes 1875 och ritades så att det skulle likna en herrgård i Frankrike!",
+    "q": "Gissa: i vilket land fanns herrgården som det här huset liknar? (Svar: Frankrike)",
+    "t_en": "To the {side} is Berga manor. The house was built in 1875 and designed to look like a manor house in France!",
+    "q_en": "Guess: which country was the look-alike manor in? (Answer: France)"
+   }
   },
   {
    "title": "Högsjön",
@@ -1347,7 +1677,13 @@
    "km": 162.75,
    "r": 2800,
    "text": "En bit bort till {sida} ligger Högsjön och bruksorten Högsjö, i gränslandet mellan Södermanland, Närke och Östergötland. Här fanns ett järnbruk från 1638, och i dag tillverkar fabriken pressfilt för pappersbruk.",
-   "text_en": "A little way off to your {side} is lake Högsjön and the mill village of Högsjö, where Södermanland, Närke and Östergötland meet. There was an ironworks here from 1638, and today the factory makes press felts for paper mills."
+   "text_en": "A little way off to your {side} is lake Högsjön and the mill village of Högsjö, where Södermanland, Närke and Östergötland meet. There was an ironworks here from 1638, and today the factory makes press felts for paper mills.",
+   "kids": {
+    "t": "En bit bort till {sida} ligger Högsjö. Där finns en fabrik som gör en sorts filt som pappersbruken behöver när de gör papper.",
+    "q": "Gissa: vad gör fabriken i Högsjö? (Svar: filt till pappersbruk)",
+    "t_en": "A little way off to the {side} is Högsjö. There's a factory there that makes a special felt that paper mills need to make paper.",
+    "q_en": "Guess: what does the factory in Högsjö make? (Answer: felt for paper mills)"
+   }
   },
   {
    "title": "Närke",
@@ -1356,7 +1692,13 @@
    "km": 169.89,
    "r": 2000,
    "text": "Nu rullar du in i Närke, Svealands minsta landskap. Namnet anses komma av ett ord för smala höjdsträckningar och sund, och den gamla stavningen Nerike lever kvar i tidningen Nerikes Allehanda.",
-   "text_en": "You're now crossing into Närke, the smallest province in Svealand. The name is thought to come from an old word for narrow ridges and straits, and the old spelling, Nerike, lives on in the local newspaper Nerikes Allehanda."
+   "text_en": "You're now crossing into Närke, the smallest province in Svealand. The name is thought to come from an old word for narrow ridges and straits, and the old spelling, Nerike, lives on in the local newspaper Nerikes Allehanda.",
+   "kids": {
+    "t": "Nu rullar vi in i Närke, Svealands minsta landskap! Förr stavades det Nerike, och det namnet finns kvar i en tidning.",
+    "q": "Gissa: vad är speciellt med Närke bland Svealands landskap? (Svar: det är minst)",
+    "t_en": "Now we're rolling into Närke, the smallest province in Svealand! It used to be spelled Nerike, and that name lives on in a newspaper.",
+    "q_en": "Guess: what's special about Närke among the provinces of Svealand? (Answer: it's the smallest)"
+   }
   },
   {
    "title": "Bystad och Bysta kyrka",
@@ -1365,7 +1707,13 @@
    "km": 175.61,
    "r": 2200,
    "text": "En bit bort till {sida} ligger Bystad herrgård med sin privatägda träkyrka från 1721. Kyrkan är gulmålad med vita knutar, precis som herrgården den hör till.",
-   "text_en": "A little way off to your {side} is Bystad manor and its privately owned wooden church from 1721, painted yellow with white corners to match the manor house."
+   "text_en": "A little way off to your {side} is Bystad manor and its privately owned wooden church from 1721, painted yellow with white corners to match the manor house.",
+   "kids": {
+    "t": "En bit bort till {sida} ligger Bystad herrgård med en egen liten träkyrka. Kyrkan är gul med vita hörn – precis som herrgården!",
+    "q": "Spana: ser du något gult hus med vita hörn till {sida}?",
+    "t_en": "A little way off to the {side} is Bystad manor, with its very own little wooden church. The church is yellow with white corners – just like the manor!",
+    "q_en": "Spy: can you see a yellow building with white corners to the {side}?"
+   }
   },
   {
    "title": "Sotterns skärgård",
@@ -1374,7 +1722,13 @@
    "km": 177.41,
    "r": 3000,
    "text": "En bit bort till {sida} ligger Sotterns skärgård, ett naturreservat med öar och holmar i norra Sottern. På öarna växer mest tall, men också björk, al och asp.",
-   "text_en": "Out to your {side}, some distance away, is the Sottern archipelago, a nature reserve of islands and islets in the north of lake Sottern, covered mostly in pine with birch, alder and aspen."
+   "text_en": "Out to your {side}, some distance away, is the Sottern archipelago, a nature reserve of islands and islets in the north of lake Sottern, covered mostly in pine with birch, alder and aspen.",
+   "kids": {
+    "t": "En bit bort till {sida} ligger Sotterns skärgård, med massor av små öar i sjön. På öarna växer mest tallar, men också björkar.",
+    "q": "Spana: kan du se några små öar ute i sjön?",
+    "t_en": "A little way off to the {side} is the Sottern archipelago – lots of little islands in the lake. Mostly pine trees grow on them, but also birches.",
+    "q_en": "Spy: can you see any little islands out in the lake?"
+   }
   },
   {
    "title": "Pålsboda",
@@ -1392,7 +1746,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Svenska_H%C3%A4ftstiftsfabriken_02.jpg",
      "title": "Svenska Häftstiftsfabriken 02"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Vi åker förbi Pålsboda. Till {sida} står Pålsboda kyrka högt uppe på en ås med tallar.",
+    "q": "Spana: ser du kyrkan uppe bland tallarna?",
+    "t_en": "We're passing Pålsboda. On the {side}, Pålsboda Church sits high up on a ridge covered in pine trees.",
+    "q_en": "Spot it: can you see the church up among the pine trees?"
+   }
   },
   {
    "title": "Omhällsberg och Tarstaborg",
@@ -1401,7 +1761,13 @@
    "km": 187.08,
    "r": 2500,
    "text": "En bit bort till {sida} finns två fornborgar på bergen: Omhällsberg, där man hittat spår som tros vara signaleldar, och Tarstaborg – Närkes största och bäst bevarade fornborg, med en 310 meter lång stenvall.",
-   "text_en": "Some way off to your {side}, two ancient hillforts crown the heights: Omhällsberg, where traces thought to be signal fires have been found, and Tarstaborg – the largest and best-preserved hillfort in Närke, ringed by a stone wall 310 metres long."
+   "text_en": "Some way off to your {side}, two ancient hillforts crown the heights: Omhällsberg, where traces thought to be signal fires have been found, and Tarstaborg – the largest and best-preserved hillfort in Närke, ringed by a stone wall 310 metres long.",
+   "kids": {
+    "t": "En bit bort till {sida} låg fornborgar uppe på bergen för länge sedan. På Omhällsberg har man hittat spår av signaleldar, och Tarstaborg har en stenmur som är 310 meter lång!",
+    "q": "Gissa: vad kunde man använda eldar på berget till? (Svar: att skicka signaler)",
+    "t_en": "A little way off to the {side}, there were old hill forts on top of the hills long ago. On Omhällsberg people found traces of signal fires, and Tarstaborg has a stone wall 310 metres long!",
+    "q_en": "Guess: what could fires on a hilltop be used for? (Answer: sending signals)"
+   }
   },
   {
    "title": "Herrfallsäng",
@@ -1410,7 +1776,13 @@
    "km": 190.67,
    "r": 700,
    "text": "Till {sida} ligger Herrfallsäng, betesmarker och ängar med lövträd och buskar som varit naturreservat ända sedan 1934.",
-   "text_en": "Right by the line to your {side} is Herrfallsäng, pastures and meadows dotted with broadleaf trees and shrubs, protected as a nature reserve since 1934."
+   "text_en": "Right by the line to your {side} is Herrfallsäng, pastures and meadows dotted with broadleaf trees and shrubs, protected as a nature reserve since 1934.",
+   "kids": {
+    "t": "Till {sida} ligger Herrfallsäng, med ängar, buskar och lövträd. Det har varit naturreservat sedan 1934 – längre än din mormor har levt!",
+    "q": "Spana: ser du ängarna och lövträden?",
+    "t_en": "Over to the {side} is Herrfallsäng, with meadows, bushes and leafy trees. It's been a nature reserve since 1934 – probably longer than your grandma has been alive!",
+    "q_en": "Spy: can you see the meadows and leafy trees?"
+   }
   },
   {
    "title": "Hallsbergs sockenkyrka",
@@ -1428,7 +1800,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Hallsbergs_kyrka_20130821,_bild_10.JPG",
      "title": "Hallsbergs kyrka 20130821, bild 10"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Tätt intill till {sida} står Hallsbergs sockenkyrka. Delar av väggarna är över 800 år gamla, men tornet byggdes mycket senare.",
+    "q": "Spana: ser du kyrkan och tornet?",
+    "t_en": "Right next to us on the {side} is Hallsberg parish church. Parts of its walls are more than 800 years old, but the tower was added much later.",
+    "q_en": "Spot it: can you see the church and its tower?"
+   }
   },
   {
    "title": "Norrby stenar",
@@ -1464,7 +1842,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Saint_Olaf%27s_chapel_(stave_church).JPG",
      "title": "Saint Olaf's chapel (stave church)"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} ligger Sankt Olofs kapell, en liten kyrka av trä. På ytterdörren finns järnbeslag som berättar en saga om Sankt Olof – som en serietidning på en dörr!",
+    "q": "Gissa: vad berättar beslagen på dörren om? (Svar: legenden om Sankt Olof)",
+    "t_en": "Over to the {side} is Saint Olof's chapel, a little wooden church. On its front door there's ironwork that tells the legend of Saint Olof – like a comic strip on a door!",
+    "q_en": "Guess: what story does the ironwork on the door tell? (Answer: the legend of Saint Olof)"
+   }
   },
   {
    "title": "Östansjö och Bäcksjön",
@@ -1473,7 +1857,13 @@
    "km": 207.02,
    "r": 800,
    "text": "Du passerar Östansjö, som växte tack vare sina många skofabriker. Till {sida} ligger Bäcksjön, en rund liten sjö med en av kommunens populäraste badplatser.",
-   "text_en": "You're passing Östansjö, a village that grew on the back of its many shoe factories. To your {side} is Bäcksjön, a small round lake with one of the area's most popular swimming spots."
+   "text_en": "You're passing Östansjö, a village that grew on the back of its many shoe factories. To your {side} is Bäcksjön, a small round lake with one of the area's most popular swimming spots.",
+   "kids": {
+    "t": "Vi åker förbi Östansjö, som växte tack vare sina skofabriker. Till {sida} ligger Bäcksjön, en rund liten sjö där många gillar att bada.",
+    "q": "Spana: ser du den runda lilla sjön?",
+    "t_en": "We're passing Östansjö, which grew thanks to its shoe factories. On the {side} is Bäcksjön, a small round lake where lots of people love to swim.",
+    "q_en": "Spot it: can you see the small round lake?"
+   }
   },
   {
    "title": "Dovrasjödalen",
@@ -1491,7 +1881,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:The_Rift_Valley_of_Dovra_Sj%C3%B6ar.jpg",
      "title": "The Rift Valley of Dovra Sjöar"
     }
-   ]
+   ],
+   "kids": {
+    "t": "En bit bort till {sida} ligger Dovrasjödalen, en häftig dal som är en stor spricka i berget! Högt uppe på ett berg finns en fornborg som hittades först 1983.",
+    "q": "Gissa: vad är dalen egentligen? (Svar: en stor spricka i berget)",
+    "t_en": "A little way off to the {side} is Dovrasjödalen, an amazing valley that's actually a big crack in the rock! High up on a hill there's an ancient fort that wasn't found until 1983.",
+    "q_en": "Guess: what is the valley really? (Answer: a big crack in the rock)"
+   }
   },
   {
    "title": "Vibysjön",
@@ -1509,7 +1905,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Vretstorp_-_KMB_-_16000300022609.jpg",
      "title": "Vretstorp"
     }
-   ]
+   ],
+   "kids": {
+    "t": "En bit bort till {sida} ligger Vibysjön. Den är bara 1,8 meter djup – en vuxen skulle nästan kunna stå på botten!",
+    "q": "Gissa: hur djup är Vibysjön? (Svar: bara 1,8 meter)",
+    "t_en": "A little way off to the {side} is lake Vibysjön. It's only 1.8 metres deep – a grown-up could almost stand on the bottom!",
+    "q_en": "Guess: how deep is lake Vibysjön? (Answer: only 1.8 metres)"
+   }
   },
   {
    "title": "Nygårdsvulkanens kalkbarrskog",
@@ -1518,7 +1920,13 @@
    "km": 215.28,
    "r": 2200,
    "text": "En bit bort till {sida} ligger reservatet med det spännande namnet Nygårdsvulkanens kalkbarrskog – barrskog på kalkmark, där många träd är över hundra år och några tallar betydligt äldre.",
-   "text_en": "Some way off to your {side} is a reserve with the intriguing name Nygårdsvulkanens kalkbarrskog – the 'Nygård volcano' lime-rich conifer forest – where many trees are over a century old and some pines considerably older."
+   "text_en": "Some way off to your {side} is a reserve with the intriguing name Nygårdsvulkanens kalkbarrskog – the 'Nygård volcano' lime-rich conifer forest – where many trees are over a century old and some pines considerably older.",
+   "kids": {
+    "t": "En bit bort till {sida} finns en skog med ett spännande namn: Nygårdsvulkanens kalkbarrskog! Många träd där är över hundra år gamla.",
+    "q": "Gissa: hur gamla är många av träden i skogen? (Svar: över hundra år)",
+    "t_en": "A bit away on the {side} is a forest with an exciting name: the Nygård Volcano lime-pine forest! Many of the trees there are over a hundred years old.",
+    "q_en": "Guess: how old are many of the trees in the forest? (Answer: over a hundred years)"
+   }
   },
   {
    "title": "Stora Lassåna",
@@ -1554,7 +1962,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Trollkyrka_trail_1.jpg",
      "title": "Trollkyrka trail 1"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Nu är vi i Tiveden, en stor skog med berg. Namnet kanske betyder gudarnas skog – låter som en sagoskog!",
+    "q": "Spana: ser du skogen och bergen?",
+    "t_en": "We're in Tiveden now, a big forest with hills. The name might mean 'the forest of the gods' – sounds like a fairy-tale forest!",
+    "q_en": "Spy: can you see the forest and the hills?"
+   }
   },
   {
    "title": "Ramundeboda kloster",
@@ -1572,7 +1986,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Klostermurar_Ramundeboda.JPG",
      "title": "Klostermurar Ramundeboda"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida}, vid Borasjön, låg ett kloster förr. Munkarna där tog hand om sjuka och gav mat och sängplats till folk som var ute och reste.",
+    "q": "Gissa: vad gjorde munkarna i klostret? (Svar: tog hand om sjuka och gav mat och husrum åt resande)",
+    "t_en": "On the {side}, by Lake Bora, there used to be a monastery. The monks there looked after sick people and gave food and a bed to travellers.",
+    "q_en": "Guess: what did the monks at the monastery do? (Answer: looked after the sick and gave travellers food and a bed)"
+   }
   },
   {
    "title": "Västergötland",
@@ -1581,7 +2001,13 @@
    "km": 236.68,
    "r": 1500,
    "text": "Nu har du kommit in i Västergötland. Till {sida} ligger Stora Välevattnet, 133 meter över havet. Landskapet har Västgötalagen, Sveriges äldsta landskapslag.",
-   "text_en": "You've now crossed into Västergötland. To your {side} is the lake Stora Välevattnet, 133 metres above sea level. This province gave Sweden its oldest provincial law code, the Västgötalagen."
+   "text_en": "You've now crossed into Västergötland. To your {side} is the lake Stora Välevattnet, 133 metres above sea level. This province gave Sweden its oldest provincial law code, the Västgötalagen.",
+   "kids": {
+    "t": "Nu har vi kommit in i landskapet Västergötland! Till {sida} ligger sjön Stora Välevattnet, 133 meter över havet.",
+    "q": "Spana: ser du sjön till {sida}?",
+    "t_en": "We've just entered the province of Västergötland! To the {side} is the lake Stora Välevattnet, 133 metres above sea level.",
+    "q_en": "Spy: can you see the lake to the {side}?"
+   }
   },
   {
    "title": "Trehörningen",
@@ -1590,7 +2016,13 @@
    "km": 238.69,
    "r": 2200,
    "text": "Här passerar du en vattendelare. Sjöarna du nyss passerat hör till Norrströms avrinningsområde, men Trehörningen en bit bort till {sida} hör till Göta älvs – vattnet härifrån rinner mot Skagern och västerut.",
-   "text_en": "You're crossing a watershed here. The lakes you've just passed belong to the Norrström river basin, but Trehörningen, a little way off to your {side}, is part of the Göta älv basin – its water heads for lake Skagern and the west."
+   "text_en": "You're crossing a watershed here. The lakes you've just passed belong to the Norrström river basin, but Trehörningen, a little way off to your {side}, is part of the Göta älv basin – its water heads for lake Skagern and the west.",
+   "kids": {
+    "t": "Här passerar vi en vattendelare! Vattnet i sjöarna bakom oss rinner åt ett håll, men vattnet i sjön Trehörningen till {sida} rinner åt andra hållet, mot väster.",
+    "q": "Gissa: åt vilket väderstreck rinner vattnet från Trehörningen? (Svar: västerut)",
+    "t_en": "We're passing a watershed! The water in the lakes behind us flows one way, but the water in lake Trehörningen to the {side} flows the other way, towards the west.",
+    "q_en": "Guess: which direction does the water from Trehörningen flow? (Answer: west)"
+   }
   },
   {
    "title": "Finnerödja",
@@ -1608,7 +2040,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Finner%C3%B6dja_kyrka4.jpg",
      "title": "Finnerödja kyrka4"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} ligger Finnerödja. Här odlades massor av jordgubbar, och det fanns till och med en tävling som hette Miss Jordgubbe!",
+    "q": "Gissa: vilket bär var Finnerödja känt för? (Svar: jordgubbar)",
+    "t_en": "On the {side} is Finnerödja. Lots of strawberries were grown here, and there was even a contest called Miss Strawberry!",
+    "q_en": "Guess: which berry was Finnerödja famous for? (Answer: strawberries)"
+   }
   },
   {
    "title": "Tiveden",
@@ -1626,7 +2064,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Trollkyrka_trail_1.jpg",
      "title": "Trollkyrka trail 1"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Skogarna runt oss heter Tiveden, en gammal gränsskog mellan Västergötland och Närke. Namnet kan komma från guden Ti, och ”ved”, som betyder skog!",
+    "q": "Gissa: vad betyder det gamla ordet ”ved”? (Svar: skog)",
+    "t_en": "The forests all around us are called Tiveden, an old border forest between two provinces. The name may come from a god called Ti, plus 'ved', an old word for forest!",
+    "q_en": "Guess: what does the old word 'ved' mean? (Answer: forest)"
+   }
   },
   {
    "title": "Högsåsen",
@@ -1635,7 +2079,13 @@
    "km": 249.77,
    "r": 2300,
    "text": "En bit bort till {sida} ligger Högsåsen, en by och ett naturreservat med slåtteräng och Eva-eken, en ek på 250 år. Under 1700-talet fanns här ett tjugotal hus – i dag står bara två kvar. Därifrån kan man se ända bort till Kinnekulle.",
-   "text_en": "Off to your {side} lies Högsåsen, a hamlet and nature reserve with hay meadows and the Eva oak, some 250 years old. In the 1700s around twenty houses stood here; only two remain. On a clear day you can see all the way to Kinnekulle from up there."
+   "text_en": "Off to your {side} lies Högsåsen, a hamlet and nature reserve with hay meadows and the Eva oak, some 250 years old. In the 1700s around twenty houses stood here; only two remain. On a clear day you can see all the way to Kinnekulle from up there.",
+   "kids": {
+    "t": "En bit bort till {sida} ligger byn Högsåsen. Där växer Eva-eken, en ek som är 250 år gammal!",
+    "q": "Gissa: hur gammal är Eva-eken? (Svar: 250 år)",
+    "t_en": "A little way off to the {side} is the village of Högsåsen. That's where the Eva oak grows – it's 250 years old!",
+    "q_en": "Guess: how old is the Eva oak? (Answer: 250 years)"
+   }
   },
   {
    "title": "Gårdsjö",
@@ -1644,7 +2094,13 @@
    "km": 252.04,
    "r": 900,
    "text": "Tätt intill spåret till {sida} ligger Gårdsjö, omgiven av sjöar som Narven och inte långt från både Vänern och Vättern. Här slutar Kinnekullebanan. Stationen öppnades 1896, lades ned 1987 och öppnade igen redan året därpå.",
-   "text_en": "Right beside the line on your {side} is Gårdsjö, ringed by lakes such as Narven and not far from either Vänern or Vättern. This is where the Kinnekulle line ends. The station opened in 1896, closed in 1987 and was back in business just a year later."
+   "text_en": "Right beside the line on your {side} is Gårdsjö, ringed by lakes such as Narven and not far from either Vänern or Vättern. This is where the Kinnekulle line ends. The station opened in 1896, closed in 1987 and was back in business just a year later.",
+   "kids": {
+    "t": "Tätt intill spåret till {sida} ligger Gårdsjö, med sjöar runt omkring. Stationen stängde 1987 – men öppnade igen redan året efter!",
+    "q": "Spana: ser du någon sjö vid Gårdsjö?",
+    "t_en": "Right next to the track on the {side} is Gårdsjö, with lakes all around. The station closed in 1987 – but opened again the very next year!",
+    "q_en": "Spot it: can you see a lake near Gårdsjö?"
+   }
   },
   {
    "title": "Vitebärn",
@@ -1653,7 +2109,13 @@
    "km": 254.69,
    "r": 900,
    "text": "Till {sida} glittrar Vitebärn, en liten skogssjö där provfisken har gett abborre, gädda och mört. Här är det skog så långt ögat når.",
-   "text_en": "On your {side}, small Vitebärn glints between the trees – test fishing here has turned up perch, pike and roach. Forest stretches as far as you can see."
+   "text_en": "On your {side}, small Vitebärn glints between the trees – test fishing here has turned up perch, pike and roach. Forest stretches as far as you can see.",
+   "kids": {
+    "t": "Till {sida} glittrar Vitebärn, en liten sjö mitt i skogen. Där simmar fiskar som abborre, gädda och mört – och skogen tar aldrig slut!",
+    "q": "Spana: ser du sjön glittra till {sida}?",
+    "t_en": "To the {side} sparkles Vitebärn, a little lake in the middle of the forest. Fish like perch and pike swim in it – and the forest goes on forever!",
+    "q_en": "Spy: can you see the lake sparkling to the {side}?"
+   }
   },
   {
    "title": "Älgarås kyrka",
@@ -1671,7 +2133,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:%C3%84lgar%C3%A5s_ext.JPG",
      "title": "Älgarås ext"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} ligger Älgarås kyrka, en av Sveriges få gamla kyrkor byggda helt av trä. Den är klädd med röda träflisor, nästan som fjäll på en fisk!",
+    "q": "Spana: ser du den röda träkyrkan?",
+    "t_en": "Over to the {side} is Älgarås church, one of Sweden's few really old churches made entirely of wood. It's covered with red wooden shingles, a bit like fish scales!",
+    "q_en": "Spy: can you see the red wooden church?"
+   }
   },
   {
    "title": "Slätte, Töreboda kommun",
@@ -1698,7 +2166,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6ta_Kanal_i_Hajstorp_20170806.jpg",
      "title": "Göta Kanal i Hajstorp 20170806"
     }
-   ]
+   ],
+   "kids": {
+    "t": "En bit bort till {sida} ligger Hajstorp vid Göta kanal. Där finns tre slussar som hjälper båtarna upp och ner, och en smal bro som kan rullas undan!",
+    "q": "Gissa: hur många slussar finns i Hajstorp? (Svar: tre)",
+    "t_en": "A little way off to the {side} is Hajstorp on the Göta Canal. There are three locks that lift boats up and down, and a narrow bridge that rolls out of the way!",
+    "q_en": "Guess: how many locks are there at Hajstorp? (Answer: three)"
+   }
   },
   {
    "title": "Göta kanal",
@@ -1716,7 +2190,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6ta_kanal_-_KMB_-_16001000013273.jpg",
      "title": "Göta kanal"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Här möter tåget Göta kanal! Den är 190 kilometer lång och har 58 slussar – som trappsteg för båtar!",
+    "q": "Gissa: hur många slussar har Göta kanal? (Svar: 58)",
+    "t_en": "Here the train meets the Göta Canal! It's 190 kilometres long and has 58 locks – like a staircase for boats!",
+    "q_en": "Guess: how many locks does the Göta Canal have? (Answer: 58)"
+   }
   },
   {
    "title": "Valla tingshus",
@@ -1725,7 +2205,13 @@
    "km": 281.5,
    "r": 800,
    "text": "Till {sida} står Valla tingshus från 1760. Här hölls ting åtminstone från 1641 fram till 1890. Sedan blev huset mejeri, och i dag är det hembygdsmuseum med den gamla tingssalen bevarad.",
-   "text_en": "On your {side} stands Valla tingshus, a courthouse dating from 1760. Local courts sat here from at least 1641 until 1890. The building then became a dairy, and today it's a local history museum with the old courtroom still intact."
+   "text_en": "On your {side} stands Valla tingshus, a courthouse dating from 1760. Local courts sat here from at least 1641 until 1890. The building then became a dairy, and today it's a local history museum with the old courtroom still intact.",
+   "kids": {
+    "t": "Till {sida} står Valla tingshus från 1760. Huset har också varit mejeri där man gjorde ost och smör, och i dag är det ett museum.",
+    "q": "Spana: ser du det gamla huset?",
+    "t_en": "On the {side} is Valla Court House from 1760. The building was also once a dairy, and today it's a museum.",
+    "q_en": "Spot it: can you see the old building?"
+   }
   },
   {
    "title": "Moholm",
@@ -1734,7 +2220,13 @@
    "km": 285.87,
    "r": 900,
    "text": "Till {sida} ligger Moholm, som fick sin station redan 1859 och namnet efter Moholms herrgård strax öster om samhället. 1874 kom en bibana till Mariestad och Moholm blev järnvägsknut – fram till 1961, då Mariestadsbanan lades ned.",
-   "text_en": "On your {side} is Moholm, which got its station back in 1859 and took its name from Moholm manor just east of the village. A branch line to Mariestad arrived in 1874, turning Moholm into a junction – until that line closed in 1961."
+   "text_en": "On your {side} is Moholm, which got its station back in 1859 and took its name from Moholm manor just east of the village. A branch line to Mariestad arrived in 1874, turning Moholm into a junction – until that line closed in 1961.",
+   "kids": {
+    "t": "Till {sida} ligger Moholm. Här fick man en tågstation redan 1859, och en gång i tiden möttes två järnvägar här!",
+    "q": "Gissa: vilket år fick Moholm sin station? (Svar: 1859)",
+    "t_en": "To the {side} is Moholm. It got its train station way back in 1859, and once upon a time two railways met here!",
+    "q_en": "Guess: what year did Moholm get its station? (Answer: 1859)"
+   }
   },
   {
    "title": "Vaholms bro",
@@ -1752,7 +2244,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Vaholms_bro.jpg",
      "title": "Vaholms bro"
     }
-   ]
+   ],
+   "kids": {
+    "t": "En bit bort till {sida} finns en bro av trä med tak över, så den ser ut som ett litet hus över ån! Det finns bara några få sådana broar i Sverige.",
+    "q": "Gissa: vilken färg har brohuset? (Svar: rött – faluröd)",
+    "t_en": "A little way off to the {side} there's a wooden bridge with a roof, so it looks like a little house over the river! There are only a few bridges like it in Sweden.",
+    "q_en": "Guess: what colour is the bridge house? (Answer: red)"
+   }
   },
   {
    "title": "Askeberga skeppssättning",
@@ -1770,7 +2268,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Askeberga_skeppss%C3%A4ttning_i_V%C3%A4sterg%C3%B6tland,_den_4_maj_2006.JPG",
      "title": "Askeberga skeppssättning i Västergötland, den 4 maj 2006"
     }
-   ]
+   ],
+   "kids": {
+    "t": "En bit bort till {sida} står Askeberga skeppssättning – 24 stora stenar som bildar ett skepp! Stenarna är upp till två meter höga och skeppet är 54 meter långt.",
+    "q": "Gissa: hur många stenar bildar stenskeppet? (Svar: 24)",
+    "t_en": "A bit away on the {side} is the Askeberga stone ship – 24 big stones arranged in the shape of a ship! The stones are up to two metres tall and the ship is 54 metres long.",
+    "q_en": "Guess: how many stones make up the stone ship? (Answer: 24)"
+   }
   },
   {
    "title": "Vallby Sörgården",
@@ -1779,7 +2283,13 @@
    "km": 293.66,
    "r": 900,
    "text": "Till {sida}, ute på Vadsboslätten, ligger Vallby Sörgården, en ovanligt komplett gammal bondgård som i dag är kulturreservat. Moderniseringen stannade av här – oxe användes som dragdjur ända till 1962.",
-   "text_en": "On your {side}, out on the open Vadsbo plain, is Vallby Sörgården, a remarkably complete old farmstead that's now a protected heritage site. Time stood still here: oxen were still pulling the plough until 1962."
+   "text_en": "On your {side}, out on the open Vadsbo plain, is Vallby Sörgården, a remarkably complete old farmstead that's now a protected heritage site. Time stood still here: oxen were still pulling the plough until 1962.",
+   "kids": {
+    "t": "Till {sida} ligger Vallby Sörgården, en gammal bondgård där tiden nästan stod still. Här drog en oxe plogen ända fram till 1962!",
+    "q": "Gissa: vilket djur drog plogen på gården? (Svar: en oxe)",
+    "t_en": "To the {side} is Vallby Sörgården, an old farm where time almost stood still. An ox pulled the plough here all the way until 1962!",
+    "q_en": "Guess: which animal pulled the plough on this farm? (Answer: an ox)"
+   }
   },
   {
    "title": "Värings kyrka",
@@ -1797,7 +2307,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:V%C3%A4rings_kyrka_-_KMB_-_16001000008325.jpg",
      "title": "Värings kyrka"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} står Värings kyrka. Dess gamla kyrkklocka såldes och hänger nu i en kyrka på Skansen i Stockholm!",
+    "q": "Gissa: var hänger kyrkans gamla klocka nu? (Svar: på Skansen i Stockholm)",
+    "t_en": "Over to the {side} is Väring church. Its old big bell was sold and now hangs in a church at Skansen in Stockholm!",
+    "q_en": "Guess: where does the church's old bell hang now? (Answer: at Skansen in Stockholm)"
+   }
   },
   {
    "title": "Åkleby",
@@ -1806,7 +2322,13 @@
    "km": 303.55,
    "r": 800,
    "text": "Till {sida} ligger Åkleby, där ån Ösan rinner under en ålderdomlig träbro i fem spann. Strax intill ligger Sörbylunds kraftstation från 1893 – ett av landets tio första växelströmskraftverk, och fortfarande i drift.",
-   "text_en": "On your {side} is Åkleby, where the river Ösan flows beneath an old five-span wooden bridge. Right next to it is Sörbylund power station, built in 1893 – one of Sweden's first ten AC power plants, and still running."
+   "text_en": "On your {side} is Åkleby, where the river Ösan flows beneath an old five-span wooden bridge. Right next to it is Sörbylund power station, built in 1893 – one of Sweden's first ten AC power plants, and still running.",
+   "kids": {
+    "t": "Till {sida} ligger Åkleby, där ån rinner under en gammal träbro. Strax intill finns ett kraftverk från 1893 som fortfarande gör el!",
+    "q": "Gissa: gör det gamla kraftverket fortfarande el? (Svar: ja)",
+    "t_en": "On the {side} is Åkleby, where a stream flows under an old wooden bridge. Right next to it is a power station from 1893 that still makes electricity!",
+    "q_en": "Guess: does the old power station still make electricity? (Answer: yes)"
+   }
   },
   {
    "title": "Billingen",
@@ -1824,7 +2346,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Sk%C3%B6vde_from_Billingen.jpg",
      "title": "Skövde from Billingen"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} reser sig Billingen, ett berg som är platt på toppen – som ett stort bord! Staden Skövde är delvis byggd på bergets sluttning.",
+    "q": "Spana: ser du det platta berget till {sida}?",
+    "t_en": "To the {side} rises Billingen, a mountain that's flat on top – like a giant table! The town of Skövde is partly built on its slope.",
+    "q_en": "Spy: can you see the flat-topped mountain to the {side}?"
+   }
   },
   {
    "title": "Våmbs kyrka",
@@ -1833,7 +2361,13 @@
    "km": 313.87,
    "r": 1900,
    "text": "En bit bort till {sida}, på Billingens östsluttning, ligger Våmbs kyrka från 1100-talet. Enligt legenden var det Sankta Elin av Skövde, Västergötlands skyddshelgon, som lät bygga den, och i backen nedanför finns en offerkälla uppkallad efter henne.",
-   "text_en": "Off to your {side}, on the eastern slope of Billingen, is Våmb church, dating from the 1100s. Legend has it that Saint Elin of Skövde, patron saint of Västergötland, built it herself – and a holy spring named after her lies in the slope below."
+   "text_en": "Off to your {side}, on the eastern slope of Billingen, is Våmb church, dating from the 1100s. Legend has it that Saint Elin of Skövde, patron saint of Västergötland, built it herself – and a holy spring named after her lies in the slope below.",
+   "kids": {
+    "t": "En bit bort till {sida} ligger Våmbs kyrka, nästan 900 år gammal. Enligt en gammal saga var det Sankta Elin som lät bygga den, och nedanför finns en källa som heter efter henne.",
+    "q": "Gissa: vem lät bygga kyrkan enligt sagan? (Svar: Sankta Elin av Skövde)",
+    "t_en": "A little way off to the {side} is Våmb church, almost 900 years old. An old legend says Saint Elin had it built, and there's a spring below it named after her.",
+    "q_en": "Guess: who had the church built, according to the legend? (Answer: Saint Elin of Skövde)"
+   }
   },
   {
    "title": "Norra Kyrketorps gamla kyrka",
@@ -1851,7 +2385,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Norra_Kyrketorps_gamla_kyrka_20150905_152058.jpg",
      "title": "Norra Kyrketorps gamla kyrka 20150905 152058"
     }
-   ]
+   ],
+   "kids": {
+    "t": "En bit bort till {sida} ligger Norra Kyrketorps gamla kyrka från medeltiden. Den har aldrig fått elektriska lampor – tänk att ha kyrka i levande ljus!",
+    "q": "Gissa: vad saknas i den gamla kyrkan? (Svar: elektriskt ljus)",
+    "t_en": "A bit away on the {side} is Norra Kyrketorp's old church from the Middle Ages. It has never had electric lights – imagine church by candlelight!",
+    "q_en": "Guess: what is the old church missing? (Answer: electric lights)"
+   }
   },
   {
    "title": "Skultorp",
@@ -1869,7 +2409,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Norra_Kyrketorps_kyrka.jpg",
      "title": "Norra Kyrketorps kyrka"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} ligger Skultorp, vid kanten av berget Billingen. Orten blev känd i hela Sverige tack vare en rolig sketch från 1969!",
+    "q": "Gissa: blev Skultorp känt för en sång, en film eller en sketch? (Svar: en sketch)",
+    "t_en": "To the {side} is Skultorp, at the edge of the Billingen mountain. The town became famous all over Sweden because of a funny comedy sketch from 1969!",
+    "q_en": "Guess: did Skultorp become famous for a song, a film or a comedy sketch? (Answer: a comedy sketch)"
+   }
   },
   {
    "title": "Borgundabergets naturreservat",
@@ -1887,7 +2433,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Borgundaberget_10.jpg",
      "title": "Borgundaberget 10"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} ligger Borgundaberget, ett berg som är platt på toppen! Det finns stigar upp med fyra ställen där man kan titta ut över allt.",
+    "q": "Spana: ser du berget med platt topp?",
+    "t_en": "Over to the {side} is Borgundaberget, a hill that's flat on top! There are trails up it, with four spots where you can look out over everything.",
+    "q_en": "Spy: can you see the hill with the flat top?"
+   }
   },
   {
    "title": "Falbygden",
@@ -1896,7 +2448,13 @@
    "km": 328.81,
    "r": 1000,
    "text": "Nu rullar du över Falbygden, en småkuperad, kalkrik högslätt omgiven av platåberg som Billingen, Mösseberg och Ålleberg. Här finns drygt 200 gånggrifter från omkring 3300 f.Kr., och i dag är bygden mest känd för sin mejeriproduktion.",
-   "text_en": "You're now crossing Falbygden, a gently rolling limestone upland ringed by flat-topped mountains such as Billingen, Mösseberg and Ålleberg. More than 200 passage graves here date from around 3300 BC – though these days the area is best known for its dairy farming."
+   "text_en": "You're now crossing Falbygden, a gently rolling limestone upland ringed by flat-topped mountains such as Billingen, Mösseberg and Ålleberg. More than 200 passage graves here date from around 3300 BC – though these days the area is best known for its dairy farming.",
+   "kids": {
+    "t": "Nu åker vi över Falbygden, en kullig slätt med platta berg runt omkring, som Billingen. I dag är bygden mest känd för mjölk och mejerier.",
+    "q": "Spana: ser du något platt berg i närheten?",
+    "t_en": "Now we're crossing Falbygden, a bumpy plain with flat-topped mountains around it, like Billingen. Today the area is best known for milk and dairies.",
+    "q_en": "Spot it: can you see a flat-topped mountain nearby?"
+   }
   },
   {
    "title": "Segerstads kyrka, Västergötland",
@@ -1914,7 +2472,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Segerstads_kyrka_V%C3%A4sterg%C3%B6tland_Sweden_1.JPG",
      "title": "Segerstads kyrka Västergötland Sweden 1"
     }
-   ]
+   ],
+   "kids": {
+    "t": "En bit bort till {sida} ligger Segerstad, en gammaldags by med en pytteliten kyrka. Kyrkan byggdes 1804 och är en av de minsta i sitt slag!",
+    "q": "Gissa: är kyrkan i Segerstad jättestor eller pytteliten? (Svar: pytteliten)",
+    "t_en": "A little way off to the {side} is Segerstad, an old-fashioned village with a tiny church. It was built in 1804 and is one of the smallest of its kind!",
+    "q_en": "Guess: is the church in Segerstad huge or tiny? (Answer: tiny)"
+   }
   },
   {
    "title": "Valtorps kyrka",
@@ -1950,7 +2514,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Frigger%C3%A5kers_kyrka_V%C3%A4sterg%C3%B6tland_Sweden_1.JPG",
      "title": "Friggeråkers kyrka Västergötland Sweden 1"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Tätt intill spåret till {sida} ligger Friggeråkers kyrka av grå sten. Bredvid står resterna av en mycket äldre kyrka från 1100-talet.",
+    "q": "Spana: ser du den grå kyrkan vid spåret?",
+    "t_en": "Right next to the track on the {side} is Friggeråker Church, made of grey stone. Next to it are the remains of a much older church from the 1100s.",
+    "q_en": "Spot it: can you see the grey church by the track?"
+   }
   },
   {
    "title": "Mösseberg",
@@ -1968,7 +2538,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Mosseberg_from_Alleberg.jpg",
      "title": "Mosseberg from Alleberg"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} reser sig Mösseberg, mer än 100 meter över slätten. Toppen har en hård stenhatt som skyddar berget, och därför ser det ut som ett bord!",
+    "q": "Spana: ser du det bordsformade berget till {sida}?",
+    "t_en": "To the {side} rises Mösseberg, more than 100 metres above the plain. Its top has a hard rock 'hat' that protects it, which is why it's shaped like a table!",
+    "q_en": "Spy: can you see the table-shaped mountain to the {side}?"
+   }
   },
   {
    "title": "Marka kyrka",
@@ -1986,7 +2562,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Marka_kyrka_(1).jpg",
      "title": "Marka kyrka (1)"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} står Marka kyrka, byggd av sandsten för nästan 900 år sedan. Den är så liten att bara 80 personer får plats!",
+    "q": "Gissa: hur många personer får plats i kyrkan? (Svar: bara 80)",
+    "t_en": "Over to the {side} is Marka church, built of sandstone almost 900 years ago. It's so small that only 80 people fit inside!",
+    "q_en": "Guess: how many people fit inside the church? (Answer: only 80)"
+   }
   },
   {
    "title": "Sjötorpasjön",
@@ -2004,7 +2586,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Sj%C3%B6torpasj%C3%B6n_i_Marka_0941.jpg",
      "title": "Sjötorpasjön i Marka 0941"
     }
-   ]
+   ],
+   "kids": {
+    "t": "En bit bort till {sida} ligger Sjötorpasjön, en grund sjö. Här bygger fåglar som sångsvanar bo, och fågelvänner har hållit koll på sjön i över 60 år.",
+    "q": "Gissa: vilken stor vit fågel bygger bo vid sjön? (Svar: sångsvan)",
+    "t_en": "A bit away on the {side} is Lake Sjötorpa, a shallow lake. Birds like whooper swans nest here, and bird lovers have kept an eye on the lake for more than 60 years.",
+    "q_en": "Guess: which big white bird nests by the lake? (Answer: the whooper swan)"
+   }
   },
   {
    "title": "Gökhems kyrka",
@@ -2022,7 +2610,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6khems_kyrka_V%C3%A4sterg%C3%B6tland_Sweden_1.JPG",
      "title": "Gökhems kyrka Västergötland Sweden 1"
     }
-   ]
+   ],
+   "kids": {
+    "t": "En bit bort till {sida} ligger Gökhems kyrka, som är nästan 900 år gammal! Man har räknat ut åldern genom att titta på årsringarna i ekträet.",
+    "q": "Gissa: hur kan man se hur gammalt ett träd är? (Svar: genom att räkna årsringarna)",
+    "t_en": "A little way off to the {side} is Gökhem church, almost 900 years old! People worked out its age by looking at the tree rings in its oak wood.",
+    "q_en": "Guess: how can you tell how old a tree is? (Answer: by counting its tree rings)"
+   }
   },
   {
    "title": "Falbygden",
@@ -2031,7 +2625,13 @@
    "km": 352.13,
    "r": 3000,
    "text": "Du åker genom Falbygden, en småkuperad höglänt slätt med kalkberggrund, omgiven av platåberg som Billingen, Mösseberg och Ålleberg. Här byggdes runt 200 gånggrifter för över 5 000 år sedan, och i dag är bygden mest känd för sin mejeriproduktion.",
-   "text_en": "You're crossing Falbygden, a gently rolling upland plain on limestone bedrock, ringed by flat-topped hills such as Billingen, Mösseberg and Ålleberg. Its 200-odd passage graves were built around 3300 BC; these days the area is best known for its dairy farming."
+   "text_en": "You're crossing Falbygden, a gently rolling upland plain on limestone bedrock, ringed by flat-topped hills such as Billingen, Mösseberg and Ålleberg. Its 200-odd passage graves were built around 3300 BC; these days the area is best known for its dairy farming.",
+   "kids": {
+    "t": "Nu åker vi genom Falbygden, ett kulligt landskap med platta berg runt omkring. Här är man kända för att göra mjölk, ost och andra mejerisaker!",
+    "q": "Spana: ser du några berg som är platta på toppen?",
+    "t_en": "We're travelling through Falbygden, a bumpy landscape with flat-topped hills around it. People here are famous for making milk, cheese and other dairy things!",
+    "q_en": "Spy: can you see any hills that are flat on top?"
+   }
   },
   {
    "title": "Sörby kyrka, Västergötland",
@@ -2049,7 +2649,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:S%C3%B6rby_kyrka_V%C3%A4sterg%C3%B6tland_Sweden_4.jpg",
      "title": "Sörby kyrka Västergötland Sweden 4"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Alldeles intill spåret till {sida} står Sörby kyrka. Den första kyrkan här byggdes på 1100-talet, och i tornet hänger två klockor.",
+    "q": "Spana: ser du kyrktornet?",
+    "t_en": "Right beside the track on the {side} is Sörby Church. The first church here was built in the 1100s, and two bells hang in the tower.",
+    "q_en": "Spot it: can you see the church tower?"
+   }
   },
   {
    "title": "Alphems arboretum",
@@ -2067,7 +2673,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Alphems_arboretum_utanf%C3%B6r_Floby_2651.jpg",
      "title": "Alphems arboretum utanför Floby 2651"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} ligger Alphems arboretum, en jättestor samling träd. En brevbärare planterade alla själv – runt 220 sorters lövträd och över 100 barrträd!",
+    "q": "Gissa: vilket jobb hade mannen som planterade alla träden? (Svar: brevbärare)",
+    "t_en": "To the {side} is Alphem Arboretum, a huge collection of trees. A postman planted them all by himself – around 220 kinds of leafy trees and more than 100 evergreens!",
+    "q_en": "Guess: what was the job of the man who planted all the trees? (Answer: postman)"
+   }
   },
   {
    "title": "Hällestads kyrka, Västergötland",
@@ -2085,7 +2697,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:H%C3%A4llestads_kyrka_V%C3%A4sterg%C3%B6tland_Sweden_1.JPG",
      "title": "Hällestads kyrka Västergötland Sweden 1"
     }
-   ]
+   ],
+   "kids": {
+    "t": "En bit bort till {sida} ligger Hällestads kyrka. När den gamla kyrkan revs hittade man rester av en ännu äldre kyrka av trä – en stavkyrka från 1100-talet!",
+    "q": "Gissa: vad hittade man när den gamla träkyrkan revs? (Svar: rester av en stavkyrka)",
+    "t_en": "A little way off to the {side} is Hällestad church. When the old wooden church was taken down, they found bits of an even older one – a stave church from the 1100s!",
+    "q_en": "Guess: what did they find when the old church was taken down? (Answer: pieces of a stave church)"
+   }
   },
   {
    "title": "Källeryds kapell",
@@ -2094,7 +2712,13 @@
    "km": 365.0,
    "r": 800,
    "text": "Till {sida} skymtar Källeryds kapell, en vit träkyrka från 1943 i det tidigare stationssamhället Källeryd. Ortsborna hade mer än en mil till kyrkan och byggde därför ett eget kapell.",
-   "text_en": "To your {side} you might catch the white timber chapel of Källeryd, built in 1943 in what used to be a railway village. Locals had over ten kilometres to walk to church, so they built their own."
+   "text_en": "To your {side} you might catch the white timber chapel of Källeryd, built in 1943 in what used to be a railway village. Locals had over ten kilometres to walk to church, so they built their own.",
+   "kids": {
+    "t": "Till {sida} skymtar Källeryds kapell, en vit kyrka av trä. Folket här hade över en mil till kyrkan – så de byggde en egen!",
+    "q": "Spana: ser du den vita träkyrkan?",
+    "t_en": "On the {side} you can glimpse Källeryd Chapel, a white wooden church. People here lived more than ten kilometres from a church – so they built their own!",
+    "q_en": "Spot it: can you see the white wooden church?"
+   }
   },
   {
    "title": "Ranahults naturreservat",
@@ -2103,7 +2727,13 @@
    "km": 368.04,
    "r": 900,
    "text": "Till {sida} ligger Ranahults naturreservat, ett kulturlandskap med rötter i 1500-talet. Här finns odlingsrösen, stenmurar och en slåtteräng med lindar, och skogen domineras av ek, lind, alm och ask.",
-   "text_en": "To your {side} is the Ranahult nature reserve, a farmed landscape going back to the 1500s – think clearance cairns, drystone walls and a hay meadow dotted with lime trees, framed by oak, lime, elm and ash woods."
+   "text_en": "To your {side} is the Ranahult nature reserve, a farmed landscape going back to the 1500s – think clearance cairns, drystone walls and a hay meadow dotted with lime trees, framed by oak, lime, elm and ash woods.",
+   "kids": {
+    "t": "Till {sida} ligger Ranahults naturreservat, med gamla stenmurar, stenhögar och en äng med lindar. I skogen växer ek, lind, alm och ask.",
+    "q": "Gissa: vilka träd växer i skogen? (Svar: ek, lind, alm och ask)",
+    "t_en": "To the {side} is the Ranahult nature reserve, with old stone walls, piles of stones and a meadow with lime trees. Oak, lime, elm and ash grow in the forest.",
+    "q_en": "Guess: which trees grow in the forest? (Answer: oak, lime, elm and ash)"
+   }
   },
   {
    "title": "Fåglavik",
@@ -2121,7 +2751,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:F%C3%A5glavik_station_-_panoramio.jpg",
      "title": "Fåglavik station - panoramio"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Nu åker vi förbi Fåglavik till {sida}. Här fanns förr ett glasbruk som gjorde flaskor och glas, och i kapellets lilla torn hänger glasbrukets gamla klocka.",
+    "q": "Gissa: vad gjorde glasbruket? (Svar: flaskor och glas till hemmet)",
+    "t_en": "We're passing Fåglavik to the {side}. There used to be a glassworks here that made bottles and glasses, and the chapel's little tower holds the glassworks' old bell.",
+    "q_en": "Guess: what did the glassworks make? (Answer: bottles and glasses)"
+   }
   },
   {
    "title": "Hällkistan i Herrljunga",
@@ -2175,7 +2811,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Remmene_church.jpg",
      "title": "Remmene church"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Alldeles intill spåret till {sida} ligger Remmene kyrka. Inne i kyrkan finns ett kors som är nästan 900 år gammalt!",
+    "q": "Spana: ser du kyrkan nära spåret?",
+    "t_en": "Right next to the track to the {side} is Remmene church. Inside there's a cross that's nearly 900 years old!",
+    "q_en": "Spy: can you see the church close to the track?"
+   }
   },
   {
    "title": "Landa kyrka, Västergötland",
@@ -2193,7 +2835,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Landa_kyrka.JPG",
      "title": "Landa kyrka"
     }
-   ]
+   ],
+   "kids": {
+    "t": "En bit bort till {sida} ligger Landa kyrka på en kulle. Den är byggd av stora ekstockar, och har fortfarande inga elektriska lampor!",
+    "q": "Gissa: vad är kyrkan byggd av? (Svar: ekstockar)",
+    "t_en": "A bit away on the {side} is Landa Church on a little hill. It's built of big oak logs, and it still has no electric lights!",
+    "q_en": "Guess: what is the church built of? (Answer: oak logs)"
+   }
   },
   {
    "title": "Wårgårda herrgård",
@@ -2202,7 +2850,13 @@
    "km": 391.08,
    "r": 1200,
    "text": "Till {sida} ligger Vårgårda herrgård. Fredrik Sundler, som brukar ses som Vårgårdas grundare, köpte den 1840, och senare blev herrgårdens bolag AB A Heyman känt för Vårgårdaris och Doggy hundfoder.",
-   "text_en": "To your {side} is Vårgårda manor. Fredrik Sundler, usually counted as the founder of Vårgårda, bought it in 1840; later the estate's company, AB A Heyman, made its name with Vårgårda rice and Doggy dog food."
+   "text_en": "To your {side} is Vårgårda manor. Fredrik Sundler, usually counted as the founder of Vårgårda, bought it in 1840; later the estate's company, AB A Heyman, made its name with Vårgårda rice and Doggy dog food.",
+   "kids": {
+    "t": "Till {sida} ligger Vårgårda herrgård. Ett företag härifrån blev känt för Vårgårdaris och för Doggy hundmat!",
+    "q": "Gissa: vilken mat för hundar kommer härifrån? (Svar: Doggy)",
+    "t_en": "To the {side} is Vårgårda manor. A company from here became famous for Vårgårda rice and Doggy dog food!",
+    "q_en": "Guess: which dog food comes from here? (Answer: Doggy)"
+   }
   },
   {
    "title": "Mängsholms ekhagars naturreservat",
@@ -2211,7 +2865,13 @@
    "km": 395.05,
    "r": 1200,
    "text": "Till {sida} breder Mängsholms ekhagar ut sig, ett 448 hektar stort reservat med stora, grova ekar. Säveån rinner genom området och vidgar sig här och där till små dammar.",
-   "text_en": "To your {side} stretch the oak pastures of Mängsholm, a 448-hectare reserve full of huge, gnarled oaks. The Säveån river winds through, widening here and there into little ponds."
+   "text_en": "To your {side} stretch the oak pastures of Mängsholm, a 448-hectare reserve full of huge, gnarled oaks. The Säveån river winds through, widening here and there into little ponds.",
+   "kids": {
+    "t": "Till {sida} breder Mängsholms ekhagar ut sig, med massor av stora, tjocka ekar. En å rinner genom området och blir här och där till små dammar.",
+    "q": "Spana: ser du de stora ekarna?",
+    "t_en": "Over to the {side} are the Mängsholm oak meadows, full of big, thick oak trees. A river runs through and widens into little ponds here and there.",
+    "q_en": "Spy: can you see the big oak trees?"
+   }
   },
   {
    "title": "Hols kyrka",
@@ -2247,7 +2907,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Balinge_church.JPG",
      "title": "Balinge church"
     }
-   ]
+   ],
+   "kids": {
+    "t": "En bit bort till {sida} ligger Bälinge kyrka, en vit stenkyrka med ett litet torn. Murarna är troligen från 1200-talet!",
+    "q": "Spana: ser du en vit kyrka med ett litet torn till {sida}?",
+    "t_en": "A little way off to the {side} is Bälinge church, a white stone church with a little tower. Its walls are probably from the 1200s!",
+    "q_en": "Spy: can you see a white church with a little tower to the {side}?"
+   }
   },
   {
    "title": "Stynaborg",
@@ -2265,7 +2931,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Stynaborg,_den_30_juli_2008,_bild_3.JPG",
      "title": "Stynaborg, den 30 juli 2008, bild 3"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Alldeles nära spåret till {sida} låg en borg från medeltiden. Runt den fanns vallgravar fulla med vatten, så borgen låg nästan på en ö!",
+    "q": "Gissa: vad fanns runt borgen? (Svar: vallgravar med vatten)",
+    "t_en": "Very close to the track to the {side} there was a castle from the Middle Ages. It had moats full of water all around, so it was almost on an island!",
+    "q_en": "Guess: what was all around the castle? (Answer: moats full of water)"
+   }
   },
   {
    "title": "Nolhaga",
@@ -2283,7 +2955,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Nolhaga_villa_from_north.jpg",
      "title": "Nolhaga villa from north"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} ligger Nolhaga, i dag en park vid sjön Mjörn. Förr växte här växter från hela världen, och det finns en villa som kallas Nolhaga slott.",
+    "q": "Gissa: varifrån kom växterna som odlades på Nolhaga? (Svar: från hela världen)",
+    "t_en": "On the {side} is Nolhaga, today a park by Lake Mjörn. Long ago, plants from all over the world grew here, and there's a villa called Nolhaga Castle.",
+    "q_en": "Guess: where did the plants grown at Nolhaga come from? (Answer: all over the world)"
+   }
   },
   {
    "title": "Mjörn",
@@ -2292,7 +2970,13 @@
    "km": 413.52,
    "r": 1500,
    "text": "Till {sida} glittrar Mjörn, en sjö med ett 75-tal öar och skär. Med lite tur ser du ångbogserbåten Herbert, byggd 1904–1905, som fortfarande trafikerar sjön.",
-   "text_en": "That's lake Mjörn shimmering away to your {side}, scattered with some 75 islands and skerries. With luck you'll spot the steam tug Herbert, built in 1904–05 and still plying the lake."
+   "text_en": "That's lake Mjörn shimmering away to your {side}, scattered with some 75 islands and skerries. With luck you'll spot the steam tug Herbert, built in 1904–05 and still plying the lake.",
+   "kids": {
+    "t": "Till {sida} glittrar sjön Mjörn, med ungefär 75 öar och skär. Har du tur ser du ångbåten Herbert, som är över hundra år gammal och fortfarande åker på sjön!",
+    "q": "Spana: ser du någon båt på sjön till {sida}?",
+    "t_en": "To the {side} sparkles the lake Mjörn, with about 75 islands. If you're lucky you'll see the steam boat Herbert, over a hundred years old and still sailing on the lake!",
+    "q_en": "Spy: can you see any boats on the lake to the {side}?"
+   }
   },
   {
    "title": "Sävelången",
@@ -2310,7 +2994,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:N%C3%A4%C3%A4s,_den_20_juli_2006,_bild_26.JPG",
      "title": "Nääs, den 20 juli 2006, bild 26"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} ligger den långa, smala sjön Sävelången. Förr åkte en ångbåt här, och den fällde ner sin skorsten för att komma under en bro!",
+    "q": "Gissa: vad gjorde ångbåten för att komma under bron? (Svar: fällde ner skorstenen)",
+    "t_en": "Over to the {side} is the long, thin lake Sävelången. A steamboat used to sail here, and it folded down its chimney to fit under a bridge!",
+    "q_en": "Guess: what did the steamboat do to fit under the bridge? (Answer: it folded down its chimney)"
+   }
   },
   {
    "title": "Tollered",
@@ -2328,7 +3018,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Tollered,_den_19_juli_2006,_bild_19.JPG",
      "title": "Tollered, den 19 juli 2006, bild 19"
     }
-   ]
+   ],
+   "kids": {
+    "t": "En bit bort till {sida} ligger Tollered, bland höga branter. Backarna finns där för att två kontinenter krockade för jättelänge sedan – 1000 miljoner år!",
+    "q": "Gissa: varför är det så höga branter här? (Svar: två kontinenter krockade för länge sedan)",
+    "t_en": "A bit away on the {side} is Tollered, among steep slopes. The slopes are there because two continents crashed together a super long time ago – 1,000 million years!",
+    "q_en": "Guess: why are there such steep slopes here? (Answer: two continents crashed together long ago)"
+   }
   },
   {
    "title": "Säveån",
@@ -2346,7 +3042,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Kusebacka_bro_%C3%B6ver_S%C3%A4ve%C3%A5n_i_Floda,_den_15_juli_2006.JPG",
      "title": "Kusebacka bro över Säveån i Floda, den 15 juli 2006"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} slingrar sig Säveån, som en orm genom skog och ängar. Namnet betyder lugn. I ån lever öring, och laxen simmar tillbaka hit varje år!",
+    "q": "Gissa: vad betyder namnet Säve? (Svar: lugn eller stilla)",
+    "t_en": "To the {side}, the river Säveån wiggles like a snake through woods and meadows. Its name means calm. Trout live in it, and salmon swim back here every year!",
+    "q_en": "Guess: what does the name Säve mean? (Answer: calm or still)"
+   }
   },
   {
    "title": "Hillefors grynkvarn",
@@ -2364,7 +3066,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Framsidan7_(1).jpg",
      "title": "Framsidan7 (1)"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} ligger Hillefors grynkvarn, där vatten drev maskinerna som gjorde havregryn – sådana man gör gröt av! I dag är kvarnen ett museum.",
+    "q": "Gissa: vad gjorde man i kvarnen? (Svar: havregryn)",
+    "t_en": "Over to the {side} is Hillefors mill, where water power ran the machines that made oats – the kind you make porridge with! Today the mill is a museum.",
+    "q_en": "Guess: what did the mill make? (Answer: oats for porridge)"
+   }
   },
   {
    "title": "Lerums kyrka",
@@ -2382,7 +3090,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Lerums_kyrka,_den_21_juni_2006,_bild_9.JPG",
      "title": "Lerums kyrka, den 21 juni 2006, bild 9"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} står Lerums kyrka på en höjd. Uppe på taket har den ett litet torn med både en lökformad kupol och en spets!",
+    "q": "Spana: ser du det lilla tornet med lökkupol?",
+    "t_en": "On the {side} is Lerum Church, up on a hill. On its roof is a little tower with both an onion-shaped dome and a pointy spire!",
+    "q_en": "Spot it: can you see the little tower with the onion dome?"
+   }
   },
   {
    "title": "Aspen, Lerums kommun",
@@ -2400,7 +3114,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Lake_from_the_train_near_G%C3%B6teborg,_Sweden_.jpg",
      "title": "Lake from the train near Göteborg, Sweden"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} ligger sjön Aspen, som är nästan 30 meter djup – lika djupt som ett tiovåningshus är högt!",
+    "q": "Spana: ser du sjön till {sida}?",
+    "t_en": "To the {side} is the lake Aspen, almost 30 metres deep – as deep as a ten-storey building is tall!",
+    "q_en": "Spy: can you see the lake to the {side}?"
+   }
   },
   {
    "title": "Jonsered",
@@ -2418,7 +3138,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Jonsered_september_2013.jpg",
      "title": "Jonsered september 2013"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} ligger Jonsered, med gamla hus av tegel. I strömmarna här simmar vild lax som inte finns någon annanstans!",
+    "q": "Gissa: vilken fisk lever i Jonsereds strömmar? (Svar: vild lax)",
+    "t_en": "Over to the {side} is Jonsered, with old brick buildings. In the rapids here swim wild salmon that aren't found anywhere else!",
+    "q_en": "Guess: which fish lives in the rapids at Jonsered? (Answer: wild salmon)"
+   }
   },
   {
    "title": "Torpa, Göteborg",
@@ -2427,7 +3153,13 @@
    "km": 450.17,
    "r": 600,
    "text": "Du är nu inne i Göteborg och passerar Torpa till {sida}. Här fanns en liten by redan på 1500-talet, och på 1850-talet drogs järnvägen över byns marker.",
-   "text_en": "You're inside Gothenburg now, passing Torpa on your {side}. There was a small village here back in the 1500s, and in the 1850s the railway was laid right across its fields."
+   "text_en": "You're inside Gothenburg now, passing Torpa on your {side}. There was a small village here back in the 1500s, and in the 1850s the railway was laid right across its fields.",
+   "kids": {
+    "t": "Nu är vi inne i Göteborg och åker förbi Torpa till {sida}. Här fanns en liten by redan för 500 år sedan.",
+    "q": "Gissa: hur länge sedan fanns det en by här? (Svar: redan på 1500-talet, ungefär 500 år sedan)",
+    "t_en": "We're now in Gothenburg, passing Torpa on the {side}. There was a little village here as long as 500 years ago.",
+    "q_en": "Guess: how long ago was there a village here? (Answer: about 500 years ago, in the 1500s)"
+   }
   },
   {
    "title": "Säveån",
@@ -2445,7 +3177,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Kusebacka_bro_%C3%B6ver_S%C3%A4ve%C3%A5n_i_Floda,_den_15_juli_2006.JPG",
      "title": "Kusebacka bro över Säveån i Floda, den 15 juli 2006"
     }
-   ]
+   ],
+   "kids": {
+    "t": "Till {sida} rinner Säveån sina sista kilometrar. Den har rest hela vägen från Vårgårda, genom Alingsås och Lerum, och snart rinner den ut i Göta älv!",
+    "q": "Gissa: i vilken stor älv rinner Säveån ut? (Svar: Göta älv)",
+    "t_en": "To the {side}, the river Säveån is flowing its last few kilometres. It has travelled all the way from Vårgårda, through Alingsås and Lerum, and soon it flows into the big Göta River!",
+    "q_en": "Guess: which big river does Säveån flow into? (Answer: the Göta River)"
+   }
   }
  ]
 }

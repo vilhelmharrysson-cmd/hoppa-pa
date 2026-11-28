@@ -202,14 +202,14 @@ body[data-view="home"] #tourView{display:none}
 .lookout div b{display:block;margin-bottom:2px}
 #lookoutImg{width:96px;height:72px;object-fit:cover;border-radius:10px;flex-shrink:0}
 .credit-mini{display:block;font-size:11px;opacity:.7;margin-top:4px;color:inherit}
-.look-arrow{position:fixed;z-index:40;left:50%;top:calc(env(safe-area-inset-top,0px) + 74px);transform:translateX(-50%);display:flex;align-items:center;gap:12px;background:var(--accent);color:var(--accent-ink);border-radius:22px;padding:10px 18px 10px 10px;box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:calc(100% - 32px)}
-.look-arrow svg{width:64px;height:64px;flex-shrink:0;transition:transform .4s ease}
-.look-arrow circle{fill:rgba(255,255,255,.55)}
+.look-arrow{position:fixed;z-index:40;left:12px;top:calc(env(safe-area-inset-top,0px) + 72px);display:flex;align-items:center;gap:8px;background:rgba(20,26,30,.82);color:#fff;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:5px 14px 5px 5px;box-shadow:0 4px 14px rgba(0,0,0,.25);max-width:min(240px,calc(100% - 24px))}
+.look-arrow svg{width:34px;height:34px;flex-shrink:0;transition:transform .4s ease}
+.look-arrow circle{fill:var(--accent)}
 .look-arrow path{fill:#26323a}
-.look-arrow b{display:block;font-size:19px;font-weight:800}
-.look-arrow small{display:block;font-size:13px;font-weight:600;opacity:.85}
-.look-arrow.pop{animation:laPop .6s ease}
-@keyframes laPop{0%{transform:translateX(-50%) scale(.6);opacity:0}60%{transform:translateX(-50%) scale(1.06);opacity:1}100%{transform:translateX(-50%) scale(1)}}
+.look-arrow b{display:block;font-size:14px;font-weight:700;line-height:1.2}
+.look-arrow small{display:block;font-size:12px;font-weight:500;opacity:.75;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.look-arrow.pop{animation:laPop .5s ease}
+@keyframes laPop{0%{transform:scale(.7);opacity:0}100%{transform:scale(1);opacity:1}}
 @media (prefers-reduced-motion:reduce){.look-arrow.pop{animation:none}.look-arrow svg{transition:none}}
 .bingo-grid{display:grid;gap:6px;width:100%;min-width:0}
 #bingo{overflow-x:hidden}

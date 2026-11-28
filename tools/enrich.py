@@ -56,13 +56,14 @@ def main():
         stops_by_tour[t["id"]] = [s["name"] for s in t["stops"]]
         got = tot = 0
         for st in t["stops"]:
-            st.pop("kids", None)   # engelska som redan finns (t.ex. tågturens egna texter) behålls om en.json saknar texten
+            # barnversioner från kids.json; tåg och flygbuss har egna som byggstegen redan lagt in
             if st.get("story"):
                 tot += 1
                 en = story_en(st["story"], EN)
                 if en: st["story_en"] = en; got += 1
                 kid = KIDS.get(f"{t['city']}|{st['name']}")
-                if kid and kid.get("t"): st["kids"] = {"t": kid["t"], "q": kid.get("q", "")}; n_kids += 1
+                if kid and kid.get("t"): st["kids"] = {"t": kid["t"], "q": kid.get("q", "")}
+                if st.get("kids"): n_kids += 1
             for c in st.get("more", []):
                 for f in ("h", "t"):
                     c.pop(f + "_en", None)

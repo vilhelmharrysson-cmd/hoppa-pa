@@ -62,6 +62,7 @@ def build(C, key, route):
             if story_en.strip(): st["story_en"] = story_en.strip()
             if s.get("tips_en"): st["tips_en"] = s["tips_en"]
             if s.get("images"): st["images"] = s["images"][:4]
+            if s.get("kids"): st["kids"] = dict(s["kids"])
         stops.append(st)
     looks = []
     for k, L in enumerate(C["looks"]):
@@ -72,6 +73,9 @@ def build(C, key, route):
               "text": L["text"].replace("{sida}", SIDE["sv"][left])}
         if L.get("text_en"): lk["text_en"] = L["text_en"].replace("{side}", SIDE["en"][left])
         if L.get("images"): lk["images"] = L["images"][:1]
+        if L.get("kids"):
+            kd = L["kids"]; lk["kids"] = {"t": kd["t"].replace("{sida}", SIDE["sv"][left]), "q": kd.get("q", "").replace("{sida}", SIDE["sv"][left])}
+            if kd.get("t_en"): lk["kids"].update(t_en=kd["t_en"].replace("{side}", SIDE["en"][left]), q_en=kd.get("q_en", "").replace("{side}", SIDE["en"][left]))
         looks.append(lk)
     looks.sort(key=lambda L: km_along(route, L["lat"], L["lon"]))
     city = "Stockholm" if key == "sg" else "Göteborg"

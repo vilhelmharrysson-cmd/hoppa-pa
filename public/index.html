@@ -957,6 +957,8 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
     const finish=()=>{ if(n.done) return; n.done=true; if(S.narr===n){ S.narr=null; setSpeaking(false); } };
     n.ms=textMs;
     if(S.voice==="off" || !src){ n.timer=setTimeout(finish,textMs); return n; }
+    // vakt: ett klipp som fastnar (seg nedladdning, Bluetooth, annan app tar ljudet) får inte tysta guiden
+    n.watch=setTimeout(()=>{ if(!n.done){ try{ player.pause(); }catch(e){} finish(); } }, Math.max(textMs,20000)*1.5+15000);
     try{
       player.onended=finish; player.onerror=()=>{ n.timer=setTimeout(finish,textMs); };
       player.src=src; setSpeaking(true); n.audio=true;
@@ -965,7 +967,7 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
     return n;
   }
   function stopNarr(){
-    if(S.narr){ clearTimeout(S.narr.timer); S.narr.done=true; S.narr=null; }
+    if(S.narr){ clearTimeout(S.narr.timer); clearTimeout(S.narr.watch); S.narr.done=true; S.narr=null; }
     try{ player.pause(); }catch(e){}
     setSpeaking(false);
   }
@@ -1064,11 +1066,12 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
   // nästa station framför oss (där tåget kan stanna) – vi frågar efter tågets ankomst dit
   async function trackTrain(){
     if(!myTrain || !T || T.mode!=="train") return;
-    const ahead=T.stops.filter(st=>st.s>S.s+200);
+    const ahead=T.stops.filter(st=>st.s>S.s+200), mine=myTrain, tid=T.id;
     for(const st of ahead.slice(0,4)){
       try{
         const r=await fetch("/api/trv?op=arrival&trip="+encodeURIComponent(myTrain.trip)+"&name="+encodeURIComponent(st.name)+"&lat="+st.lat+"&lon="+st.lon);
         const j=await r.json(); if(!r.ok) continue;
+        if(myTrain!==mine || !T || T.id!==tid) return;
         if(j.found){ myTrain.next={station:j.station,planned:j.planned,estimated:j.estimated,delay:j.delay,cancelled:j.cancelled}; saveMyTrain(); renderMyTrain(); return; }
       }catch(e){ return; }
     }
@@ -1412,7 +1415,7 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
     try{
       if(S.voice!=="off" && "speechSynthesis" in window){
         stopNarr();
-        const u=new SpeechSynthesisUtterance(msg); u.lang="sv-SE"; u.rate=1; speechSynthesis.speak(u);
+        const u=new SpeechSynthesisUtterance(msg); u.lang=LANG==="en"?"en-GB":"sv-SE"; u.rate=1; speechSynthesis.speak(u);
       }
     }catch(e){}
     try{
@@ -1477,7 +1480,8 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
     if(k===CAP.img || !CAP.imgs[k]) return;
     CAP.img=k; const im=CAP.imgs[k];
     const next=CAP.layer===0?$("bgB"):$("bgA"), prev=CAP.layer===0?$("bgA"):$("bgB");
-    const pre=new Image(); pre.onload=()=>{ next.style.backgroundImage="url(\""+im.src.replace(/"/g,"%22")+"\")"; next.classList.remove("on"); void next.offsetWidth; next.classList.add("on"); prev.classList.remove("on"); };
+    const tok=CAP.kind+"|"+CAP.i+"|"+k;
+    const pre=new Image(); pre.onload=()=>{ if(CAP.kind+"|"+CAP.i+"|"+CAP.img!==tok) return; next.style.backgroundImage="url(\""+im.src.replace(/"/g,"%22")+"\")"; next.classList.remove("on"); void next.offsetWidth; next.classList.add("on"); prev.classList.remove("on"); };
     pre.src=im.src; CAP.layer=1-CAP.layer;
     const c=$("credit"); c.hidden=false; c.textContent=(im.old?tr("Förr")+(im.year?" ("+im.year+")":"")+": "+(im.title||"").slice(0,70)+" · ":"")+tr("Foto: ")+(im.credit||tr("okänd"))+(im.license?" · "+im.license:"");
     c.classList.toggle("old",!!im.old);
@@ -1617,7 +1621,10 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
     const [x,y]=toXY(pos.lat,pos.lon,R.lat0);
     if(checkDirection(x,y)) return;
     // första gången: sök längs hela linjen; därefter nära förra positionen (framåt)
-    const pr = S.gpsSeen ? projectOn(R,x,y,S.s-150,S.s+1500) : projectOn(R,x,y,-Infinity,Infinity);
+    let pr = S.gpsSeen ? projectOn(R,x,y,S.s-150,S.s+1500) : projectOn(R,x,y,-Infinity,Infinity);
+    // efter ett glapp (låst telefon, tunnel) kan fordonet ha kommit långt: sök då längs hela linjen
+    if(S.gpsSeen && pr.d>250){ const full=projectOn(R,x,y,-Infinity,Infinity); if(full.d<=250){ pr=full;
+      guided.forEach(i=>{ if(T.stops[i].s < pr.s-30) S.played.add(i); }); T.looks.forEach((L,k)=>{ if(L.s < pr.s - L.r) S.looked.add(k); }); S.s=pr.s; } }
     const acc=Math.round(p.coords.accuracy||0);
     if(pr.d>250){
       gpsMsg(tr("Du är ")+(pr.d>=1000?(pr.d/1000).toFixed(1)+" km":Math.round(pr.d)+" m")+tr(" från ")+lineRef(T)+tr(". Ta dig till en hållplats längs linjen och kliv på mot ")+T.to+".");
@@ -1703,10 +1710,13 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
   $("modeSim").addEventListener("click",()=>setMode("sim"));
   $("modeGps").addEventListener("click",()=>setMode("gps"));
 
+  let loadSeq=0;
   async function loadTour(key){
+    const tok=++loadSeq;
     if(!byId[key]) key=DEFAULT_TOUR in byId ? DEFAULT_TOUR : DATA.tours[0].id;
     if(S.gpsWatch!==null) stopGps();
-    try{ await fetchTour(key); }catch(e){ $("signText").textContent=tr("Kunde inte ladda turen. Försök igen."); return; }
+    try{ await fetchTour(key); }catch(e){ if(tok===loadSeq) $("signText").textContent=tr("Kunde inte ladda turen. Försök igen."); return; }
+    if(tok!==loadSeq) return;   // en senare tur har valts medan den här laddades
     prepTour(key);
     pick.city=T.city; pick.mode=T.mode; buildTabs();
     buildDirs();
@@ -1760,7 +1770,7 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
     $("shareNative").onclick=()=>navigator.share({title,text:title,url}).catch(()=>{});
     $("shareCopy").onclick=()=>{ (navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(()=>{ $("shareCopy").textContent=tr("Kopierad ✓"); }).catch(()=>{ $("shareUrl").select(); document.execCommand&&document.execCommand("copy"); $("shareCopy").textContent=tr("Kopierad ✓"); }); };
     $("shareCopy").textContent=tr("Kopiera länk");
-    const box=$("qrBox"); box.textContent="";
+    const box=$("qrBox"); box.textContent=""; box.hidden=false;
     $("share").showModal(); hit("share",T.id);
     try{
       if(!window.qrcode) await loadScript("vendor/qrcode.js");
@@ -1779,15 +1789,20 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
     if(offList().includes(id)){ b.textContent=tr("✓ Sparad offline – fungerar utan nät"); return; }
     const urls=new Set(["./","index.html","data/index.json","data/tours/"+encodeURIComponent(id)+".json"]);
     const ext=new Set();
-    t.stops.forEach(st=>{ const so=st.story?storyOf(st):{}; if(so.audio) urls.add(so.audio); if(st.hopAudio) urls.add(st.hopAudio); (st.images||[]).forEach(im=>im.src && ext.add(im.src)); });
-    t.looks.forEach(x=>{ if(lookAudio(x)) urls.add(lookAudio(x)); });
+    // ljud för båda språken och barnläget, så att det går att byta även utan nät
+    t.stops.forEach(st=>{ [st.audio,st.audio_en,st.kids&&st.kids.audio,st.hopAudio].forEach(a=>a&&urls.add(a)); (st.images||[]).forEach(im=>im.src && ext.add(im.src)); });
+    t.looks.forEach(x=>{ [x.audio,x.audio_en,x.kids&&x.kids.audio].forEach(a=>a&&urls.add(a)); });
     const all=[...urls].map(u=>[u,false]).concat([...ext].map(u=>[u,true]));
     let n=0, fail=0; b.disabled=true;
     try{
       const c=await caches.open(OFF);
       const q=[...all];
       const worker=async()=>{ while(q.length){ const [u,x]=q.shift();
-        try{ const r = x ? await fetch(u,{mode:"no-cors"}) : await fetch(u); if(x || r.ok) await c.put(u,r); else fail++; }catch(e){ fail++; }
+        try{
+          // bilder hämtas med CORS (Wikimedia tillåter det) så att de inte tar onödigt mycket lagring
+          let r = x ? await fetch(u,{mode:"cors"}).catch(()=>fetch(u,{mode:"no-cors"})) : await fetch(u);
+          if(r.ok || r.type==="opaque") await c.put(u,r); else fail++;
+        }catch(e){ fail++; }
         n++; b.textContent=tr("Sparar… ")+Math.round(n/all.length*100)+" %"; } };
       await Promise.all([worker(),worker(),worker(),worker()]);
       const l=offList(); if(!l.includes(id)) l.push(id); offSave(l); hit("offline",id);
@@ -1808,15 +1823,16 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
       const ul=$("tipList"); ul.dataset.k=""; if(T) render();
     }catch(e){}
   }
+  let fbStop=null;
   $("fbBtn").addEventListener("click",()=>{
-    const st=T.stops[S.curD];
+    const st=T.stops[S.curD]; fbStop=st;
     $("fbWhere").textContent=st.name+" · "+nameOf(T)+tr(" mot ")+T.to;
     $("fbMsg").textContent=""; $("fbSend").disabled=false;
     $("feedback").showModal();
   });
   $("fbSend").addEventListener("click",async()=>{
     const text=$("fbText").value.trim(); if(text.length<3){ $("fbMsg").textContent=tr("Skriv lite mer först."); return; }
-    const st=T.stops[S.curD]; $("fbSend").disabled=true; $("fbMsg").textContent=tr("Skickar…");
+    const st=fbStop||T.stops[S.curD]; $("fbSend").disabled=true; $("fbMsg").textContent=tr("Skickar…");
     try{
       const r=await fetch("/api/feedback",{method:"POST",headers:{"content-type":"application/json"},
         body:JSON.stringify({kind:$("fbKind").value,city:T.city,tour:T.id,stop:st.name,text,contact:$("fbContact").value})});
@@ -1901,7 +1917,7 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
   function buildRounds(){
     const box=$("rounds"), list=ROUNDS.filter(r=>r.city===pick.city);
     $("roundSec").hidden = !list.length;
-    if(box.dataset.city===pick.city) return; box.dataset.city=pick.city; box.textContent="";
+    if(box.dataset.city===pick.city && box.childElementCount) return; box.dataset.city=pick.city; box.textContent="";
     $("roundAll").open=false;
     $("roundAllSum").textContent=tr("Alla rundor")+" ("+list.length+")";
     // utvalda som kort med bild: dagsturerna först, sedan några teman
@@ -2093,7 +2109,8 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
   }
   function detAnalyse(){
     const pts=DET.pts, lines=DET.lines[DET.city]; if(!lines || pts.length<3) return;
-    const lat0=pts[0].lat, XY=pts.map(p=>toXY(p.lat,p.lon,lat0));
+    // fast referenslatitud per stad: linjernas förberäknade geometri (L._m, L._s, L._ss) måste ha samma
+    const lat0=(CITY_CENTERS.find(c=>c.city===DET.city)||{lat:pts[0].lat}).lat, XY=pts.map(p=>toXY(p.lat,p.lon,lat0));
     let trav=0; for(let i=1;i<XY.length;i++) trav+=Math.hypot(XY[i][0]-XY[i-1][0],XY[i][1]-XY[i-1][1]);
     // platser där fordonet stått still en stund (hållplatser eller rödljus)
     const dwells=[];
@@ -2258,7 +2275,8 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
   }
   function route(){
     const key=location.hash.slice(1);
-    if(key && byId[key]){ if(DET.watch!==null) detStop(); setView("tour"); window.scrollTo(0,0); if(!T || T.id!==key) loadTour(key); }
+    if(key && byId[key]){ if(DET.watch!==null) detStop(); setView("tour"); window.scrollTo(0,0); if(!T || T.id!==key) loadTour(key);
+      else{ applyLeg(); if(pendingGps){ pendingGps=false; setMode("gps"); if(S.gpsWatch===null) startGps(); } } }
     else{
       if(S.playing){ S.playing=false; stopNarr(); }
       if(S.gpsWatch!==null) stopGps();

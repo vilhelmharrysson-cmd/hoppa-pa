@@ -12,6 +12,7 @@ Resultat: fälten story_en, tips_en, text_en (titta ut) och kids i public/data/t
 samt public/data/rounds.json.
 """
 import json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(os.path.dirname(HERE), "public", "data")
@@ -71,6 +72,9 @@ def main():
             if st.get("tips"):
                 tr = [EN.get(tp[0]) for tp in st["tips"]]
                 if any(tr): st["tips_en"] = [x or tp[0] for x, tp in zip(tr, st["tips"])]
+        # "titta ut" som ligger för långt från linjen för att någonsin utlösas tas bort
+        from train_build import track_dist
+        t["looks"] = [L for L in t.get("looks", []) if track_dist(t["route"], L["lat"], L["lon"]) <= L.get("r", 0) + 50]
         for L in t.get("looks", []):
             if L["text"] in EN: L["text_en"] = EN[L["text"]]
         n_en += got; n_tot += tot

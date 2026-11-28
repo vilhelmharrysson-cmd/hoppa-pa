@@ -32,6 +32,9 @@ def main():
     pats = json.load(open(pp, encoding="utf8")); C = json.load(open(cp, encoding="utf8"))
     X = json.load(open(os.path.join(HERE, "places_extra.json"), encoding="utf8"))
     more = json.load(open(os.path.join(HERE, "more.json"), encoding="utf8"))
+    # handskrivna platser (places_gbg.json, content_sthlm.py) gäller före kunskapsbanken, som i gtfs_build
+    from content_sthlm import PLACES as STH
+    CUR = {"Göteborg": json.load(open(os.path.join(HERE, "places_gbg.json"), encoding="utf8"))["places"], "Stockholm": STH}
     tours, seen = [], set()
     for p in pats:
         line = p["route"]
@@ -47,7 +50,10 @@ def main():
         for k, s in enumerate(p["stops"]):
             st = {"name": s["name"], "lat": s["lat"], "lon": s["lon"]}
             own = C["stops"].get(f"{city}|{s['name']}")
-            lib = X.get(city, {}).get(s["name"]) or {}
+            ex = X.get(city, {}).get(s["name"]) or {}
+            cur = CUR.get(city, {}).get(s["name"]) or {}
+            lib = dict(ex, **{k: v for k, v in cur.items() if v}) if cur.get("story") else ex
+            if not lib.get("images") and ex.get("images"): lib["images"] = ex["images"]
             story = (own or {}).get("story") or lib.get("story") or ""
             tips = (own or {}).get("tips") or lib.get("tips") or []
             if k == 0:

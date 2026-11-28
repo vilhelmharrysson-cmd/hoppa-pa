@@ -63,6 +63,8 @@ def main():
         for st in t["stops"]:
             if own(t) and story(st): jobs.setdefault(key(story(st)), story(st))
             if kids(st): jobs.setdefault(key(kids(st)), kids(st))
+        for L in t.get("looks", []):
+            if kids(L): jobs.setdefault(key(kids(L)), kids(L))
         if own(t):
             for L in t.get("looks", []):
                 if look(L): jobs.setdefault(key(LOOK + look(L)), LOOK + look(L))
@@ -84,6 +86,8 @@ def main():
                 if k in cat: st["dur" + SFX] = cat[k]
             if kids(st):
                 k = key(kids(st)); st["kids"]["audio"] = f"audio/{SUB}/{k}.mp3"
+        for L in t.get("looks", []):
+            if kids(L): L["kids"]["audio"] = f"audio/{SUB}/{key(kids(L))}.mp3"
         if own(t):
             for L in t.get("looks", []):
                 if look(L):

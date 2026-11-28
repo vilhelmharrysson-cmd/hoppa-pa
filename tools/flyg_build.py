@@ -83,6 +83,7 @@ def main():
                     if b_en: st["story_en"] = f"Welcome aboard the airport coach to {last}! The journey takes about {mins} minutes. " + b_en
                 if own and own.get("tips_en"): st["tips_en"] = own["tips_en"]
                 if lib.get("images"): st["images"] = lib["images"][:4]
+                if own and own.get("kids"): st["kids"] = dict(own["kids"])
                 m = more.get(f"{city}|{s['name']}")
                 if m: st["more"] = m
             stops.append(st)
@@ -95,6 +96,9 @@ def main():
                   "text": L["text"].replace("{sida}", SIDE["sv"][left])}
             if L.get("text_en"): lk["text_en"] = L["text_en"].replace("{side}", SIDE["en"][left])
             if L.get("images"): lk["images"] = L["images"][:1]
+            if L.get("kids"):
+                kd = L["kids"]; lk["kids"] = {"t": kd["t"].replace("{sida}", SIDE["sv"][left]), "q": kd.get("q", "").replace("{sida}", SIDE["sv"][left])}
+                if kd.get("t_en"): lk["kids"].update(t_en=kd["t_en"].replace("{side}", SIDE["en"][left]), q_en=kd.get("q_en", "").replace("{side}", SIDE["en"][left]))
             looks.append(lk)
         tours.append({"id": tid, "group": f"{slug(city)}-flyg-{line}", "city": city, "mode": "flyg", "line": line, "badge": "✈", "label": LABEL.get(line, line),
                       "vehicle": "buss", "vehicleLong": "flygbuss", "operator": "Flygbussarna", "tab": "Flygbussarna",

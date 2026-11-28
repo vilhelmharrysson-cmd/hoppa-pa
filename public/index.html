@@ -618,9 +618,11 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
   document.documentElement.lang=LANG;
   let KIDS=false; try{ KIDS=localStorage.getItem("hp_kids")==="1"; }catch(e){}
   // barnversion (svenska, eller engelska där den finns)
+  // bara "spana"-uppdrag visas; gissa-frågor upprepade oftast bara texten
+  const spana=q=>q && !/^\s*(gissa|guess)\b/i.test(q) ? q : "";
   const kidsOf=x=>{ const k=KIDS && x && x.kids; if(!k) return null;
-    if(LANG==="en") return k.t_en ? {text:k.t_en+(k.q_en?" 🔎 "+k.q_en:""), audio:null} : null;
-    return {text:k.t+(k.q?" 🔎 "+k.q:""), audio:k.audio}; };
+    if(LANG==="en") return k.t_en ? {text:k.t_en+(spana(k.q_en)?" 🔎 "+k.q_en:""), audio:null} : null;
+    return {text:k.t+(spana(k.q)?" 🔎 "+k.q:""), audio:k.audio}; };
   // vilken text och vilket ljud som gäller för en hållplats/sevärdhet (språk och barnläge)
   function storyOf(st){
     const kd=kidsOf(st); if(kd) return {text:kd.text, audio:kd.audio, dur:null, kids:true};

@@ -10,7 +10,7 @@ Med --lang en spelas de engelska texterna (story_en, text_en) in till public/aud
 fälten audio_en/dur_en sätts, även för turer med inläst svensk röst. Barnversionerna (kids) spelas
 in på svenska.
 """
-import hashlib, json, multiprocessing as mp, os, subprocess, sys, tempfile, wave
+import hashlib, json, multiprocessing as mp, os, re, subprocess, sys, tempfile, wave
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -57,7 +57,9 @@ def main():
     own = lambda t: LANG != "sv" or not t.get("guide")
     story = lambda st: st.get("story" + SFX)
     look = lambda L: L.get("text" + SFX)
-    kids = lambda st: (st["kids"]["t"] + " " + st["kids"].get("q", "")).strip() if LANG == "sv" and st.get("kids") else None
+    # barnversion: texten plus ett "spana"-uppdrag (gissa-frågor läses inte upp)
+    spana = lambda q: q if q and not re.match(r"\s*(gissa|guess)\b", q, re.I) else ""
+    kids = lambda st: (st["kids"]["t"] + " " + spana(st["kids"].get("q", ""))).strip() if LANG == "sv" and st.get("kids") else None
     jobs = {}
     for t in tours.values():
         for st in t["stops"]:

@@ -1284,6 +1284,7 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
     }catch(e){}
   }
   function arrowShow(L){
+    if(ARROW.L===L && !$("lookArrow").hidden){ arrowUpdate(); return; }   // samma sevärdhet: ingen ny "pop"
     ARROW.L=L; $("lookArrow").hidden=false; $("lookArrow").classList.remove("pop"); void $("lookArrow").offsetWidth; $("lookArrow").classList.add("pop");
     $("laName").textContent=(L.title||"").replace(/\s*\(.*?\)/g,"").replace(/,.*$/,"");
     try{ navigator.vibrate && navigator.vibrate(120); }catch(e){}
@@ -1333,7 +1334,7 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
       const d=distM(pos,L,R.lat0);
       if(d<=L.r){
         if(!S.narr || S.narr.kind==="look"){ S.looked.add(k); play("look",k,lookAudio(L),readMs(lookText(L))); showLook(lookText(L),L,k); }
-        else if(S.pendingLook!==k){ S.pendingLook=k; arrowShow(L); }
+        else if(S.pendingLook!==k){ S.pendingLook=k; }   // visas (med pil) när guiden kommer till den
       }else if(S.pendingLook===k && d>L.r){ S.looked.add(k); S.pendingLook=null; }   // passerad: bara text
     });
     if(S.pendingLook!==null && !S.narr){ const k=S.pendingLook; S.pendingLook=null; S.looked.add(k); play("look",k,lookAudio(T.looks[k]),readMs(lookText(T.looks[k]))); showLook(lookText(T.looks[k]),T.looks[k],k); }

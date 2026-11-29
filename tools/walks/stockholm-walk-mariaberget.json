@@ -1,0 +1,150 @@
+{
+ "id": "stockholm-walk-mariaberget",
+ "city": "Stockholm",
+ "title": "Mariaberget och Söders höjder",
+ "title_en": "Mariaberget and the Heights of Söder",
+ "teaser": "Uppför Bastugatan till Monteliusvägens utsikt, förbi Ivar Los och Blåmålarens hus och ner till Tors fiske på Mariatorget.",
+ "teaser_en": "Up Bastugatan to the view from Monteliusvägen, past the homes of Ivar Lo and the Blue Painter, and down to Thor's fountain on Mariatorget.",
+ "themes": [
+  "historia",
+  "personer",
+  "konst",
+  "arkitektur"
+ ],
+ "tones": [
+  "upplysande",
+  "personlig"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "En klar dag eller i solnedgången, för utsikten",
+ "best_time_en": "A clear day or at sunset, for the view",
+ "start": {
+  "stop": "Slussen",
+  "note": "Buss 2, 3, 53, 55, 57, 76, 93, 96, 190–195 och Nackabussar, båt 82"
+ },
+ "end": {
+  "stop": "Hornsgatan/Rosenlundsgatan",
+  "note": "Buss 4, 66, 74, 94, 190, 191, 192"
+ },
+ "points": [
+  {
+   "name": "Slussen",
+   "lat": 59.32277,
+   "lon": 18.07594,
+   "story": "Välkommen till Söder! Den här promenaden tar dig upp på Mariabergets höjder, längs en av Stockholms finaste utsikter, och sedan ner till Mariatorget och Hornsgatan. Vi börjar vid Slussen, där Mälaren möter Saltsjön. Här har det funnits fyra slussar genom tiderna, och den nya slusskanalen heter Victoriaslussen. Bron till Gamla stan heter officiellt Slussbron, men kallas ofta Guldbron. Och visste du att gränsen mellan Uppland och Södermanland går rakt genom området? Nu går vi upp mot Södermalmstorg.",
+   "story_en": "Welcome to Söder! This walk takes you up onto the heights of Mariaberget, along one of the finest views in Stockholm, and then down to Mariatorget and Hornsgatan. We start at Slussen, where Lake Mälaren meets the salt water of the Baltic. There have been four locks here over the centuries, and the newest lock channel is called Victoriaslussen. The bridge to the Old Town is officially Slussbron, but people often call it the Golden Bridge. And did you know that the border between the provinces of Uppland and Södermanland runs right through here? Now let's head up to Södermalmstorg.",
+   "src": [
+    "Slussen"
+   ]
+  },
+  {
+   "name": "Södermalmstorg",
+   "lat": 59.32003,
+   "lon": 18.07111,
+   "story": "Södermalmstorg är ett av Stockholms äldsta torg. Redan under medeltiden låg här ett oregelbundet torg som kallades Malmtorget. Det stenlades på 1630-talet och fick en tid tjänstgöra som avrättningsplats. År 1662 flyttade stadens järnvåg hit från Järntorget i Gamla stan, och i mer än 200 år skedde Sveriges järnexport härifrån. Intill ligger Stadsmuseet, i Tessin den äldres gamla Södra stadshus. Och i Johan Skyttes hus på nummer 4 hade Anders Zorn ateljé. Senare bodde Evert Taube där till sin död. Härifrån tar vi oss ner mot Söder Mälarstrand och Bastugatan, som klättrar uppför berget.",
+   "story_en": "Södermalmstorg is one of Stockholm's oldest squares. Back in the Middle Ages there was an irregular market square here called Malmtorget. It was paved in the 1630s and for a while served as a place of execution. In 1662 the city's iron weighing station moved here from the Old Town, and for more than two hundred years Sweden's iron exports went out from this spot. Next door is the City Museum, in the old Södra stadshuset designed by Tessin the Elder. And in Johan Skytte's house at number 4, Anders Zorn had his studio. Later Evert Taube lived there until his death. From here we make our way down towards Söder Mälarstrand and Bastugatan, which climbs the hill.",
+   "src": [
+    "Södermalmstorg",
+    "Stadsmuseet i Stockholm"
+   ]
+  },
+  {
+   "name": "Mariahissen och Laurinska huset",
+   "lat": 59.32063,
+   "lon": 18.06428,
+   "story": "Vi har gått uppför Bastugatan. Den fick sitt namn efter badstugorna som låg här i sluttningen ännu på 1600-talet. Järnbron över gatan leder till Mariahissen, byggd 1885 till 1887 i en nisch som sprängdes ut i berget. Hissen lyfte folk 28 meter, från ångsluparna vid stranden upp till Mariaberget. Kring år 1900 åkte 3 000 personer om dagen, men 1937 lades den ner. Här i hörnet mot Bellmansgatan står Laurinska huset, rött tegel och runt hörntorn, färdigt 1892. Konsthistorikern Carl Gustaf Laurin bodde i tornet, och hans hem blev en samlingsplats för Stockholms kulturelit.",
+   "story_en": "We've climbed up Bastugatan, the Bathhouse Street, named after the bathhouses that stood on this slope as late as the 1600s. The iron footbridge over the street leads to Mariahissen, a lift built between 1885 and 1887 in a niche blasted out of the rock. It carried people 28 metres up from the steamboats at the shore to the top of Mariaberget. Around 1900 some 3,000 people a day rode it, but it closed in 1937. Here on the corner of Bellmansgatan stands the Laurin House, red brick with a round corner tower, finished in 1892. The art historian Carl Gustaf Laurin lived in the tower, and his home became a meeting place for Stockholm's cultural elite.",
+   "src": [
+    "Mariahissen",
+    "Laurinska huset",
+    "Bastugatan"
+   ]
+  },
+  {
+   "name": "Monteliusvägen",
+   "lat": 59.32072,
+   "lon": 18.06031,
+   "story": "Vid Bastugatan 16 börjar Monteliusvägen, ett promenadstråk som hänger på branten högt över Söder Mälarstrand. Det invigdes 1998 och är 416 meter långt. Stanna vid en av bänkarna och titta ut. Där ligger Riddarfjärden, Kungsholmen, Riddarholmen och Gamla stan. Vägen är uppkallad efter arkeologen Oscar Montelius. Några av de små terrasserna du går över är rester av täppor där man odlade tobak förr. Här stod också en väderkvarn, och bitar av kvarnstenarna sitter kvar i murarna. Huset med glasverandan är Rangströmska gården, där tonsättaren Ture Rangström bodde från 1908 till sin död 1947.",
+   "story_en": "At Bastugatan 16 begins Monteliusvägen, a footpath clinging to the cliff high above Söder Mälarstrand. It opened in 1998 and is 416 metres long. Stop at one of the benches and take in the view: Riddarfjärden, Kungsholmen, Riddarholmen and the Old Town. The path is named after the archaeologist Oscar Montelius. Some of the little terraces you walk over are what's left of plots where tobacco was once grown. A windmill stood here too, and pieces of its millstones are still set into the walls. The house with the glass veranda is the Rangström house, where the composer Ture Rangström lived from 1908 until his death in 1947.",
+   "src": [
+    "Monteliusvägen",
+    "Rangströmska gården"
+   ],
+   "kids": {
+    "t": "Titta noga på stenmurarna längs vägen. Kan du hitta bitar av gamla kvarnstenar? De malde en gång mjöl i en väderkvarn här uppe.",
+    "t_en": "Look closely at the stone walls along the path. Can you find pieces of old millstones? They once ground flour in a windmill up here."
+   }
+  },
+  {
+   "name": "Mälarborgen",
+   "lat": 59.32028,
+   "lon": 18.05861,
+   "story": "Vid Monteliusvägens västra ände kommer vi upp på Bastugatan igen. Här i hörnet mot Timmermansgatan står Mälarborgen, ett fem våningar högt hus från 1889 till 1890 med hängande hörntorn och trappgavlar. Det vilar på en hög stensockel och syns vida från Riddarfjärden. Konstnären Eugène Jansson flyttade hit till Timmermansgatan 2 på 1890-talet och bodde sedan i grannhuset, Bastugatan 40, till sin död 1915. Härifrån målade han utsikten över staden och vattnet, ofta i blå toner, med långa rader av gatlyktor som speglar sig. Därför kallas han ofta Blåmålaren.",
+   "story_en": "At the western end of Monteliusvägen we come back up onto Bastugatan. On the corner of Timmermansgatan stands Mälarborgen, a five-storey building from 1889 to 1890 with little hanging corner turrets and stepped gables. It sits on a tall stone base and can be seen from far across Riddarfjärden. The painter Eugène Jansson moved to Timmermansgatan 2 in the 1890s and later lived next door, at Bastugatan 40, until his death in 1915. From up here he painted the view over the city and the water, often in shades of blue, with long rows of street lamps reflected in the bay. That's why he's often called the Blue Painter.",
+   "src": [
+    "Mälarborgen",
+    "Eugène Jansson",
+    "Bastugatan"
+   ],
+   "kids": {
+    "t": "Leta efter bokstäverna S och N högt uppe på husets gavel. Det är byggmästarens initialer, en sorts signatur på huset.",
+    "t_en": "Look for the letters S and N high up on the gable of the house. They're the builder's initials, a sort of signature on the building."
+   }
+  },
+  {
+   "name": "Ivar Los park",
+   "lat": 59.32028,
+   "lon": 18.06139,
+   "story": "Nu går vi tillbaka österut på Bastugatan till Ivar Los park. Här låg två hus från 1700-talet som revs på 1930-talet, och sedan blev platsen en lekpark som hette Mariatäppan. Tvärs över gatan, på Bastugatan 21, bodde författaren Ivar Lo-Johansson från 1934 till sin död 1990. Där finns i dag Ivar Lo-museet. Han skrev om statarnas liv, och parken fick hans namn 1990. Invigningen leddes av Gunnar Sträng, som hade samma statarbakgrund. Bysten av Ivar Lo gjordes av Nils Möllerberg redan 1949. Och lite längre bort, på nummer 32, bodde trubaduren Olle Adolphson i början av 1960-talet.",
+   "story_en": "Now we head back east along Bastugatan to Ivar Lo's Park. Two houses from the 1700s stood here until they were torn down in the 1930s, and the plot became a playground called Mariatäppan. Right across the street, at Bastugatan 21, the writer Ivar Lo-Johansson lived from 1934 until his death in 1990. It's now the Ivar Lo Museum. He wrote about the lives of Sweden's farm labourers, and the park was named after him in 1990, opened by the former finance minister Gunnar Sträng, who came from the same farmhand background. The bust of Ivar Lo was made by Nils Möllerberg back in 1949. And a little further along, at number 32, the troubadour Olle Adolphson lived in the early 1960s.",
+   "src": [
+    "Ivar Los park",
+    "Ivar Lo-Johansson",
+    "Bastugatan"
+   ],
+   "kids": {
+    "t": "Leta efter den gamla ihåliga asken vid ingången från Bastugatan. Lekplatsen här visar hur livet på landet såg ut förr.",
+    "t_en": "Find the old hollow ash tree by the entrance from Bastugatan. The playground here shows what life in the countryside was like long ago."
+   }
+  },
+  {
+   "name": "Maria Magdalena kyrka",
+   "lat": 59.31899,
+   "lon": 18.06722,
+   "story": "Från Bastugatan går vi söderut längs Bellmansgatan. Carl Michael Bellman föddes 1740 i Stora Daurerska huset vid Hornsgatan, och 1744 flyttade familjen till Lilla Daurerska huset här på gatan. Bellmansgatan slutar vid Maria Magdalena kyrka, Södermalms äldsta kyrka. Bygget började omkring 1588 men stannade av när Johan III dog, och kyrkan invigdes först 1634. Tessin den äldre ritade tillbyggnader och hans son västportalen. Den 19 juli 1759 brann kyrkan i den stora Mariabranden, som förstörde 300 andra byggnader. Inredningen du ser i dag, i rokoko, ritades efter branden av Carl Johan Cronstedt.",
+   "story_en": "From Bastugatan we walk south along Bellmansgatan. Carl Michael Bellman, Sweden's great songwriter, was born in 1740 in the Greater Daurer House on Hornsgatan, and in 1744 his family moved to the Lesser Daurer House here on this street. Bellmansgatan ends at Maria Magdalena Church, the oldest church on Södermalm. Building began around 1588 but stalled when King Johan III died, and the church wasn't consecrated until 1634. Tessin the Elder designed its extensions and his son the west doorway. On 19 July 1759 the church burned in the great Maria fire, which destroyed 300 other buildings. The rococo interior you see today was designed after the fire by Carl Johan Cronstedt.",
+   "src": [
+    "Maria Magdalena kyrka, Stockholm",
+    "Carl Michael Bellman"
+   ]
+  },
+  {
+   "name": "Mariatorget",
+   "lat": 59.31816,
+   "lon": 18.06286,
+   "story": "Nu är vi på Mariatorget. Torget anlades efter Mariabranden 1759, delvis som en brandgata. Det användes ibland som avrättningsplats, men när det 1768 fick namn efter kung Adolf Fredrik var villkoret att inga fler avrättningar skulle ske här. Fram till 1905 var det ett salutorg med 32 stånd, där man sålde grönsaker, frukt och vissa dagar kreatur. Mitt i parken står fontänen Tors fiske av Anders Wissler, från 1903. Tor har fått Midgårdsormen på kroken och höjer hammaren Mjölner. I södra änden står en kopia av Per Hasselbergs Snöklockan. Den var Stockholms första skulptur som restes bara för skönhetens skull.",
+   "story_en": "Here we are at Mariatorget. The square was laid out after the Maria fire of 1759, partly as a firebreak. It was sometimes used for executions, but when it was named after King Adolf Fredrik in 1768, the condition was that no more executions would take place here. Until 1905 it was a market with 32 stalls, selling vegetables, fruit and on some days livestock. In the middle of the park is Anders Wissler's fountain Thor's Fishing, from 1903. Thor has hooked the Midgard Serpent and is raising his hammer Mjölnir. At the southern end is a copy of Per Hasselberg's Snowdrop, the first sculpture in Stockholm put up purely for the sake of beauty.",
+   "src": [
+    "Mariatorget",
+    "Tors fiske"
+   ],
+   "kids": {
+    "t": "Hitta Tor med hammaren mitt i fontänen. Vad är det han har fått på kroken? Räkna också ödlorna som sprutar vatten.",
+    "t_en": "Find Thor with his hammer in the middle of the fountain. What has he caught on his fishing line? And count the lizards spraying water."
+   }
+  },
+  {
+   "name": "Hornsgatan/Rosenlundsgatan",
+   "lat": 59.31799,
+   "lon": 18.05566,
+   "story": "Vi har följt Hornsgatan västerut och är framme vid hållplatsen. Strax väster om den, på Hornsgatan 82, ligger Bysis, Stockholms bysättningshäkte. Huset byggdes 1754, och från 1782 till 1872 var det stadens fängelse för folk som inte kunde betala sina skulder. Man satt här utan tidsgräns, och det var fordringsägaren som fick betala för maten. Häktet rymde 40 till 50 personer. Även Bellman lär ha flytt till Norge 1763 för att slippa gäldstugan. Senare har huset varit epidemisjukhus, tryckeri och schackklubb. Tack för att du gick med över Mariaberget! Härifrån går bussarna vidare.",
+   "story_en": "We've followed Hornsgatan west and reached the bus stop. Just west of it, at Hornsgatan 82, is Bysis, Stockholm's old debtors' prison. The house was built in 1754, and from 1782 to 1872 it held people who couldn't pay their debts. There was no time limit, and it was the creditor who had to pay for the prisoner's keep. It held 40 to 50 people at a time. Even Bellman is said to have fled to Norway in 1763 to escape the debtors' jail. Since then the house has been an epidemic hospital, a print shop and a chess club. Thanks for walking with me over Mariaberget! Buses leave from here.",
+   "src": [
+    "Stockholms Bysättningshäkte",
+    "Carl Michael Bellman"
+   ]
+  }
+ ],
+ "draft": true
+}

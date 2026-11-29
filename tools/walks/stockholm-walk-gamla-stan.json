@@ -1,0 +1,170 @@
+{
+ "id": "stockholm-walk-gamla-stan",
+ "city": "Stockholm",
+ "title": "Gamla stan på riktigt",
+ "title_en": "The Real Old Town",
+ "teaser": "Från kungarnas gravkyrka genom Stockholms smalaste gränd, förbi kanonkulan på Stortorget och upp till slottet.",
+ "teaser_en": "From the kings' burial church through Stockholm's narrowest alley, past the cannonball on Stortorget and up to the palace.",
+ "themes": [
+  "historia",
+  "arkitektur",
+  "personer"
+ ],
+ "tones": [
+  "upplysande",
+  "barnvänlig"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "",
+ "best_time_en": "",
+ "start": {
+  "stop": "Riddarhustorget",
+  "note": "Buss 3, 53"
+ },
+ "end": {
+  "stop": "Kungsträdgården",
+  "note": "Buss 2, 57, 69, 76, 96, 190–195, spårvagn 7"
+ },
+ "points": [
+  {
+   "name": "Riddarhustorget",
+   "lat": 59.32566,
+   "lon": 18.06671,
+   "story": "Välkommen till Gamla stan! Den här promenaden tar dig över Riddarholmen, genom gränderna och upp till slottet. Sedan slutar vi vid Kungsträdgården. Vi börjar här på Riddarhustorget. Torget föddes ur en katastrof. Det skapades när Gamla stan byggdes om efter stora branden 1625. Titta på det ståtliga palatset på norra sidan. Det är Riddarhuset, byggt 1661 till 1674, där adeln samlades. Bredvid ligger Bondeska palatset. Förresten stavades torget en gång Riddare Huss platzen. Nu går vi över bron till Riddarholmen.",
+   "story_en": "Welcome to Gamla stan, Stockholm's Old Town! This walk takes you across Riddarholmen, through the narrow lanes and up to the palace, and finishes at Kungsträdgården. We start here on Riddarhustorget, a square born out of disaster. It was laid out when the Old Town was rebuilt after the great fire of 1625. Look at the grand palace on the north side. That's the House of Nobility, built between 1661 and 1674, where Sweden's nobles met. Next to it stands the Bonde Palace. Back in 1641 the square was spelled Riddare Huss platzen. Now let's cross the bridge to Riddarholmen.",
+   "src": [
+    "Riddarhustorget",
+    "Riddarholmsbron"
+   ]
+  },
+  {
+   "name": "Evert Taubes terrass",
+   "lat": 59.325,
+   "lon": 18.06139,
+   "story": "Här ute på västra Riddarholmen öppnar sig Riddarfjärden. Terrassen anlades i början av 1960-talet och fick 1983 namn efter trubaduren Evert Taube. Och där är han! Sedan 1990 står han här i brons, i sombrero och poncho, med lutan i ena handen. Med den andra visar han ut över vattnet mot Södermalm, där han bodde. Bakom honom reser sig Stadshuset. Sockeln är huggen av granit från Vinga, där Taube föddes. Statyn var en gåva från Sällskapet Evert Taubes vänner. Och varje valborgsmässoafton brukar en majbrasa brinna här vid vattnet.",
+   "story_en": "Out here on the western tip of Riddarholmen, Lake Mälaren's Riddarfjärden bay opens up in front of you. The terrace was built in the early 1960s and named in 1983 after the troubadour Evert Taube. And there he is! Since 1990 he has stood here in bronze, in a sombrero and poncho, lute in one hand. With the other he points across the water to Södermalm, where he lived. City Hall rises behind him. His plinth is carved from granite from Vinga, the island where Taube was born. The statue was a gift from the Friends of Evert Taube, and every Walpurgis Night a bonfire is usually lit here by the water.",
+   "src": [
+    "Evert Taubes terrass"
+   ],
+   "kids": {
+    "t": "Kan du se åt vilket håll Evert Taube pekar? Han visar mot Södermalm, där han bodde. Titta också efter lutan i hans hand.",
+    "t_en": "Can you see which way Evert Taube is pointing? He's showing you Södermalm, where he lived. Can you spot the lute in his hand too?"
+   }
+  },
+  {
+   "name": "Riddarholmskyrkan",
+   "lat": 59.32472,
+   "lon": 18.06444,
+   "story": "Det spetsiga tornet av gjutjärn tillhör Riddarholmskyrkan, Stockholms äldsta bevarade byggnad. Den byggdes som klosterkyrka åt gråbröderna, franciskanermunkar. År 1292 begravdes kung Magnus Ladulås här. Sedan dess har kyrkan blivit kungarnas gravkyrka. Alla regenter från Gustav II Adolf till Gustaf V vilar här, utom drottning Kristina. Men när graven öppnades 2011 visade det sig att det inte var Magnus Ladulås som låg i den grav man trott. Den 28 juli 1835 slog blixten ner i tornet. Det brann i tre dagar och spiran störtade. Den nya spiran gjordes av gjutjärn.",
+   "story_en": "That spiky cast-iron spire belongs to Riddarholmen Church, the oldest surviving building in Stockholm. It was built as the church of a Franciscan friary, the Greyfriars, and in 1292 King Magnus Ladulås was buried here. Since then it has become the burial church of Sweden's kings. Every monarch from Gustav II Adolf to Gustaf V lies here, except Queen Kristina. But when the grave was opened in 2011, it turned out that the man inside was not Magnus Ladulås after all. On 28 July 1835 lightning struck the tower. The fire raged for three days and the spire came crashing down. Its replacement was made of cast iron.",
+   "src": [
+    "Riddarholmskyrkan",
+    "Riddarholmen"
+   ],
+   "kids": {
+    "t": "Titta upp på tornet. Spetsen är inte av sten, den är gjord av gjutjärn, full av små hål som spets. Inne i kyrkan ligger många kungar begravda.",
+    "t_en": "Look up at the tower. The spire isn't stone, it's cast iron, full of little holes like lace. Lots of kings are buried inside this church."
+   }
+  },
+  {
+   "name": "Västerlånggatan",
+   "lat": 59.32442,
+   "lon": 18.06997,
+   "story": "Vi har gått tillbaka över bron och in på Västerlånggatan. Gatan följer sträckningen för stadens första försvarsmur. Fram till början av 1900-talet var det här Stockholms främsta affärsgata. Titta på butiksfasaderna. Stadsmuseet har inventerat 36 gjutjärnsfasader i Gamla stan, och 25 av dem finns längs den här gatan. Vid 1900-talets mitt kallades den kappgatan, eftersom nästan alla stadens kappaffärer låg här. Håll utkik efter en röd sandstenstavla på Palmstedts hus, nummer 27. Där står det UPLANDz och SUDERMANNALANDz SKILLNAD. Tavlan markerade gränsen mellan Uppland och Södermanland. Följ nu gatan söderut mot Järntorget.",
+   "story_en": "We've crossed back over the bridge and onto Västerlånggatan. The street follows the line of the city's first defensive wall, and until the early 1900s it was Stockholm's main shopping street. Look at the shopfronts. The City Museum counted 36 cast-iron shop facades in the Old Town, and 25 of them are on this street. In the mid-1900s it was nicknamed the coat street, because almost every coat shop in town was here. Keep an eye out for a red sandstone plaque on Palmstedt's house, number 27. It reads, in old spelling, the boundary between Uppland and Södermanland. It once marked where the two provinces met. Now follow the street south towards Järntorget.",
+   "src": [
+    "Västerlånggatan"
+   ],
+   "kids": {
+    "t": "Leta efter en röd stentavla på en husvägg, med gammaldags bokstäver. Den visade en gång var två landskap möttes!",
+    "t_en": "Look for a red stone sign on a wall, with old-fashioned letters. It once showed where two provinces met!"
+   }
+  },
+  {
+   "name": "Mårten Trotzigs gränd",
+   "lat": 59.32289,
+   "lon": 18.07267,
+   "story": "Här, vid Järntorget, mynnar Stockholms smalaste gränd. Mårten Trotzigs gränd är bara 90 centimeter bred. Den har fått namn efter en tysk köpman som kom till Sverige 1581 och köpte fastigheter här vid gränden. Förr kallades den Trånga Trappgränden. Vid mitten av 1800-talet stängdes den med plank i båda ändar, och först 1945 öppnades den igen. Strax intill, på Järntorget, står Evert Taube en gång till, nu skulpterad av Karl Göte Bejemark. Och här ligger Sundbergs konditori, grundat 1785. Nu klättrar vi uppför grändens 36 trappsteg till Prästgatan.",
+   "story_en": "Right here by Järntorget is the mouth of Stockholm's narrowest alley. Mårten Trotzigs gränd is just 90 centimetres wide. It's named after a German merchant who came to Sweden in 1581 and bought property along the lane. It used to be called the Narrow Stair Alley. In the mid-1800s it was boarded up at both ends, and it only reopened in 1945. Just nearby, on Järntorget, you'll find Evert Taube again, this time sculpted by Karl Göte Bejemark. And here is Sundbergs konditori, a café founded in 1785. Now let's climb the alley's 36 steps up to Prästgatan.",
+   "src": [
+    "Mårten Trotzigs gränd",
+    "Järntorget, Stockholm"
+   ],
+   "kids": {
+    "t": "Gränden är bara 90 centimeter bred. Sträck ut armarna, kan du nästan nudda båda väggarna? Räkna trappstegen på vägen upp, det ska bli 36.",
+    "t_en": "This alley is only 90 centimetres wide. Stretch out your arms, can you almost touch both walls? Count the steps on the way up. There should be 36."
+   }
+  },
+  {
+   "name": "Tyska kyrkan",
+   "lat": 59.32417,
+   "lon": 18.07167,
+   "story": "Uppe på Prästgatan går vi norrut, och snart tornar Tyska kyrkan upp sig. Den kallas också Sankta Gertruds kyrka, efter de resandes och sjöfarandes skyddshelgon. Redan på 1300-talet träffades stadens tyska köpmän i ett gille här, och församlingen grundades 1571. Natten den 7 oktober 1878 brann tornet, och spiran störtade ner i Tyska brinken. Det nya tornet blev 96 meter högt, och den förgyllda tuppen i toppen är Gamla stans högsta punkt. Lyssna en stund. Fyra gånger om dagen ljuder psalmmusik från tornet.",
+   "story_en": "Up on Prästgatan we head north, and soon the German Church towers above us. It's also called St Gertrude's, after the patron saint of travellers and seafarers. Back in the 1300s the city's German merchants met here in a guild, and the congregation was founded in 1571. On the night of 7 October 1878 the tower caught fire, and its spire came crashing down into the lane below. The new tower is 96 metres tall, and the gilded rooster on top is the highest point in the Old Town. Listen for a moment. Four times a day, hymn music rings out from the tower.",
+   "src": [
+    "Tyska kyrkan, Stockholm"
+   ],
+   "kids": {
+    "t": "Titta högst upp i tornet. Där sitter en guldtupp. Den är den allra högsta punkten i hela Gamla stan.",
+    "t_en": "Look right at the top of the tower. There's a golden rooster up there, the very highest point in the whole Old Town."
+   }
+  },
+  {
+   "name": "Stortorget",
+   "lat": 59.325,
+   "lon": 18.07056,
+   "story": "Nu står vi på Stortorget, Stockholms äldsta torg. Det var kring den här platsen som staden växte fram. Här låg stadens rådstuga från 1300-talet till 1732, och här öppnade Sveriges första apotek 1575. Men torget bär också på en mörk historia. I november 1520 skedde Stockholms blodbad här. Titta på hörnhuset vid Skomakargatan. Där sitter en kanonkula inmurad i fasaden. Enligt sägnen sköts den mot kung Kristian II men missade. Sanningen är att en möbelhandlare murade in den 1795, till minne av Gustav Vasas belägring. I gamla Börshuset finns i dag Nobelprismuseet.",
+   "story_en": "Now we're on Stortorget, Stockholm's oldest square. This is the spot the city grew up around. The town hall stood here from the 1300s until 1732, and Sweden's first pharmacy opened here in 1575. But the square has a dark past too. In November 1520 it was the scene of the Stockholm Bloodbath. Look at the corner house by Skomakargatan. There's a cannonball set into the wall. Legend says it was fired at King Christian II and missed. The truth is that a furniture dealer had it bricked in in 1795, as a reminder of Gustav Vasa's siege. The old Stock Exchange building now houses the Nobel Prize Museum.",
+   "src": [
+    "Stortorget, Stockholm"
+   ],
+   "kids": {
+    "t": "Leta efter en svart kanonkula som sitter fast i en husvägg vid torget. Den har suttit där sedan 1795!",
+    "t_en": "Look for a black cannonball stuck in the wall of a house on the square. It's been there since 1795!"
+   }
+  },
+  {
+   "name": "Storkyrkan",
+   "lat": 59.32583,
+   "lon": 18.07028,
+   "story": "Alldeles bakom Stortorget ligger Storkyrkan, Stockholms domkyrka. Enligt traditionen byggdes den första kyrkan 1264, med gåvor från Birger jarl. I 400 år var det stadens enda kyrka, och man kallade den bykyrkan. Här har kungar krönts, från Magnus Eriksson 1336 till Oscar II 1873. Och det var här, när Olaus Petri var präst, som mässan för första gången firades på svenska. Inne i kyrkan finns Bernt Notkes skulptur Sankt Göran och draken, invigd 1489. Den är ett relikvarium. I riddarens bröstkorg lade man benbitar från helgon.",
+   "story_en": "Just behind Stortorget stands Storkyrkan, Stockholm Cathedral. Tradition says the first church was built here in 1264, with gifts from Birger Jarl. For four hundred years it was the only church in town, simply called the village church. Kings were crowned here, from Magnus Eriksson in 1336 to Oscar II in 1873. And it was here, while Olaus Petri was a priest, that Mass was first celebrated in Swedish. Inside is Bernt Notke's sculpture of Saint George and the Dragon, unveiled in 1489. It's actually a reliquary. Bone fragments from saints were placed inside the knight's chest.",
+   "src": [
+    "Storkyrkan",
+    "Sankt Göran och draken"
+   ],
+   "kids": {
+    "t": "Om kyrkan är öppen, leta efter riddaren som slåss mot en drake. Han har suttit på sin häst i över 500 år.",
+    "t_en": "If the church is open, look for the knight fighting a dragon. He's been sitting on his horse for more than 500 years."
+   }
+  },
+  {
+   "name": "Slottsbacken",
+   "lat": 59.32621,
+   "lon": 18.07277,
+   "story": "Nu går vi ner för Slottsbacken. Till vänster ligger Kungliga slottet. Här stod förr borgen Tre Kronor, tills den brann den 7 maj 1697. Nicodemus Tessin den yngre ritade det nya slottet, men kriget stoppade bygget, och först 1754 kunde kungafamiljen flytta in. Slottet har 1 430 rum, och Högvakten har bevakat det sedan 1523. Vänd dig om mot Storkyrkan. Obelisken där lät Gustav III resa som tack till borgarna som höll vakt i staden under kriget 1788 till 1790. Mittemot slottet ligger Tessinska palatset. Gå sedan ner till vattnet och över Strömbron.",
+   "story_en": "Now we head down Slottsbacken. On your left is the Royal Palace. The medieval castle of Tre Kronor stood here until it burned down on 7 May 1697. Nicodemus Tessin the Younger designed the new palace, but war halted the work, and the royal family couldn't move in until 1754. The palace has 1,430 rooms, and the Royal Guard has watched over it since 1523. Turn back towards the cathedral. That obelisk was raised by Gustav III to thank the townsmen who guarded the city during the war of 1788 to 1790. Across from the palace stands the Tessin Palace. Then walk down to the water and over Strömbron bridge.",
+   "src": [
+    "Slottsbacken",
+    "Stockholms slott",
+    "Strömbron"
+   ],
+   "kids": {
+    "t": "Titta efter vakterna vid slottet. Högvakten har vaktat här i över 500 år. Kan du också hitta den spetsiga stenstoden vid kyrkan?",
+    "t_en": "Look out for the guards at the palace. The Royal Guard has kept watch here for over 500 years. Can you also find the tall pointy stone pillar by the church?"
+   }
+  },
+  {
+   "name": "Kungsträdgården",
+   "lat": 59.33107,
+   "lon": 18.07272,
+   "story": "Vi har gått över Strömbron, och nu är vi framme vid Kungsträdgården. Här låg en gång slottet Makalös. Parken var då en inhägnad lustgård bara för hovet, med beväpnade vakter vid grindarna. Först på 1700-talet släpptes vanligt folk in, och parken blev en glad nöjesplats som Bellman sjöng om. I maj 1971 stod Almstriden här, kring almarna vid Molins fontän. Och de japanska körsbärsträden planterades 1997–98, när Stockholm var kulturhuvudstad. Tack för att du gick med genom Gamla stan! Härifrån går flera busslinjer och spårvagn 7 vidare.",
+   "story_en": "We've crossed Strömbron, and here we are at Kungsträdgården, the King's Garden. The palace of Makalös once stood here. Back then the park was a walled pleasure garden for the court only, with armed guards at the gates. Ordinary people were let in only in the 1700s, and it became a lively place of fun that Bellman sang about. In May 1971 the famous Battle of the Elms was fought here, over the trees by Molin's Fountain. And the Japanese cherry trees were planted in 1997–98, when Stockholm was European Capital of Culture. Thanks for walking with me through the Old Town! Several bus lines and tram 7 leave from here.",
+   "src": [
+    "Kungsträdgården"
+   ]
+  }
+ ],
+ "draft": true
+}

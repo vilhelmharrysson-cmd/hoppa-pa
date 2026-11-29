@@ -5,6 +5,7 @@ En fil per promenad: `tools/walks/<id>.json`. `tools/walk_build.py` gör om dem 
 ```json
 {
   "id": "goteborg-walk-haga",            // stad-walk-kortnamn, a–z och bindestreck
+  "draft": true,                          // valfritt: utkast byggs inte in i appen
   "city": "Göteborg",                     // Göteborg | Stockholm
   "title": "Haga och Skansen Kronan",  "title_en": "Haga and Skansen Kronan",
   "teaser": "En sida",                    // en mening, visas på kortet

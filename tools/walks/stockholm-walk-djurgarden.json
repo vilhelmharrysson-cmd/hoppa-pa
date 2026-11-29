@@ -1,0 +1,155 @@
+{
+ "id": "stockholm-walk-djurgarden",
+ "city": "Stockholm",
+ "title": "Djurgården – från bron till färjan",
+ "title_en": "Djurgården: from the bridge to the ferry",
+ "teaser": "Gudar på bron, ett sjunket regalskepp, sagor, tivoli och en gömd liten trähusstad.",
+ "teaser_en": "Gods on the bridge, a sunken warship, storybook worlds, a fairground and a hidden little town of wooden houses.",
+ "themes": [
+  "historia",
+  "arkitektur",
+  "personer"
+ ],
+ "tones": [
+  "upplysande",
+  "barnvänlig"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "Dagtid",
+ "best_time_en": "Daytime",
+ "start": {
+  "stop": "Djurgårdsbron",
+  "note": "Spårvagn 7, buss 69, 76"
+ },
+ "end": {
+  "stop": "Allmänna gränd",
+  "note": "Båt 80, 82 (Djurgårdsfärjan)"
+ },
+ "points": [
+  {
+   "name": "Djurgårdsbron",
+   "lat": 59.33173,
+   "lon": 18.09267,
+   "story": "Välkommen till en promenad på Djurgården! Vi börjar här vid Djurgårdsbron och slutar vid färjebryggan i Allmänna gränd, drygt två kilometer bort. Gå ut på bron och titta upp. På fyra granitkolonner står fornnordiska gudar, gjorda av Rolf Adlersparre. På norra sidan blåser Heimdal i Gjallarhornet, och Frigg håller sin stav. På södra sidan står Freja med en falk och Tor med hammaren Mjölner. Bron stod klar till Stockholmsutställningen 1897. En äldre bro här var inte lika stadig. Den brast år 1745, just när kung Fredrik I åkte över i sitt ekipage.",
+   "story_en": "Welcome to a walk on Djurgården! We start here at Djurgården Bridge and finish at the ferry pier in Allmänna gränd, a little over two kilometres away. Step out onto the bridge and look up. On four granite columns stand gods from Norse mythology, made by the sculptor Rolf Adlersparre. On the north side, Heimdall blows his great horn and Frigg holds her staff. On the south side you'll find Freya with a falcon, and Thor with his hammer Mjölnir over his shoulder. The bridge was finished for the Stockholm Exhibition of 1897. An earlier bridge on this spot was rather less sturdy. In 1745 it gave way, just as King Frederick the First was riding across in his carriage.",
+   "src": [
+    "Djurgårdsbron"
+   ],
+   "kids": {
+    "t": "Räkna gudarna på bron! Kan du hitta Tor med sin hammare och Freja med en fågel i handen?",
+    "t_en": "Count the gods on the bridge! Can you spot Thor with his hammer, and Freya holding a bird?"
+   }
+  },
+  {
+   "name": "Nordiska museet",
+   "lat": 59.32917,
+   "lon": 18.09333,
+   "story": "Det stora, slottslika huset här är Nordiska museet. Det ritades av Isak Gustaf Clason och byggdes mellan 1889 och 1907. Bakom museet står Artur Hazelius, mannen som också grundade Skansen. Sommaren 1872 gjorde han sin första insamlingsresa, för att rädda en folkkultur han trodde skulle försvinna. Han hade frivilliga hjälpare runt om i landet, och han kallade dem skaffare. Till en av dem i Dalarna skrev han: där du måste betala, pruta så mycket du kan. Inne i stora hallen, som är över 126 meter lång, sitter Carl Milles jättelika Gustav Vasa i målad och förgylld ek.",
+   "story_en": "The huge, castle-like building here is the Nordic Museum. It was designed by Isak Gustaf Clason and built between 1889 and 1907. The man behind it was Artur Hazelius, who also founded Skansen. In the summer of 1872 he set off on his first collecting trip, determined to save a folk culture he feared was about to vanish. He had unpaid helpers all over the country, and he called them his gatherers. To one of them in Dalarna he wrote: where you have to pay, haggle as much as you can. Inside, in a great hall more than 126 metres long, sits Carl Milles' colossal Gustav Vasa, carved in painted and gilded oak.",
+   "src": [
+    "Nordiska museet"
+   ]
+  },
+  {
+   "name": "Junibacken",
+   "lat": 59.32944,
+   "lon": 18.08889,
+   "story": "Här ligger Junibacken, ett hus för barnböckernas värld som invigdes den 8 juni 1996. Namnet kommer från gården där Astrid Lindgrens Madicken bodde. Idén kom från Staffan Götestam, som tyckte att museer var tråkiga när han var liten. När han frågade Astrid Lindgren om han fick låna hennes sagor svarade hon ja, men på ett villkor. Andra författare skulle också få vara med. Hon ville inte ha något Astrid Lindgren-museum. Därför möter du här också Mumintrollen och Alfons Åberg. I sagotåget åker man genom hennes sagor, och på svenska är det Astrids egen röst som berättar.",
+   "story_en": "This is Junibacken, a house devoted to the world of children's books, opened on the 8th of June 1996. It takes its name from the farm where Astrid Lindgren's character Madicken lived. The idea came from Staffan Götestam, who had found museums boring as a child. When he asked Astrid Lindgren if he could borrow her stories, she said yes, on one condition. Other authors had to be part of it too. She did not want an Astrid Lindgren museum. That's why you'll also meet the Moomins and Alfie Atkins in here. A little story train carries you through her tales, and in the Swedish version it is Astrid's own voice telling them.",
+   "src": [
+    "Junibacken"
+   ],
+   "kids": {
+    "t": "Inne på Junibacken står Pippis hus, Villa Villekulla. Vilken av Astrid Lindgrens figurer gillar du mest?",
+    "t_en": "Inside Junibacken you'll find Pippi Longstocking's house, Villa Villekulla. Which of Astrid Lindgren's characters is your favourite?"
+   }
+  },
+  {
+   "name": "Vasamuseet",
+   "lat": 59.32807,
+   "lon": 18.09139,
+   "story": "Ser du masterna på museets tak? Den högsta når lika högt som regalskeppet Vasas stormast skulle ha gjort, 52,5 meter från kölen. Den 10 augusti 1628 gav sig Vasa ut på sin jungfrufärd. Hundratals, kanske tusentals, stockholmare stod och tittade. Det var en stilla dag, men snart kom en kastvind. Skeppet krängde, vattnet forsade in genom de öppna kanonportarna, och Vasa sjönk. Mellan 30 och 50 människor drunknade. Sedan låg skeppet på botten i 333 år, tills det lyftes upp 1961. Museet är byggt över en gammal torrdocka, och Vasa ligger i själva dockan.",
+   "story_en": "Can you see the masts on the museum roof? The tallest reaches exactly as high as the Vasa's mainmast would have, 52.5 metres above the keel. On the 10th of August 1628 the warship Vasa set out on her maiden voyage. Hundreds, perhaps thousands, of Stockholmers stood watching. It was a calm day, but then a sudden gust caught her sails. The ship heeled over, water poured in through the open gunports, and the Vasa went down. Between thirty and fifty people drowned. She then lay on the seabed for 333 years, until she was raised in 1961. The museum is built over an old dry dock, and the Vasa rests inside the dock itself.",
+   "src": [
+    "Vasamuseet",
+    "Regalskeppet Vasa"
+   ],
+   "kids": {
+    "t": "Titta upp på museets tak. Där står master, och den högsta är precis lika hög som skeppet Vasas största mast skulle ha varit.",
+    "t_en": "Look up at the museum roof. There are masts up there, and the tallest one is exactly as high as the Vasa's biggest mast would have been."
+   }
+  },
+  {
+   "name": "Liljevalchs konsthall",
+   "lat": 59.32556,
+   "lon": 18.09611,
+   "story": "Det ljusröda huset är Liljevalchs konsthall. Den byggdes för pengarna som industrimannen Carl Fredrik Liljevalch lämnade efter sig, och den invigdes 1916 för att göra konst tillgänglig för alla. Första utställningen visade Carl Larsson, Anders Zorn och Bruno Liljefors. Arkitekten Carl Bergsten ville ha en obelisk framför huset, egentligen en utsmyckad skorsten. Pengarna räckte inte. I stället restes Carl Milles Bågskytten 1919, högt uppe på en tolv meter hög granitkolonn. Sedan 1921 hålls Vårsalongen här varje år, ofta med verk av okända konstnärer som en jury har valt ut.",
+   "story_en": "The pale red building is Liljevalchs art gallery. It was paid for with money left by the industrialist Carl Fredrik Liljevalch, and it opened in 1916 to bring art to everyone. The very first show featured Carl Larsson, Anders Zorn and Bruno Liljefors. The architect, Carl Bergsten, wanted an obelisk out front, which was really a fancy chimney. The money ran out. Instead, in 1919, Carl Milles' Archer was raised to the top of a twelve-metre granite column. Since 1921 the gallery has held its Spring Salon every year, often showing work by unknown artists picked by a jury.",
+   "src": [
+    "Liljevalchs konsthall"
+   ],
+   "kids": {
+    "t": "Titta högt upp på den långa pelaren. Där står en bågskytt som siktar mot himlen.",
+    "t_en": "Look right up to the top of the tall column. There's an archer up there, aiming at the sky."
+   }
+  },
+  {
+   "name": "Gröna Lund",
+   "lat": 59.32446,
+   "lon": 18.09687,
+   "story": "Här vid Allmänna gränd ligger huvudentrén till Gröna Lund, Sveriges äldsta tivoli som fortfarande finns. Det invigdes 1883, sedan snickaren Jacob Schultheis från Berlin arrenderat marken för karuseller och andra nöjen. Men platsen var en nöjesplats långt tidigare. Gröna lunden var en trädgård i Djurgårdsstaden, och på 1700-talet låg en krog här som Bellman sjunger om i fyra av Fredmans epistlar. Gatan har också sin historia. Den ledde fram till Djurgårdens inhägnad, och vid grinden fick man betala för att komma in. Förleden allmän betyder att gatan var öppen för alla.",
+   "story_en": "Here on Allmänna gränd is the main entrance to Gröna Lund, the oldest amusement park in Sweden that's still running. It opened in 1883, after Jacob Schultheis, a carpenter from Berlin, leased the land for merry-go-rounds and other amusements. But people came here for fun long before that. Gröna Lund, the green grove, was a garden in the old Djurgården town, and in the 1700s there was a tavern here that Bellman sings about in four of his famous Fredman's Epistles. The street has a story too. It led up to the fence around the royal park, and at the gate you had to pay to get in. Allmänna simply means public: this street was open to all.",
+   "src": [
+    "Gröna Lund",
+    "Allmänna gränd"
+   ],
+   "kids": {
+    "t": "Lyssna! Hör du skrik och skratt från berg- och dalbanorna? Gröna Lund har sju stycken.",
+    "t_en": "Listen! Can you hear screams and laughter from the roller coasters? Gröna Lund has seven of them."
+   }
+  },
+  {
+   "name": "Skansen",
+   "lat": 59.32437,
+   "lon": 18.10128,
+   "story": "Du står vid Skansens huvudentré. Skansen invigdes den 11 oktober 1891 av Artur Hazelius, samme man som grundade Nordiska museet. Namnet kommer från en liten skans som Karl XIV Johan lät bygga som lekplats åt sin son Oscar. I dag finns här ett hundrafyrtiotal byggnader från hela Skandinavien, och den äldsta, Vastveitloftet, är från 1300-talet. Det första året bodde här renar, lapphundar, höns, gäss, ankor och två getter. Den lilla kyrkan mellan Gröna Lund och Skansen är Djurgårdskyrkan från 1828. Den byggdes också som skola, och på 1830-talet var den även kolerasjukhus.",
+   "story_en": "You're standing at the main entrance to Skansen. It opened on the 11th of October 1891, founded by Artur Hazelius, the same man behind the Nordic Museum. The name comes from a small fort, a skans, that King Karl XIV Johan had built as a playground for his son Oscar. Today there are some 140 buildings here from all over Scandinavia, and the oldest, a storehouse called Vastveitloftet, dates from the 1300s. In the first year the residents were reindeer, Lapphund dogs, hens, geese, ducks and two goats. The little church between Gröna Lund and Skansen is Djurgården Church, from 1828. It was also built as a school, and in the 1830s it even served as a cholera hospital.",
+   "src": [
+    "Skansen",
+    "Djurgårdskyrkan"
+   ],
+   "kids": {
+    "t": "Sommaren 1930 fick besökarna rida på en elefant på Skansen! Sedan köpte Skansen en egen elefant som fick heta Lunkentuss.",
+    "t_en": "In the summer of 1930, visitors to Skansen could ride an elephant! Later Skansen bought an elephant of its own, and named her Lunkentuss."
+   }
+  },
+  {
+   "name": "Djurgårdsstaden",
+   "lat": 59.32306,
+   "lon": 18.09917,
+   "story": "Nu är vi i Djurgårdsstaden, en liten stad av trähus från 1700- och 1800-talen. Förr hette den Båtsmansstaden. År 1646 skänkte drottning Kristina marken, för att man skulle bygga ett sjukhus och bostäder åt sjömän. Senare bodde arbetarna från Djurgårdsvarvet här. På Långa gatan står ett litet rött hus där dörren inte är högre än en och en halv meter. Det är Dödgrävarens hus, en timrad stuga från 1770-talet. En dödgrävare behövdes, för Karl XI lät anlägga en kyrkogård här. Gatan Breda gatan fick förresten sitt namn bara för att allt annat här är så smått.",
+   "story_en": "Now we're in Djurgårdsstaden, a tiny town of wooden houses from the 1700s and 1800s. It used to be called the Boatmen's Town. In 1646 Queen Christina donated the land so that a hospital and homes for sailors could be built here. Later on, the workers from the Djurgården shipyard lived in these streets. On Långa gatan stands a little red house whose front door is no more than a metre and a half high. It's the Gravedigger's House, a log cabin from the 1770s. A gravedigger was needed, because King Karl the Eleventh had a churchyard laid out here. And Breda gatan, Broad Street, only got its name because everything else round here is so small.",
+   "src": [
+    "Djurgårdsstaden"
+   ],
+   "kids": {
+    "t": "Leta efter det lilla röda huset på Långa gatan, med en dörr som bara är en och en halv meter hög. Skulle du komma in utan att böja dig?",
+    "t_en": "Look for the little red house on Långa gatan with a door just a metre and a half high. Could you get in without ducking?"
+   }
+  },
+  {
+   "name": "Allmänna gränd",
+   "lat": 59.32404,
+   "lon": 18.09455,
+   "story": "Här vid slutet av Allmänna gränd är vi framme vid bryggan. Härifrån går Djurgårdsfärjan, båt 82, över till Slussen, och pendelbåt 80 mot Nybroplan och Ropsten. På andra sidan gatan, mittemot Gröna Lund, låg från 1924 ett konkurrerande tivoli som hette Nöjesfältet. Och någonstans ute i inloppet, utanför Beckholmen, sjönk Vasa den där augustidagen 1628. Tack för att du gick med oss! Ta med dig gudarna på bron, Hazelius och hans skaffare, och dödgrävarens låga dörr. Hoppa på igen när du vill.",
+   "story_en": "Here at the end of Allmänna gränd we've reached the pier. From here the Djurgården ferry, boat 82, crosses to Slussen, and commuter boat 80 runs towards Nybroplan and Ropsten. Across the street from Gröna Lund, a rival fairground called Nöjesfältet set up shop in 1924. And somewhere out in the harbour approach, off the island of Beckholmen, the Vasa went down on that August day in 1628. Thanks for walking with us! Take with you the gods on the bridge, Hazelius and his gatherers, and the gravedigger's tiny door. Hop on again whenever you like.",
+   "src": [
+    "Allmänna gränd",
+    "Gröna Lund",
+    "Regalskeppet Vasa"
+   ]
+  }
+ ],
+ "draft": true
+}

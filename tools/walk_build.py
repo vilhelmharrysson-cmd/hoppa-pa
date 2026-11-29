@@ -129,7 +129,7 @@ def main():
     for f in sorted(os.listdir(WALKS)):
         if not f.endswith(".json") or f == "cache.json": continue
         w = json.load(open(os.path.join(WALKS, f), encoding="utf8"))
-        if len(w.get("points", [])) < 2: continue
+        if len(w.get("points", [])) < 2 or w.get("draft"): continue        # utkast publiceras inte
         walks.append(build(w, cache))
     json.dump(cache, open(CACHE, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
     ip = os.path.join(DATA, "index.json"); index = json.load(open(ip, encoding="utf8"))

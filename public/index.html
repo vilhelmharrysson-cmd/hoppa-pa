@@ -327,6 +327,12 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
 .more-card .byline{font-size:13px;font-weight:600;color:var(--muted);margin-top:6px}
 label.check{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;margin:6px 0 10px}
 label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
+.va{display:grid;gap:12px}
+.va h2{margin:0 0 4px;font-size:20px}
+.va-btn{display:grid;gap:3px;text-align:left;border:2px solid var(--line);background:var(--surface);color:var(--ink);border-radius:16px;padding:14px 16px;cursor:pointer;font:inherit}
+.va-btn:hover,.va-btn:focus-visible{border-color:var(--accent)}
+.va-btn b{font-size:17px}
+.va-btn small{color:var(--muted);font-size:14px}
 .events{display:flex;flex-direction:column;gap:8px;margin-top:6px}
 .events ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .events li>a,.events li>div{display:grid;grid-template-columns:1fr auto;gap:2px 10px;background:var(--surface);box-shadow:var(--shadow);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--ink);font-size:14px}
@@ -595,6 +601,15 @@ label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
       </select>
     </label>
   </form>
+</dialog>
+
+<dialog id="voiceAsk" aria-labelledby="vaH">
+  <div class="dlg va">
+    <h2 id="vaH">Hur vill du följa guiden?</h2>
+    <button type="button" class="va-btn" id="vaListen"><b id="vaL1">🎧 Lyssna</b><small id="vaL2">Jag har hörlurar. Guiden berättar, och du kan titta ut.</small></button>
+    <button type="button" class="va-btn" id="vaRead"><b id="vaR1">📖 Läsa</b><small id="vaR2">Utan ljud. Texten kommer i god tid före varje hållplats.</small></button>
+    <p class="muted small" id="vaNote">Du kan ändra det under ⚙︎ Inställningar.</p>
+  </div>
 </dialog>
 
 <dialog id="round" aria-labelledby="roundTitle">
@@ -1044,7 +1059,7 @@ label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
     // vakt: ett klipp som fastnar (seg nedladdning, Bluetooth, annan app tar ljudet) får inte tysta guiden
     n.watch=setTimeout(()=>{ if(!n.done){ try{ player.pause(); }catch(e){} finish(); } }, Math.max(textMs,20000)*1.5+15000);
     try{
-      player.onended=finish; player.onerror=()=>{ n.timer=setTimeout(finish,textMs); };
+      player.onended=()=>{ if(kind==="story" && !n.done) hit("audio_done",T.id); finish(); }; player.onerror=()=>{ n.timer=setTimeout(finish,textMs); };
       player.src=src; setSpeaking(true); n.audio=true;
       const p=player.play(); if(p) p.catch(()=>{ setSpeaking(false); n.timer=setTimeout(finish,textMs); });
     }catch(e){ n.timer=setTimeout(finish,textMs); }
@@ -1452,7 +1467,9 @@ label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
   function storyTrigger(g){
     const st=T.stops[g];
     const prevS = guided.indexOf(g)>0 ? T.stops[guided[guided.indexOf(g)-1]].s : -Infinity;
-    const so=storyOf(st), durS = (so.dur || so.text.length/14 || 20) * (S.mode==="sim" ? S.speed : 1);
+    const so=storyOf(st), reading = S.voice==="off" || !so.audio;
+    // lyssnar man ska uppläsningen sluta vid hållplatsen; läser man ska texten vara utläst ~25 s före, så att man hinner titta
+    const durS = (reading ? so.text.length/20 + 25 : (so.dur || so.text.length/14 || 20)) * (S.mode==="sim" ? S.speed : 1);
     const trigger = Math.max(120, Math.min(T.mode==="train" ? 9000 : 1200, durS*T.v + 40));
     return Math.min(trigger, st.s-prevS-40);  // inte innan vi lämnat förra guidade hållplatsen
   }
@@ -1593,13 +1610,13 @@ label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
     c.classList.toggle("old",!!im.old);
     c.href=(im.page||"").startsWith("https://")?im.page:"#"; c.title=im.title||"";
   }
-  function capStart(i,kind){ if(CAP.i!==i || CAP.kind!==(kind||"story")) return; CAP.n=-1; CAP.spans.forEach(sp=>sp.classList.add("dim")); }
+  function capStart(i,kind){ if(CAP.i!==i || CAP.kind!==(kind||"story")) return; if(!(S.narr && S.narr.audio)) return; CAP.n=-1; CAP.spans.forEach(sp=>sp.classList.add("dim")); }
   function capUpdate(){
     if(SAVE.dark) return;
     if(!CAP.spans.length) return;
     const n=S.narr;
     let prog;
-    if(n && n.kind===CAP.kind && n.idx===CAP.i && !n.done){
+    if(n && n.audio && n.kind===CAP.kind && n.idx===CAP.i && !n.done){
       prog = n.audio && player.duration>0 ? player.currentTime/player.duration : (Date.now()-n.t0)/(n.ms||8000);
     } else prog = 1;
     if(CAP.kind==="way") return;
@@ -1942,6 +1959,7 @@ label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
     startStory(i); drawPosition(); render();
   }
   playBtn.addEventListener("click",()=>{
+    if(voiceAskNeeded()){ voiceAsk(()=>playBtn.click()); return; }
     if(S.mode==="gps"){ if(S.gpsOn) stopGps(); else startGps(); return; }
     const last=guided[guided.length-1];
     if(S.started && S.s>=T.stops[last].s-10 && !S.playing){ resetRide(); }
@@ -1971,13 +1989,29 @@ label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
   });
   listenBtn.addEventListener("click",()=>{
     const V=curView(), v=S.voice; S.voice="guide";
+    if(v==="off") hit("listen_again",T.id);
     if(V.kind==="look"){ const L=T.looks[V.i]; play("look",V.i,lookAudio(L),readMs(lookText(L))); S.cur={kind:"look",i:V.i,t:Date.now(),text:V.text}; setTimeout(()=>capStart(V.i,"look"),0); }
     else { const D=V.kind==="stop"?V.i:(S.topic>=0?S.topic:guided[0]); const so=storyOf(T.stops[D]); play("story",D,so.audio,readMs(so.text)); S.cur={kind:"stop",i:D,t:Date.now()}; S.shownKey=""; render(); setTimeout(()=>capStart(D),0); }
     S.voice=v; });
-  stopAudioBtn.addEventListener("click",()=>{ stopNarr(); });
+  stopAudioBtn.addEventListener("click",()=>{
+    const n=S.narr; if(n && n.audio && !n.done){ const pr=player.duration>0?player.currentTime/player.duration:0; if(pr<0.8) hit("audio_cut",T.id); }
+    stopNarr(); });
   $("depBtn").addEventListener("click",()=>{ const D=S.topic>=0?S.topic:guided[0]; showDepartures(D); });
   $("speed").addEventListener("change",e=>{ S.speed=Number(e.target.value)||10; });
-  $("voice").addEventListener("change",e=>{ S.voice=(T.guide||T.tts) ? e.target.value : "off"; stopNarr(); });
+  $("voice").addEventListener("change",e=>{
+    const v=e.target.value; voicePrefSet(v);
+    if(S.started && v!==S.voice) hit(v==="off"?"voice_off":"voice_on",T.id);
+    S.voice=(T.guide||T.tts||(LANG==="en"&&T.stops.some(st=>st.audio_en))) ? v : "off"; stopNarr(); render(); });
+  // ---- Lyssna eller läsa: frågas första gången man startar en tur med röst, och mäts (anonymt) ----
+  function voicePref(){ try{ const v=localStorage.getItem("hp_voice"); return v==="guide"||v==="off" ? v : null; }catch(e){ return null; } }
+  function voicePrefSet(v){ try{ localStorage.setItem("hp_voice",v); }catch(e){} }
+  function voiceAskNeeded(){ return !S.started && !$("voice").disabled && !voicePref(); }
+  function voiceAsk(then){
+    const d=$("voiceAsk");
+    const pick=v=>{ voicePrefSet(v); $("voice").value=v; S.voice=v; hit(v==="off"?"voice_read":"voice_listen",T.id); d.close(); then(); };
+    $("vaListen").onclick=()=>pick("guide"); $("vaRead").onclick=()=>pick("off");
+    d.showModal();
+  }
   function setMode(m){
     if(m===S.mode) return;
     if(S.mode==="gps") stopGps();
@@ -2011,6 +2045,8 @@ label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
     const hasVoice = LANG==="en" ? T.stops.some(st=>st.audio_en) : !!(T.guide||T.tts);
     $("guideOpt").textContent= LANG==="en" ? (hasVoice ? "Computer voice (English)" : "No English voice yet") : (T.guide ? tr("Guiden ")+T.guide : (T.tts ? tr("Datorröst (")+T.tts+")" : tr("Ingen röst än")));
     $("voice").disabled=!hasVoice;
+    const saved=voicePref();
+    if(hasVoice && saved) $("voice").value=saved;
     S.voice = hasVoice ? $("voice").value : "off";
     svg.setAttribute("aria-label",tr("Karta över ")+vL(T.vehicleLong)+" "+T.line+tr(" från ")+T.from+tr(" till ")+T.to);
     $("source").textContent=tr("Linjedragning och hållplatser: © OpenStreetMaps bidragsgivare (ODbL), ")+T.source+tr(". Kontrollera mot ")+T.operator+tr(" före lansering.");
@@ -2197,6 +2233,10 @@ label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
     ["#roundH","text","Ready-made routes"],
     ["#stampH","text","My stamp book"],
     ["#evH","text","Happening nearby"],
+    ["#vaH","text","How would you like to follow the guide?"],
+    ["#vaL1","text","🎧 Listen"],["#vaL2","text","I have headphones. The guide talks and you look out of the window."],
+    ["#vaR1","text","📖 Read"],["#vaR2","text","No sound. The text appears well before each stop."],
+    ["#vaNote","text","You can change this under ⚙︎ Settings."],
     ["#fbKind option[value='lokal']","text","Tell the story of this place, under your name"],
     ["#footBidra","text","Become a local storyteller"],
     ["#fbLocalHelp","html","Do you know something about this place that travellers should hear? Write it the way you'd tell a friend on the bus, ideally 400–1500 characters. Approved stories appear under Read more, with your name. <a href=\"/bidra.html\" target=\"_blank\">Got lots of stories?</a>"],

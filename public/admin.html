@@ -48,7 +48,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}
 <script>
 const $=id=>document.getElementById(id);
 const KIND={tips:"Tips",fel:"Fel",berattelse:"Berättelse",bild:"Bild",annat:"Annat",lokal:"Lokal berättare"};
-const EV={open:"Öppnade turer",start:"Startade simuleringar",gps:"Startade med GPS",offline:"Sparade offline",share:"Delningar",more:"Öppnade Läs mer",alight:"Säg till före",lang_en:"Engelska",kids:"Barnläge",theme:"Temarundor",train:"Valde sitt tåg"};
+const EV={open:"Öppnade turer",start:"Startade simuleringar",gps:"Startade med GPS",offline:"Sparade offline",share:"Delningar",more:"Öppnade Läs mer",alight:"Säg till före",lang_en:"Engelska",kids:"Barnläge",theme:"Temarundor",train:"Valde sitt tåg",voice_listen:"Valde att lyssna",voice_read:"Valde att läsa",voice_on:"Slog på ljudet under turen",voice_off:"Stängde av ljudet under turen",audio_done:"Berättelser lyssnade till slut",audio_cut:"Berättelser avbrutna (Tyst)",listen_again:"Läsare som tryckte Lyssna igen"};
 try{ $("key").value=localStorage.getItem("hp_admin")||""; }catch(e){}
 async function api(method,body){
   const k=$("key").value; try{ localStorage.setItem("hp_admin",k); }catch(e){}
@@ -103,6 +103,9 @@ async function load(){
     });
     const s=$("stats"); s.textContent="";
     s.append(table("Händelser",j.stats.byEv,r=>EV[r.ev]||r.ev));
+    { const n=k=>(j.stats.byEv.find(r=>r.ev===k)||{}).n||0, L=n("voice_listen"), R=n("voice_read"), D=n("audio_done"), C=n("audio_cut");
+      const pct=(a,b)=>b?Math.round(a/b*100)+" %":"–";
+      s.append(table("Lyssna eller läsa",[{k:"Väljer att lyssna",n:pct(L,L+R)},{k:"Väljer att läsa",n:pct(R,L+R)},{k:"Berättelser hörda till slut",n:pct(D,D+C)},{k:"Stängde av ljudet under turen",n:n("voice_off")},{k:"Läsare som ville höra ändå",n:n("listen_again")}],r=>r.k)); }
     s.append(table("Mest öppnade turer",j.stats.topTours,r=>r.tour));
     s.append(table("Öppnade turer per dag",j.stats.byDay.slice().reverse(),r=>r.day));
   }catch(e){ $("msg").textContent="Fel: "+e.message; }

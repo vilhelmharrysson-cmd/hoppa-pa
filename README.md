@@ -5,7 +5,8 @@ berättelser om platserna du passerar, styrt av din position längs linjen.
 
 **Prototyp.** Alla spårvagns-, buss- och båtlinjer i Göteborg (Västtrafik) och Stockholm (SL,
 inklusive Spårväg City, Tvärbanan, Lidingöbanan och Nockebybanan), i båda riktningar. Berättelserna
-är text; inlästa turer finns för spårvagn 11 i Göteborg och buss 54 och 66 i Stockholm.
+läses upp av Googles talsyntes (Chirp 3 HD, rösten Aoede) på svenska och Piper på engelska; inlästa
+turer med riktig guide finns för spårvagn 11 i Göteborg och buss 54 och 66 i Stockholm.
 
 ## Så fungerar det
 
@@ -25,7 +26,7 @@ public/                 webbappen (publiceras som den är)
   index.html            appen (genereras av tools/make_index.py)
   data/index.json       alla turer (linjeväljaren)
   data/tours/*.json     en fil per tur: linjeform, hållplatser, berättelser, "titta ut"
-  audio/                inlästa berättelser (ElevenLabs)
+  audio/                inlästa turer (ElevenLabs), google/ (svenska) och piper-en/ (engelska)
   sw.js, manifest.webmanifest, icons/
 lib/
   vt.mjs                /api/vt – Västtrafik (Planera Resa v4, Störning v1), kräver nyckel
@@ -72,6 +73,9 @@ Applikationen i Västtrafiks utvecklarportal ska prenumerera på **Planera Resa 
 - Berättelser och "titta ut": `tools/places_gbg.json` (Göteborg) och `tools/content_sthlm.py`
   (Stockholm). Varje plats används automatiskt av alla linjer som passerar den.
 - Inlästa turer: `tools/voiced.json` (ljud i `public/audio/`).
+- Talsyntes: `tools/google_audio.py` spelar in nya svenska texter varje natt. Kräver hemligheten
+  `GOOGLE_TTS_KEY` i GitHub (en API-nyckel för Cloud Text-to-Speech). Gratiskvoten är 1 miljon tecken
+  per månad; allt svenskt är ca 1,1 miljoner, men varje natt spelas bara nya eller ändrade texter in.
 - Sidans kod: `tools/head.css.html` och `tools/body.html`, sedan `python3 tools/make_index.py`.
 - `tools/build*.py` och `tools/osmlib.py` är de äldre byggskripten som utgick från OpenStreetMap
   (används för de inlästa turerna).

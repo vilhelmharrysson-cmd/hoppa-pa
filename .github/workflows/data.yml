@@ -75,27 +75,20 @@ jobs:
         with:
           path: ~/.piper
           key: piper-voice-sv-en-v1
-      - name: Spela in berättelser som saknar ljud (Piper)
+      - name: Spela in nya svenska berättelser (Google, Aoede)
+        env:
+          GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
-          pip install --quiet piper-tts
-          mkdir -p ~/.piper && cd ~/.piper
-          base=https://huggingface.co/rhasspy/piper-voices/resolve/main/sv/sv_SE
-          if [ ! -f voice.onnx ]; then
-            # Lisa om den finns, annars NST
-            if curl -fsSL -o voice.onnx "$base/lisa/medium/sv_SE-lisa-medium.onnx" && curl -fsSL -o voice.onnx.json "$base/lisa/medium/sv_SE-lisa-medium.onnx.json"; then
-              echo "sv_SE-lisa-medium" > name.txt
-            else
-              curl -fsSL -o voice.onnx "$base/nst/medium/sv_SE-nst-medium.onnx"
-              curl -fsSL -o voice.onnx.json "$base/nst/medium/sv_SE-nst-medium.onnx.json"
-              echo "sv_SE-nst-medium" > name.txt
-            fi
+          if [ -z "$GOOGLE_TTS_KEY" ]; then
+            echo "::warning::GOOGLE_TTS_KEY saknas – nya svenska texter får inget ljud i natt"
+          else
+            python3 tools/google_audio.py --workers 4 || echo "::warning::Några svenska texter kunde inte spelas in – försöker igen i natt"
           fi
-          name=$(cat name.txt); cp voice.onnx "$name.onnx"; cp voice.onnx.json "$name.onnx.json"
-          echo "Röst: $name"
-          cd "$GITHUB_WORKSPACE"
-          python3 tools/piper_audio.py ~/.piper/"$name".onnx --workers 4
-          # engelska rösten
+      - name: Spela in engelska berättelser som saknar ljud (Piper)
+        run: |
+          pip install --quiet piper-tts
+          mkdir -p ~/.piper
           enb=https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/lessac/medium
           if [ ! -f ~/.piper/en_US-lessac-medium.onnx ]; then
             curl -fsSL -o ~/.piper/en_US-lessac-medium.onnx "$enb/en_US-lessac-medium.onnx"
@@ -106,7 +99,7 @@ jobs:
         run: |
           git config user.name "hoppa-pa databygge"
           git config user.email "actions@users.noreply.github.com"
-          git add public/data public/audio/piper public/audio/piper-en tools/places_extra.json
+          git add -A public/data public/audio/google public/audio/piper public/audio/piper-en tools/places_extra.json
           if git diff --cached --quiet; then
             echo "Inga ändringar i linjerna."
           else

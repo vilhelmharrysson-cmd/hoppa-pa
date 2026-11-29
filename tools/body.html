@@ -248,6 +248,18 @@
   </form>
 </dialog>
 
+<dialog id="langAsk" aria-labelledby="laH">
+  <div class="dlg va">
+    <h2 id="laH">Välkommen! · Welcome!</h2>
+    <p class="muted">Välj språk för appen och guiden. · Choose a language for the app and the guide.</p>
+    <div class="la-opts" id="laOpts">
+      <button type="button" class="va-btn" data-l="sv" lang="sv"><b>Svenska</b><small>Fortsätt på svenska</small></button>
+      <button type="button" class="va-btn" data-l="en" lang="en"><b>English</b><small>Continue in English</small></button>
+    </div>
+    <p class="muted small">Du kan byta under Inställningar. · You can change it in Settings.</p>
+  </div>
+</dialog>
+
 <dialog id="voiceAsk" aria-labelledby="vaH">
   <div class="dlg va">
     <h2 id="vaH">Hur vill du följa guiden?</h2>
@@ -453,9 +465,9 @@
   }
   function buildTabs(){
     const cities=[...new Set(DATA.tours.map(e=>e.city))];
-    segButtons($("cityPick"),cities.map(c=>[c,c]),pick.city,c=>{ pick.city=c; pick.mode=null; saveCity(c); buildTabs(); });
+    segButtons($("cityPick"),cities.map(c=>[c,LANG==="en"&&c==="Göteborg"?"Gothenburg":c]),pick.city,c=>{ pick.city=c; pick.mode=null; saveCity(c); buildTabs(); });
     const inCity=DATA.tours.filter(e=>e.city===pick.city || (e.cities||[]).includes(pick.city));
-    $("cityName").textContent=pick.city; buildFeatured(); buildRounds(); buildStamps();
+    $("cityName").textContent=LANG==="en"&&pick.city==="Göteborg"?"Gothenburg":pick.city; buildFeatured(); buildRounds(); buildStamps();
     const modes=["tram","bus","boat","train","flyg"].filter(m=>inCity.some(e=>e.mode===m));
     if(!modes.includes(pick.mode)) pick.mode=modes[0];
     segButtons($("modePick"),modes.map(m=>[m,MODE_LABEL[m]+" ("+new Set(inCity.filter(e=>e.mode===m).map(e=>e.group)).size+")"]),pick.mode,m=>{ pick.mode=m; buildTabs(); });
@@ -1691,7 +1703,7 @@
     pick.city=T.city; pick.mode=T.mode; buildTabs();
     buildDirs();
     paintNum($("signNum"),T.color);
-    $("cityName").textContent=T.city;
+    $("cityName").textContent=LANG==="en"&&T.city==="Göteborg"?"Gothenburg":T.city;
     putBadge($("signNum"),badgeOf(T));
     $("signTitle").textContent=nameOf(T)+(T.label?" · "+T.label:(T.tab?" · "+tabL(T.tab):""));
     $("signText").textContent=T.from+" → "+T.to+" · ca "+T.total+" min";
@@ -1943,6 +1955,16 @@
     ["#aboutH","text","How the guide works"],
   ];
   function applyLang(){
+    // första besöket: välj språk (telefonens språk står först)
+    let asked=null; try{ asked=localStorage.getItem("hp_lang"); }catch(e){ asked="?"; }
+    if(asked===null){
+      const d=$("langAsk"), box=$("laOpts");
+      if(LANG==="en") box.prepend(box.querySelector('[data-l="en"]'));
+      const pick=l=>{ try{ localStorage.setItem("hp_lang",l); }catch(e){} if(l==="en") hit("lang_en"); if(l!==LANG) location.reload(); else d.close(); };
+      box.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>pick(b.dataset.l)));
+      d.addEventListener("cancel",()=>{ try{ localStorage.setItem("hp_lang",LANG); }catch(e){} });
+      d.showModal(); box.querySelector("button").focus();
+    }
     document.querySelectorAll("#langPick2 button").forEach(b=>{ b.setAttribute("aria-pressed",b.dataset.lang===LANG?"true":"false");
       b.addEventListener("click",()=>{ if(b.dataset.lang===LANG) return; try{ localStorage.setItem("hp_lang",b.dataset.lang); }catch(e){} if(b.dataset.lang==="en") hit("lang_en"); location.reload(); }); });
     if(LANG!=="en") return;

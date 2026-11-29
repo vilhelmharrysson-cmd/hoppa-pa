@@ -69,6 +69,7 @@ jobs:
           python3 tools/flyg_build.py
           python3 tools/lines_index.py
           python3 tools/enrich.py
+          python3 tools/search_build.py
       - name: Hämta Piper-röst (cache)
         uses: actions/cache@v4
         with:

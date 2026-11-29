@@ -19,6 +19,33 @@ DATA = os.path.join(os.path.dirname(HERE), "public", "data")
 VERB = re.compile(r"^(se|gå till|gå|besök|titta på|ta en paus i|ta en paus vid|fika på|ät på|promenera (till|längs|runt|i)|"
                   r"bada (i|vid)|upplev|kika på|ta båten till|åk till)\s+", re.I)
 MAX_REFS = 10
+LEAD = re.compile(r"^(hitta|leta upp|spana in|titta (in|upp) (på|i)|hälsa på|klättra upp (till|på)|promenera( (på|genom|upp till|längs|runt))?|"
+                  r"prova \w+ (i|på)|fynda på|strosa (runt|genom|längs)|kika (in )?på|kolla \w+ i|bada (på|i|vid)|på bio på|en match på|"
+                  r"ner (till|mot)|nerför|runt i|förbi|genom|in i|ut på|upp till|besök)\s+", re.I)
+PREP = re.compile(r"\s+(från|sedd från|vid|i|på|med|längs|under|kring|över|mot|bakom)\s+(?=[a-zåäö0-9])")   # svans som börjar med gemen
+TAIL = re.compile(r"\s+(från|sedd från)\s+.*$")
+KEEP = {"till en annan värld", "flicka med fruktkorg", "mitt hjärta i världen", "colour by numbers", "himmelen av kub i tunnelbanan",
+        "trähästen havre och betong", "plaskis och badbollen", "bysis och bysistorget", "clas på hörnet", "de tre vingarna"}
+FIX = json.load(open(os.path.join(HERE, "search_names.json"), encoding="utf8")) if os.path.exists(os.path.join(HERE, "search_names.json")) else {}
+
+def place_names(raw):
+    """Beskrivande namn från tips och "titta ut" → ett eller flera rena platsnamn."""
+    raw = raw.strip()
+    if raw in FIX: return [x for x in FIX[raw] if x]
+    if raw.lower() in KEEP: return [raw]
+    n = LEAD.sub("", raw)
+    n = TAIL.sub("", n)
+    m = PREP.search(n)
+    if m: n = n[:m.start()]
+    # "Götaplatsen och Poseidon" → två platser; "sim- och ishall" och "och bad" (gemen) delas inte
+    parts = re.split(r"(?<!-)\s+och\s+", n)
+    out = [parts[0]] + [x for x in parts[1:] if x[:1].isupper()]
+    res = []
+    for x in out:
+        x = x.strip(" ,.")
+        if len(x) < 3: continue
+        res.append(x[0].upper() + x[1:])
+    return res
 
 def dist(a, b):
     return math.hypot((a[0] - b[0]) * 111320, (a[1] - b[1]) * 111320 * math.cos(math.radians(a[0])))
@@ -56,14 +83,15 @@ def main():
             add(s["name"], 0, t["city"], t["id"], i, guided, len(stops))
             for tp in s.get("tips") or []:
                 nm = clean_tip(tp[0])
-                if nm and nm.lower() != s["name"].lower(): add(nm, 1, t["city"], t["id"], i, guided, len(stops))
+                for x in (place_names(nm) if nm else []):
+                    if x.lower() != s["name"].lower(): add(x, 1, t["city"], t["id"], i, guided, len(stops))
         for L in t.get("looks") or []:
             title = re.sub(r"\s*\(.*?\)", "", L.get("title") or "").split(",")[0].strip()
             if not title or len(title) > 40: continue
             # kliv av vid hållplatsen närmast sevärdheten, men inte vid första hållplatsen
             si = min(range(1, len(stops)) or [0], key=lambda i: dist(pts[i], (L["lat"], L["lon"])))
             if dist(pts[si], (L["lat"], L["lon"])) > 2500: continue
-            add(title, 1, t["city"], t["id"], si, guided, len(stops))
+            for x in place_names(title): add(x, 1, t["city"], t["id"], si, guided, len(stops))
 
     out = []
     for name, kind, city, refs in places.values():

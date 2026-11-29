@@ -345,6 +345,18 @@ label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
 .va-btn b .ic{width:22px;height:22px;margin-right:8px}
 .live-ok .ic{color:var(--ok);width:.8em;height:.8em}
 .bell .ic{margin:0}
+.settings{gap:6px}
+.set-sec{display:grid;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.set-sec:first-of-type,.set-sec[hidden]+.set-sec{border-top:0;padding-top:4px}
+.set-sec h3{margin:0;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.set-sec .seg{display:flex;flex-wrap:wrap}
+.set-sec .seg button{display:inline-flex;align-items:center;gap:6px}
+.set-sec .seg .ic{margin:0;width:1.05em;height:1.05em}
+.set-links{gap:2px}
+.set-link{display:flex;align-items:center;gap:12px;width:100%;padding:12px 4px;border:0;background:none;color:var(--ink);font:inherit;font-weight:600;font-size:15px;text-align:left;text-decoration:none;cursor:pointer;border-radius:12px}
+.set-link:hover{background:var(--faint)}
+.set-link .ic{margin:0;width:20px;height:20px;color:var(--muted)}
+.home-top .iconbtn{flex-shrink:0}
 .events{display:flex;flex-direction:column;gap:8px;margin-top:6px}
 .events ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .events li>a,.events li>div{display:grid;grid-template-columns:1fr auto;gap:2px 10px;background:var(--surface);box-shadow:var(--shadow);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--ink);font-size:14px}
@@ -396,14 +408,15 @@ label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
 .look-mark rect{fill:var(--accent);stroke:var(--route);stroke-width:2}
 .gps-dot{fill:#2f7de1;stroke:#fff;stroke-width:3}
 </style>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l10.6-6.8a.8.8 0 0 0 0-1.4L9.2 4.5A.8.8 0 0 0 8 5.2z" fill="currentColor" stroke="none"/></symbol><symbol id="i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="5" width="4" height="14" rx="1.2" fill="currentColor" stroke="none"/><rect x="13.5" y="5" width="4" height="14" rx="1.2" fill="currentColor" stroke="none"/></symbol><symbol id="i-stop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2.5" fill="currentColor" stroke="none"/></symbol><symbol id="i-rotate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 4.5v4h4"/></symbol><symbol id="i-volume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5.5 6.8 9H4v6h2.8l4.2 3.5z"/><path d="M15.3 9a4.5 4.5 0 0 1 0 6"/><path d="M18.2 6.2a8.5 8.5 0 0 1 0 11.6"/></symbol><symbol id="i-mute" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5.5 6.8 9H4v6h2.8l4.2 3.5z"/><path d="m15.5 9.5 5 5m0-5-5 5"/></symbol><symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.2 16.5V11a5.8 5.8 0 0 1 11.6 0v5.5l1.7 1.8h-15z"/><path d="M10 20.8a2.2 2.2 0 0 0 4 0"/></symbol><symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19.5h3.8L19 8.8a2.7 2.7 0 0 0-3.8-3.8L4.5 15.7z"/><path d="m13.8 6.4 3.8 3.8"/></symbol><symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9.3 4v16M14.7 4v16M4 9.3h16M4 14.7h16"/></symbol><symbol id="i-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h8.5M17.5 7H20M4 17h2.5M11.5 17H20"/><circle cx="15" cy="7" r="2.3"/><circle cx="9" cy="17" r="2.3"/></symbol><symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol><symbol id="i-back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5.5"/><path d="m11 6-6 6 6 6"/></symbol><symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h14"/><path d="m14.5 5 3.5 3.5-3.5 3.5"/><path d="M20 15.5H6"/><path d="m9.5 12-3.5 3.5L9.5 19"/></symbol><symbol id="i-locate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/></symbol><symbol id="i-radar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1.8" fill="currentColor"/><path d="M8.3 8.3a5.2 5.2 0 0 0 0 7.4M15.7 8.3a5.2 5.2 0 0 1 0 7.4"/><path d="M5.4 5.4a9.3 9.3 0 0 0 0 13.2M18.6 5.4a9.3 9.3 0 0 1 0 13.2"/></symbol><symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 0 1 13 0c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol><symbol id="i-headphones" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 15.5V12a7.5 7.5 0 0 1 15 0v3.5"/><rect x="3.5" y="13.5" width="4.5" height="7" rx="1.8"/><rect x="16" y="13.5" width="4.5" height="7" rx="1.8"/></symbol><symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.8C10 5.2 7 4.7 4 5.1v13.2c3-.4 6 .1 8 1.7 2-1.6 5-2.1 8-1.7V5.1c-3-.4-6 .1-8 1.7z"/><path d="M12 6.8V20"/></symbol><symbol id="i-battery" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7.5" width="16" height="9" rx="2.5"/><path d="M21.5 10.5v3"/><path d="M6.5 10.5v3M9.7 10.5v3"/></symbol><symbol id="i-smile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M8.7 14.2a4 4 0 0 0 6.6 0"/><path d="M9.3 9.8h.01M14.7 9.8h.01" stroke-width="2.6"/></symbol><symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15.5v-1.7l-7.5-4.8V4.6a1.5 1.5 0 0 0-3 0V9L3 13.8v1.7l7.5-2.3v4.7l-2.2 1.6v1.4l3.7-1 3.7 1v-1.4l-2.2-1.6v-4.7z" fill="currentColor" stroke="none"/></symbol><symbol id="i-train" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="3" width="13" height="13.5" rx="3.5"/><path d="M5.5 10h13"/><path d="M9 13.4h.01M15 13.4h.01" stroke-width="2.6"/><path d="m8.5 16.5-2.5 4.5M15.5 16.5l2.5 4.5"/></symbol><symbol id="i-walk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="4.3" r="1.9" fill="currentColor" stroke="none"/><path d="m10.5 21 2-5.5 2.5 2.4V21"/><path d="m12.5 15.5-.9-5.7 3.2 2.5 3 .7"/><path d="M11.6 9.8 8.2 11.5 7.5 15"/></symbol><symbol id="i-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5a2 2 0 0 1-2 2H9.5L5 20V6a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2z"/></symbol><symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></symbol><symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" fill="currentColor"/></symbol><symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 4.5 2.9 17.4A2 2 0 0 0 4.6 20.4h14.8a2 2 0 0 0 1.7-3L13.7 4.5a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4.5"/><path d="M12 17h.01" stroke-width="2.6"/></symbol><symbol id="i-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/></symbol><symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14.5V4"/><path d="m7.8 8 4.2-4.2L16.2 8"/><path d="M5 12.5V18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5.5"/></symbol><symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.8"/><path d="M12 11v5.3"/><path d="M12 7.8h.01" stroke-width="2.6"/></symbol><symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></symbol><symbol id="i-live" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none"/></symbol></defs></svg>
+<script>try{var t=localStorage.getItem("hp_theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l10.6-6.8a.8.8 0 0 0 0-1.4L9.2 4.5A.8.8 0 0 0 8 5.2z" fill="currentColor" stroke="none"/></symbol><symbol id="i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="5" width="4" height="14" rx="1.2" fill="currentColor" stroke="none"/><rect x="13.5" y="5" width="4" height="14" rx="1.2" fill="currentColor" stroke="none"/></symbol><symbol id="i-stop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2.5" fill="currentColor" stroke="none"/></symbol><symbol id="i-rotate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 4.5v4h4"/></symbol><symbol id="i-volume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5.5 6.8 9H4v6h2.8l4.2 3.5z"/><path d="M15.3 9a4.5 4.5 0 0 1 0 6"/><path d="M18.2 6.2a8.5 8.5 0 0 1 0 11.6"/></symbol><symbol id="i-mute" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5.5 6.8 9H4v6h2.8l4.2 3.5z"/><path d="m15.5 9.5 5 5m0-5-5 5"/></symbol><symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.2 16.5V11a5.8 5.8 0 0 1 11.6 0v5.5l1.7 1.8h-15z"/><path d="M10 20.8a2.2 2.2 0 0 0 4 0"/></symbol><symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19.5h3.8L19 8.8a2.7 2.7 0 0 0-3.8-3.8L4.5 15.7z"/><path d="m13.8 6.4 3.8 3.8"/></symbol><symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9.3 4v16M14.7 4v16M4 9.3h16M4 14.7h16"/></symbol><symbol id="i-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18.80 10.34 L21.10 10.63 L21.10 13.37 L18.80 13.66 L17.98 15.63 L19.40 17.46 L17.46 19.40 L15.63 17.98 L13.66 18.80 L13.37 21.10 L10.63 21.10 L10.34 18.80 L8.37 17.98 L6.54 19.40 L4.60 17.46 L6.02 15.63 L5.20 13.66 L2.90 13.37 L2.90 10.63 L5.20 10.34 L6.02 8.37 L4.60 6.54 L6.54 4.60 L8.37 6.02 L10.34 5.20 L10.63 2.90 L13.37 2.90 L13.66 5.20 L15.63 6.02 L17.46 4.60 L19.40 6.54 L17.98 8.37Z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol><symbol id="i-back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5.5"/><path d="m11 6-6 6 6 6"/></symbol><symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h14"/><path d="m14.5 5 3.5 3.5-3.5 3.5"/><path d="M20 15.5H6"/><path d="m9.5 12-3.5 3.5L9.5 19"/></symbol><symbol id="i-locate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/></symbol><symbol id="i-radar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1.8" fill="currentColor"/><path d="M8.3 8.3a5.2 5.2 0 0 0 0 7.4M15.7 8.3a5.2 5.2 0 0 1 0 7.4"/><path d="M5.4 5.4a9.3 9.3 0 0 0 0 13.2M18.6 5.4a9.3 9.3 0 0 1 0 13.2"/></symbol><symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 0 1 13 0c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol><symbol id="i-headphones" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 15.5V12a7.5 7.5 0 0 1 15 0v3.5"/><rect x="3.5" y="13.5" width="4.5" height="7" rx="1.8"/><rect x="16" y="13.5" width="4.5" height="7" rx="1.8"/></symbol><symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.8C10 5.2 7 4.7 4 5.1v13.2c3-.4 6 .1 8 1.7 2-1.6 5-2.1 8-1.7V5.1c-3-.4-6 .1-8 1.7z"/><path d="M12 6.8V20"/></symbol><symbol id="i-battery" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7.5" width="16" height="9" rx="2.5"/><path d="M21.5 10.5v3"/><path d="M6.5 10.5v3M9.7 10.5v3"/></symbol><symbol id="i-smile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M8.7 14.2a4 4 0 0 0 6.6 0"/><path d="M9.3 9.8h.01M14.7 9.8h.01" stroke-width="2.6"/></symbol><symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15.5v-1.7l-7.5-4.8V4.6a1.5 1.5 0 0 0-3 0V9L3 13.8v1.7l7.5-2.3v4.7l-2.2 1.6v1.4l3.7-1 3.7 1v-1.4l-2.2-1.6v-4.7z" fill="currentColor" stroke="none"/></symbol><symbol id="i-train" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="3" width="13" height="13.5" rx="3.5"/><path d="M5.5 10h13"/><path d="M9 13.4h.01M15 13.4h.01" stroke-width="2.6"/><path d="m8.5 16.5-2.5 4.5M15.5 16.5l2.5 4.5"/></symbol><symbol id="i-walk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="4.3" r="1.9" fill="currentColor" stroke="none"/><path d="m10.5 21 2-5.5 2.5 2.4V21"/><path d="m12.5 15.5-.9-5.7 3.2 2.5 3 .7"/><path d="M11.6 9.8 8.2 11.5 7.5 15"/></symbol><symbol id="i-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5a2 2 0 0 1-2 2H9.5L5 20V6a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2z"/></symbol><symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></symbol><symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" fill="currentColor"/></symbol><symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 4.5 2.9 17.4A2 2 0 0 0 4.6 20.4h14.8a2 2 0 0 0 1.7-3L13.7 4.5a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4.5"/><path d="M12 17h.01" stroke-width="2.6"/></symbol><symbol id="i-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/></symbol><symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14.5V4"/><path d="m7.8 8 4.2-4.2L16.2 8"/><path d="M5 12.5V18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5.5"/></symbol><symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.8"/><path d="M12 11v5.3"/><path d="M12 7.8h.01" stroke-width="2.6"/></symbol><symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></symbol><symbol id="i-live" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none"/></symbol></defs></svg>
 <!-- ================= Startsidan ================= -->
 <main class="home" id="home">
   <div class="home-top">
     <span class="logo"><i><svg class="ic" aria-hidden="true"><use href="#i-logo"/></svg></i>Hoppa på</span>
     <div class="top-right">
       <div class="seg" role="group" aria-label="Stad" id="cityPick"></div>
-      <div class="seg lang" role="group" aria-label="Språk / Language" id="langPick"><button type="button" data-lang="sv">SV</button><button type="button" data-lang="en">EN</button></div>
+      <button class="iconbtn" type="button" id="homeSettings" aria-label="Inställningar"><svg class="ic" aria-hidden="true"><use href="#i-settings"/></svg></button>
     </div>
   </div>
   <div class="hero">
@@ -480,7 +493,7 @@ label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
       <div style="min-width:0"><b id="signTitle">Laddar…</b><small><span class="swap" id="signSwap" hidden><svg class="ic" aria-hidden="true"><use href="#i-swap"/></svg></span> <span id="signText"></span></small></div>
     </div>
     <button class="iconbtn" type="button" id="shareBtn" aria-label="Dela turen"><svg class="ic" aria-hidden="true"><use href="#i-share"/></svg></button>
-    <button class="iconbtn" type="button" data-about aria-label="Så fungerar guiden"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg></button>
+    <button class="iconbtn" type="button" id="settingsBtn" aria-label="Inställningar"><svg class="ic" aria-hidden="true"><use href="#i-settings"/></svg></button>
   </header>
   <details class="alerts" id="alerts" hidden aria-live="polite">
     <summary id="alertsTitle">Trafikstörningar</summary>
@@ -569,50 +582,79 @@ label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
   <div class="dock" role="group" aria-label="Uppspelning">
     <button class="play" id="play" type="button"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Starta</button>
     <div class="info"><span class="chip" id="status">Redo att åka</span><span class="clock" id="clock">00:00</span></div>
-    <button class="iconbtn" type="button" id="settingsBtn" aria-label="Inställningar"><svg class="ic" aria-hidden="true"><use href="#i-settings"/></svg></button>
   </div>
 </div>
 
 <!-- ================= Dialoger ================= -->
 <dialog id="settings" aria-labelledby="setH">
-  <form method="dialog" class="dlg">
+  <form method="dialog" class="dlg settings">
     <div class="dlg-head"><h2 id="setH">Inställningar</h2><button class="iconbtn" value="close" aria-label="Stäng"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
-    <div class="field"><span>Hur ska guiden följa med?</span>
-      <div class="seg" role="group" aria-label="Läge">
-        <button type="button" id="modeSim" aria-pressed="true">Simulera resan</button>
-        <button type="button" id="modeGps" aria-pressed="false">Min position (GPS)</button>
+
+    <section class="set-sec" id="tourSet">
+      <h3 id="tourSetH">Den här turen</h3>
+      <div class="field"><span id="modeLbl">Hur ska guiden följa med?</span>
+        <div class="seg" role="group" aria-label="Läge">
+          <button type="button" id="modeSim" aria-pressed="true">Simulera resan</button>
+          <button type="button" id="modeGps" aria-pressed="false">Min position (GPS)</button>
+        </div>
       </div>
-    </div>
-    <label class="field" id="speedGroup"><span>Tempo i simuleringen</span>
-      <select id="speed">
-        <option value="1">Verklig tid</option>
-        <option value="10" selected>Demo 10×</option>
-        <option value="30">Snabb 30×</option>
-      </select>
-    </label>
-    <div class="field" id="kidsField"><span>Berättelser</span>
-      <div class="seg" role="group" aria-label="Barnläge">
-        <button type="button" id="kidsOff" aria-pressed="true">Vanliga</button>
-        <button type="button" id="kidsOn" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-smile"/></svg>Barnläge</button>
+      <label class="field" id="speedGroup"><span>Tempo i simuleringen</span>
+        <select id="speed">
+          <option value="1">Verklig tid</option>
+          <option value="10" selected>Demo 10×</option>
+          <option value="30">Snabb 30×</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="set-sec">
+      <h3 id="guideSetH">Guiden</h3>
+      <div class="field"><span id="voiceLbl">Ljud</span>
+        <div class="seg" role="group" aria-label="Ljud">
+          <button type="button" id="voiceListen" aria-pressed="true"><svg class="ic" aria-hidden="true"><use href="#i-headphones"/></svg><span id="voiceListenL">Lyssna</span></button>
+          <button type="button" id="voiceRead" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><span id="voiceReadL">Läsa</span></button>
+        </div>
+        <small class="muted" id="voiceNote"></small>
+        <select id="voice" hidden aria-hidden="true" tabindex="-1">
+          <option value="guide" selected id="guideOpt">Guiden</option>
+          <option value="off">Bara text</option>
+        </select>
       </div>
-      <small class="muted">Barnläge: kortare berättelser med spana-uppdrag, på de hållplatser som har det.</small>
-    </div>
-    <div class="field" id="saveField"><span id="saveLbl">Sparläge</span>
-      <div class="seg" role="group" aria-label="Sparläge">
-        <button type="button" id="saveOff" aria-pressed="true">Av</button>
-        <button type="button" id="saveOn" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-battery"/></svg>På</button>
+      <div class="field" id="kidsField"><span>Berättelser</span>
+        <div class="seg" role="group" aria-label="Barnläge">
+          <button type="button" id="kidsOff" aria-pressed="true">Vanliga</button>
+          <button type="button" id="kidsOn" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-smile"/></svg>Barnläge</button>
+        </div>
+        <small class="muted">Barnläge: kortare berättelser med spana-uppdrag, på de hållplatser som har det.</small>
       </div>
-      <small class="muted" id="saveHelp">Skärmen blir svart när du inte rör telefonen. Guiden fortsätter, och tryck tar fram appen igen.</small>
-    </div>
-    <div class="field"><span id="langLbl">Språk / Language</span>
-      <div class="seg" role="group" aria-label="Språk / Language" id="langPick2"><button type="button" data-lang="sv">Svenska</button><button type="button" data-lang="en">English</button></div>
-    </div>
-    <label class="field"><span>Ljud</span>
-      <select id="voice">
-        <option value="guide" selected id="guideOpt">Guiden</option>
-        <option value="off">Bara text</option>
-      </select>
-    </label>
+    </section>
+
+    <section class="set-sec">
+      <h3 id="appSetH">Appen</h3>
+      <div class="field"><span id="langLbl">Språk / Language</span>
+        <div class="seg" role="group" aria-label="Språk / Language" id="langPick2"><button type="button" data-lang="sv">Svenska</button><button type="button" data-lang="en">English</button></div>
+      </div>
+      <div class="field"><span id="themeLbl">Utseende</span>
+        <div class="seg" role="group" aria-label="Utseende" id="themePick">
+          <button type="button" data-theme-v="auto" id="themeAuto">Som telefonen</button>
+          <button type="button" data-theme-v="light" id="themeLight">Ljust</button>
+          <button type="button" data-theme-v="dark" id="themeDark">Mörkt</button>
+        </div>
+      </div>
+      <div class="field" id="saveField"><span id="saveLbl">Sparläge</span>
+        <div class="seg" role="group" aria-label="Sparläge">
+          <button type="button" id="saveOff" aria-pressed="true">Av</button>
+          <button type="button" id="saveOn" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-battery"/></svg>På</button>
+        </div>
+        <small class="muted" id="saveHelp">Skärmen blir svart när du inte rör telefonen. Guiden fortsätter, och tryck tar fram appen igen.</small>
+      </div>
+    </section>
+
+    <section class="set-sec set-links">
+      <button type="button" class="set-link" id="setStamps"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><span id="setStampsL">Mitt stämpelhäfte</span></button>
+      <button type="button" class="set-link" data-about id="setAbout"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span id="setAboutL">Så fungerar guiden</span></button>
+      <a class="set-link" href="/bidra.html" id="setBidra"><svg class="ic" aria-hidden="true"><use href="#i-pen"/></svg><span id="setBidraL">Bli lokal berättare</span></a>
+    </section>
   </form>
 </dialog>
 
@@ -714,7 +756,7 @@ label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
   // ---- Språk: svenska eller engelska (väljs automatiskt efter telefonens språk, kan ändras) ----
   const LANG=(()=>{ try{ const s=localStorage.getItem("hp_lang"); if(s==="sv"||s==="en") return s; }catch(e){} return /^(sv|nb|nn|no|da)/i.test(navigator.language||"sv")?"sv":"en"; })();
   const EN_UI={"Barnläge": "Kids mode", "Byta färdriktning till ": "Switch direction to ", "Nästa: ": "Next: ", "ca ": "approx. ", "Ungefär ": "About ", " min kvar till ": " min to ", "Snart framme.": "Almost there.", "Härnäst: ": "Coming up: ", "något att titta på": "something to look at", " om ca ": " in about ", "På väg mot ": "On the way to ", "Snart framme": "Almost there", "På väg": "On the way", "Det guiden berättat": "What the guide has told you", "Lyssna igen": "Listen again", "flygbussen": "the airport coach", "flygbuss": "airport coach", "linje ": "line ", "Fordonet bredvid dig enligt SL:s realtid": "The vehicle next to you, according to SL real-time data", "Flygbuss": "Airport coach", "Nästa flygbussar från ": "Next airport coaches from ", "Alla rundor": "All routes", " om ": " in ", " nu": " now", "Sitter du på någon av de här?": "Are you on one of these?", "Det ser ut som någon av de här. Välj rätt: ": "It looks like one of these. Pick the right one: ", " möjliga": " possible", " – åk vidare så blir de färre.": " – keep riding and the list gets shorter.", "Ingen linje går precis här. Väntar på att du ska åka…": "No line runs right here. Waiting for you to start moving…", "Snart till höger": "Coming up on your right", "Snart till vänster": "Coming up on your left", "Snett framåt till höger": "Ahead to the right", "Snett framåt till vänster": "Ahead to the left", "Snett bakåt till höger": "Behind you to the right", "Snett bakåt till vänster": "Behind you to the left", "Titta rakt fram": "Look straight ahead", "Titta bakåt": "Look behind you", "Titta åt höger": "Look right", "Titta åt vänster": "Look left", "Du sitter baklänges": "You're facing backwards", "Du sitter i sidled": "You're sitting sideways", "Tryck om du åker med det här tåget": "Tap if you are on this train", "Tryck på ditt tåg så följer guiden det och visar förseningar.": "Tap your train and the guide follows it and shows delays.", "Inställt vid ": "Cancelled at ", "Ankomst ": "Arriving ", " (i tid)": " (on time)", "Från ": "From ", ", ny tid ": ", now ", "Om tåget": "About the train", "Om ditt tåg": "About your train", "Du verkar åka åt andra hållet, så jag bytte till turen mot ": "You seem to be travelling the other way, so I switched to the tour towards ", "Nästa tåg från ": "Next trains from ", "Inga avgångar de närmaste timmarna.": "No departures in the next few hours.", " · spår ": " · track ", "ny tid ": "now ", "Tåg": "Train", "Dagstur": "Day trip", "Tema": "Theme", "Temarunda": "Themed route", " · linje ": " · line ", "Starta ›": "Start ›", "Kliv på vid ": "Board at ", ". Jag säger till före ": ". I'll alert you before ", ", där du ska kliva av.": ", where you get off.", " till ": " to ", "Guiden": "Guide", "Bara text": "Text only", "Sparad offline": "Saved offline", "titta ut": "look out", "mot ": "to ", " mot ": " to ", "Kunde inte läsa positionen just nu.": "Couldn't read your position right now.", "Kopierad": "Copied", "Hoppa på finns i Göteborg och Stockholm. Du är ": "Hoppa på is available in Gothenburg and Stockholm. You are ", "Guiden ": "Guide ", "Den här enheten saknar platstjänster.": "This device has no location services.", " km från närmaste stad.": " km from the nearest city.", "Säger till före ": "Alerting before ", "Säg till före": "Alert me before", "Jag säger till när vi närmar oss ": "I'll alert you when we approach ", "Medan vi åker: läs mer om ": "While we ride: read more about ", "Spara offline": "Save offline", "Paus": "Pause", "Sparad offline – fungerar utan nät": "Saved offline – works without internet", "Sparad (": "Saved (", "Starta": "Start", "Starta GPS": "Start GPS", "Fortsätt": "Continue", "Stoppa": "Stop", "Igen": "Again", "Åk en bit så känner jag av linjen… ": "Ride a little and I'll detect the line… ", "startar guiden med GPS": "starts the guide with GPS", "okänd": "unknown", "Väntas vid ": "Expected at ", "Väntar på bättre GPS-signal (±": "Waiting for a better GPS signal (±", "Väntar på GPS": "Waiting for GPS", "Vid ": "At ", "Tryck på Starta med GPS när du är vid en hållplats längs linjen.": "Tap Start GPS when you're at a stop along the line.", "Trafikstörningar på linje ": "Service disruptions on line ", "Titta ut: ": "Look out: ", "Tips från en resenär": "Tip from a traveller", "Tillåt platsåtkomst för att se linjer nära dig.": "Allow location access to see lines near you.", "Tillåt platsåtkomst för att känna av linjen.": "Allow location access to detect the line.", "Tack! Vi läser allt som kommer in.": "Thank you! We read everything that comes in.", "Söker resa till ": "Searching for a trip to ", "Söker din position…": "Finding your position…", "Söker din position… Ha telefonen framme, så hålls skärmen tänd.": "Finding your position… Keep the phone out and the screen stays on.", "Säg till före ": "Alert me before ", "Sparar… ": "Saving… ", "Skriv lite mer först.": "Please write a little more first.", "Skickar…": "Sending…", "Reseplaneraren finns i webbappen.": "The journey planner is available in the web app.", "Redo att åka": "Ready to ride", "Platsåtkomst nekades. Den här förhandsvisningen får inte läsa din position, men webbappen kan det. Där tillåter du platsåtkomst när webbläsaren frågar.": "Location access was denied. Allow location access when your browser asks.", "Om du kliver av vid ": "If you get off at ", "Nästa hållplats: ": "Next stop: ", "Närmast: ": "Nearest: ", "Mot ": "Towards ", "Läs mer om ": "Read more about ", "Linjedragning och hållplatser: © OpenStreetMaps bidragsgivare (ODbL), ": "Routes and stops: © OpenStreetMap contributors (ODbL), ", "Letar efter linjer som stämmer… ": "Looking for matching lines… ", "Laddar linjerna i ": "Loading the lines in ", "Kunde inte söka resa just nu.": "Couldn't search for a trip right now.", "Kunde inte spara – försök igen": "Couldn't save – try again", "Kunde inte skicka just nu (": "Couldn't send right now (", "Kunde inte läsa din position just nu.": "Couldn't read your position right now.", "Kunde inte ladda turerna. Ladda om sidan.": "Couldn't load the tours. Reload the page.", "Kunde inte ladda turen. Försök igen.": "Couldn't load the tour. Try again.", "Kunde inte ladda linjerna. Försök igen.": "Couldn't load the lines. Try again.", "Kunde inte hämta avgångar just nu.": "Couldn't fetch departures right now.", "Kunde inte hämta avgångar just nu. Funktionen fungerar i webbappen, inte i förhandsvisningen.": "Couldn't fetch departures right now.", "Kopiera länk": "Copy link", "Karta över ": "Map of ", "Inställd": "Cancelled", "Ingen röst än": "No voice yet", "Ingen position ännu. Gå gärna utomhus eller närmare ett fönster.": "No position yet. Try going outside or closer to a window.", "Ingen linje matchar.": "No line matches.", "Inga turer avgår från hållplatserna nära dig den närmaste halvtimmen.": "No tours leave from stops near you in the next half hour.", "Inga avgångar den närmaste timmen.": "No departures in the next hour.", "Hämtar avgångar nära dig…": "Fetching departures near you…", "Hämtar avgångar från ": "Fetching departures from ", "Hoppa på: ": "Hoppa på: ", "Hoppa på igen": "Hop back on", "Hoppa av här": "Hop off here", "Hittar ingen linje som stämmer med sträckan. Fortsätter att lyssna…": "No line matches the route yet. Still listening…", "Hittade ingen resa just nu.": "No trip found right now.", "Guidad hållplats ": "Guided stop ", " av ": " of ", "GPS aktiv · noggrannhet ±": "GPS active · accuracy ±", "Förr": "Then", "Foto: ": "Photo: ", "Framme ": "Arrive ", "Framme": "Arrived", "Avstigen": "Hopped off", "Du är ": "You are ", "Du har klivit av vid ": "You got off at ", "Det ser ut som någon av de här. Välj rätt:": "It looks like one of these. Pick the right one:", "Det ser ut som att du åker med:": "It looks like you're riding:", "Datorröst (": "Computer voice (", "Dags att kliva av": "Time to get off", "Avgångar i realtid finns i webbappen.": "Real-time departures are available in the web app.", ". Tryck på en linje för att starta turen.": ". Tap a line to start the tour.", ". Telefonen vibrerar och guiden säger till.": ". The phone vibrates and the guide tells you.", ". Ta dig till en hållplats längs linjen och kliv på mot ": ". Go to a stop on the line and board towards ", ". Nästa ": ". The next ", ". Kontrollera mot ": ". Check with ", ". Kliv på linje ": ". Board line ", ". Dags att kliva av.": ". Time to get off.", " – en guidad tur med ": " – a guided tour with ", " · läge ": " · stand ", " tips": " tips", " på linje ": " on line ", " m hittills.": " m so far.", " kommer om några minuter. Tryck på Hoppa på igen när du vill fortsätta.": " comes in a few minutes. Tap Hop back on when you want to continue.", " före lansering.": " before launch.", " från linje ": " from line ", " filer saknas)": " files missing)", " enligt realtid": " according to real-time data", " där.": " there.", " berättelser.": " stories.", " berättelser · ": " stories · ", " berättelser": " stories", " (tidtabell)": " (timetable)", "Nästa avgångar med ": "Next departures with ", " från ": " from ", "Så kommer du till ": "How to get to ", " och turen": " and the tour", "Inget fordon på väg in enligt ": "No vehicle approaching according to ", "Du har klivit av – passa på": "You've hopped off – make the most of it", "Källa: Wikipedia – ": "Source: Wikipedia (Swedish) – ", "Visa vägen ↗": "Directions ↗", " promenad. Öppna vägbeskrivning i kartan": " walk. Open directions in maps", "Säg till före avstigning": "Alert before getting off", "Läs mer": "Read more", "Hämtar…": "Loading…", "Fel": "Error", "Spårvagn": "Tram", "Buss": "Bus", "Båt": "Boat", "Söker…": "Searching…", "Avbryt": "Cancel", "Kunde inte hämta linjerna just nu.": "Couldn't fetch the lines right now.", "Ingen linje i närheten än.": "No line nearby yet."};
-  Object.assign(EN_UI,{"Sparläge på. Skärmen blir svart när du inte rör telefonen.":"Battery saver on. The screen goes black when you're not touching the phone.","Batteriet är på ":"Battery at ","Ny stämpel: ":"New stamp: ","Guldstämpel! Du har åkt hela ":"Gold stamp! You've ridden the whole of ","Västra stambanan":"Western Main Line","stämpel":"stamp","stämplar":"stamps","guld":"gold","Samla en stämpel för varje linje du åker":"Collect a stamp for every line you ride","linjer":"lines","linje":"line","tåget":"the train","Berättelsen":"Your story","Ditt meddelande":"Your message","Berättelsen behöver vara minst 80 tecken.":"The story needs at least 80 characters.","Fyll i rubrik och vem som berättar.":"Add a headline and who is telling it.","Kryssa i rutan om att texten får visas.":"Tick the box to agree that the text may be shown.","Lokal berättare":"Local storyteller","Berättat av ":"Told by ","Läs mer hos ":"Read more at ","I dag":"Today","Pågår till ":"On until ","Källa: ":"Source: ","hållplatser":"stops","Spårvagnar":"Trams","Båtar":"Boats","Flygbussarna":"Flygbussarna airport coaches","Tåg":"Train","Bussar":"Buses","i":"in","hela sträckan":"the whole way","en bit":"part of the way"});
+  Object.assign(EN_UI,{"Sparläge på. Skärmen blir svart när du inte rör telefonen.":"Battery saver on. The screen goes black when you're not touching the phone.","Batteriet är på ":"Battery at ","Ny stämpel: ":"New stamp: ","Guldstämpel! Du har åkt hela ":"Gold stamp! You've ridden the whole of ","Västra stambanan":"Western Main Line","stämpel":"stamp","stämplar":"stamps","guld":"gold","Samla en stämpel för varje linje du åker":"Collect a stamp for every line you ride","linjer":"lines","linje":"line","Den här turen har ingen inläst röst än, så texten visas.":"This tour has no recorded voice yet, so the text is shown.","Texten kommer i god tid före varje hållplats.":"The text appears well before each stop.","Med hörlurar kan du titta ut medan guiden berättar.":"With headphones you can look out while the guide talks.","tåget":"the train","Berättelsen":"Your story","Ditt meddelande":"Your message","Berättelsen behöver vara minst 80 tecken.":"The story needs at least 80 characters.","Fyll i rubrik och vem som berättar.":"Add a headline and who is telling it.","Kryssa i rutan om att texten får visas.":"Tick the box to agree that the text may be shown.","Lokal berättare":"Local storyteller","Berättat av ":"Told by ","Läs mer hos ":"Read more at ","I dag":"Today","Pågår till ":"On until ","Källa: ":"Source: ","hållplatser":"stops","Spårvagnar":"Trams","Båtar":"Boats","Flygbussarna":"Flygbussarna airport coaches","Tåg":"Train","Bussar":"Buses","i":"in","hela sträckan":"the whole way","en bit":"part of the way"});
   const tr=s=>LANG==="en" && EN_UI[s]!==undefined ? EN_UI[s] : s;
   const VEH={"spårvagn":"tram","buss":"bus","båt":"boat","vagn":"tram","tåg":"train","flygbuss":"airport coach"};
   const vL=s=>LANG==="en" ? (VEH[s]||s) : s;
@@ -983,7 +1025,7 @@ label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
     return a ? a==="dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
   }
   function initGL(){
-    const style="https://tiles.openfreemap.org/styles/"+(isDark()?"dark":"positron");
+    const style="https://tiles.openfreemap.org/styles/"+(isDark()?"dark":"positron"); GL.style=style;
     let map;
     try{ map=new maplibregl.Map({container:"mapgl",style,center:[11.97,57.70],zoom:11,attributionControl:{compact:true},cooperativeGestures:false}); }
     catch(e){ return; }
@@ -2022,7 +2064,8 @@ label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
   $("speed").addEventListener("change",e=>{ S.speed=Number(e.target.value)||10; });
   $("voice").addEventListener("change",e=>{
     const v=e.target.value; voicePrefSet(v);
-    if(S.started && v!==S.voice) hit(v==="off"?"voice_off":"voice_on",T.id);
+    if(T && S.started && v!==S.voice) hit(v==="off"?"voice_off":"voice_on",T.id);
+    if(!T) return;
     S.voice=(T.guide||T.tts||(LANG==="en"&&T.stops.some(st=>st.audio_en))) ? v : "off"; stopNarr(); render(); });
   // ---- Lyssna eller läsa: frågas första gången man startar en tur med röst, och mäts (anonymt) ----
   function voicePref(){ try{ const v=localStorage.getItem("hp_voice"); return v==="guide"||v==="off" ? v : null; }catch(e){ return null; } }
@@ -2255,6 +2298,11 @@ label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
     ["#roundH","text","Ready-made routes"],
     ["#stampH","text","My stamp book"],
     ["#evH","text","Happening nearby"],
+    ["#tourSetH","text","This tour"],["#modeLbl","text","How should the guide follow you?"],["#guideSetH","text","The guide"],["#appSetH","text","The app"],
+    ["#voiceListenL","text","Listen"],["#voiceReadL","text","Read"],["#themeLbl","text","Appearance"],
+    ["#themeAuto","text","Match phone"],["#themeLight","text","Light"],["#themeDark","text","Dark"],
+    ["#setStampsL","text","My stamp book"],["#setAboutL","text","How the guide works"],["#setBidraL","text","Become a local storyteller"],
+    ["#homeSettings","aria-label","Settings"],["#settingsBtn","aria-label","Settings"],
     ["#vaH","text","How would you like to follow the guide?"],
     ["#vaL1","text","Listen"],["#vaL2","text","I have headphones. The guide talks and you look out of the window."],
     ["#vaR1","text","Read"],["#vaR2","text","No sound. The text appears well before each stop."],
@@ -2305,7 +2353,7 @@ label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
     ["#aboutH","text","How the guide works"],
   ];
   function applyLang(){
-    document.querySelectorAll("#langPick button,#langPick2 button").forEach(b=>{ b.setAttribute("aria-pressed",b.dataset.lang===LANG?"true":"false");
+    document.querySelectorAll("#langPick2 button").forEach(b=>{ b.setAttribute("aria-pressed",b.dataset.lang===LANG?"true":"false");
       b.addEventListener("click",()=>{ if(b.dataset.lang===LANG) return; try{ localStorage.setItem("hp_lang",b.dataset.lang); }catch(e){} if(b.dataset.lang==="en") hit("lang_en"); location.reload(); }); });
     if(LANG!=="en") return;
     STATIC_EN.forEach(([sel,prop,val])=>document.querySelectorAll(sel).forEach(el=>{ if(prop==="text") el.textContent=val; else if(prop==="ico"){ const [n,t]=val.split("|"); label(el,n,t); } else if(prop==="html") el.innerHTML=val; else el.setAttribute(prop,val); }));
@@ -2313,7 +2361,7 @@ label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
     const fb=document.querySelectorAll("#feedback .field > span"); if(fb[0]) fb[0].textContent="What is it about?"; if(fb[1]) fb[1].textContent="Your message"; if(fb[2]) fb[2].textContent="E-mail (optional, if you want a reply)";
     const st=document.querySelectorAll("#settings .field > span"); if(st[0]) st[0].textContent="How should the guide follow you?";
 
-    $("voice").closest("label").querySelector("span").textContent="Sound";
+    $("voiceLbl").textContent="Sound";
     const how=document.querySelectorAll("#about .how > div");
     const HOW=[["Position, not time","Everything is based on where the vehicle is along the real line. The story about a stop starts so that it ends around arrival."],
       ["Look out","Sights have a point and a radius. The tip comes when you're inside the radius, even if you're running late."],
@@ -2710,7 +2758,52 @@ label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
   }
   $("morePanel").addEventListener("toggle",()=>{ if($("morePanel").open) hit("more",T.id); });
   $("moreHint").addEventListener("click",()=>{ const mp=$("morePanel"); mp.open=true; $("moreHint").hidden=true; mp.scrollIntoView({behavior:"smooth",block:"start"}); });
-  $("settingsBtn").addEventListener("click",()=>$("settings").showModal());
+  // ---- Inställningar: kugghjulet överst på startsidan och i turen ----
+  function openSettings(){
+    const inTour = !!(T && !$("tourView").hidden && location.hash.length>1);
+    $("tourSet").hidden=!inTour;
+    voiceUI(); themeUI();
+    $("settings").showModal();
+  }
+  $("settingsBtn").addEventListener("click",openSettings);
+  $("homeSettings").addEventListener("click",openSettings);
+  function voiceUI(){
+    const v = voicePref() || $("voice").value || "guide";
+    $("voiceListen").setAttribute("aria-pressed",v!=="off"); $("voiceRead").setAttribute("aria-pressed",v==="off");
+    const inTour=T && !$("tourView").hidden;
+    $("voiceNote").textContent = inTour && $("voice").disabled ? tr("Den här turen har ingen inläst röst än, så texten visas.")
+      : inTour && v!=="off" ? $("guideOpt").textContent : v==="off" ? tr("Texten kommer i god tid före varje hållplats.") : tr("Med hörlurar kan du titta ut medan guiden berättar.");
+  }
+  function setVoice(v){ voicePrefSet(v); const sel=$("voice"); sel.value=v; if(T) sel.dispatchEvent(new Event("change")); voiceUI(); }
+  $("voiceListen").addEventListener("click",()=>setVoice("guide"));
+  $("voiceRead").addEventListener("click",()=>setVoice("off"));
+  // utseende: som telefonen, ljust eller mörkt
+  const themePref=()=>{ try{ const t=localStorage.getItem("hp_theme"); return t==="light"||t==="dark"?t:"auto"; }catch(e){ return "auto"; } };
+  function themeUI(){ const t=themePref(); document.querySelectorAll("#themePick button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.themeV===t)); }
+  function applyTheme(t){
+    try{ localStorage.setItem("hp_theme",t); }catch(e){}
+    if(t==="auto") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme",t);
+    const m=document.querySelector('meta[name="theme-color"]'); if(m) m.setAttribute("content",isDark()?"#0c1214":"#0d2a33");
+    themeUI(); restyleMap();
+  }
+  function restyleMap(){
+    const map=GL.map; if(!map || !GL.ready) return;
+    const want="https://tiles.openfreemap.org/styles/"+(isDark()?"dark":"positron"); if(GL.style===want) return;
+    GL.style=want; GL.ready=false;
+    map.once("style.load",()=>{
+      try{ map.getStyle().layers.forEach(l=>{ if(l.type==="symbol" && l.layout && l.layout["text-field"]) map.setLayoutProperty(l.id,"text-field",["coalesce",["get","name:sv"],["get","name"]]); }); }catch(e){}
+      GL.ready=true; if(T){ glDrawTour(); glPosition(true); }
+    });
+    map.setStyle(want,{diff:false});
+  }
+  document.querySelectorAll("#themePick button").forEach(b=>b.addEventListener("click",()=>applyTheme(b.dataset.themeV)));
+  try{ window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>{ if(themePref()==="auto") restyleMap(); }); }catch(e){}
+  $("setStamps").addEventListener("click",()=>{
+    $("settings").close();
+    const show=()=>{ const d=$("stampPanel"); d.open=true; buildStamps(); d.scrollIntoView({behavior:"smooth",block:"start"}); };
+    if(!$("tourView").hidden && location.hash.length>1){ location.hash=""; setTimeout(show,350); } else show();
+  });
+  $("setAbout").addEventListener("click",()=>$("settings").close(),true);
   document.querySelectorAll("[data-about]").forEach(b=>b.addEventListener("click",()=>$("about").showModal()));
   $("backBtn").addEventListener("click",e=>{ e.preventDefault(); location.hash=""; });
 

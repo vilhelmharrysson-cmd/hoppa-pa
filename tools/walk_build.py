@@ -1,0 +1,148 @@
+"""Bygger promenaderna ("Hoppa av och gå") och lägger in dem i public/data.
+
+Körs efter gtfs_build.py (före enrich.py) i den nattliga GitHub Action, och går att köra lokalt:
+
+  python3 tools/walk_build.py
+
+Underlag: tools/walks/<id>.json (format i tools/walks/README.md).
+Gångvägen räknas fram med OSRM för fotgängare (routing.openstreetmap.de, OpenStreetMap-data) och bilderna
+hämtas från Wikimedia Commons via de Wikipedia-artiklar punkterna bygger på (samma regler som wiki_images.py:
+bara fria licenser, med fotograf). Båda sparas i tools/walks/cache.json så att bygget inte frågar igen.
+Går en uppslagning inte att göra blir vägen raka linjer mellan punkterna och punkten utan bild.
+"""
+import json, math, os, re, sys, time, urllib.request
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+DATA = os.path.join(os.path.dirname(HERE), "public", "data")
+WALKS = os.path.join(HERE, "walks")
+CACHE = os.path.join(WALKS, "cache.json")
+sys.path.insert(0, HERE)
+UA = {"User-Agent": "hoppa-pa-promenader/1.0 (open source travel guide prototype)"}
+SPEED_KMH = 4.2            # promenadtakt inklusive små stopp
+COLOR = ["#2f6b4f", "#ffffff"]
+GHOST_COLOR = ["#3b2f5c", "#ffffff"]
+
+def slug(s):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+def dist(a, b):
+    return math.hypot((a[0] - b[0]) * 111320, (a[1] - b[1]) * 111320 * math.cos(math.radians(a[0])))
+
+def length_m(route):
+    return sum(dist(a, b) for a, b in zip(route, route[1:]))
+
+def foot_route(pts):
+    coords = ";".join(f"{lon},{lat}" for lat, lon in pts)
+    url = f"https://routing.openstreetmap.de/routed-foot/route/v1/foot/{coords}?overview=full&geometries=geojson"
+    for k in range(3):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                j = json.load(r)
+            if j.get("code") == "Ok":
+                return [[round(la, 6), round(lo, 6)] for lo, la in j["routes"][0]["geometry"]["coordinates"]]
+        except Exception as e:
+            print("  gångväg: försöker igen:", e); time.sleep(5 * (k + 1))
+    return None
+
+def images_for(titles, cache):
+    """Wikipedia-titel → [bild] (Commons, fri licens). Bara titlar som inte redan slagits upp frågas efter."""
+    todo = [t for t in titles if t not in cache]
+    if todo:
+        try:
+            from wiki_images import wikidata_images, commons, clean, FREE
+            page = wikidata_images(todo)
+            info = {}
+            files = sorted(set(page.values()))
+            for i in range(0, len(files), 50):
+                q = commons({"action": "query", "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": "1280",
+                             "titles": "|".join("File:" + f for f in files[i:i + 50])})
+                nm = {n["to"]: n["from"] for n in q.get("query", {}).get("normalized", [])}
+                for p in q.get("query", {}).get("pages", []):
+                    ii = (p.get("imageinfo") or [{}])[0]; m = ii.get("extmetadata", {})
+                    lic = clean(m.get("LicenseShortName", {}).get("value", ""))
+                    if not lic or not FREE.match(lic) or (ii.get("width") or 0) < 700: continue
+                    name = nm.get(p["title"], p["title"]).split(":", 1)[1]
+                    info[name] = {"src": ii.get("thumburl") or ii.get("url"), "credit": (clean(m.get("Artist", {}).get("value", "")) or "Okänd")[:80],
+                                  "license": lic, "page": ii.get("descriptionurl", ""), "title": clean(m.get("ObjectName", {}).get("value", ""))[:100]}
+            for t in todo:
+                f = page.get(t)
+                cache[t] = [info[f]] if f in info else []
+        except Exception as e:
+            print("  bilder: kunde inte hämta:", e)
+    return cache
+
+def stop_lines(city, name):
+    """Linjer (turer) som stannar vid hållplatsen, för "Promenad härifrån" och sökningen."""
+    p = os.path.join(DATA, f"lines-{slug(city)}.json")
+    if not os.path.exists(p): return []
+    lines = json.load(open(p, encoding="utf8"))
+    return sorted(k for k, v in lines.items() if name in v.get("n", []))
+
+def build(w, cache):
+    pts = w["points"]
+    ll = [(p["lat"], p["lon"]) for p in pts]
+    rkey = w["id"] + "|" + "|".join(f"{a:.5f},{b:.5f}" for a, b in ll)
+    route = cache["routes"].get(rkey)
+    if not route:
+        route = foot_route(ll)
+        if route: cache["routes"][rkey] = route
+        else: route = [[round(a, 6), round(b, 6)] for a, b in ll]; print("  raka linjer för", w["id"])
+    titles = sorted({t for p in pts for t in p.get("src", []) if not t.startswith("http")})
+    images_for(titles, cache["images"])
+    km = length_m(route) / 1000
+    talk = sum(len(p.get("story", "")) for p in pts) / 14 / 60            # minuter uppläsning
+    minutes = round(km / SPEED_KMH * 60 + talk * 0.5 + len(pts) * 1.5)
+    stops = []
+    for p in pts:
+        st = {"name": p["name"], "lat": p["lat"], "lon": p["lon"], "story": p["story"].strip(), "dur": round(len(p["story"]) / 14, 1), "tips": []}
+        if p.get("story_en"): st["story_en"] = p["story_en"].strip()
+        if p.get("kids"): st["kids"] = {"t": p["kids"].get("t", ""), "q": ""}
+        if p.get("kids", {}).get("t_en"): st["kids"]["t_en"] = p["kids"]["t_en"]
+        imgs = []
+        for t in p.get("src", []):
+            for im in cache["images"].get(t, []):
+                if im["src"] not in {x["src"] for x in imgs}: imgs.append(im)
+        if imgs: st["images"] = imgs[:2]
+        if p.get("src"): st["src"] = p["src"]
+        stops.append(st)
+    color = GHOST_COLOR if w.get("ghost") else COLOR
+    t = {"id": w["id"], "group": w["id"], "city": w["city"], "mode": "walk", "line": "", "badge": "🚶",
+         "label": w["title"], "title": w["title"], "title_en": w.get("title_en", w["title"]),
+         "teaser": w.get("teaser", ""), "teaser_en": w.get("teaser_en", ""),
+         "themes": w.get("themes", []), "tones": w.get("tones", []), "ghost": bool(w.get("ghost")), "kidsOk": bool(w.get("kids")),
+         "best_time": w.get("best_time", ""), "best_time_en": w.get("best_time_en", ""),
+         "vehicle": "promenad", "vehicleLong": "promenad", "operator": "", "tab": "Promenader", "guide": None,
+         "speedKmh": SPEED_KMH, "dwellSec": 25, "route": route, "stops": stops, "looks": [],
+         "from": w["start"]["stop"], "to": w["end"]["stop"], "startNote": w["start"].get("note", ""), "endNote": w["end"].get("note", ""),
+         "startLines": stop_lines(w["city"], w["start"]["stop"]), "endLines": stop_lines(w["city"], w["end"]["stop"]),
+         "km": round(km, 1), "minutes": minutes, "variant": "", "color": color,
+         "source": "Fakta: svenska Wikipedia och Hoppa på:s kunskapsbank. Gångvägen: © OpenStreetMaps bidragsgivare (ODbL), OSRM. Bilder: Wikimedia Commons."}
+    return t
+
+def main():
+    if not os.path.isdir(WALKS): print("Inga promenader"); return
+    cache = json.load(open(CACHE, encoding="utf8")) if os.path.exists(CACHE) else {}
+    cache.setdefault("routes", {}); cache.setdefault("images", {})
+    walks = []
+    for f in sorted(os.listdir(WALKS)):
+        if not f.endswith(".json") or f == "cache.json": continue
+        w = json.load(open(os.path.join(WALKS, f), encoding="utf8"))
+        if len(w.get("points", [])) < 2: continue
+        walks.append(build(w, cache))
+    json.dump(cache, open(CACHE, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
+    ip = os.path.join(DATA, "index.json"); index = json.load(open(ip, encoding="utf8"))
+    index["tours"] = [e for e in index["tours"] if e.get("mode") != "walk"]
+    for t in walks:
+        json.dump(t, open(os.path.join(DATA, "tours", t["id"] + ".json"), "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
+        img = next((s["images"][0]["src"] for s in t["stops"] if s.get("images")), "")
+        index["tours"].append({k: t.get(k) for k in ("id", "group", "city", "mode", "line", "badge", "label", "title", "title_en", "teaser", "teaser_en",
+                                                     "themes", "tones", "ghost", "kidsOk", "best_time", "best_time_en", "vehicleLong", "from", "to",
+                                                     "variant", "color", "tab", "guide", "operator", "km", "minutes", "startLines", "endLines")}
+                              | {"guided": len(t["stops"]), "img": img})
+    json.dump(index, open(ip, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
+    print("Promenader:", [(t["id"], len(t["stops"]), t["km"], t["minutes"]) for t in walks])
+
+if __name__ == "__main__":
+    main()

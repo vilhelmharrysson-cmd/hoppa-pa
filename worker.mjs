@@ -13,7 +13,7 @@ export default {
     if (pathname === "/api/sl") return sl.handle(request, env);
     if (pathname === "/api/trv") return trv.handle(request, env);
     if (pathname === "/api/rt") return rt.handle(request, env);
-    if (["/api/feedback", "/api/ugc", "/api/stories", "/api/hit", "/api/admin"].includes(pathname)) return ugc.handle(request, env);
+    if (["/api/feedback", "/api/ugc", "/api/stories", "/api/hit", "/api/rate", "/api/ratings", "/api/admin"].includes(pathname)) return ugc.handle(request, env);
     return env.ASSETS.fetch(request);
   },
 };

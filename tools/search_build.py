@@ -79,8 +79,9 @@ def main():
         guided = bool(t.get("guide") or t.get("tts"))
         stops = t["stops"]
         pts = [(s["lat"], s["lon"]) for s in stops]
+        walk = t.get("mode") == "walk"
         for i, s in enumerate(stops):
-            add(s["name"], 0, t["city"], t["id"], i, guided, len(stops))
+            add(s["name"], 1 if walk else 0, t["city"], t["id"], i, guided or walk, len(stops))
             for tp in s.get("tips") or []:
                 nm = clean_tip(tp[0])
                 for x in (place_names(nm) if nm else []):

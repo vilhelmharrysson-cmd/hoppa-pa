@@ -67,6 +67,7 @@ jobs:
           python3 tools/train_build.py
           TRAFIKLAB_SWEDEN3_KEY="${{ secrets.TRAFIKLAB_SWEDEN3_KEY }}" python3 tools/rt_trips.py || echo "::warning::Turtabellen för realtid kunde inte byggas"
           python3 tools/flyg_build.py
+          python3 tools/walk_build.py
           python3 tools/lines_index.py
           python3 tools/enrich.py
           python3 tools/search_build.py

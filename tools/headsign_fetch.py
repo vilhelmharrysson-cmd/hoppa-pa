@@ -53,7 +53,7 @@ def main():
     index = json.load(open(os.path.join(DATA, "index.json"), encoding="utf8"))["tours"]
     groups = {}
     for e in index:
-        if e.get("mode") in ("train", "flyg") or e.get("guide"): continue
+        if e.get("mode") in ("train", "flyg", "walk") or e.get("guide"): continue
         groups.setdefault(e["group"], []).append(e)
     old = json.load(open(OUT, encoding="utf8")) if os.path.exists(OUT) and "--fresh" not in sys.argv else {}
     jobs = []

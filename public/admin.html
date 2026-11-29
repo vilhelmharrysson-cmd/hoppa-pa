@@ -47,7 +47,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}
 </main>
 <script>
 const $=id=>document.getElementById(id);
-const KIND={tips:"Tips",fel:"Fel",berattelse:"Berättelse",bild:"Bild",annat:"Annat"};
+const KIND={tips:"Tips",fel:"Fel",berattelse:"Berättelse",bild:"Bild",annat:"Annat",lokal:"Lokal berättare"};
 const EV={open:"Öppnade turer",start:"Startade simuleringar",gps:"Startade med GPS",offline:"Sparade offline",share:"Delningar",more:"Öppnade Läs mer",alight:"Säg till före",lang_en:"Engelska",kids:"Barnläge",theme:"Temarundor",train:"Valde sitt tåg"};
 try{ $("key").value=localStorage.getItem("hp_admin")||""; }catch(e){}
 async function api(method,body){
@@ -79,7 +79,15 @@ async function load(){
       m.append(k, document.createTextNode([it.city,it.stop,it.tour,new Date(it.created).toLocaleString("sv-SE")].filter(Boolean).join(" · ")+(it.contact?" · "+it.contact:"")));
       const t=document.createElement("div"); t.className="text"; t.textContent=it.text;
       c.append(m,t);
-      let edit=null;
+      let edit=null, eTitle=null, eBy=null;
+      if(it.kind==="lokal"){
+        const l=document.createElement("div"); l.className="meta";
+        l.textContent="Så här visas den i appen om du godkänner (kan redigeras). Länk: "+(it.link||"ingen")+" · språk: "+(it.lang||"sv");
+        eTitle=document.createElement("input"); eTitle.value=it.title||""; eTitle.setAttribute("aria-label","Rubrik"); eTitle.style.width="100%"; eTitle.style.boxSizing="border-box";
+        eBy=document.createElement("input"); eBy.value=it.byline||""; eBy.setAttribute("aria-label","Berättat av"); eBy.style.width="100%"; eBy.style.boxSizing="border-box";
+        edit=document.createElement("textarea"); edit.rows=8; edit.value=it.reply||it.text; edit.setAttribute("aria-label","Berättelsen");
+        c.append(l,eTitle,eBy,edit);
+      }
       if(it.kind==="tips"){
         edit=document.createElement("textarea"); edit.rows=2; edit.value=it.reply||it.text; edit.setAttribute("aria-label","Text som visas i appen");
         const l=document.createElement("div"); l.className="meta"; l.textContent="Text som visas i appen om du godkänner (kan redigeras):";
@@ -87,8 +95,8 @@ async function load(){
       }
       const bar=document.createElement("div"); bar.className="bar";
       const act=(label,status,cls)=>{ const b=document.createElement("button"); b.type="button"; b.textContent=label; if(cls) b.className=cls;
-        b.onclick=async()=>{ b.disabled=true; try{ await api("POST",{id:it.id,status,reply:edit?edit.value:null}); c.remove(); }catch(e){ b.disabled=false; alert(e.message); } }; bar.append(b); };
-      if(it.kind==="tips") act("Godkänn och visa","ok","ok"); else act("Markera åtgärdad","klar","ok");
+        b.onclick=async()=>{ b.disabled=true; try{ await api("POST",{id:it.id,status,reply:edit?edit.value:null,title:eTitle?eTitle.value:null,byline:eBy?eBy.value:null}); c.remove(); }catch(e){ b.disabled=false; alert(e.message); } }; bar.append(b); };
+      if(it.kind==="tips"||it.kind==="lokal") act(it.status==="ok"?"Spara ändringar":"Godkänn och visa","ok","ok"); else act("Markera åtgärdad","klar","ok");
       act("Avvisa","nej","no");
       if(it.status!=="ny") act("Tillbaka till nya","ny");
       c.append(bar); box.append(c);

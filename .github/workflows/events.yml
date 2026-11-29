@@ -1,0 +1,29 @@
+name: Evenemang
+# Hämtar dagens och de närmaste två veckornas evenemang (Visit Stockholm, Visit Sweden) till
+# "Händer i närheten" vid hållplatserna. Körs varje morgon; kan också startas för hand.
+on:
+  schedule:
+    - cron: "41 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: events
+  cancel-in-progress: false
+jobs:
+  events:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 tools/events_build.py
+      - run: |
+          git config user.name "hoppa-pa databygge"
+          git config user.email "actions@users.noreply.github.com"
+          git add public/data/events-*.json
+          git commit -m "Evenemang ($(date -u +%Y-%m-%d))" || exit 0
+          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((i*15)); done
+          exit 1

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d2a33">
+<meta name="description" content="Berätta om din del av stan för resenärerna i Hoppa på – för hembygdsföreningar, stadsguider, skolklasser och alla som kan sin plats.">
+<link rel="icon" href="icons/icon-192.png">
+<title>Bli lokal berättare – Hoppa på</title>
+<style>
+:root{--bg:#f5f6f7;--surface:#fff;--ink:#111b1f;--muted:#5d6c72;--line:#e0e5e8;--accent:#ffcc33;--accent-ink:#2b2100;--brand:#0d2a33;--ok:#1d7a46;--danger:#b3261e}
+@media (prefers-color-scheme:dark){:root{--bg:#0c1214;--surface:#151d20;--ink:#e9eef0;--muted:#93a3a9;--line:#26333a;--brand:#e9eef0;--ok:#4cc584;--danger:#ff8a80}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:20px 16px 60px}
+a{color:inherit}
+.top{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;margin-bottom:18px;font-size:14.5px}
+.top span{white-space:nowrap;background:var(--accent);color:var(--accent-ink);border-radius:10px;padding:2px 9px}
+h1{font-size:30px;line-height:1.15;margin:6px 0 12px;letter-spacing:-.01em}
+h2{font-size:19px;margin:30px 0 8px}
+.lead{font-size:18px;color:var(--muted);margin:0 0 8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:14px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px}
+.card b{display:block;margin-bottom:4px}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+ul.tips{padding-left:20px;margin:6px 0}
+ul.tips li{margin:4px 0}
+form{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:14px;display:grid;gap:14px}
+label{display:grid;gap:5px;font-weight:600;font-size:14.5px}
+label small{font-weight:400;color:var(--muted)}
+input,select,textarea{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;width:100%}
+textarea{min-height:220px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 2fr;gap:12px}
+@media (max-width:520px){.row{grid-template-columns:1fr}}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.check input{width:20px;height:20px;margin-top:2px;flex-shrink:0}
+.count{font-weight:400;color:var(--muted);font-size:13px;text-align:right}
+button{font:inherit;font-weight:700;background:var(--accent);color:var(--accent-ink);border:0;border-radius:999px;padding:12px 22px;cursor:pointer;justify-self:start}
+button:disabled{opacity:.6}
+#msg{font-weight:600}
+#msg.ok{color:var(--ok)} #msg.err{color:var(--danger)}
+.muted{color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+  <a class="top" href="/"><span>Hoppa på</span> guidad tur med vanlig kollektivtrafik</a>
+  <h1>Berätta om din del av stan</h1>
+  <p class="lead">Hoppa på berättar för resenärerna om det de åker förbi. Den som bäst vet vad som är värt att berätta är ofta någon som bor där. Skriv om en plats vid en hållplats, så kan den visas för alla som åker förbi, med ditt namn.</p>
+
+  <div class="cards">
+    <div class="card"><b>Hembygdsföreningar</b><p>Berätta det som inte står på Wikipedia: vem som bodde där, vad som revs och varför gatan heter som den gör.</p></div>
+    <div class="card"><b>Stadsguider</b><p>Dela en av dina bästa historier, med länk till dina egna visningar.</p></div>
+    <div class="card"><b>Skolklasser och alla andra</b><p>Ett grupparbete om närområdet kan bli något som hundratals resenärer får läsa.</p></div>
+  </div>
+
+  <h2>Så går det till</h2>
+  <ul class="tips">
+    <li>Välj stad och hållplats, och skriv en rubrik och berättelsen.</li>
+    <li>Vi läser allt och kan korta eller rätta språket. Hör av dig om du vill se ändringarna innan något publiceras.</li>
+    <li>Godkända berättelser visas under <b>Läs mer</b> vid hållplatsen, med <b>Berättat av</b> och ditt namn, och gärna en länk till föreningen.</li>
+  </ul>
+  <h2>Tips för en bra berättelse</h2>
+  <ul class="tips">
+    <li>Skriv som om du berättade för en vän på bussen: en sak, konkret och med en detalj man minns.</li>
+    <li>400–1500 tecken räcker långt. Resenären hinner läsa medan bussen går till nästa hållplats.</li>
+    <li>Håll dig till sådant du kan stå för, och ange gärna källa i länken.</li>
+    <li>Ingen reklam, och inga uppgifter om privatpersoner som lever i dag.</li>
+  </ul>
+
+  <form id="f" novalidate>
+    <div class="row">
+      <label>Stad<select id="city"><option>Göteborg</option><option>Stockholm</option></select></label>
+      <label>Hållplats<input id="stop" list="stops" autocomplete="off" placeholder="Börja skriva, t.ex. Järntorget" required><datalist id="stops"></datalist></label>
+    </div>
+    <label>Rubrik<input id="title" maxlength="80" required placeholder="T.ex. Varför Järntorget har en fontän med fem kvinnor"></label>
+    <label>Berättelsen<textarea id="text" maxlength="2000" required></textarea><span class="count" id="count">0 tecken</span></label>
+    <label>Berättat av <small>Visas i appen, t.ex. ”Anna Berg, Majornas hembygdsförening”</small><input id="by" maxlength="80" required autocomplete="name"></label>
+    <label>Länk till mer <small>Valfritt, t.ex. föreningens webbplats</small><input id="link" type="url" maxlength="200" placeholder="https://"></label>
+    <label>Din e-post <small>Valfritt och visas inte, bara om vi behöver fråga något</small><input id="contact" type="email" maxlength="120" autocomplete="email"></label>
+    <label class="check"><input type="checkbox" id="consent"> <span>Jag har skrivit texten själv (eller har rätt att dela den) och godkänner att den visas i Hoppa på med namnet ovan.</span></label>
+    <button type="submit" id="send">Skicka berättelsen</button>
+    <span id="msg" aria-live="polite"></span>
+  </form>
+  <p class="muted" style="font-size:13.5px;margin-top:18px">Har ni många berättelser, till exempel en hel stadsdel? Skicka en i taget här, eller skriv i e-postfältet att ni vill höras om ett samarbete.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const names={};
+async function loadStops(){
+  const c=$("city").value, slug=c==="Göteborg"?"goteborg":"stockholm";
+  if(!names[c]){
+    try{ const j=await (await fetch("/data/lines-"+slug+".json")).json(); const set=new Set();
+      Object.values(j).forEach(l=>(l.n||[]).forEach(n=>set.add(n))); names[c]=[...set].sort((a,b)=>a.localeCompare(b,"sv")); }
+    catch(e){ names[c]=[]; }
+  }
+  const dl=$("stops"); dl.textContent="";
+  names[c].forEach(n=>{ const o=document.createElement("option"); o.value=n; dl.appendChild(o); });
+}
+$("city").addEventListener("change",()=>{ $("stop").value=""; loadStops(); });
+$("text").addEventListener("input",()=>{ const n=$("text").value.trim().length; $("count").textContent=n+" tecken"+(n&&n<80?" – minst 80":""); });
+const say=(t,cls)=>{ $("msg").textContent=t; $("msg").className=cls||""; };
+$("f").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const c=$("city").value, stop=$("stop").value.trim(), text=$("text").value.trim(), link=$("link").value.trim();
+  if(names[c] && names[c].length && !names[c].includes(stop)) return say("Välj en hållplats ur listan, så hamnar berättelsen rätt.","err");
+  if($("title").value.trim().length<3) return say("Skriv en rubrik.","err");
+  if(text.length<80) return say("Berättelsen behöver vara minst 80 tecken.","err");
+  if($("by").value.trim().length<2) return say("Skriv vem som berättar.","err");
+  if(link && !/^https:\/\//.test(link)) return say("Länken ska börja med https://","err");
+  if(!$("consent").checked) return say("Kryssa i rutan om att texten får visas.","err");
+  $("send").disabled=true; say("Skickar…");
+  try{
+    const r=await fetch("/api/feedback",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({
+      kind:"lokal",city:c,stop,title:$("title").value,text,byline:$("by").value,link,contact:$("contact").value,consent:true,lang:"sv"})});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok) throw new Error(j.error||("fel "+r.status));
+    say("Tack! Vi läser berättelsen och hör av oss om något är oklart.","ok");
+    $("title").value=""; $("text").value=""; $("consent").checked=false; $("count").textContent="0 tecken";
+  }catch(err){ say("Kunde inte skicka just nu ("+err.message+").","err"); }
+  $("send").disabled=false;
+});
+loadStops();
+</script>
+</body>
+</html>

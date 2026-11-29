@@ -107,8 +107,8 @@ body[data-view="home"] #tourView{display:none}
 .seg.lang button{padding-left:10px;padding-right:10px;font-size:12.5px}
 .sec-sub{margin:-6px 0 0;font-size:14px}
 .rounds{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
-.tour .num.lbl{width:auto;padding:0 12px;font-size:14px;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
-.tour:has(.lbl){grid-column:span 3;padding:8px 6px}
+.tour .num.lbl{width:auto;max-width:100%;padding:0 12px;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:inline-flex;align-items:center;gap:6px}
+.tour:has(.lbl){grid-column:1/-1;justify-content:flex-start;padding:8px 10px}
 .tours:has(.lbl){grid-template-columns:repeat(auto-fill,minmax(58px,1fr))}
 .rfeat .rkind{align-self:flex-start;margin-bottom:auto}
 .rfeat.fcard b{font-size:15.5px;line-height:1.25}

@@ -893,6 +893,7 @@ button.sd-row{cursor:pointer;align-items:center}
 
   function prepTour(key){
     T=loaded[key];
+    if(!T.sign && byId[key] && byId[key].sign) T.sign=byId[key].sign;
     const lat0=T.route[0][0];
     const P=T.route.map(p=>toXY(p[0],p[1],lat0));
     const cum=[0]; for(let i=1;i<P.length;i++) cum.push(cum[i-1]+Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1]));
@@ -916,6 +917,10 @@ button.sd-row{cursor:pointer;align-items:center}
   const pick={city:null,mode:null,q:""};
   function buildIndex(){
     DATA.tours.forEach(e=>{ byId[e.id]=e; (groups[e.group]=groups[e.group]||[]).push(e.id); });
+    // inlästa guideturer saknar egen skylttext: ta den från linjens vanliga tur åt samma håll
+    DATA.tours.forEach(e=>{ if(e.sign) return;
+      const sib=(groups[e.group]||[]).map(k=>byId[k]).find(x=>x.sign && normName(x.to)===normName(e.to));
+      if(sib) e.sign=sib.sign; });
   }
   function paintNum(elm,color){
     if(!color) return;
@@ -2591,12 +2596,19 @@ button.sd-row{cursor:pointer;align-items:center}
   function bingoShow(){ $("bingoBtn").hidden = !(KIDS || (T && T.mode==="train")); label($("bingoBtn"),"grid", T && T.mode==="train" ? (LANG==="en"?"Train bingo":"Tågbingo") : (LANG==="en"?"Window bingo":"Fönsterbingo")); }
 
   // ---- Byt färdriktning med ett tryck på rubriken ---------------------------------------
+  // motsatt riktning: tillbaka till turen man kom från om den går åt andra hållet, annars linjens vanliga tur
+  let cameFrom=null;
   function otherDirection(){
-    const other=(groups[T.group]||[]).filter(k=>k!==T.id && !byId[k].guide);
-    return other.find(k=>normName(byId[k].to)===normName(T.from)) || other.find(k=>normName(byId[k].from)===normName(T.to)) || other[0];
+    const same=k=>{ const e=byId[k]; return normName(dest(e))===normName(dest(T)) || normName(e.to)===normName(T.to); };
+    const other=(groups[T.group]||[]).filter(k=>k!==T.id && !same(k));
+    if(cameFrom && other.includes(cameFrom)) return cameFrom;
+    const plain=other.filter(k=>!byId[k].guide);
+    const pick=list=>list.find(k=>normName(byId[k].to)===normName(T.from)) || list.find(k=>normName(byId[k].from)===normName(T.to)) || list[0];
+    return pick(plain) || pick(other);
   }
   function swapDirection(){
     const k=otherDirection(); if(!k) return;
+    cameFrom=T.id;
     if(S.playing || S.gpsOn){ if(!confirm(tr("Byta färdriktning till ")+tr("mot ")+dest(byId[k])+"?")) return; }
     location.hash=k;
   }

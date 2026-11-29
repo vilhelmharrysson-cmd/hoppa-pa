@@ -1,0 +1,29 @@
+name: Skyltar
+# Hämtar texten på fordonens skyltar ("Mot Länsmansgården") ur Västtrafiks och SL:s realtid, via appens
+# egen server. Körs mitt på dagen en gång i veckan, när de vanliga turerna går (inte kvällsvändningar).
+on:
+  schedule:
+    - cron: "37 10 * * 3"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: headsigns
+  cancel-in-progress: false
+jobs:
+  signs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 tools/headsign_fetch.py --fresh
+      - run: |
+          git config user.name "hoppa-pa databygge"
+          git config user.email "actions@users.noreply.github.com"
+          git add tools/headsigns.json tools/headsigns_raw.json public/data/index.json public/data/tours
+          git commit -m "Skyltar ($(date -u +%Y-%m-%d))" || exit 0
+          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((i*15)); done
+          exit 1

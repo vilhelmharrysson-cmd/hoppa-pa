@@ -46,6 +46,7 @@ def story_en(sv, EN):
 def main():
     EN = jload("en.json", {})
     KIDS = jload("kids.json", {})
+    SIGNS = jload("headsigns.json", {})      # text på fordonens skyltar, från tools/headsign_fetch.py
     ROUNDS = jload("rounds.json", [])
     n_en = n_tot = n_kids = 0
     stops_by_tour = {}
@@ -55,6 +56,8 @@ def main():
         path = os.path.join(TOURS, f)
         t = json.load(open(path, encoding="utf8"))
         stops_by_tour[t["id"]] = [s["name"] for s in t["stops"]]
+        if SIGNS.get(t["id"]): t["sign"] = SIGNS[t["id"]]
+        else: t.pop("sign", None)
         got = tot = 0
         for st in t["stops"]:
             # barnversioner från kids.json; tåg och flygbuss har egna som byggstegen redan lagt in
@@ -82,6 +85,8 @@ def main():
         json.dump(t, open(path, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
     for e in index["tours"]:
         e["en"] = en_share.get(e["id"], 0) >= 0.9
+        if SIGNS.get(e["id"]): e["sign"] = SIGNS[e["id"]]
+        else: e.pop("sign", None)
     json.dump(index, open(os.path.join(DATA, "index.json"), "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
     # rundor: behåll bara de vars alla åksteg finns i turerna (linjer kan läggas ner eller byta väg)
     ok = []

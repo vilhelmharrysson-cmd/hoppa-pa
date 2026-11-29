@@ -339,6 +339,13 @@ label.check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
 .la-opts{display:grid;gap:10px}
 .topbar{flex-wrap:wrap}
 body.has-modes .look-arrow{top:calc(env(safe-area-inset-top,0px) + 116px)}
+.dirbar{order:5;flex-basis:100%;display:flex;align-items:center;gap:10px;background:var(--surface);border-radius:14px;padding:8px 8px 8px 14px;box-shadow:var(--shadow)}
+.dir-txt{flex:1;min-width:0;display:grid}
+.dir-txt b{font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dir-txt small{color:var(--muted);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dir-swap{flex-shrink:0;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;font-weight:700;background:var(--accent);color:var(--accent-ink);border:0}
+.dir-swap .ic{margin:0;width:20px;height:20px}
+@media (max-width:370px){.dir-swap span{display:none}.dir-swap{padding:0 13px}}
 .topbar .modes{order:10;flex-basis:100%}
 .modes{display:flex;flex-wrap:wrap;gap:6px}
 .modes[hidden]{display:none}

@@ -155,10 +155,14 @@ def build_feed(op, z):
     for (rid, d, sh), n in pat.items():
         if (rid, d) not in best or n > pat[best[(rid, d)]]: best[(rid, d)] = (rid, d, sh)
     want_trips = {rep[k]: k for k in best.values()}
-    seq = collections.defaultdict(list)
+    seq = collections.defaultdict(list); shead = {}
     for st in rows(z, "stop_times.txt"):
         k = want_trips.get(st["trip_id"])
-        if k: seq[k].append((int(st["stop_sequence"]), st["stop_id"]))
+        if k:
+            seq[k].append((int(st["stop_sequence"]), st["stop_id"]))
+            # skyltens text: vissa trafikföretag anger den per hållplats (stop_headsign) i stället för per tur
+            h = (st.get("stop_headsign") or "").strip(); sq = int(st["stop_sequence"])
+            if h and (k not in shead or sq < shead[k][0]): shead[k] = (sq, h)
     stops = {}
     for s in rows(z, "stops.txt"):
         stops[s["stop_id"]] = (s["stop_name"], float(s["stop_lat"]), float(s["stop_lon"]), s.get("parent_station") or "")
@@ -184,7 +188,7 @@ def build_feed(op, z):
         if share < 0.6: continue
         geo = [(la, lo) for _, la, lo in sorted(shp[sh])] if sh in shp else [(la, lo) for _, la, lo in names]
         out.append({"op": op, "route_id": rid, "dir": d, "line": R["line"], "mode": R["mode"], "desc": R["desc"],
-                    "head": heads[k].most_common(1)[0][0], "trips": pat[k], "stops": names, "geo": geo})
+                    "head": heads[k].most_common(1)[0][0] or (shead[k][1] if k in shead else ""), "trips": pat[k], "stops": names, "geo": geo})
     return out
 
 def make_tour(p):

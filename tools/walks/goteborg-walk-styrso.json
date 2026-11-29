@@ -1,0 +1,153 @@
+{
+ "id": "goteborg-walk-styrso",
+ "city": "Göteborg",
+ "title": "Runt Styrsö",
+ "title_en": "Around Styrsö",
+ "teaser": "En bilfri skärgårdsö med kyrka, fiskeläge, bronsåldersröse och ett försvunnet kustsjukhus.",
+ "teaser_en": "A car-free island with an old church, a fishing harbour, a Bronze Age cairn and a vanished seaside hospital.",
+ "themes": [
+  "skärgård",
+  "natur",
+  "historia"
+ ],
+ "tones": [
+  "upplysande",
+  "barnvänlig"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "En klar dag, vår till höst",
+ "best_time_en": "A clear day, spring to autumn",
+ "start": {
+  "stop": "Styrsö Bratten",
+  "note": "Båt 281 och 282"
+ },
+ "end": {
+  "stop": "Styrsö Skäret",
+  "note": "Båt 281"
+ },
+ "points": [
+  {
+   "name": "Styrsö Bratten",
+   "lat": 57.61612,
+   "lon": 11.79425,
+   "story": "Välkommen till Styrsö! Du har just klivit av båten vid Bratten, på öns nordöstra sida. Namnet kommer från den branta klippan vid hamnen. Bratt är ett gammalt ord för brant. Redan på 1700-talet anlades sillindustri här. Och lägg märke till en sak. Här finns inga privata bilar. Folk går, kör moped eller åker i små eldrivna golfbilar. Nu ska vi gå runt ön. Förbi kyrkan och Tången, upp till ett gravröse från bronsåldern och ner till Skäret, där båten tar dig hem igen.",
+   "story_en": "Welcome to Styrsö! You've just stepped off the boat at Bratten, on the north-east side of the island. The name comes from the steep rock by the harbour, since 'bratt' is an old word for steep. Herring was already being processed here in the 1700s. And notice something: there are no private cars. People walk, ride mopeds or hum along in little electric golf carts. Our walk loops past the church and the harbour at Tången, up to a Bronze Age burial cairn, and down to Skäret, where a boat will carry you home.",
+   "src": [
+    "Bratten, Göteborg",
+    "Styrsö socken"
+   ],
+   "kids": {
+    "t": "Ser du några bilar? Nej! På Styrsö kör man moped eller små golfbilar. Räkna hur många golfbilar du ser på promenaden.",
+    "t_en": "Spot any cars? Nope! On Styrsö people get around on mopeds and little golf carts. Count how many golf carts you see on the walk."
+   }
+  },
+  {
+   "name": "Badorten Bratten",
+   "lat": 57.6182,
+   "lon": 11.793,
+   "story": "I mitten av 1800-talet började ångbåtarna gå hit från Göteborg, och Bratten blev en populär badort. Havsluft ansågs vara nyttig. De finare göteborgarna badade här, och det byggdes hotell, stora restauranger och både varmbadhus och kallbadhus. I början av 1900-talet växte eleganta villor upp för välbärgade sommargäster. År 1902 invigdes Styrsö Hafsbads restaurant, ritad av arkitekten Sven Steen. Den finns inte kvar. År 1969 brändes den ner av brandkåren. Håll utkik efter gamla sommarvillor när vi går vidare.",
+   "story_en": "In the mid-1800s the steamboats started running out here from Gothenburg, and Bratten became a fashionable seaside resort. Sea air was thought to be good for you. The city's better-off families came to bathe, and soon there were hotels, big restaurants, and both hot and cold bathhouses. In the early 1900s elegant villas went up for wealthy summer guests. In 1902 the grand Styrsö Hafsbad restaurant opened, designed by the architect Sven Steen. It's gone now: in 1969 the fire brigade burned it down. Keep an eye out for old summer villas as we walk on.",
+   "src": [
+    "Bratten, Göteborg",
+    "Styrsö",
+    "Styrsö kustsjukhus"
+   ]
+  },
+  {
+   "name": "Styrsö kyrka",
+   "lat": 57.61647,
+   "lon": 11.78338,
+   "story": "Här är Styrsö kyrka, med vitputsade murar av natursten och ett ganska lågt torn. Den byggdes mellan 1751 och 1759, men invigdes redan 1754, innan den ens var färdig. Före den fanns ett kapell, som kanske kom till under den stora sillperioden på 1500-talet. Enligt muntlig tradition brändes kapellet ner 1643 av främmande krigsfolk. Inne i kyrkan finns ett timglas från 1700-talet och ett snidat akterstycke från ett holländskt fartyg. Nattvardskalken är från 1603. Kyrkogården runt omkring är från 1600-talet.",
+   "story_en": "This is Styrsö Church, with whitewashed fieldstone walls and a rather squat tower. It was built between 1751 and 1759, but consecrated in 1754, before it was even finished. Before it there was a chapel, perhaps from the great herring boom of the 1500s. Local tradition says foreign soldiers burned that chapel down in 1643. Inside the church you'll find an 18th-century hourglass and a carved stern piece taken from a Dutch ship. The communion chalice dates from 1603, and the churchyard around you goes back to the 1600s.",
+   "src": [
+    "Styrsö kyrka"
+   ],
+   "kids": {
+    "t": "Inne i kyrkan finns en bit av ett gammalt holländskt skepp! Titta på tornet. Tycker du att det är högt eller lågt?",
+    "t_en": "Inside this church there's a piece of an old Dutch ship! Look at the tower. Do you think it's tall or short?"
+   }
+  },
+  {
+   "name": "Hembygdsmuseet",
+   "lat": 57.61763,
+   "lon": 11.78121,
+   "story": "Här ligger öns hembygdsmuseum, och det är ett bra ställe att fundera på namnet Styrsö. Det finns med redan på 1200-talet, i Valdemar Sejrs jordebok, och skrevs då Styrisø. Förleden kommer från styrir, ett fornnordiskt ord för skeppsbefälhavare. Redan namnet handlar alltså om sjöfolk. Från senare tid finns på Styrsö åtta gamla begravningsplatser, några stenlabyrinter och över fyrahundra så kallade tomtningar. Ön är full av spår, om man bara vet var man ska titta.",
+   "story_en": "Here's the island's local heritage museum, and it's a good spot to think about the name Styrsö. It turns up as early as the 1200s, in King Valdemar Sejr's land register, spelled Styrisø. The first part comes from 'styrir', an Old Norse word for a ship's commander. So even the name is about seafarers. From later centuries, Styrsö has eight old burial grounds, a few stone labyrinths and more than four hundred ancient remains known as 'tomtningar'. The island is full of clues, if you know where to look.",
+   "src": [
+    "Styrsö",
+    "Styrsö socken"
+   ]
+  },
+  {
+   "name": "Tången",
+   "lat": 57.61945,
+   "lon": 11.76893,
+   "story": "Nu är vi vid Tången, på Styrsös västra sida. Härifrån går båt 282. Det var här på Tången som en ovanlig sjukvård började. År 1882 besökte barnläkaren Petter Silfverskiöld Styrsö. På hans initiativ startade 1890 en havskuranstalt för barn med tuberkulos, som fick vård här om somrarna. Allt började i en enkel fiskarstuga på Tången. Titta ut över vattnet mot nordväst. Där ligger Känsö. Dit fick fartyg med smitta ombord gå för att ligga i karantän, från början av 1800-talet ända till 1934.",
+   "story_en": "Now we're at Tången, on the west side of Styrsö, where boat 282 calls. Tången is where an unusual kind of healthcare began. In 1882 the children's doctor Petter Silfverskiöld visited Styrsö. On his initiative, a seaside clinic opened in 1890 for children with tuberculosis, who were cared for here in the summers. It all started in a simple fisherman's cottage right here at Tången. Now look out across the water to the north-west. That's Känsö, where ships carrying disease were sent into quarantine, from the early 1800s right up until 1934.",
+   "src": [
+    "Styrsö kustsjukhus",
+    "Känsö"
+   ],
+   "kids": {
+    "t": "Här började ett sjukhus i en liten fiskarstuga, för barn som behövde frisk havsluft. Ta ett djupt andetag. Känner du hur salt luften är?",
+    "t_en": "A hospital started here in a little fisherman's cottage, for children who needed fresh sea air. Take a deep breath. Can you smell the salt?"
+   }
+  },
+  {
+   "name": "Kalvhagen",
+   "lat": 57.6163,
+   "lon": 11.77421,
+   "story": "Vi går genom Kalvhagen, mitt på ön. Här märker man hur livet fungerar på en bilfri ö. Ända in på 1970-talet arbetade de flesta öbor här ute, eftersom resorna till stan var besvärliga. I dag pendlar de flesta in till Göteborg med båten. På sommaren blir det trångt. Då tredubblas befolkningen i södra skärgården. Styrsö har drygt trettonhundra bofasta och är centralort för hela södra skärgården. Här finns skola, vårdcentral och affärer, fast ön är knappt fyra kvadratkilometer stor.",
+   "story_en": "We're walking through Kalvhagen, in the middle of the island, and this is where you get a feel for life without cars. Right into the 1970s most islanders worked out here, because getting to town was such a hassle. Today most of them commute into Gothenburg by boat. Summer is another story: the population of the southern archipelago triples when the holiday crowds arrive. Styrsö has just over thirteen hundred year-round residents and is the hub of the southern islands, with a school, a health centre and shops, all on less than four square kilometres.",
+   "src": [
+    "Styrsö",
+    "Styrsö socken"
+   ]
+  },
+  {
+   "name": "Stora Rös",
+   "lat": 57.60892,
+   "lon": 11.78489,
+   "story": "Nu har vi kommit upp till Stora Rös, ett stort stenröse på en höjd runt sextio meter över havet. Det är en grav från bronsåldern, flera tusen år gammal. Härifrån ser du ut över skärgården. På Styrsö känner man till ett 45-tal förhistoriska fornlämningar. En tredjedel är boplatser från stenåldern. Resten är gravrösen från bronsåldern, precis som det här. Människor har alltså bott på den här ön, och begravt sina döda här uppe, i tusentals år. Stanna en stund och lyssna på vinden.",
+   "story_en": "We've climbed up to Stora Rös, a big cairn of stones on a hilltop about sixty metres above the sea. It's a Bronze Age grave, several thousand years old, and from up here the whole archipelago opens out. Around 45 prehistoric sites are known on Styrsö. A third are Stone Age settlements; the rest are Bronze Age burial cairns, just like this one. So people have lived on this island, and laid their dead to rest up on these heights, for thousands of years. Take a moment and listen to the wind.",
+   "src": [
+    "Styrsö",
+    "Stora Rös (OpenStreetMap, nod 11967603530)"
+   ],
+   "kids": {
+    "t": "Stenhögen är en grav som är flera tusen år gammal. Klättra inte på stenarna, men räkna hur många öar du kan se härifrån!",
+    "t_en": "This pile of stones is a grave that's thousands of years old. Don't climb on it, but count how many islands you can see from up here!"
+   }
+  },
+  {
+   "name": "Styrsöbron",
+   "lat": 57.60709,
+   "lon": 11.79558,
+   "story": "Här går Styrsöbron över till grannön Donsö. De andra öarna i södra skärgården når man bara med båt, men mellan Styrsö och Donsö finns en bro. Donsö är den folktätaste ön i södra skärgården och har länge levt på sjöfart. Där byggdes de första bunkerbåtarna 1914 och 1920. Sten A Olsson, som grundade Stena, föddes på Donsö. Namnet kommer antagligen av dun, alltså ängsull, som är vanlig på ön. Nu fortsätter vi den sista biten mot Skäret och båten.",
+   "story_en": "This is Styrsöbron, the bridge to the neighbouring island of Donsö. The other islands out here are linked only by boat, but Styrsö and Donsö are joined by this bridge. Donsö is the most populous island in the southern archipelago and has lived off shipping for generations. The first bunker boats were built there in 1914 and 1920, and Sten A Olsson, the founder of Stena, was born on Donsö. The name probably comes from 'dun', meaning cotton grass, which grows all over the island. Now for the last stretch, to Skäret and the boat.",
+   "src": [
+    "Styrsö",
+    "Styrsö socken",
+    "Donsö",
+    "Styrsöbron (OpenStreetMap, väg 52305497)"
+   ],
+   "kids": {
+    "t": "Det här är den enda bron mellan öarna här ute. Till alla andra öar måste man åka båt!",
+    "t_en": "This is the only bridge between the islands out here. To get to any of the others, you have to take a boat!"
+   }
+  },
+  {
+   "name": "Styrsö Skäret",
+   "lat": 57.60388,
+   "lon": 11.79091,
+   "story": "Nu är vi framme vid Skäret, och härifrån går båt 281 tillbaka till Saltholmen. I närheten av Skäret låg Styrsö kustsjukhus, som tog vid efter fiskarstugan på Tången. Det invigdes i juni 1908, en ståtlig tegelbyggnad i fyra våningar. Strax söder om sjukhuset byggdes 1936 ett hus för personalen. Sedan 1999 är det känt som Pensionat Styrsö Skäret. Sjukhuset lades ner 1951 och revs 1981. Tack för att du gick med runt Styrsö. Sätt dig vid fönstret på båten och njut av skärgården på vägen hem!",
+   "story_en": "And here we are at Skäret, where boat 281 leaves for Saltholmen. Close to Skäret stood the Styrsö coastal hospital, the successor to that little cottage at Tången. It opened in June 1908, a stately four-storey brick building. Just south of it, a house for the staff was built in 1936, and since 1999 it has been known as Pensionat Styrsö Skäret. The hospital closed in 1951 and was demolished in 1981. Thanks for walking around Styrsö with me. Grab a window seat on the boat and enjoy the islands on your way home!",
+   "src": [
+    "Styrsö kustsjukhus",
+    "Göteborg|Styrsö Bratten (tools/more.json)"
+   ]
+  }
+ ],
+ "draft": true
+}

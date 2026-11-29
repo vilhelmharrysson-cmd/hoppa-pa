@@ -1,0 +1,141 @@
+{
+ "id": "goteborg-walk-spoken",
+ "city": "Göteborg",
+ "title": "Spökhistorier och mörk historia",
+ "title_en": "Ghost Stories and Dark History",
+ "teaser": "Gamla kyrkogårdar, stadsbränder, en rastlös kapare och ett fängelsetorn i kvällsmörkret.",
+ "teaser_en": "Old graveyards, great fires, a restless privateer and a prison tower, after dark.",
+ "themes": [
+  "spöken",
+  "historia"
+ ],
+ "tones": [
+  "mystisk",
+  "läskig"
+ ],
+ "ghost": true,
+ "kids": true,
+ "best_time": "Efter mörkrets inbrott",
+ "best_time_en": "After dark",
+ "start": {
+  "stop": "Brunnsparken",
+  "note": "Spårvagn 1, 2, 3, 4, 5, 6, 7, 9, 10, 11"
+ },
+ "end": {
+  "stop": "Järntorget",
+  "note": "Spårvagn 1, 3, 6, 9, 11"
+ },
+ "points": [
+  {
+   "name": "Brunnsparken",
+   "lat": 57.70718,
+   "lon": 11.96949,
+   "story": "Välkommen på en vandring bland spökhistorier och mörk historia. Vi börjar i Brunnsparken. Det här var en gång en holme i Stora Hamnkanalen, där stadens järnvåg stod. Järnvågen hade tidigare funnits i rådhuset, som brann ner 1669. Elden har kommit tillbaka till Göteborg gång på gång. I storbranden 1813 brann den sista resten av järnvågen här. Ärligt talat finns det inte många nedtecknade spökhistorier från stenstaden. Men gravar, bränder och sägner finns det gott om. Håll dig nära. Vi går mot Kronhuset.",
+   "story_en": "Welcome to a walk through ghost stories and dark history. We start in Brunnsparken. This was once an islet in the Great Harbour Canal, home to the city's iron weighing house. The weighing house had earlier been in the town hall, which burned down in 1669. Fire has come back to Gothenburg again and again, and in the great fire of 1813 the last remains of the weighing house burned right here. To be honest, few ghost stories from the old city were ever written down. But graves, fires and legends? Plenty. Stay close. We're heading for Kronhuset.",
+   "src": [
+    "Brunnsparken, Göteborg"
+   ],
+   "kids": {
+    "t": "Förr var den här platsen en liten ö mitt i kanalen! Kan du hitta kanalen som finns kvar alldeles intill?",
+    "t_en": "Long ago this spot was a tiny island in the middle of the canal! Can you find the bit of canal that's still right next to us?"
+   }
+  },
+  {
+   "name": "Kronhuset",
+   "lat": 57.70786,
+   "lon": 11.96356,
+   "story": "Det stora röda tegelhuset är Kronhuset, byggt mellan 1643 och 1654. Det är stadens näst äldsta profana byggnad. Här förvarades kanoner, vapen och spannmål. Men på platsen låg tidigare stadens äldsta kyrkogård. Vintern 1660 samlades riksdagen här, i en sal där bänkarna och väggarna var klädda i svart tyg. Mitt under riksdagen dog kung Karl X Gustav hastigt, här i Göteborg. När kvarteret runt huset brann 1746 och 1758 förstördes alla byggnader, utom just Kronhuset. Det står kvar, mörkt och tyst, som om det vägrade ge upp.",
+   "story_en": "The big red-brick building is Kronhuset, built between 1643 and 1654, the second-oldest secular building in the city. Cannons, weapons and grain were stored here. But before that, this was the site of the city's oldest graveyard. In the winter of 1660 the Swedish parliament gathered here, in a hall where the benches and walls were draped in black cloth. In the middle of that session, King Charles X Gustav died suddenly, here in Gothenburg. When the block burned in 1746 and again in 1758, every building was destroyed except Kronhuset. It still stands, dark and silent, as if it refused to give in.",
+   "src": [
+    "Kronhuset",
+    "Göteborgs domkyrka"
+   ],
+   "kids": {
+    "t": "Huset är nästan fyrahundra år gammalt. Räkna de tjocka stödpelarna på långsidan. Det ska vara tolv stycken!",
+    "t_en": "This house is almost four hundred years old. Count the thick buttresses along the long side. There should be twelve!"
+   }
+  },
+  {
+   "name": "Tyska kyrkan",
+   "lat": 57.70677,
+   "lon": 11.96508,
+   "story": "Här står Tyska kyrkan, som också kallas Christinae kyrka efter drottning Kristina. Under golvet ligger ett hundratal gravar, mest för förnäma församlingsbor: amiraler, landshövdingar och köpmän. Ända till 1805 fick man begrava döda inne i Sveriges kyrkor. Hit kom riksdagen i februari 1660, efter kungens död, för att bestämma vad som skulle hända med hans testamente. Kyrkan har också mött elden. Den 10 maj 1669 brann den helt, och tornet störtade in. År 1746 härjades den igen. Tre gamla ljuskronor av mässing klarade sig, och de hänger kvar där inne än i dag.",
+   "story_en": "This is the German Church, also called Christinae Church after Queen Christina. Beneath its floor lie around a hundred graves, mostly of the congregation's grandest members: admirals, governors and merchants. Until 1805, the dead could still be buried inside Swedish churches. In February 1660, after the king's death, parliament met here to decide what to do with his will. The church has faced fire, too. On 10 May 1669 it burned completely and the tower collapsed. In 1746 it was ravaged again. Three old brass chandeliers survived, and they still hang inside today.",
+   "src": [
+    "Tyska kyrkan, Göteborg"
+   ],
+   "kids": {
+    "t": "Under golvet i den här kyrkan finns ett hundratal gravar. Tornet är 59 meter högt. Titta upp! Ser du toppen i mörkret?",
+    "t_en": "There are about a hundred graves under this church's floor. The tower is 59 metres tall. Look up! Can you see the top in the dark?"
+   }
+  },
+  {
+   "name": "Lilla Torget",
+   "lat": 57.70555,
+   "lon": 11.9617,
+   "story": "Vid Lilla Torget hade kaparen Lars Gathenhielm sitt hus, och här dog han den 25 april 1718, bara 28 år gammal. Med kungens fullmakt kapade hans skepp fler än åttio fartyg. Han anklagades för sjöröveri och för smuggling, men dog innan han ställdes inför rätta. Enligt sägner som berättades långt efter hans död, i hembygden i Halland, fick han aldrig ro. Vid midnatt sparkar han av marmorlocket på sin kista, hoppar i en båt och ger sig ut på havet. Där slåss han mot sjömilitären Tordenskjold, ända tills solen går upp.",
+   "story_en": "Here at Lilla Torget the privateer Lars Gathenhielm had his house, and here he died on 25 April 1718, just 28 years old. Sailing under the king's commission, his ships captured more than eighty vessels. He was accused of piracy and smuggling, but died before he could be put on trial. And according to legends told long after his death, back in his home district of Halland, he never found peace. At midnight, they say, he kicks the marble lid off his coffin, leaps into a boat and heads out to sea, where he battles the naval commander Tordenskjold until the sun comes up.",
+   "src": [
+    "Lars Gathenhielm"
+   ],
+   "kids": {
+    "t": "Lars Gathenhielm var en kapare, nästan som en pirat med tillstånd från kungen. Sägnen säger att han seglar ut om natten. Men det är bara en gammal saga!",
+    "t_en": "Lars Gathenhielm was a privateer, a bit like a pirate with the king's permission. The legend says he still sails out at night. But that's just an old tale!"
+   }
+  },
+  {
+   "name": "Domkyrkan",
+   "lat": 57.70453,
+   "lon": 11.96529,
+   "story": "Nu står vi vid Domkyrkan. Domkyrkoplanen runt omkring dig var kyrkogård i mer än hundrafemtio år. Man räknar med att omkring tjugotusen människor ligger begravda här, och ungefär tretusen inne i själva kyrkan. En minnestavla vid koret säger: här vilar stoftet av tjugo tusen döda. Kyrkan har brunnit två gånger, 1721 och 1802. Vid den andra branden låg John Hall den äldres kista kvar i kyrkan och väntade på sin grav. Kistan och den döde blev lågornas rov. Och det sägs att mannen som fullbordade den nya kyrkan inte vågade gå på invigningen, av rädsla för att valvet skulle störta in.",
+   "story_en": "Here we are at the Cathedral. The lawns around you served as a graveyard for more than a hundred and fifty years. Around twenty thousand people are thought to be buried here, and some three thousand inside the church itself. A memorial plaque by the choir reads: here rest the remains of twenty thousand dead. The church has burned twice, in 1721 and 1802. During the second fire, the coffin of John Hall the Elder was still inside, waiting for its grave. Coffin and corpse were lost to the flames. And it's said that the man who finished the new church didn't dare attend its consecration, afraid the vault would come crashing down.",
+   "src": [
+    "Göteborgs domkyrka"
+   ],
+   "kids": {
+    "t": "Domkyrkan har klockor uppe i tornet som slår timmarna. Lyssna! Kanske hör du dem slå medan ni står här.",
+    "t_en": "The cathedral has bells high up in its tower that strike the hours. Listen! Maybe you'll hear them while you're standing here."
+   }
+  },
+  {
+   "name": "Bastion Christina Regina",
+   "lat": 57.70149,
+   "lon": 11.96002,
+   "story": "Här uppe låg bastionen Christina Regina, en del av befästningarna kring staden innanför vallgraven. Härifrån gick förbindelser ut till Skansen Kronan på berget i sydväst. En kaponjär, en skyddad gång med vattengravar på båda sidor, stod färdig 1692. Och från just den här bastionen ledde en underjordisk gång vidare till bastionen på Lilla Otterhällan. Tänk dig hur mörkt och kallt det måste ha varit där nere, under staden, med bara berget runt omkring. Nu går vi upp mot skansen.",
+   "story_en": "Up here stood the Christina Regina bastion, part of the fortifications that ringed the city inside the moat. From here, defences linked out to Skansen Kronan on the hill to the south-west. A caponier, a protected passage with water-filled ditches on both sides, was finished in 1692. And from this very bastion, an underground tunnel led on to the bastion on Lilla Otterhällan. Imagine how dark and cold it must have been down there, beneath the city, with nothing but bedrock all around. Now let's head up to the fortress.",
+   "src": [
+    "Skansen Kronan",
+    "Bastion Christina Regina (OpenStreetMap, nod 4982830924)"
+   ],
+   "kids": {
+    "t": "Under staden fanns det en gång en hemlig gång under jorden! Vart tror du att den ledde?",
+    "t_en": "There was once a secret tunnel under the city! Where do you think it led?"
+   }
+  },
+  {
+   "name": "Skansen Kronan",
+   "lat": 57.695972,
+   "lon": 11.955278,
+   "story": "Det åttkantiga tornet framför dig är Skansen Kronan, byggt 1687 till 1689 efter ritningar av Erik Dahlbergh. Murarna av gråsten är sju meter tjocka. Men tornet har inte bara varit ett försvar. År 1854 blev skansen fängelse, när nära tvåhundra fångar flyttades hit från Karlstens fästning i Marstrand. Flera av dem var dömda till livstid. Tjugo år senare fick människor bo här som nödbostad, när staden växte så snabbt. Den första skansen på berget hade ett hotfullt namn. Den kallades Juteskrämman.",
+   "story_en": "The eight-sided tower in front of you is Skansen Kronan, built between 1687 and 1689 to designs by Erik Dahlbergh. Its stone walls are seven metres thick. But it hasn't only been a fortress. In 1854 it became a prison, when nearly two hundred inmates were moved here from Karlsten Fortress in Marstrand, several of them serving life sentences. Twenty years later, people lived here as emergency housing, because the city was growing so fast. And the very first fort on this hill had a menacing name: Juteskrämman, roughly 'the Jute-scarer'.",
+   "src": [
+    "Skansen Kronan"
+   ],
+   "kids": {
+    "t": "Kronan på tornets tak är så stor att fjorton personer får plats i den! Kan du se den där uppe?",
+    "t_en": "The crown on top of the tower is so big that fourteen people could fit inside it! Can you spot it up there?"
+   }
+  },
+  {
+   "name": "Järntorget",
+   "lat": 57.70022,
+   "lon": 11.95253,
+   "story": "Nu går vi ner till Järntorget, och här slutar vår vandring. Torget har fått sitt namn efter Nya järnvågen, som låg här mellan 1785 och 1892. Platsen var länge oreglerad, och på 1820- och 1830-talen liknade den mest ett moras. Det berättas att den spred en olidlig stank, för den låg i sumpträsket mellan Rosenlund och järnvågen. I dag är det ett av stadens livligaste torg. Härifrån går spårvagn 1, 3, 6, 9 och 11. Tack för att du vågade följa med genom Göteborgs mörka historia. Sov gott, om du kan!",
+   "story_en": "Let's head down to Järntorget, where our walk comes to an end. The square takes its name from the New Iron Weighing House, which stood here from 1785 to 1892. For a long time this was an unplanned patch of ground, and in the 1820s and 1830s it was little more than a bog. It's said the place gave off an unbearable stench, sitting in the swamp between Rosenlund and the weighing house. Today it's one of the liveliest squares in town, served by trams 1, 3, 6, 9 and 11. Thanks for daring to join me on this journey through Gothenburg's dark past. Sleep well, if you can!",
+   "src": [
+    "Järntorget, Göteborg"
+   ]
+  }
+ ],
+ "draft": true
+}

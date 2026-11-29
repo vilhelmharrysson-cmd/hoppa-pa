@@ -1,0 +1,168 @@
+{
+ "id": "stockholm-walk-spoken",
+ "city": "Stockholm",
+ "title": "Spökvandring i Stockholm",
+ "title_en": "Stockholm Ghost Walk",
+ "teaser": "Från blodbadets torg i Gamla stan, förbi Vita frun och en ödesdiger maskerad, till Spökslottet på Drottninggatan.",
+ "teaser_en": "From the square of the Stockholm Bloodbath, past the White Lady and a fatal masked ball, all the way to the Haunted Castle on Drottninggatan.",
+ "themes": [
+  "spöken",
+  "historia"
+ ],
+ "tones": [
+  "mystisk",
+  "läskig"
+ ],
+ "ghost": true,
+ "kids": true,
+ "best_time": "Efter mörkrets inbrott",
+ "best_time_en": "After dark",
+ "start": {
+  "stop": "Kornhamnstorg",
+  "note": "Buss 3, 53"
+ },
+ "end": {
+  "stop": "Odenplan",
+  "note": "Buss 2, 4, 6, 50, 53, 61, 67, 72, 94, 96, 515, 595, 697"
+ },
+ "points": [
+  {
+   "name": "Kornhamnstorg",
+   "lat": 59.32227,
+   "lon": 18.07187,
+   "story": "Välkommen till en spökvandring genom Stockholm. Vi går från Gamla stan upp till Spökslottet på Drottninggatan och slutar vid Odenplan, ungefär tre kilometer bort. Ta det lugnt och håll ögonen öppna i mörkret. Redan här blir det kusligt. Kvarteren runt torget har namn från antikens dödsrike. Ett heter Charon, efter färjkarlen som rodde de döda över floden. Ett annat heter Cerberus, efter hunden som vaktade porten. Och huset Kornhamnstorg 2 kallas Sju helvetets portar, efter sju ingångar som kom till på 1700-talet, när två hus slogs ihop.",
+   "story_en": "Welcome to a ghost walk through Stockholm. We'll make our way from the Old Town up to the Haunted Castle on Drottninggatan, finishing at Odenplan, about three kilometres away. Take it slowly, and keep your eyes open in the dark. Things get eerie right here. The blocks around this square are named after the underworld of the ancient Greeks. One is called Charon, after the ferryman who rowed the dead across the river. Another is called Cerberus, after the hound that guarded the gate. And the building at number 2 is known as the Seven Gates of Hell, after the seven doorways it got in the 1700s, when two houses were joined into one.",
+   "src": [
+    "Kornhamnstorg"
+   ],
+   "kids": {
+    "t": "Ett hus här kallas Sju helvetets portar, för att det fick sju dörrar. Spana också efter statyn mitt på torget, en man som spänner en båge.",
+    "t_en": "One house here is called the Seven Gates of Hell, just because it got seven doors. And look for the statue in the middle of the square: a man drawing a bow."
+   }
+  },
+  {
+   "name": "Tyska kyrkan",
+   "lat": 59.32417,
+   "lon": 18.07167,
+   "story": "Titta upp mot det höga tornet. Tuppen i toppen är Gamla stans högsta punkt, 96 meter över vattnet. Det här tornet har brunnit flera gånger. Natten till den 2 september 1625 fattade det eld två gånger, men kyrkan räddades. Den 7 oktober 1878, klockan kvart över två på natten, upptäckte man att kyrkan brann igen. Den gången gick det inte att rädda den gamla spiran. Den störtade ner, dels i gatan Tyska brinken, dels på kyrktaket. Klockorna föll ner på valvet, som höll. Kyrkan är helgad åt Sankta Gertrud, de resandes skyddshelgon. Före en resa drack man till hennes minne. Kanske passar det inför en mörk vandring.",
+   "story_en": "Look up at the tall tower. The weathercock on top is the highest point in the Old Town, 96 metres above the water. This tower has caught fire more than once. On the night before the 2nd of September 1625 it went up in flames twice, but the church was saved. Then, at a quarter past two in the morning on the 7th of October 1878, the church was found burning again. This time the old spire could not be saved. It came crashing down, partly into the lane below and partly onto the church roof. The bells fell onto the vaulted ceiling, and it held. The church is dedicated to Saint Gertrude, patron saint of travellers. Before a journey, people would drink to her memory. Perhaps fitting, before a walk in the dark.",
+   "src": [
+    "Tyska kyrkan, Stockholm"
+   ],
+   "kids": {
+    "t": "Spana efter tuppen högst upp i tornet. Den sitter högre än allt annat i Gamla stan.",
+    "t_en": "Look for the rooster right at the top of the tower. It sits higher than anything else in the Old Town."
+   }
+  },
+  {
+   "name": "Stortorget",
+   "lat": 59.325,
+   "lon": 18.07056,
+   "story": "Nu står vi på Stockholms äldsta torg. Det ser fridfullt ut, men här hände något av det mörkaste i stadens historia. Vid middagstid den 8 november 1520 började avrättningarna som kallas Stockholms blodbad. Först halshöggs två biskopar, sedan femton adelsmän. Stadens borgmästare och rådmän hängdes i en galge mitt på torget. Kropparna fick ligga kvar till lördagen. Olaus Petri skrev att blodet rann med vatten och orenlighet i rännstenarna ner av torget. Titta på hörnhuset vid Skomakargatan. Där sitter en kanonkula i muren. Enligt en folksägen sköts den mot kung Kristian II, men i själva verket murades den in 1795.",
+   "story_en": "We're now standing in Stockholm's oldest square. It looks peaceful, but this is where one of the darkest days in the city's history played out. At midday on the 8th of November 1520, the executions known as the Stockholm Bloodbath began. First two bishops were beheaded, then fifteen noblemen. The city's mayors and councillors were hanged from a gallows right here in the square. The bodies were left lying until the Saturday. The reformer Olaus Petri wrote that the blood ran with water and filth through the gutters and down off the square. Now look at the corner house by Skomakargatan. There's a cannonball stuck in the wall. Folklore says it was fired at the Danish king, Christian the Second. In truth, it was simply bricked in there in 1795.",
+   "src": [
+    "Stortorget, Stockholm",
+    "Stockholms blodbad"
+   ],
+   "kids": {
+    "t": "Leta efter kanonkulan som sitter fast i muren på ett hörnhus vid torget. Ser du den?",
+    "t_en": "Look for the cannonball stuck in the wall of a corner house on the square. Can you see it?"
+   }
+  },
+  {
+   "name": "Kungliga slottet",
+   "lat": 59.32694,
+   "lon": 18.07167,
+   "story": "Här reser sig Kungliga slottet, och det sägs att det spökar. Enligt traditionen bor Grå gubben i källarresterna av det gamla slottet Tre Kronor, som brann ner den 7 maj 1697. Han ska vara en skyddsande som vakar över slottet och kan se in i framtiden. Mest omtalad är ändå Vita frun. Enligt folktron är hon lång och klädd i vit siden, och det enda man hör när hon närmar sig är prasslet från klänningen. När hon visar sig ska någon i kungafamiljen dö. Det berättas att prinsessan Eugénie såg henne i mars 1871, och tre dagar senare dog drottning Lovisa. Sista gången sägs hon ha synts 1920, uppe på slottets tak.",
+   "story_en": "Here rises the Royal Palace, and they say it's haunted. According to tradition, the Grey Old Man lives in the cellar ruins of the old Three Crowns castle, which burned down on the 7th of May 1697. He's said to be a guardian spirit who watches over the palace and can see the future. But the most famous ghost is the White Lady. Folklore describes her as tall and dressed in white silk, and the only sound as she draws near is the rustle of her gown. Whenever she appears, someone in the royal family is about to die. The story goes that Princess Eugénie saw her in March 1871, and three days later Queen Louise was dead. The last sighting is said to have been in 1920, up on the palace roof.",
+   "src": [
+    "Stockholms slott",
+    "Slottsbranden 1697"
+   ],
+   "kids": {
+    "t": "Det sägs att ett spöke i vit klänning går omkring i slottet. Lyssna noga. Prasslar det någonstans? Nej, det var nog bara vinden.",
+    "t_en": "They say a ghost in a white dress wanders the palace. Listen carefully. Is something rustling? No, it was probably just the wind."
+   }
+  },
+  {
+   "name": "Kungliga Operan",
+   "lat": 59.32972,
+   "lon": 18.07056,
+   "story": "Vi har gått över vattnet till Operan. På just den här platsen stod ett äldre operahus, byggt åt Gustav III. Kvällen den 16 mars 1792 åt kungen supé här innan en maskeradbal. Han fick ett anonymt varningsbrev, men gick ändå ner och sa: Skola de få tro att jag är rädd? Strax efter midnatt omringades han av män i svarta kappor och vita masker. Kapten Jacob Johan Anckarström sköt. Någon ropade att elden var lös, för att skapa panik. Kungen dog av skadan den 29 mars. Efteråt förbjöds offentliga maskeradbaler ända till 1821. Det gamla huset revs 1892, och dagens opera byggdes på samma plats.",
+   "story_en": "We've crossed the water to the Opera. On this very spot stood an older opera house, built for King Gustav the Third. On the evening of the 16th of March 1792, the king dined here before a masked ball. He was handed an anonymous letter warning him of danger, but went down anyway, saying: shall they think that I'm afraid? Just after midnight he was surrounded by men in black cloaks and white masks. Captain Jacob Johan Anckarström fired. Someone shouted fire, to spread panic. The king died of his wound on the 29th of March. Afterwards, public masked balls were banned until 1821. The old building was torn down in 1892, and today's opera house was built on the same spot.",
+   "src": [
+    "Mordet på Gustav III",
+    "Kungliga Operan"
+   ],
+   "kids": {
+    "t": "Här stod en gång ett operahus där man höll maskeradfester. Alla gästerna gömde ansiktet bakom masker. Vilken mask hade du valt?",
+    "t_en": "An opera house once stood here, where people held masked balls. Every guest hid their face behind a mask. Which mask would you have chosen?"
+   }
+  },
+  {
+   "name": "Brunkebergstorg",
+   "lat": 59.33111,
+   "lon": 18.06639,
+   "story": "Här på Brunkebergstorg låg marken förr nitton meter högre än i dag. Det var en ås, Brunkebergsåsen, och på 1600-talet byggdes här ett vårdtorn med väktare. De höll utkik efter bränder i den norra förstaden, för elden var stadens stora skräck. Minns du kanonkulan på Stortorget? Enligt folksägnen skulle den ha skjutits härifrån, från Brunkeberg, när Gustav Vasa belägrade Stockholm 1521. Och brunnen på Stortorget har också stått här. Den hade sinat, och 1857 flyttades den hit. År 1953 fördes den tillbaka till Gamla stan. Nästan allt det gamla runt torget revs på 1960-talet.",
+   "story_en": "Here at Brunkebergstorg, the ground was once nineteen metres higher than it is today. This was a ridge, the Brunkeberg ridge, and in the 1600s a watchtower stood here, manned by guards. They kept a lookout for fires in the northern suburbs, because fire was the city's great terror. Remember the cannonball on Stortorget? Folklore says it was fired from right here, from Brunkeberg, when Gustav Vasa laid siege to Stockholm in 1521. And the old well from Stortorget has stood here too. It had run dry, and in 1857 it was moved up here. In 1953 it went back to the Old Town. Almost everything old around this square was demolished in the 1960s.",
+   "src": [
+    "Brunkebergstorg",
+    "Stortorget, Stockholm"
+   ]
+  },
+  {
+   "name": "Hötorget",
+   "lat": 59.33486,
+   "lon": 18.06222,
+   "story": "Hötorget är känt sedan 1640-talet, och här såldes hö och halm ända till 1856. Men i marken här omkring finns spår av något mycket äldre. Under vikingatid och tidig medeltid låg en stor och mäktig by här, som hette Väsby. När Kungsgatan sprängdes fram genom Brunkebergsåsen hittade man skelett, rustningar och mynt efter Väsbybor som begravts i sluttningen. Tänk på dem när du går här i kväll. Det blå huset med pelarna är Konserthuset från 1926. Framför trappan står Carl Milles Orfeusgruppen. Orfeus var sångaren i den grekiska myten som steg ner i dödsriket för att hämta sin älskade.",
+   "story_en": "Hötorget, the Hay Market, has been known by that name since the 1640s, and hay and straw were sold here until 1856. But the ground around here holds traces of something much older. In the Viking Age and early Middle Ages, a large and powerful village called Väsby stood here. When Kungsgatan was blasted through the Brunkeberg ridge, workers found skeletons, armour and coins from villagers buried on the slope. Spare them a thought as you walk here tonight. The blue building with the columns is the Concert Hall, from 1926. In front of its steps stands Carl Milles' Orpheus group. Orpheus was the singer in Greek myth who went down into the underworld to bring back his beloved.",
+   "src": [
+    "Hötorget"
+   ],
+   "kids": {
+    "t": "Förr sålde man hö till hästarna här, därför heter det Hötorget. Kan du hitta den stora statyn framför det blå huset?",
+    "t_en": "Long ago people sold hay for horses here, which is how it got its name. Can you find the big statue in front of the blue building?"
+   }
+  },
+  {
+   "name": "Adolf Fredriks kyrka",
+   "lat": 59.33806,
+   "lon": 18.06,
+   "story": "Den vita kyrkan med kupolen är Adolf Fredriks kyrka, invigd 1774. Runt den ligger en kyrkogård med många gravar. Här vilade en gång den franske filosofen René Descartes. Han begravdes här 1650, men 1666 fördes hans kvarlevor till Frankrike. Inne i kyrkan står ett minnesmonument över honom av Johan Tobias Sergel, rest på Gustav III:s initiativ. Här ligger också barn från Allmänna barnhuset, begravda mellan 1638 och 1863. Och här vilar statsminister Olof Palme, som mördades på väg hem från bion en februarikväll 1986. Gå tyst förbi. Det här är de dödas plats.",
+   "story_en": "The white church with the dome is Adolf Fredrik's Church, consecrated in 1774. Around it lies a churchyard full of graves. The French philosopher René Descartes once lay here. He was buried in 1650, but in 1666 his remains were taken back to France. Inside the church is a memorial to him by the sculptor Johan Tobias Sergel, put up at the wish of Gustav the Third. Children from the city's foundling home were buried here too, between 1638 and 1863. And here lies Prime Minister Olof Palme, who was murdered on his way home from the cinema one February night in 1986. Walk past quietly. This is a place for the dead.",
+   "src": [
+    "Adolf Fredriks kyrka",
+    "Grand (biograf, Stockholm)"
+   ],
+   "kids": {
+    "t": "Här finns en gammal kyrkogård. Gå tyst och försiktigt förbi, och titta upp på den runda kupolen på kyrkans tak.",
+    "t_en": "There's an old churchyard here. Walk past quietly and carefully, and look up at the round dome on the church roof."
+   }
+  },
+  {
+   "name": "Spökslottet",
+   "lat": 59.34013,
+   "lon": 18.05553,
+   "story": "Nu är vi framme vid Spökslottet, Drottninggatan 116. Egentligen heter huset Schefflerska palatset. Köpmannen Hans Petter Scheffler byggde det som sommarbostad omkring år 1700, och hans monogram syns ovanför grindportalen mot gatan. På tomten fanns ett gravmonument, troligen den förste ägarens grav. Det förföll, och snart började ryktena gå. Ända sedan 1700-talet har man pratat om spöken i och utanför huset. Det sägs att man hört konstiga ljud, mystisk musik och sång, och att speglar och fönster gått sönder. Monumentet revs 1907 och de okända kvarlevorna flyttades till en kyrkogård. Smeknamnet Spökslottet har huset haft sedan 1830-talet.",
+   "story_en": "We've arrived at the Haunted Castle, number 116 Drottninggatan. Its real name is the Scheffler Palace. The merchant Hans Petter Scheffler built it as a summer house around 1700, and his monogram can still be seen above the gateway facing the street. On the grounds stood a grave monument, most likely the first owner's own tomb. It fell into ruin, and before long the rumours started. Since the 1700s, people have talked of ghosts inside the house and out. They say strange noises were heard, eerie music and singing, and that mirrors and windows shattered. The monument was pulled down in 1907, and the unknown remains were moved to a churchyard. The house has been nicknamed the Haunted Castle since the 1830s.",
+   "src": [
+    "Schefflerska palatset"
+   ],
+   "kids": {
+    "t": "Leta efter bokstäverna ovanför grinden. Det är byggherrens monogram, hans initialer. Vilka bokstäver kan du se?",
+    "t_en": "Look for the letters above the gate. They're the builder's monogram, his initials. Which letters can you make out?"
+   }
+  },
+  {
+   "name": "Odenplan",
+   "lat": 59.34252,
+   "lon": 18.04919,
+   "story": "Här vid Odenplan slutar vår spökvandring. Vi har gått från blodbadets torg, förbi Vita frun och den ödesdigra maskeraden, till Spökslottets spruckna speglar. Kanske kände du en kall vind i nacken någonstans på vägen. Eller så var det bara kvällsmörkret. Inte långt härifrån står Stockholms gamla observatorium, som Vetenskapsakademien lät bygga 1753. Där forskade man i astronomi. Titta gärna upp mot stjärnorna en stund innan du åker hem. Tack för att du gick med oss. Sov gott i natt, om du kan.",
+   "story_en": "Here at Odenplan our ghost walk comes to an end. We've gone from the square of the Bloodbath, past the White Lady and the fatal masked ball, to the shattered mirrors of the Haunted Castle. Perhaps you felt a cold breath on the back of your neck somewhere along the way. Or perhaps it was just the dark. Not far from here stands Stockholm's old observatory, built by the Royal Academy of Sciences in 1753. Astronomers once studied the heavens there. Do look up at the stars for a moment before you head home. Thank you for walking with us. Sleep well tonight, if you can.",
+   "src": [
+    "Odenplan"
+   ]
+  }
+ ],
+ "draft": true
+}

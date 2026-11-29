@@ -228,6 +228,35 @@ body[data-view="home"] #tourView{display:none}
 .look-arrow small{display:block;font-size:12px;font-weight:500;opacity:.75;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .look-arrow.pop{animation:laPop .5s ease}
 @keyframes laPop{0%{transform:scale(.7);opacity:0}100%{transform:scale(1);opacity:1}}
+.stamp-body{padding:4px 14px 14px}
+.stamp-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:4px 0 14px}
+.stamp-stats div{background:var(--faint);border-radius:14px;padding:10px 6px;text-align:center}
+.stamp-stats b{display:block;font-size:20px;font-weight:800}
+.stamp-stats small{display:block;font-size:12px;color:var(--muted)}
+.stamp-coll{display:grid;gap:10px;margin-bottom:16px}
+.coll{display:grid;grid-template-columns:1fr auto;gap:4px 8px;font-size:14px;font-weight:600}
+.coll small{color:var(--muted);font-weight:600}
+.coll i{grid-column:1/-1;height:6px;border-radius:99px;background:linear-gradient(90deg,var(--accent) var(--p),var(--faint) var(--p))}
+.stamp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:14px 10px}
+.stamp{display:flex;flex-direction:column;align-items:center;text-align:center;gap:3px;min-width:0}
+.stamp .ring{--c:var(--brand);width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:22px;color:var(--c);
+  border:3px solid var(--c);box-shadow:inset 0 0 0 4px var(--surface),inset 0 0 0 6px var(--c);transform:rotate(var(--rot));opacity:.9;overflow:hidden;padding:4px;line-height:1.05;word-break:break-word}
+.stamp.gold .ring{--c:#c9971b;background:radial-gradient(circle,#fff3c4,#f7d774)}
+.stamp small{font-size:12px;font-weight:600;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stamp small.when{font-weight:500;color:var(--muted);font-size:11px}
+.save-offer{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap;background:var(--faint);border-radius:14px;padding:10px 12px;margin:8px 0;font-size:14px;font-weight:600}
+.dim{position:fixed;inset:0;z-index:80;background:#000;color:#8a8f92;display:flex;align-items:flex-end;justify-content:center;padding:0 24px calc(env(safe-area-inset-bottom,0px) + 48px);cursor:pointer}
+.dim[hidden]{display:none}
+.dim-in{display:grid;gap:6px;text-align:center;max-width:420px}
+.dim-in b{font-size:22px;color:#b9bec1;font-weight:700}
+.dim-in #dimLook{font-size:18px;color:#c9a227;font-weight:700}
+.dim-in #dimLook:empty,.dim-in b:empty{display:none}
+.dim-ar{display:inline-block;transition:transform .4s ease}
+.dim-hint{opacity:.55;margin-top:14px}
+body.dimmed .look-arrow{display:none}
+.toast{position:fixed;z-index:70;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 96px);transform:translateX(-50%);background:rgba(20,26,30,.92);color:#fff;border-radius:999px;padding:10px 18px;font-size:14px;font-weight:600;max-width:calc(100% - 32px);text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.toast.show{animation:toastIn .35s ease}
+@keyframes toastIn{from{opacity:0;transform:translate(-50%,10px)}to{opacity:1;transform:translate(-50%,0)}}
 @media (prefers-reduced-motion:reduce){.look-arrow.pop{animation:none}.look-arrow svg{transition:none}}
 .bingo-grid{display:grid;gap:6px;width:100%;min-width:0}
 #bingo{overflow-x:hidden}
@@ -390,6 +419,18 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
     </details>
   </section>
 
+  <section class="sec" aria-labelledby="stampH" id="stampSec">
+    <details class="panel stamps" id="stampPanel">
+      <summary><span class="more-sum"><b id="stampH">Mitt stämpelhäfte</b><small id="stampSum"></small></span></summary>
+      <div class="stamp-body">
+        <p class="muted" id="stampEmpty">Åk med GPS påslagen, så får du en stämpel för varje linje du åker. Åker du hela linjen blir stämpeln guld.</p>
+        <div class="stamp-stats" id="stampStats"></div>
+        <div class="stamp-coll" id="stampColl"></div>
+        <div class="stamp-grid" id="stampGrid"></div>
+      </div>
+    </details>
+  </section>
+
   <section class="sec" aria-labelledby="allH">
     <div class="filters"><h2 id="allH" style="font-size:18px">Alla linjer</h2><div class="seg" role="group" aria-label="Färdmedel" id="modePick"></div></div>
     <nav class="tours" id="tours" aria-label="Linjer"></nav>
@@ -440,6 +481,7 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
         </details>
         <div class="lookout" id="lookout" hidden><img id="lookoutImg" alt="" hidden><div><b>Titta ut</b><span id="lookoutText"></span><a class="credit-mini" id="lookoutCredit" target="_blank" rel="noopener" hidden></a></div></div>
         <p class="gpsmsg" id="gpsMsg" hidden></p>
+        <div class="save-offer" id="saveOffer" hidden><span id="saveOfferText">Batteriet börjar ta slut.</span><button class="btn" type="button" id="saveOfferBtn">Slå på sparläge</button></div>
         <div class="mytrain" id="myTrain" hidden aria-live="polite">
           <div><b id="myTrainName"></b><small id="myTrainInfo"></small></div>
           <div class="mt-actions"><button class="btn" type="button" id="myTrainAbout">Om tåget</button><button class="btn" type="button" id="myTrainClear" aria-label="Glöm tåget">✕</button></div>
@@ -482,6 +524,10 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
     <svg viewBox="0 0 100 100" id="laSvg" aria-hidden="true"><circle cx="50" cy="50" r="46"/><path d="M50 12 L76 50 L60 50 L60 86 L40 86 L40 50 L24 50 Z"/></svg>
     <div><b id="laText">Titta ut</b><small id="laName"></small><small id="laSeat" hidden></small></div>
   </div>
+  <div class="dim" id="dim" hidden role="button" tabindex="0" aria-label="Sparläge: tryck för att visa appen">
+    <div class="dim-in"><small id="dimLine"></small><b id="dimNow"></b><span id="dimLook"></span><small id="dimNext"></small><small class="dim-hint" id="dimHint">Sparläge · tryck för att visa</small></div>
+  </div>
+  <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
   <div class="dock" role="group" aria-label="Uppspelning">
     <button class="play" id="play" type="button">▶ Starta</button>
     <div class="info"><span class="chip" id="status">Redo att åka</span><span class="clock" id="clock">00:00</span></div>
@@ -512,6 +558,13 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
         <button type="button" id="kidsOn" aria-pressed="false">Barnläge 🧒</button>
       </div>
       <small class="muted">Barnläge: kortare berättelser med spana-uppdrag, på de hållplatser som har det.</small>
+    </div>
+    <div class="field" id="saveField"><span id="saveLbl">Sparläge</span>
+      <div class="seg" role="group" aria-label="Sparläge">
+        <button type="button" id="saveOff" aria-pressed="true">Av</button>
+        <button type="button" id="saveOn" aria-pressed="false">På 🔋</button>
+      </div>
+      <small class="muted" id="saveHelp">Skärmen blir svart när du inte rör telefonen. Guiden fortsätter, och tryck tar fram appen igen.</small>
     </div>
     <div class="field"><span id="langLbl">Språk / Language</span>
       <div class="seg" role="group" aria-label="Språk / Language" id="langPick2"><button type="button" data-lang="sv">Svenska</button><button type="button" data-lang="en">English</button></div>
@@ -604,6 +657,7 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
   // ---- Språk: svenska eller engelska (väljs automatiskt efter telefonens språk, kan ändras) ----
   const LANG=(()=>{ try{ const s=localStorage.getItem("hp_lang"); if(s==="sv"||s==="en") return s; }catch(e){} return /^(sv|nb|nn|no|da)/i.test(navigator.language||"sv")?"sv":"en"; })();
   const EN_UI={"Barnläge":"Kids mode","Byta färdriktning till ":"Switch direction to ","Nästa: ":"Next: ","ca ":"approx. ","Ungefär ":"About "," min kvar till ":" min to ","Snart framme.":"Almost there.","Härnäst: ":"Coming up: ","något att titta på":"something to look at"," om ca ":" in about ","På väg mot ":"On the way to ","Snart framme":"Almost there","På väg":"On the way","Det guiden berättat":"What the guide has told you","🔊 Lyssna igen":"🔊 Listen again","flygbussen":"the airport coach","flygbuss":"airport coach","linje ":"line ","🛰 Fordonet bredvid dig enligt SL:s realtid":"🛰 The vehicle next to you, according to SL real-time data","Flygbuss":"Airport coach","Nästa flygbussar från ":"Next airport coaches from ","Alla rundor":"All routes"," om ":" in "," nu":" now","Sitter du på någon av de här?":"Are you on one of these?","Det ser ut som någon av de här. Välj rätt: ":"It looks like one of these. Pick the right one: "," möjliga":" possible"," – åk vidare så blir de färre.":" – keep riding and the list gets shorter.","Ingen linje går precis här. Väntar på att du ska åka…":"No line runs right here. Waiting for you to start moving…","Snart till höger":"Coming up on your right","Snart till vänster":"Coming up on your left","Snett framåt till höger":"Ahead to the right","Snett framåt till vänster":"Ahead to the left","Snett bakåt till höger":"Behind you to the right","Snett bakåt till vänster":"Behind you to the left","Titta rakt fram":"Look straight ahead","Titta bakåt":"Look behind you","Titta åt höger":"Look right","Titta åt vänster":"Look left","Du sitter baklänges":"You're facing backwards","Du sitter i sidled":"You're sitting sideways","Tryck om du åker med det här tåget":"Tap if you are on this train","Tryck på ditt tåg så följer guiden det och visar förseningar.":"Tap your train and the guide follows it and shows delays.","Inställt vid ":"Cancelled at ","Ankomst ":"Arriving "," (i tid)":" (on time)","Från ":"From ",", ny tid ":", now ","Om tåget":"About the train","Om ditt tåg":"About your train","Du verkar åka åt andra hållet, så jag bytte till turen mot ":"You seem to be travelling the other way, so I switched to the tour towards ","Nästa tåg från ":"Next trains from ","Inga avgångar de närmaste timmarna.":"No departures in the next few hours."," · spår ":" · track ","ny tid ":"now ","Tåg":"Train","Dagstur":"Day trip","Tema":"Theme","Temarunda":"Themed route"," · linje ":" · line ","Starta ›":"Start ›","Kliv på vid ":"Board at ",". Jag säger till före ":". I'll alert you before ",", där du ska kliva av.":", where you get off."," till ":" to ","Guiden":"Guide","Bara text":"Text only","✓ Sparad offline": "✓ Saved offline", "titta ut": "look out", "mot ": "to ", " mot ": " to ", "Kunde inte läsa positionen just nu.": "Couldn't read your position right now.", "Kopierad ✓": "Copied ✓", "Hoppa på finns i Göteborg och Stockholm. Du är ": "Hoppa på is available in Gothenburg and Stockholm. You are ", "Guiden ": "Guide ", "Den här enheten saknar platstjänster.": "This device has no location services.", " km från närmaste stad.": " km from the nearest city.", "🔔 Säger till före ": "🔔 Alerting before ", "🔔 Säg till före": "🔔 Alert me before", "🔔 Jag säger till när vi närmar oss ": "🔔 I'll alert you when we approach ", "📖 Medan vi åker: läs mer om ": "📖 While we ride: read more about ", "⬇ Spara offline": "⬇ Save offline", "❚❚ Paus": "❚❚ Pause", "✓ Sparad offline – fungerar utan nät": "✓ Saved offline – works without internet", "✓ Sparad (": "✓ Saved (", "▶ Starta": "▶ Start", "▶ Starta GPS": "▶ Start GPS", "▶ Fortsätt": "▶ Continue", "■ Stoppa": "■ Stop", "↺ Igen": "↺ Again", "Åk en bit så känner jag av linjen… ": "Ride a little and I'll detect the line… ", "startar guiden med GPS": "starts the guide with GPS", "okänd": "unknown", "Väntas vid ": "Expected at ", "Väntar på bättre GPS-signal (±": "Waiting for a better GPS signal (±", "Väntar på GPS": "Waiting for GPS", "Vid ": "At ", "Tryck på Starta med GPS när du är vid en hållplats längs linjen.": "Tap Start GPS when you're at a stop along the line.", "Trafikstörningar på linje ": "Service disruptions on line ", "Titta ut: ": "Look out: ", "Tips från en resenär": "Tip from a traveller", "Tillåt platsåtkomst för att se linjer nära dig.": "Allow location access to see lines near you.", "Tillåt platsåtkomst för att känna av linjen.": "Allow location access to detect the line.", "Tack! Vi läser allt som kommer in.": "Thank you! We read everything that comes in.", "Söker resa till ": "Searching for a trip to ", "Söker din position…": "Finding your position…", "Söker din position… Ha telefonen framme, så hålls skärmen tänd.": "Finding your position… Keep the phone out and the screen stays on.", "Säg till före ": "Alert me before ", "Sparar… ": "Saving… ", "Skriv lite mer först.": "Please write a little more first.", "Skickar…": "Sending…", "Reseplaneraren finns i webbappen.": "The journey planner is available in the web app.", "Redo att åka": "Ready to ride", "Platsåtkomst nekades. Den här förhandsvisningen får inte läsa din position, men webbappen kan det. Där tillåter du platsåtkomst när webbläsaren frågar.": "Location access was denied. Allow location access when your browser asks.", "Om du kliver av vid ": "If you get off at ", "Nästa hållplats: ": "Next stop: ", "Närmast: ": "Nearest: ", "Mot ": "Towards ", "Läs mer om ": "Read more about ", "Linjedragning och hållplatser: © OpenStreetMaps bidragsgivare (ODbL), ": "Routes and stops: © OpenStreetMap contributors (ODbL), ", "Letar efter linjer som stämmer… ": "Looking for matching lines… ", "Laddar linjerna i ": "Loading the lines in ", "Kunde inte söka resa just nu.": "Couldn't search for a trip right now.", "Kunde inte spara – försök igen": "Couldn't save – try again", "Kunde inte skicka just nu (": "Couldn't send right now (", "Kunde inte läsa din position just nu.": "Couldn't read your position right now.", "Kunde inte ladda turerna. Ladda om sidan.": "Couldn't load the tours. Reload the page.", "Kunde inte ladda turen. Försök igen.": "Couldn't load the tour. Try again.", "Kunde inte ladda linjerna. Försök igen.": "Couldn't load the lines. Try again.", "Kunde inte hämta avgångar just nu.": "Couldn't fetch departures right now.", "Kunde inte hämta avgångar just nu. Funktionen fungerar i webbappen, inte i förhandsvisningen.": "Couldn't fetch departures right now.", "Kopiera länk": "Copy link", "Karta över ": "Map of ", "Inställd": "Cancelled", "Ingen röst än": "No voice yet", "Ingen position ännu. Gå gärna utomhus eller närmare ett fönster.": "No position yet. Try going outside or closer to a window.", "Ingen linje matchar.": "No line matches.", "Inga turer avgår från hållplatserna nära dig den närmaste halvtimmen.": "No tours leave from stops near you in the next half hour.", "Inga avgångar den närmaste timmen.": "No departures in the next hour.", "Hämtar avgångar nära dig…": "Fetching departures near you…", "Hämtar avgångar från ": "Fetching departures from ", "Hoppa på: ": "Hoppa på: ", "Hoppa på igen": "Hop back on", "Hoppa av här": "Hop off here", "Hittar ingen linje som stämmer med sträckan. Fortsätter att lyssna…": "No line matches the route yet. Still listening…", "Hittade ingen resa just nu.": "No trip found right now.", "Guidad hållplats ": "Guided stop ", " av ": " of ", "GPS aktiv · noggrannhet ±": "GPS active · accuracy ±", "Förr": "Then", "Foto: ": "Photo: ", "Framme ": "Arrive ", "Framme": "Arrived", "Avstigen": "Hopped off", "Du är ": "You are ", "Du har klivit av vid ": "You got off at ", "Det ser ut som någon av de här. Välj rätt:": "It looks like one of these. Pick the right one:", "Det ser ut som att du åker med:": "It looks like you're riding:", "Datorröst (": "Computer voice (", "Dags att kliva av": "Time to get off", "Avgångar i realtid finns i webbappen.": "Real-time departures are available in the web app.", ". Tryck på en linje för att starta turen.": ". Tap a line to start the tour.", ". Telefonen vibrerar och guiden säger till.": ". The phone vibrates and the guide tells you.", ". Ta dig till en hållplats längs linjen och kliv på mot ": ". Go to a stop on the line and board towards ", ". Nästa ": ". The next ", ". Kontrollera mot ": ". Check with ", ". Kliv på linje ": ". Board line ", ". Dags att kliva av.": ". Time to get off.", " – en guidad tur med ": " – a guided tour with ", " · läge ": " · stand ", " tips": " tips", " på linje ": " on line ", " m hittills.": " m so far.", " kommer om några minuter. Tryck på Hoppa på igen när du vill fortsätta.": " comes in a few minutes. Tap Hop back on when you want to continue.", " före lansering.": " before launch.", " från linje ": " from line ", " filer saknas)": " files missing)", " enligt realtid": " according to real-time data", " där.": " there.", " berättelser.": " stories.", " berättelser · ": " stories · ", " berättelser": " stories", " (tidtabell)": " (timetable)", "Nästa avgångar med ": "Next departures with ", " från ": " from ", "Så kommer du till ": "How to get to ", " och turen": " and the tour", "Inget fordon på väg in enligt ": "No vehicle approaching according to ", "Du har klivit av – passa på": "You've hopped off – make the most of it", "Källa: Wikipedia – ": "Source: Wikipedia (Swedish) – ", "Visa vägen ↗": "Directions ↗", " promenad. Öppna vägbeskrivning i kartan": " walk. Open directions in maps", "Säg till före avstigning": "Alert before getting off", "Läs mer": "Read more", "Hämtar…": "Loading…", "Fel": "Error", "Spårvagn": "Tram", "Buss": "Bus", "Båt": "Boat", "Söker…": "Searching…", "Avbryt": "Cancel", "Kunde inte hämta linjerna just nu.": "Couldn't fetch the lines right now.", "Ingen linje i närheten än.": "No line nearby yet."};
+  Object.assign(EN_UI,{"Sparläge på. Skärmen blir svart när du inte rör telefonen.":"Battery saver on. The screen goes black when you're not touching the phone.","Batteriet är på ":"Battery at ","Ny stämpel: ":"New stamp: ","Guldstämpel! Du har åkt hela ":"Gold stamp! You've ridden the whole of ","Västra stambanan":"Western Main Line","stämpel":"stamp","stämplar":"stamps","guld":"gold","Samla en stämpel för varje linje du åker":"Collect a stamp for every line you ride","linjer":"lines","linje":"line","hållplatser":"stops","Spårvagnar":"Trams","Båtar":"Boats","Flygbussarna":"Flygbussarna airport coaches","Tåg":"Train","Bussar":"Buses","i":"in","hela sträckan":"the whole way","en bit":"part of the way"});
   const tr=s=>LANG==="en" && EN_UI[s]!==undefined ? EN_UI[s] : s;
   const VEH={"spårvagn":"tram","buss":"bus","båt":"boat","vagn":"tram","tåg":"train","flygbuss":"airport coach"};
   const vL=s=>LANG==="en" ? (VEH[s]||s) : s;
@@ -664,7 +718,7 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
   let DATA=null, T=null, R=null, guided=[];
   const S={ mode:"sim", s:0, playing:false, hopped:false, started:false, speed:10, voice:"guide",
             dwellUntil:0, simTime:0, last:0, played:new Set(), looked:new Set(), topic:-1,
-            narr:null, pendingLook:null, gps:null, gpsWatch:null, gpsSeen:false, alight:-1, alightDone:false, curD:-1 };
+            narr:null, pendingLook:null, gps:null, gpsWatch:null, gpsOn:false, gpsPoll:null, lastFix:0, gpsSeen:false, alight:-1, alightDone:false, curD:-1 };
 
   function prepTour(key){
     T=loaded[key];
@@ -706,7 +760,7 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
     const cities=[...new Set(DATA.tours.map(e=>e.city))];
     segButtons($("cityPick"),cities.map(c=>[c,c]),pick.city,c=>{ pick.city=c; pick.mode=null; saveCity(c); buildTabs(); });
     const inCity=DATA.tours.filter(e=>e.city===pick.city || (e.cities||[]).includes(pick.city));
-    $("cityName").textContent=pick.city; buildFeatured(); buildRounds();
+    $("cityName").textContent=pick.city; buildFeatured(); buildRounds(); buildStamps();
     const modes=["tram","bus","boat","train","flyg"].filter(m=>inCity.some(e=>e.mode===m));
     if(!modes.includes(pick.mode)) pick.mode=modes[0];
     segButtons($("modePick"),modes.map(m=>[m,MODE_LABEL[m]+" ("+new Set(inCity.filter(e=>e.mode===m).map(e=>e.group)).size+")"]),pick.mode,m=>{ pick.mode=m; buildTabs(); });
@@ -830,6 +884,7 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
     if(GL.ready) glDrawTour();
   }
   function drawPosition(){
+    if(SAVE.dark) return;
     const p=pointAt(R,S.s); const [x,y]=proj(p.lat,p.lon);
     vehicle.setAttribute("transform","translate("+x.toFixed(1)+","+y.toFixed(1)+")");
     vehicle.style.display = (S.mode==="gps" && !S.gpsSeen) ? "none" : "";
@@ -1240,7 +1295,7 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
       playBtn.textContent = S.playing ? tr("❚❚ Paus") : (S.started ? (finished ? tr("↺ Igen") : tr("▶ Fortsätt")) : tr("▶ Starta"));
       playBtn.disabled = S.hopped;
     }else{
-      playBtn.textContent = S.gpsWatch!==null ? tr("■ Stoppa") : tr("▶ Starta GPS");
+      playBtn.textContent = S.gpsOn ? tr("■ Stoppa") : tr("▶ Starta GPS");
       playBtn.disabled = false;
     }
     [...list.children].forEach(li=>{
@@ -1333,24 +1388,31 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
       if(S.looked.has(k)) return;
       const d=distM(pos,L,R.lat0);
       if(d<=L.r){
-        if(!S.narr || S.narr.kind==="look"){ S.looked.add(k); if(S.pendingLook===k) S.pendingLook=null; play("look",k,lookAudio(L),readMs(lookText(L))); showLook(lookText(L),L,k); }
+        if(!S.narr || S.narr.kind==="look"){ S.looked.add(k); stampLook(L); if(S.pendingLook===k) S.pendingLook=null; play("look",k,lookAudio(L),readMs(lookText(L))); showLook(lookText(L),L,k); }
         else if(S.pendingLook!==k){ S.pendingLook=k; }   // visas (med pil) när guiden kommer till den
       }else if(S.pendingLook===k && d>L.r){ S.looked.add(k); S.pendingLook=null; }   // passerad: bara text
     });
     if(S.pendingLook!==null && S.looked.has(S.pendingLook)) S.pendingLook=null;
-  if(S.pendingLook!==null && !S.narr){ const k=S.pendingLook; S.pendingLook=null; S.looked.add(k); play("look",k,lookAudio(T.looks[k]),readMs(lookText(T.looks[k]))); showLook(lookText(T.looks[k]),T.looks[k],k); }
+  if(S.pendingLook!==null && !S.narr){ const k=S.pendingLook; S.pendingLook=null; S.looked.add(k); stampLook(T.looks[k]); play("look",k,lookAudio(T.looks[k]),readMs(lookText(T.looks[k]))); showLook(lookText(T.looks[k]),T.looks[k],k); }
     // 2) Berättelse: starta så att den slutar ungefär vid ankomst
+    // står vi vid en guidad hållplats som inte berättats (t.ex. när GPS:en startas vid första hållplatsen)
+    const here = S.mode==="gps" && !S.narr ? guided.find(i=>!S.played.has(i) && Math.abs(T.stops[i].s-S.s)<=30) : undefined;
+    if(here!==undefined){ startStory(here); return; }
     const g=nextGuided();
     if(g>=0 && !S.played.has(g) && !S.narr){
-      const st=T.stops[g];
-      const prevS = guided.indexOf(g)>0 ? T.stops[guided[guided.indexOf(g)-1]].s : -Infinity;
-      const so=storyOf(st), durS = (so.dur || so.text.length/14 || 20) * (S.mode==="sim" ? S.speed : 1);
-      let trigger = Math.max(120, Math.min(T.mode==="train" ? 9000 : 1200, durS*T.v + 40));
-      trigger = Math.min(trigger, st.s-prevS-40);  // inte innan vi lämnat förra guidade hållplatsen
+      const st=T.stops[g], trigger=storyTrigger(g);
       // vänta in ett "titta ut" som ligger strax före hållplatsen
       const lookAhead = T.looks.some((L,k)=>!S.looked.has(k) && L.s < st.s && L.s > S.s - L.r);
       if(st.s - S.s <= trigger && !lookAhead){ startStory(g); }
     }
+  }
+  // hur långt före hållplatsen berättelsen startar, så att den slutar ungefär vid ankomst
+  function storyTrigger(g){
+    const st=T.stops[g];
+    const prevS = guided.indexOf(g)>0 ? T.stops[guided[guided.indexOf(g)-1]].s : -Infinity;
+    const so=storyOf(st), durS = (so.dur || so.text.length/14 || 20) * (S.mode==="sim" ? S.speed : 1);
+    const trigger = Math.max(120, Math.min(T.mode==="train" ? 9000 : 1200, durS*T.v + 40));
+    return Math.min(trigger, st.s-prevS-40);  // inte innan vi lämnat förra guidade hållplatsen
   }
   function startStory(i){
     S.played.add(i); S.topic=i; showLook(""); S.cur={kind:"stop",i,t:Date.now()};
@@ -1491,6 +1553,7 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
   }
   function capStart(i,kind){ if(CAP.i!==i || CAP.kind!==(kind||"story")) return; CAP.n=-1; CAP.spans.forEach(sp=>sp.classList.add("dim")); }
   function capUpdate(){
+    if(SAVE.dark) return;
     if(!CAP.spans.length) return;
     const n=S.narr;
     let prog;
@@ -1577,24 +1640,57 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
   // ---- GPS -------------------------------------------------------------------
   function gpsMsg(text){ $("gpsMsg").hidden=!text; $("gpsMsg").textContent=text||""; }
   let wakeLock=null;
+  function gpsErr(err){
+    if(S.gpsPolling){ S.gpsPolling=false; gpsWatchOn(); }   // en gles mätning misslyckades: tillbaka till löpande
+    const why = err.code===1 ? tr("Platsåtkomst nekades. Den här förhandsvisningen får inte läsa din position, men webbappen kan det. Där tillåter du platsåtkomst när webbläsaren frågar.")
+              : err.code===3 ? tr("Ingen position ännu. Gå gärna utomhus eller närmare ett fönster.")
+              : tr("Kunde inte läsa positionen just nu.");
+    gpsMsg(why); render();
+  }
+  function gpsWatchOn(){
+    clearTimeout(S.gpsPoll); S.gpsPoll=null;
+    if(S.gpsWatch!==null || !S.gpsOn) return;
+    S.gpsWatch=navigator.geolocation.watchPosition(onGps, gpsErr, {enableHighAccuracy:true, maximumAge:2000, timeout:20000});
+  }
+  function gpsWatchOff(){
+    if(S.gpsWatch!==null){ try{ navigator.geolocation.clearWatch(S.gpsWatch); }catch(e){} }
+    S.gpsWatch=null;
+  }
+  // Batterispar: GPS-chippet får vila mellan hållplatserna. Långt till nästa sak guiden ska säga
+  // (berättelse, titta ut, avstigning): en position då och då. Nära: löpande som vanligt.
+  function nextEventM(){
+    let m=Infinity;
+    const g=nextGuided(); if(g>=0 && !S.played.has(g)) m=Math.min(m, T.stops[g].s - storyTrigger(g) - S.s);
+    T.looks.forEach((L,k)=>{ if(!S.looked.has(k) && L.s + L.r > S.s) m=Math.min(m, L.s - L.r - S.s); });
+    if(S.alight>=0 && !S.alightDone) m=Math.min(m, T.stops[S.alight].s - 1500 - S.s);
+    return m;
+  }
+  function gpsPace(p){
+    if(!S.gpsOn || !S.gpsSeen) return;
+    const meas = p && p.coords && p.coords.speed>0 ? p.coords.speed : 0;
+    const v = Math.max(meas*1.3, T.v*1.6, 8);             // räkna med att det går fortare än snittet
+    const secs = (nextEventM() - 700) / v;
+    if(secs > 30){
+      gpsWatchOff(); clearTimeout(S.gpsPoll);
+      S.gpsPoll=setTimeout(()=>{ S.gpsPoll=null; if(!S.gpsOn) return; S.gpsPolling=true;
+        navigator.geolocation.getCurrentPosition(q=>{ S.gpsPolling=false; onGps(q); }, gpsErr, {enableHighAccuracy:true, maximumAge:3000, timeout:25000});
+      }, Math.min(60, secs*0.5)*1000);
+    } else gpsWatchOn();
+  }
   function startGps(){
     if(!("geolocation" in navigator)){ gpsMsg(tr("Den här enheten saknar platstjänster.")); return; }
     unlockAudio(); enableCompass();
     try{ navigator.wakeLock && navigator.wakeLock.request("screen").then(l=>{ wakeLock=l; }).catch(()=>{}); }catch(e){}
     gpsMsg(tr("Söker din position… Ha telefonen framme, så hålls skärmen tänd.")); hit("gps",T.id);
-    S.gpsSeen=false; S.started=true;
-    S.gpsWatch=navigator.geolocation.watchPosition(onGps, err=>{
-      const why = err.code===1 ? tr("Platsåtkomst nekades. Den här förhandsvisningen får inte läsa din position, men webbappen kan det. Där tillåter du platsåtkomst när webbläsaren frågar.")
-                : err.code===3 ? tr("Ingen position ännu. Gå gärna utomhus eller närmare ett fönster.")
-                : tr("Kunde inte läsa positionen just nu.");
-      gpsMsg(why); render();
-    }, {enableHighAccuracy:true, maximumAge:2000, timeout:20000});
+    S.gpsSeen=false; S.started=true; S.gpsOn=true; S.lastFix=0;
+    gpsWatchOn(); batteryCheck(); dimArm();
     render();
   }
   function stopGps(){
-    if(S.gpsWatch!==null){ try{ navigator.geolocation.clearWatch(S.gpsWatch); }catch(e){} }
-    S.gpsWatch=null; S.gps=null; S.gpsSeen=false;
+    gpsWatchOff(); clearTimeout(S.gpsPoll); S.gpsPoll=null; S.gpsPolling=false;
+    S.gpsOn=false; S.gps=null; S.gpsSeen=false;
     try{ wakeLock && wakeLock.release(); }catch(e){} wakeLock=null;
+    dimOff(); clearTimeout(SAVE.idle); $("saveOffer").hidden=true;
     gpsMsg(""); render(); drawPosition();
   }
   // Åker man åt andra hållet än den valda turen byts riktning automatiskt (annars blir t.ex.
@@ -1623,7 +1719,8 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
     const [x,y]=toXY(pos.lat,pos.lon,R.lat0);
     if(checkDirection(x,y)) return;
     // första gången: sök längs hela linjen; därefter nära förra positionen (framåt)
-    let pr = S.gpsSeen ? projectOn(R,x,y,S.s-150,S.s+1500) : projectOn(R,x,y,-Infinity,Infinity);
+    const gap = S.lastFix ? Math.min(600,(Date.now()-S.lastFix)/1000) : 0; S.lastFix=Date.now();
+    let pr = S.gpsSeen ? projectOn(R,x,y,S.s-150,S.s+1500+gap*70) : projectOn(R,x,y,-Infinity,Infinity);
     // efter ett glapp (låst telefon, tunnel) kan fordonet ha kommit långt: sök då längs hela linjen
     if(S.gpsSeen && pr.d>250){ const full=projectOn(R,x,y,-Infinity,Infinity); if(full.d<=250){ pr=full;
       guided.forEach(i=>{ if(T.stops[i].s < pr.s-30) S.played.add(i); }); T.looks.forEach((L,k)=>{ if(L.s < pr.s - L.r) S.looked.add(k); }); S.s=pr.s; } }
@@ -1643,8 +1740,148 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
     S.s = Math.max(S.s - 40, pr.s);   // tål lite GPS-brus bakåt
     if(Date.now()<dirNoteUntil) gpsMsg(dirNote); else
     gpsMsg(tr("GPS aktiv · noggrannhet ±")+acc+" m · "+Math.round(pr.d)+" m från linjen");
-    triggers(pos); drawPosition(); render();
+    triggers(pos); stampTick(); drawPosition(); render(); dimUpdate();
+    gpsPace(p);
   }
+
+
+  // ---- Sparläge: svart skärm och batterikoll ---------------------------------------
+  const SAVE={on:false, dark:false, idle:null};
+  try{ SAVE.on=localStorage.getItem("hp_save")==="1"; }catch(e){}
+  function setSave(on){
+    SAVE.on=!!on; try{ localStorage.setItem("hp_save",on?"1":"0"); }catch(e){}
+    $("saveOn").setAttribute("aria-pressed",on?"true":"false"); $("saveOff").setAttribute("aria-pressed",on?"false":"true");
+    $("saveOffer").hidden=true;
+    if(on) dimArm(); else { dimOff(); clearTimeout(SAVE.idle); }
+  }
+  $("saveOn").setAttribute("aria-pressed",SAVE.on?"true":"false"); $("saveOff").setAttribute("aria-pressed",SAVE.on?"false":"true");
+  $("saveOn").addEventListener("click",()=>setSave(true));
+  $("saveOff").addEventListener("click",()=>setSave(false));
+  $("saveOfferBtn").addEventListener("click",()=>{ setSave(true); toast(tr("Sparläge på. Skärmen blir svart när du inte rör telefonen.")); });
+  function batteryCheck(){
+    if(SAVE.on || !navigator.getBattery) return;
+    navigator.getBattery().then(b=>{ if(S.gpsOn && !SAVE.on && b.level<=0.3 && !b.charging){
+      $("saveOfferText").textContent=tr("Batteriet är på ")+Math.round(b.level*100)+" %."; $("saveOffer").hidden=false; } }).catch(()=>{});
+  }
+  // svart skärm efter en stunds orörd telefon, bara när guiden följer GPS
+  function dimArm(){
+    clearTimeout(SAVE.idle);
+    if(!SAVE.on || !S.gpsOn || !T || $("tourView").hidden) return;
+    SAVE.idle=setTimeout(dimOn, 25000);
+  }
+  function dimOn(){
+    if(!SAVE.on || !S.gpsOn || document.querySelector("dialog[open]")) return;
+    SAVE.dark=true; $("dim").hidden=false; document.body.classList.add("dimmed"); dimUpdate();
+  }
+  function dimOff(){
+    if(!SAVE.dark) return;
+    SAVE.dark=false; $("dim").hidden=true; document.body.classList.remove("dimmed");
+    if(T){ drawPosition(); render(); }
+  }
+  function dimUpdate(){
+    if(!SAVE.dark || !T) return;
+    const V=curView();
+    $("dimLine").textContent=(T.mode==="flyg"?"Flygbussarna":nameOf(T))+" · "+varL(T.variant||"");
+    $("dimNow").textContent = V.kind==="look" ? lookTitle(T.looks[V.i])||tr("Titta ut") : V.kind==="stop" && T.stops[V.i] ? T.stops[V.i].name : "";
+    const la=$("lookArrow"), dl=$("dimLook"); dl.textContent="";
+    if(!la.hidden){ const ar=document.createElement("span"); ar.className="dim-ar"; ar.textContent="↑"; ar.style.transform=$("laSvg").style.transform||"";
+      dl.append(ar," "+$("laText").textContent); }
+    const nx=T.stops.find(st=>st.s>S.s+30);
+    $("dimNext").textContent = nx ? tr("Nästa: ")+nx.name : "";
+  }
+  ["pointerdown","keydown","wheel","touchstart"].forEach(ev=>document.addEventListener(ev,()=>{ if(SAVE.dark && ev!=="pointerdown" && ev!=="keydown") return; dimArm(); },{passive:true}));
+  $("dim").addEventListener("click",e=>{ e.stopPropagation(); dimOff(); dimArm(); });
+  $("dim").addEventListener("keydown",e=>{ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); dimOff(); dimArm(); } });
+  // systemet släpper wake lock när sidan göms; ta tillbaka det när den syns igen
+  document.addEventListener("visibilitychange",()=>{ if(document.visibilityState==="visible" && S.gpsOn){
+    try{ navigator.wakeLock && navigator.wakeLock.request("screen").then(l=>{ wakeLock=l; }).catch(()=>{}); }catch(e){} } });
+
+  let toastT=null;
+  function toast(text){ const t=$("toast"); t.textContent=text; t.hidden=false; t.classList.remove("show"); void t.offsetWidth; t.classList.add("show");
+    clearTimeout(toastT); toastT=setTimeout(()=>{ t.hidden=true; },4500); }
+
+  // ---- Stämpelhäfte --------------------------------------------------------------
+  // En stämpel per linje (båda riktningarna) när man åkt minst tre hållplatser med GPS.
+  // Hela linjen, från första till sista hållplatsen, ger guldstämpel. Allt sparas bara i telefonen.
+  const STAMP_KEY="hp_stamps";
+  function stampLoad(){ try{ const j=JSON.parse(localStorage.getItem(STAMP_KEY)||"null"); if(j && j.v===1 && j.lines) return j; }catch(e){} return {v:1, lines:{}, looks:{}, km:0, stops:0}; }
+  function stampSave(){ try{ localStorage.setItem(STAMP_KEY,JSON.stringify(STAMPS)); }catch(e){} }
+  let STAMPS=stampLoad();
+  const RIDE={id:null};
+  const today=()=>new Date().toISOString().slice(0,10);
+  function stampTick(){
+    if(!T || !S.gpsSeen) return;
+    if(RIDE.id!==T.id){ Object.assign(RIDE,{id:T.id, firstS:S.s, lastS:S.s, seen:new Set(), counted:false, gold:false}); }
+    let dirty=false;
+    const ds=S.s-RIDE.lastS; if(ds>0 && ds<30000){ STAMPS.km=(STAMPS.km||0)+ds/1000; dirty=true; } RIDE.lastS=Math.max(RIDE.lastS,S.s);
+    T.stops.forEach((st,i)=>{ if(st.s>=RIDE.firstS-40 && st.s<=S.s+25 && !RIDE.seen.has(i)){ RIDE.seen.add(i); STAMPS.stops=(STAMPS.stops||0)+1; dirty=true; } });
+    const need = T.mode==="train" ? 2 : Math.min(3, T.stops.length);
+    const e=byId[T.id]||T, g=T.group;
+    if(!RIDE.counted && RIDE.seen.size>=need){
+      RIDE.counted=true; dirty=true;
+      const old=STAMPS.lines[g];
+      STAMPS.lines[g]=Object.assign(old||{first:today()},{city:T.city, mode:T.mode, line:T.line, badge:badgeOf(e), label:e.label||"", color:T.color, n:(old?old.n:0)+1, last:today()});
+      if(!old){ toast(tr("Ny stämpel: ")+stampName(STAMPS.lines[g])); try{ navigator.vibrate && navigator.vibrate([60,40,60]); }catch(e){} }
+    }
+    const last=T.stops.length-1;
+    if(RIDE.counted && !RIDE.gold && RIDE.seen.has(0) && RIDE.seen.has(last)){
+      RIDE.gold=true; dirty=true;
+      if(!STAMPS.lines[g].full){ STAMPS.lines[g].full=today(); toast(tr("Guldstämpel! Du har åkt hela ")+stampName(STAMPS.lines[g])+"."); }
+    }
+    if(dirty) stampSave();
+  }
+  function stampLook(L){
+    if(S.mode!=="gps" || !S.gpsSeen || !L) return;
+    const k=T.group+"|"+(L.title||L.id);
+    if(!STAMPS.looks[k]){ STAMPS.looks[k]=today(); stampSave(); }
+  }
+  function stampName(x){
+    if(x.mode==="flyg") return "Flygbussarna "+(x.label||"");
+    if(x.mode==="train") return tr("Västra stambanan");
+    return (MODE_LABEL[x.mode]||"")+" "+x.line;
+  }
+  const CITY_EN={"Göteborg":"Gothenburg","Stockholm":"Stockholm"};
+  const cityL=c=>LANG==="en"?(CITY_EN[c]||c):c;
+  const COLL_SV={tram:"Spårvagnar",boat:"Båtar",flyg:"Flygbussarna",train:"Tåg",bus:"Bussar"};
+  function buildStamps(){
+    STAMPS=stampLoad();
+    const L=Object.entries(STAMPS.lines), nL=L.length, nLook=Object.keys(STAMPS.looks).length, nGold=L.filter(([,x])=>x.full).length;
+    $("stampSum").textContent = nL ? nL+" "+(nL===1?tr("stämpel"):tr("stämplar"))+(nGold?" · "+nGold+" "+tr("guld"):"") : tr("Samla en stämpel för varje linje du åker");
+    $("stampEmpty").hidden=nL>0;
+    const st=$("stampStats"); st.textContent="";
+    if(nL){
+      [[nL,tr("linjer")],[STAMPS.stops||0,tr("hållplatser")],[Math.round(STAMPS.km||0),"km"],[nLook,tr("titta ut")]].forEach(([n,l])=>{
+        const d=document.createElement("div"); const b=document.createElement("b"); b.textContent=n; const sm=document.createElement("small"); sm.textContent=l; d.append(b,sm); st.appendChild(d); });
+    }
+    // samlingar: färdmedel per stad (bussar visas som antal, det finns för många för en lista)
+    const coll=$("stampColl"); coll.textContent="";
+    const all={}; DATA.tours.forEach(e=>{ const key=(e.mode==="train"||e.mode==="flyg")?e.mode:e.city+"|"+e.mode; (all[key]=all[key]||new Set()).add(e.group); });
+    const have={}; L.forEach(([g,x])=>{ const key=(x.mode==="train"||x.mode==="flyg")?x.mode:x.city+"|"+x.mode; (have[key]=have[key]||new Set()).add(g); });
+    Object.keys(all).sort((a,b)=>(have[b]?1:0)-(have[a]?1:0) || a.localeCompare(b)).forEach(key=>{
+      const [c,m]=key.includes("|")?key.split("|"):["",key];
+      if(!have[key]) return;   // bara samlingar man har påbörjat
+      const tot=all[key].size, got=have[key]?have[key].size:0;
+      const row=document.createElement("div"); row.className="coll";
+      const name=document.createElement("span"); name.textContent=tr(COLL_SV[m]||m)+(c?" "+tr("i")+" "+cityL(c):"");
+      const num=document.createElement("small");
+      if(m==="train"){ const x=STAMPS.lines["train-vsb"]; num.textContent = x&&x.full ? "★ "+tr("hela sträckan") : x ? tr("en bit") : "0/1"; }
+      else num.textContent = m==="bus" ? got+" "+(got===1?tr("linje"):tr("linjer")) : got+"/"+tot;
+      const tx=STAMPS.lines["train-vsb"], pct = m==="train" ? (tx&&tx.full?100:tx?35:0) : Math.round(got/tot*100);
+      const bar=document.createElement("i"); bar.style.setProperty("--p", pct+"%");
+      row.append(name,num); if(m!=="bus") row.appendChild(bar); coll.appendChild(row);
+    });
+    const grid=$("stampGrid"); grid.textContent="";
+    L.sort((a,b)=>(b[1].last||"").localeCompare(a[1].last||"")).forEach(([g,x])=>{
+      const d=document.createElement("div"); d.className="stamp"+(x.full?" gold":"");
+      let h=0; for(const ch of g) h=(h*31+ch.charCodeAt(0))|0; d.style.setProperty("--rot",((h%13)-6)+"deg");
+      const ring=document.createElement("span"); ring.className="ring"; ring.textContent=x.badge||x.line;
+      if(x.color) ring.style.setProperty("--c", x.color[0].toLowerCase()==="#ffffff"?x.color[1]:x.color[0]);
+      const cap_=document.createElement("small"); cap_.textContent=(x.mode==="flyg"?(x.label||"Flygbussarna"):stampName(x));
+      const dt=document.createElement("small"); dt.className="when"; dt.textContent=(x.full?"★ ":"")+(x.n>1?x.n+"× · ":"")+(x.first||"");
+      d.title=stampName(x); d.append(ring,cap_,dt); grid.appendChild(d);
+    });
+  }
+  $("stampPanel").addEventListener("toggle",()=>{ if($("stampPanel").open) buildStamps(); });
 
   // ---- Knappar -------------------------------------------------------------
   function resetRide(){
@@ -1663,7 +1900,7 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
     startStory(i); drawPosition(); render();
   }
   playBtn.addEventListener("click",()=>{
-    if(S.mode==="gps"){ if(S.gpsWatch!==null) stopGps(); else startGps(); return; }
+    if(S.mode==="gps"){ if(S.gpsOn) stopGps(); else startGps(); return; }
     const last=guided[guided.length-1];
     if(S.started && S.s>=T.stops[last].s-10 && !S.playing){ resetRide(); }
     if(!S.started){ hit("start",T.id); S.started=true; S.playing=true; S.dwellUntil=T.dwellSec; startStory(guided[0]); drawPosition(); render(); return; }
@@ -1716,7 +1953,7 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
   async function loadTour(key){
     const tok=++loadSeq;
     if(!byId[key]) key=DEFAULT_TOUR in byId ? DEFAULT_TOUR : DATA.tours[0].id;
-    if(S.gpsWatch!==null) stopGps();
+    if(S.gpsOn) stopGps();
     try{ await fetchTour(key); }catch(e){ if(tok===loadSeq) $("signText").textContent=tr("Kunde inte ladda turen. Försök igen."); return; }
     if(tok!==loadSeq) return;   // en senare tur har valts medan den här laddades
     prepTour(key);
@@ -1856,6 +2093,15 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
     ["#nearPrompt p","text","See which lines leave from the stops around you right now."],["#nearBtn","text","📍 Show"],
     ["#featH","text","With a recorded guide"],["#allH","text","All lines"],
     ["#roundH","text","Ready-made routes"],
+    ["#stampH","text","My stamp book"],
+    ["#stampEmpty","text","Ride with GPS switched on and you get a stamp for every line you ride. Ride the whole line and the stamp turns gold."],
+    ["#saveOfferBtn","text","Turn on battery saver"],
+    ["#saveLbl","text","Battery saver"],
+    ["#saveOff","text","Off"],
+    ["#saveOn","text","On 🔋"],
+    ["#saveHelp","text","The screen goes black when you're not touching the phone. The guide keeps going, and a tap brings the app back."],
+    ["#dimHint","text","Battery saver · tap to show"],
+    ["#dim","aria-label","Battery saver: tap to show the app"],
     ["#roundAll .sec-sub","text","Combine several lines with changes and short walks. The guide tells you where to get off."],
     [".foot","html","Prototype · <button type=\"button\" data-about>How the guide works</button>"],
     ["#backBtn","aria-label","Back to the lines"],["#sign","aria-label","Switch direction"],["#shareBtn","aria-label","Share the tour"],
@@ -2052,7 +2298,7 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
   }
   function swapDirection(){
     const k=otherDirection(); if(!k) return;
-    if(S.playing || S.gpsWatch!==null){ if(!confirm(tr("Byta färdriktning till ")+byId[k].from+" → "+byId[k].to+"?")) return; }
+    if(S.playing || S.gpsOn){ if(!confirm(tr("Byta färdriktning till ")+byId[k].from+" → "+byId[k].to+"?")) return; }
     location.hash=k;
   }
   $("sign").addEventListener("click",swapDirection);
@@ -2278,10 +2524,10 @@ dialog::backdrop{background:rgba(5,10,12,.45);backdrop-filter:blur(2px)}
   function route(){
     const key=location.hash.slice(1);
     if(key && byId[key]){ if(DET.watch!==null) detStop(); setView("tour"); window.scrollTo(0,0); if(!T || T.id!==key) loadTour(key);
-      else{ applyLeg(); if(pendingGps){ pendingGps=false; setMode("gps"); if(S.gpsWatch===null) startGps(); } } }
+      else{ applyLeg(); if(pendingGps){ pendingGps=false; setMode("gps"); if(!S.gpsOn) startGps(); } } }
     else{
       if(S.playing){ S.playing=false; stopNarr(); }
-      if(S.gpsWatch!==null) stopGps();
+      if(S.gpsOn) stopGps();
       setView("home"); setTimeout(detAuto,300);
       if(!pick.city){ pick.city=savedCity() || DATA.tours[0].city; autoLocate(); }
       buildTabs();

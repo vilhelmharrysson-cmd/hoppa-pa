@@ -5,6 +5,20 @@
  "title_en": "Ghost Stories and Dark History",
  "teaser": "Gamla kyrkogårdar, stadsbränder, en rastlös kapare och ett fängelsetorn i kvällsmörkret.",
  "teaser_en": "Old graveyards, great fires, a restless privateer and a prison tower, after dark.",
+ "pitch": "I kvällsmörkret går du från Brunnsparken genom stenstadens äldsta kvarter, där marken under fötterna har varit kyrkogård och elden har kommit tillbaka gång på gång. Du står där kaparen Lars Gathenhielm dog, hör sägnen om hans nattliga seglatser och klättrar upp till Skansen Kronan, fästningen som blev fängelse. En del är legender, resten är dokumenterad mörk historia.",
+ "pitch_en": "As darkness falls you walk from Brunnsparken through the oldest streets of the stone city, where the ground underfoot was once a graveyard and fire has returned again and again. Stand where the privateer Lars Gathenhielm died, hear the legend of his midnight voyages, and climb to Skansen Kronan, the fortress that became a prison. Some of it is legend; the rest is documented dark history.",
+ "highlights": [
+  "Tjugotusen gravar vid Domkyrkan",
+  "Kaparen som aldrig fick ro",
+  "Riksdagssalen i Kronhuset",
+  "Fängelsetornet Skansen Kronan"
+ ],
+ "highlights_en": [
+  "Twenty thousand graves by the cathedral",
+  "The privateer who found no rest",
+  "The parliament hall in Kronhuset",
+  "Skansen Kronan, fortress and prison"
+ ],
  "themes": [
   "spöken",
   "historia"
@@ -53,7 +67,41 @@
    "kids": {
     "t": "Huset är nästan fyrahundra år gammalt. Räkna de tjocka stödpelarna på långsidan. Det ska vara tolv stycken!",
     "t_en": "This house is almost four hundred years old. Count the thick buttresses along the long side. There should be twelve!"
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Ett barn blev kung",
+     "t": "Karl X Gustav dog i februari 1660 i Torstenssonska palatset, en bit härifrån. Riksdagen utropade hans fyraårige son till kung den 1 mars. Begravningsprakten blev den dittills största i Sverige, och Göteborgs guldsmeder fick göra krona, spira, riksäpple och nyckel i guld.",
+     "src": "Kronhuset",
+     "h_en": "A child became king",
+     "t_en": "Charles X Gustav died in February 1660 in the Torstensson palace nearby. On 1 March the parliament proclaimed his four-year-old son king. The funeral was the grandest Sweden had yet seen, and Gothenburg's goldsmiths made a crown, sceptre, orb and key, all of gold."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Salen utan pelare",
+     "t": "Huset är drygt 47 meter långt. Rikssalen på nedersta våningen saknar helt bärande pelare, i holländsk stil. Golven ovanför hänger i takstolarna, och väggarna stöttas av 28 strävpelare. Redan på 1670-talet sattes pelare in ändå, men de togs bort på 1950-talet.",
+     "src": "Kronhuset",
+     "h_en": "A hall without pillars",
+     "t_en": "The building is just over 47 metres long. In the Dutch manner, the great hall on the ground floor has no load-bearing pillars at all: the floors above hang from the roof trusses, and the walls are braced by 28 buttresses. Pillars were added anyway in the 1670s, then removed in the 1950s."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Soldaternas kyrka",
+     "t": "När Tyska kyrkan brann 1669 höll församlingen gudstjänst här. Från 1680 var bottenvåningen kyrka för garnisonen, och i över tvåhundra år samlades stadens soldater här till gudstjänst. År 1835 hade församlingen 6 422 medlemmar. Den sista gudstjänsten hölls i mars 1898.",
+     "src": "Kronhuset",
+     "h_en": "The soldiers' church",
+     "t_en": "When the German Church burned in 1669, its congregation worshipped here. From 1680 the ground floor was the garrison's church, and for more than two hundred years the city's soldiers gathered here for services. In 1835 the congregation had 6,422 members. The last service was held in March 1898."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Smedjor blev hantverksbodar",
+     "t": "De gula bodarna runt gården byggdes på 1750- och 1760-talen. I de östra fanns smedja, hjulmakare och verkstad, de västra var lager och brandhus. Sedan 1971 finns här krukmakare, urmakare, silversmedja, karamellfabrik och kafé.",
+     "src": "Kronhuset",
+     "h_en": "Forges turned craft shops",
+     "t_en": "The yellow sheds around the courtyard were built in the 1750s and 1760s. The eastern ones held a forge, a wheelwright and workshops; the western ones were stores and a fire station. Since 1971 they have housed potters, a watchmaker, a silversmith, a sweet factory and a café."
+    }
+   ]
   },
   {
    "name": "Tyska kyrkan",
@@ -67,7 +115,41 @@
    "kids": {
     "t": "Under golvet i den här kyrkan finns ett hundratal gravar. Tornet är 59 meter högt. Titta upp! Ser du toppen i mörkret?",
     "t_en": "There are about a hundred graves under this church's floor. The tower is 59 metres tall. Look up! Can you see the top in the dark?"
-   }
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Berget sprängdes för gravarna",
+     "t": "Kyrkan står på Lilla Berget. År 1642 började man spränga i berget för att få plats med gravar, och gravplatserna skildes åt med tegelväggar. År 1647 fylldes kyrkogården upp med sand och kunde börja användas.",
+     "src": "Tyska kyrkan, Göteborg",
+     "h_en": "Blasting the rock for graves",
+     "t_en": "The church stands on a rocky knoll called Lilla Berget. In 1642 workers began blasting into the rock to make room for graves, and the burial plots were divided by brick walls. In 1647 the churchyard was filled up with sand and put into use."
+    },
+    {
+     "k": "Historia",
+     "h": "Brunnen som stängdes",
+     "t": "Mellan kyrkogården och Kommendantshuset fanns en surbrunn, som stadsläkaren Abraham Bex hittade 1688. Den lockade många besökare som ville dricka det nyttiga vattnet. Men i mitten av 1700-talet lades den igen, av rädsla för smitta från kyrkogården intill.",
+     "src": "Tyska kyrkan, Göteborg",
+     "h_en": "The spring that was sealed",
+     "t_en": "Between the churchyard and the commandant's house was a mineral spring, found by the town physician Abraham Bex in 1688. It drew crowds who came to drink its healthy waters. But in the mid-1700s it was sealed up, for fear of contagion from the graves next door."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Tornväktaren som såg båtarna",
+     "t": "I tornet satt länge en väktare. När en ångbåt var på väg in i hamnen satte han upp vita pappersark i de översta fönstren. Folk älskade att gå ner och titta på båtar och resenärer, så när staden 1851 drog in hans ersättning samlade allmänheten in pengar så att han kunde fortsätta.",
+     "src": "Tyska kyrkan, Göteborg",
+     "h_en": "The watchman who spotted the boats",
+     "t_en": "For years a watchman sat in the tower. When a steamer was coming into the harbour, he hung white sheets of paper in the top windows. People loved to go down and watch the boats and passengers, so when the city stopped paying him in 1851, the public raised money to keep him there."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Ett torn av Adelcrantz",
+     "t": "Dagens torn ritades av Carl Fredrik Adelcrantz, som också ritade Drottningholmsteatern. Arbetet började 1779 och tornet stod klart först hösten 1783. Det är 59 meter högt och räknades då som stadens mest imponerande byggnadsverk. Kyrkan var 1896 först i Göteborg med elektriskt ljus.",
+     "src": "Tyska kyrkan, Göteborg",
+     "h_en": "A tower by Adelcrantz",
+     "t_en": "Today's tower was designed by Carl Fredrik Adelcrantz, the architect of the Drottningholm Palace Theatre. Work began in 1779 and it was finally finished in autumn 1783: 59 metres tall and then counted as the city's most impressive building. In 1896 this became the first church in Gothenburg with electric light."
+    }
+   ]
   },
   {
    "name": "Lilla Torget",
@@ -81,7 +163,41 @@
    "kids": {
     "t": "Lars Gathenhielm var en kapare, nästan som en pirat med tillstånd från kungen. Sägnen säger att han seglar ut om natten. Men det är bara en gammal saga!",
     "t_en": "Lars Gathenhielm was a privateer, a bit like a pirate with the king's permission. The legend says he still sails out at night. But that's just an old tale!"
-   }
+   },
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "Kaparens hus på Lilla Torget",
+     "t": "År 1711 köpte Gathenhielm västra delen av ett trähus i två våningar med stor källare, vid nuvarande Lilla Torget 6. Det kostade 2 400 daler silvermynt. Här bodde han med bokhållaren Marcus Bruhn, en dräng, två pigor och en pojke.",
+     "src": "Lars Gathenhielm",
+     "h_en": "The privateer's house on Lilla Torget",
+     "t_en": "In 1711 Gathenhielm bought the western half of a two-storey timber house with a large cellar, at what is now Lilla Torget 6, for 2,400 daler in silver coin. He lived here with his bookkeeper Marcus Bruhn, a farmhand, two maids and a boy."
+    },
+    {
+     "k": "Historia",
+     "h": "Kopparplåtarna och den sista resan",
+     "t": "Våren 1718 anklagades han för att ha försökt smuggla ut kopparplåtar värda 5 000 daler på en holländsk galiot. En forskare menar att han då for i ilfart från Onsala för att undanröja papper. Hans gamla höftskada gick upp under färden, och kallbrand tillstötte.",
+     "src": "Lars Gathenhielm",
+     "h_en": "The copper plates and the last ride",
+     "t_en": "In spring 1718 he was accused of trying to smuggle out copper plate money worth 5,000 daler on a Dutch galliot. One historian believes he then raced back from Onsala to get rid of incriminating papers. His old hip wound burst open on the journey, and gangrene set in."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Marmorkistorna från Italien",
+     "t": "Gathenhielm och Ingela vilar i Onsala kyrka i vita marmorkistor gjorda i Italien. En skröna säger att den danske kungen beställt dem och att Gathenhielm kapade skeppet. Men tullböckerna visar att de var betalda och förtullade hösten 1718. Ingela betalade tullen.",
+     "src": "Lars Gathenhielm",
+     "h_en": "The Italian marble coffins",
+     "t_en": "Gathenhielm and Ingela lie in Onsala church in white marble coffins made in Italy. A tall tale says the Danish king had ordered them and Gathenhielm captured the ship carrying them. But the customs records show they were paid for and duly cleared in autumn 1718, with Ingela paying the duty."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Den falske Tordenskiold",
+     "t": "Det enda kända porträttet av Gathenhielm köptes 1885 till Rosenborgs slott i Köpenhamn för 50 kronor, registrerat som en falsk Tordenskiold. När hans kista öppnades 1919 låg en mörkbrun allongeperuk i den, precis som på målningen. Han var bara omkring 162 centimeter lång.",
+     "src": "Lars Gathenhielm",
+     "h_en": "The false Tordenskjold",
+     "t_en": "The only known portrait of Gathenhielm was bought in 1885 for Rosenborg Castle in Copenhagen for 50 kronor and catalogued as a fake Tordenskjold. When his coffin was opened in 1919, it held a dark brown full-bottomed wig just like the one in the painting. He stood only about 162 centimetres tall."
+    }
+   ]
   },
   {
    "name": "Domkyrkan",
@@ -110,7 +226,41 @@
    "kids": {
     "t": "Under staden fanns det en gång en hemlig gång under jorden! Vart tror du att den ledde?",
     "t_en": "There was once a secret tunnel under the city! Where do you think it led?"
-   }
+   },
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "Resterna på Kungshöjd",
+     "t": "Uppe på Lilla Otterhällan, dagens Kungshöjd, låg ett högverk med tre bastioner, uppkallade efter Karl XI, Karl X Gustav och drottning Kristina. Delar av alla tre finns fortfarande kvar vid Kungsgatan och Rosenlund, bland de sista spåren av stadens befästningar.",
+     "src": "Göteborgs befästningar",
+     "h_en": "What remains on Kungshöjd",
+     "t_en": "On Lilla Otterhällan, today's Kungshöjd, stood a raised fortification with three bastions named after Charles XI, Charles X Gustav and Queen Christina. Parts of all three survive near Kungsgatan and Rosenlund, among the last traces of the city's fortifications."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Från jordvall till sprängsten",
+     "t": "De första vallarna byggdes av jord omkring 1624, just här vid Otterhällan och Kungshöjd. Från 1676 byggde Erik Dahlbergh om dem efter ett modernt system. Vallarna kläddes med murar av sprängd sten, och staden omgavs av tretton bastioner. Vid hans död 1703 var verket i stort sett klart.",
+     "src": "Göteborgs befästningar",
+     "h_en": "From earth banks to blasted stone",
+     "t_en": "The first ramparts were built of earth around 1624, right here by Otterhällan and Kungshöjd. From 1676 Erik Dahlbergh rebuilt them to a modern design, facing the ramparts with walls of blasted stone and ringing the city with thirteen bastions. By his death in 1703 the work was largely complete."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Prinsar som dog som små",
+     "t": "Utanför vallgraven låg raveliner, mindre försvarsverk, med kungliga namn. Flera var uppkallade efter Karl XI:s söner som dog som spädbarn. Prins Fredrik levde bara under 1685, och Prins Ulrich och Prins Gustaf blev inte mer än ett eller två år gamla.",
+     "src": "Göteborgs befästningar",
+     "h_en": "Princes who died as babies",
+     "t_en": "Outside the moat lay ravelins, smaller outworks, with royal names. Several were named after sons of Charles XI who died as infants. Prince Frederick lived only within the year 1685, and Princes Ulrich and Gustav did not reach more than one or two years of age."
+    },
+    {
+     "k": "Historia",
+     "h": "Vallarna skulle bort på tio år",
+     "t": "I oktober 1807 skrevs ett kontrakt om att riva befästningarna. Gustav IV Adolf hade skänkt dem till staden, på villkor att de skulle raseras och bebyggas inom tio år. Rivningen började den 2 november 1807. Förr stängdes stadens bommar varje natt, och 1653 öppnades de inte ens för det engelska sändebudet.",
+     "src": "Göteborgs befästningar",
+     "h_en": "Ten years to tear the walls down",
+     "t_en": "In October 1807 a contract was signed to remove the fortifications. Gustav IV Adolf had given them to the city on condition that they be razed and built over within ten years, and demolition began on 2 November 1807. In earlier days the harbour booms were shut every night; in 1653 they would not even open them for the English ambassador."
+    }
+   ]
   },
   {
    "name": "Skansen Kronan",
@@ -124,7 +274,41 @@
    "kids": {
     "t": "Kronan på tornets tak är så stor att fjorton personer får plats i den! Kan du se den där uppe?",
     "t_en": "The crown on top of the tower is so big that fourteen people could fit inside it! Can you spot it up there?"
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Juteskrämman på Ryssåsen",
+     "t": "Den första skansen anlades 1639–1641 med jordvallar på berget, som då hette Ryssåsen. Av militära skäl höggs all skog på berget ner 1650. Skansen förföll, och först 1687 lades grundstenen till dagens torn, sedan kung Karl XI godkänt ritningarna.",
+     "src": "Skansen Kronan",
+     "h_en": "The Jute-Scarer on Ryssåsen",
+     "t_en": "The first fort was built of earth ramparts in 1639–1641 on the hill then called Ryssåsen. For military reasons every tree on the hill was felled in 1650. That fort fell into ruin, and only in 1687 was the foundation stone of today's tower laid, once King Charles XI had approved the plans."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Krutmagasin och kulugn",
+     "t": "Tornet har fyra våningar. I de två mittersta låg kanonsalar, och den översta hade skottgluggar för infanteriet. Längst ner fanns krutmagasin, sovplatser för soldaterna och en ugn där man tillverkade kanonkulor. I muren finns fyrtio rundbågade gluggar.",
+     "src": "Skansen Kronan",
+     "h_en": "Powder store and cannonball oven",
+     "t_en": "The tower has four floors. The two middle ones held cannon halls, and the top floor had loopholes for infantry. At the bottom were the powder magazine, soldiers' quarters and an oven for making cannonballs. Forty round-arched openings pierce the walls."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Natten då taket blåste av",
+     "t": "Den 12 juni 1806 blåste hela koppartaket av skansen. Det dröjde tio år innan kungen skickade pengar, 892 riksdaler, och då till ett enklare tak av tjärat trä i stället för koppar. Först 1899 fick tornet åter en krona av förgylld koppar.",
+     "src": "Skansen Kronan",
+     "h_en": "The day the roof blew off",
+     "t_en": "On 12 June 1806 the whole copper roof blew off the fort. It took ten years before the crown sent money, 892 riksdaler, and then only for a cheaper roof of tarred wood rather than copper. Not until 1899 did the tower get a gilded copper crown again."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "En sten från en kasern",
+     "t": "Vid uppgången till tornets översta våning sitter en portalsten från Borgerskapets kasern. Inskriften berättar att kasernen byggdes 1798, under Gustaf IV Adolfs regering och på borgerskapets bekostnad. Huset är borta, men stenen fick en ny plats här.",
+     "src": "Skansen Kronan",
+     "h_en": "A stone from a barracks",
+     "t_en": "By the stairs to the top floor of the tower is a portal stone from the burghers' barracks. Its inscription says the barracks was built in 1798, in the reign of Gustav IV Adolf, at the burghers' own expense. The building is long gone, but the stone found a new home here."
+    }
+   ]
   },
   {
    "name": "Järntorget",

@@ -5,6 +5,20 @@
  "title_en": "Around Styrsö",
  "teaser": "En bilfri skärgårdsö med kyrka, fiskeläge, bronsåldersröse och ett försvunnet kustsjukhus.",
  "teaser_en": "A car-free island with an old church, a fishing harbour, a Bronze Age cairn and a vanished seaside hospital.",
+ "pitch": "Du kliver av båten på en ö utan bilar och följer smala vägar förbi sommarvillor från badortens glansdagar och en vitputsad kyrka från 1750-talet. Uppe på Stora Rös, skärgårdens högsta punkt, ligger ett gravröse från bronsåldern med havet runt omkring dig. På vägen ner hör du om de sjuka barnen som kom hit för havsluften och skeppen som låg i karantän vid Känsö.",
+ "pitch_en": "Step off the boat onto an island with no cars and follow narrow lanes past summer villas from its seaside-resort heyday and a whitewashed church from the 1750s. On top of Stora Rös, the archipelago's highest point, a Bronze Age burial cairn sits with the sea all around you. On the way down you'll hear about the sick children sent here for the sea air and the ships held in quarantine off Känsö.",
+ "highlights": [
+  "En bilfri ö i södra skärgården",
+  "Kyrkan från 1750-talet",
+  "Bronsåldersröset på Stora Rös",
+  "Bron över till Donsö"
+ ],
+ "highlights_en": [
+  "A car-free island in the archipelago",
+  "The 1750s island church",
+  "The Bronze Age cairn on Stora Rös",
+  "The bridge to Donsö"
+ ],
  "themes": [
   "skärgård",
   "natur",
@@ -52,6 +66,32 @@
     "Bratten, Göteborg",
     "Styrsö",
     "Styrsö kustsjukhus"
+   ],
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Öborna startade eget rederi",
+     "t": "År 1922 bildade öborna Styrsö Nya Trafik AB, för att få pålitliga båtar året runt för de bofasta. Då sköttes trafiken mest av ångslupar. När Göteborgs stad tog över 1949 byttes de gamla ångbåtarna ut mot motorfartyg. I dag heter rederiet Styrsöbolaget.",
+     "src": "Styrsöbolaget",
+     "h_en": "Islanders started their own ferry line",
+     "t_en": "In 1922 the islanders formed their own company, Styrsö Nya Trafik, to get reliable year-round boats for the people who lived here. Back then most traffic was run by little steam launches. When the City of Gothenburg took over in 1949 the old steamers were replaced by motor vessels. Today the company is called Styrsöbolaget."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "En ung arkitekt från stan",
+     "t": "Sven Steen, som ritade Hafsbadets restaurang, var född i Göteborg 1877 och alltså ungefär 25 år när den invigdes. Han var son till byggmästaren F. O. Peterson. Två år senare ritade han Långedrags restaurang, och 1914 biografhuset Victoria inne i stan.",
+     "src": "Sven Steen",
+     "h_en": "A young architect from town",
+     "t_en": "Sven Steen, who designed the seaside restaurant, was born in Gothenburg in 1877, so he was only about 25 when it opened. He was the son of the builder F. O. Peterson. Two years later he designed the Långedrag restaurant, and in 1914 the Victoria cinema building in the city."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Från badort till öns centrum",
+     "t": "Badortens hotell är borta, men Bratten är fortfarande öns centrum, med vårdcentral, bibliotek och pub. Styrsö är i sin tur centralort för hela den södra skärgården. Här finns service för öarnas omkring 5 000 bofasta.",
+     "src": "Bratten, Göteborg",
+     "h_en": "From resort to island centre",
+     "t_en": "The resort hotels are gone, but Bratten is still the island's centre, with a health centre, a library and a pub. Styrsö in turn is the main hub for the whole southern archipelago, serving the islands' roughly 5,000 year-round residents."
+    }
    ]
   },
   {
@@ -66,7 +106,41 @@
    "kids": {
     "t": "Inne i kyrkan finns en bit av ett gammalt holländskt skepp! Titta på tornet. Tycker du att det är högt eller lågt?",
     "t_en": "Inside this church there's a piece of an old Dutch ship! Look at the tower. Do you think it's tall or short?"
-   }
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Samma bildhuggare som Kronan",
+     "t": "Altaruppsatsen och predikstolen är barockarbeten från 1683 av den tyske bildhuggaren Marcus Jäger den äldre. Det är samma konstnär som några år senare gjorde den första förgyllda kronan på taket till Skansen Kronan inne i Göteborg.",
+     "src": "Styrsö kyrka",
+     "h_en": "Same sculptor as the Crown",
+     "t_en": "The altarpiece and pulpit are Baroque works from 1683 by the German sculptor Marcus Jäger the Elder. He is the same artist who, a few years later, made the first gilded crown on the roof of Skansen Kronan in Gothenburg."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Målningar under kalken",
+     "t": "Taket målades 1767 av Jonas Dürchs och Johan Adolf Spaak, men redan 1804 kalkades målningarna över. Vid restaureringen 1960 lyckades man ta fram de ursprungliga färgerna i taket och en liten del av de gamla målningarna. Titta upp när du kliver in.",
+     "src": "Styrsö kyrka",
+     "h_en": "Paintings under the whitewash",
+     "t_en": "The ceiling was painted in 1767 by Jonas Dürchs and Johan Adolf Spaak, but as early as 1804 the paintings were whitewashed over. The 1960 restoration brought back the ceiling's original colours and a small part of the old paintings. Look up as you step inside."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Ett helt sockencentrum",
+     "t": "Kyrkan förlängdes 1795–1796 med ungefär fem och en halv meter åt öster, men har annars knappt förändrats. Runt den ligger fortfarande ett äkta sockencentrum med före detta prästgård, församlingshem och en kyrkogård med flera påkostade gravstenar.",
+     "src": "Styrsö kyrka",
+     "h_en": "A complete parish centre",
+     "t_en": "The church was lengthened by about five and a half metres to the east in 1795–1796, but has otherwise barely changed. Around it is still a genuine parish centre, with the old vicarage, a parish hall and a churchyard full of elaborate gravestones."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Klockan från träkyrkan",
+     "t": "Kyrkklockan bär en inskription från 1712. Den göts för den tidigare träkyrkan och gjordes större 1838. Kyrkogården har utvidgats flera gånger, senast 1995, och har i dag 565 gravplatser.",
+     "src": "Styrsö kyrka",
+     "h_en": "The bell from the wooden church",
+     "t_en": "The church bell carries an inscription from 1712. It was cast for the earlier wooden church and enlarged in 1838. The churchyard has been extended several times, most recently in 1995, and now has 565 graves."
+    }
+   ]
   },
   {
    "name": "Hembygdsmuseet",
@@ -77,6 +151,32 @@
    "src": [
     "Styrsö",
     "Styrsö socken"
+   ],
+   "more": [
+    {
+     "k": "Historia",
+     "h": "En egen socken sedan 1603",
+     "t": "Styrsö socken bröts ut ur Västra Frölunda socken 1603. Från 1862 var den en egen landskommun, ända tills den gick upp i Göteborgs kommun 1974. Öarnas indelta båtsmän hörde till 2:a Bohusläns båtsmanskompani.",
+     "src": "Styrsö socken",
+     "h_en": "A parish of its own since 1603",
+     "t_en": "Styrsö parish was split off from Västra Frölunda in 1603. From 1862 it was a rural municipality of its own, until it was merged into Gothenburg in 1974. The islands' conscripted sailors served in the 2nd Bohuslän boatmen's company."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Öijarna och Söröjorna",
+     "t": "Öarna i socknen har haft flera samlingsnamn genom åren. År 1550 kallades de Öijarna och 1685 Öijerne. År 1713 skrevs de Söröjorna, alltså de södra öarna, som man fortfarande säger om den södra skärgården.",
+     "src": "Styrsö",
+     "h_en": "Öijarna and Söröjorna",
+     "t_en": "Over the centuries the islands of the parish have had several group names. In 1550 they were called Öijarna, simply the Islands, and in 1685 Öijerne. In 1713 they were written Söröjorna, the southern islands, much as people still speak of the southern archipelago today."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Folk som jobbade hemma",
+     "t": "Socknens befolkning växte från 1 116 år 1810 till 3 987 år 1990. Ända in på 1970-talet arbetade de flesta på öarna, eftersom resorna var besvärliga. I dag jobbar bara en tredjedel här, och de flesta pendlar in till stan. På sommaren tredubblas befolkningen.",
+     "src": "Styrsö socken",
+     "h_en": "When people worked at home",
+     "t_en": "The parish population grew from 1,116 in 1810 to 3,987 in 1990. Right up to the 1970s most people worked on the islands, because travel was awkward. Today only a third work here and most commute into the city. In summer the population triples."
+    }
    ]
   },
   {
@@ -92,7 +192,41 @@
    "kids": {
     "t": "Här började ett sjukhus i en liten fiskarstuga, för barn som behövde frisk havsluft. Ta ett djupt andetag. Känner du hur salt luften är?",
     "t_en": "A hospital started here in a little fisherman's cottage, for children who needed fresh sea air. Take a deep breath. Can you smell the salt?"
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Kuranstalt för skrofulösa barn",
+     "t": "Verksamheten hette från början Havskuranstalt för skrofulösa barn. Den flyttade snart från fiskarstugan, för redan 1893 stod ett sommarsjukhus av trä färdigt, som användes i 18 år. Det senare kustsjukhuset i tegel ritades av Otto Dymling.",
+     "src": "Styrsö kustsjukhus",
+     "h_en": "A sea cure for scrofulous children",
+     "t_en": "The clinic was first called the Sea Cure Institution for Scrofulous Children. It soon moved out of the fisherman's cottage: by 1893 a wooden summer hospital was ready, and it served for 18 years. The later brick coastal hospital was designed by Otto Dymling."
+    },
+    {
+     "k": "Historia",
+     "h": "Karantänen på Känsö",
+     "t": "Fick ett handelsskepp sjukdom ombord fick det ligga i karantän vid Känsö. Lasten renades och de sjuka isolerades på ön. Byggnaderna uppfördes 1816–1819 under ledning av officeren Jacob Forsell och finns kvar. Särskilt Parloiren i hamnen beskrivs som världsunik.",
+     "src": "Känsö",
+     "h_en": "Quarantine on Känsö",
+     "t_en": "A merchant ship with disease aboard had to lie in quarantine off Känsö. The cargo was cleansed and the sick were isolated on the island. The buildings went up in 1816–1819 under officer Jacob Forsell and still stand; the Parloir building in the harbour is described as unique in the world."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Viktor Rydberg och propellern",
+     "t": "Författaren Viktor Rydberg bodde på Känsö 1852–1853, där han var informator hos konsul Anders Svalander. På ön finns också en minnessten över verkmästaren Olof Ericsson och hans söner, järnvägsbyggaren Nils Ericson och John Ericsson, som uppfann propellern.",
+     "src": "Känsö",
+     "h_en": "Viktor Rydberg and the propeller",
+     "t_en": "The writer Viktor Rydberg lived on Känsö in 1852–1853 as a private tutor to a consul's family. The island also has a memorial stone to the foreman Olof Ericsson and his sons: railway builder Nils Ericson and John Ericsson, inventor of the ship's propeller."
+    },
+    {
+     "k": "Natur",
+     "h": "25 000 träd på en kal ö",
+     "t": "Från början fanns inga träd på Känsö, där folk från Brännö bara bröt torv och lät boskap beta. Karantänchefen Jacob Forsell anlade en trädgård 1818, och 1829 fanns 25 000 träd. I dag täcks ön mest av asp och björk, men den är militärt skyddsområde och man får inte gå i land.",
+     "src": "Känsö",
+     "h_en": "25,000 trees on a bare island",
+     "t_en": "Känsö was originally treeless, used by people from Brännö only for cutting peat and grazing cattle. Quarantine chief Jacob Forsell laid out a garden in 1818, and by 1829 there were 25,000 trees. Today aspen and birch cover most of it, but it is a military zone and landing is not allowed."
+    }
+   ]
   },
   {
    "name": "Stora Rös",
@@ -107,7 +241,41 @@
    "kids": {
     "t": "Stenhögen är en grav som är flera tusen år gammal. Klättra inte på stenarna, men räkna hur många öar du kan se härifrån!",
     "t_en": "This pile of stones is a grave that's thousands of years old. Don't climb on it, but count how many islands you can see from up here!"
-   }
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Skärgårdens högsta punkt",
+     "t": "Stora Rös är med sina 57 meter den högsta naturliga punkten i hela Göteborgs skärgård, både den norra och den södra. Längst ut i havet, ungefär i höjd med Köpstadsö, ligger Vinga. Ön hörde förr till gårdarna på Brännö men exproprierades 1941.",
+     "src": "Göteborgs södra skärgård",
+     "h_en": "The archipelago's highest point",
+     "t_en": "At 57 metres, Stora Rös is the highest natural point in the whole Gothenburg archipelago, north and south. Farthest out to sea, roughly level with Köpstadsö, lies Vinga. The island once belonged to the farms on Brännö but was expropriated by the state in 1941."
+    },
+    {
+     "k": "Natur",
+     "h": "Ett trettiotal öar",
+     "t": "Härifrån ser du delar av en socken med ett trettiotal öar i Kattegatt. Sex av dem är bebodda året runt: Asperö, Brännö, Donsö, Köpstadsö, Styrsö och Vrångö. På öar som Kårholmen, Källö och Vargö finns bara sommarstugor. Hela socknen saknar skog.",
+     "src": "Styrsö socken",
+     "h_en": "Some thirty islands",
+     "t_en": "From here you can see part of a parish of about thirty islands in the Kattegat. Six are lived on all year: Asperö, Brännö, Donsö, Köpstadsö, Styrsö and Vrångö. Islands such as Kårholmen, Källö and Vargö have only summer cottages. The whole parish is without forest."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Fyra naturreservat",
+     "t": "Socknen har fyra naturreservat. Vrångöskärgården längst i söder ingår i EU-nätverket Natura 2000, medan Vargö, Vinga och Galterö är kommunala naturreservat. Till socknen hör också Vinga fyrplats, långt ute i havet väster om dig.",
+     "src": "Styrsö socken",
+     "h_en": "Four nature reserves",
+     "t_en": "The parish has four nature reserves. The Vrångö archipelago in the far south is part of the EU's Natura 2000 network, while Vargö, Vinga and Galterö are municipal reserves. The Vinga lighthouse station, far out to sea to the west, also belongs to the parish."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "En liten ö med många spår",
+     "t": "Styrsö är bara knappt fyra kvadratkilometer stor och har omkring 1 300 bofasta invånare. I hela socknen har man hittat ett femtontal boplatser från stenåldern, och från bronsåldern finns gravrösen som det här.",
+     "src": "Styrsö socken",
+     "h_en": "A small island with deep roots",
+     "t_en": "Styrsö covers barely four square kilometres and has around 1,300 permanent residents. Across the whole parish some fifteen Stone Age settlement sites have been found, and from the Bronze Age there are burial cairns like this one."
+    }
+   ]
   },
   {
    "name": "Styrsöbron",
@@ -124,7 +292,33 @@
    "kids": {
     "t": "Det här är den enda bron mellan öarna här ute. Till alla andra öar måste man åka båt!",
     "t_en": "This is the only bridge between the islands out here. To get to any of the others, you have to take a boat!"
-   }
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Två öar, en tätort",
+     "t": "Sedan 2020 räknar statistiken Styrsö och Donsö som en och samma tätort. Donsö har omkring 1 550 invånare på knappt två kvadratkilometer, Styrsö ungefär 1 340 på nästan fyra. Det är bron som binder ihop dem.",
+     "src": "Donsö",
+     "h_en": "Two islands, one town",
+     "t_en": "Since 2020 the official statistics count Styrsö and Donsö as a single built-up area. Donsö has about 1,550 residents on less than two square kilometres, Styrsö about 1,340 on almost four. It is the bridge that ties them together."
+    },
+    {
+     "k": "Historia",
+     "h": "Var sitt municipalsamhälle",
+     "t": "Båda öarna hörde till Styrsö landskommun fram till 1974, då de blev en del av Göteborg. Men inom landskommunen var de också var sitt municipalsamhälle. Donsö blev det den 1 december 1911 och Styrsö den 4 maj 1923, och båda upphörde vid utgången av 1959.",
+     "src": "Styrsö",
+     "h_en": "Two little townships",
+     "t_en": "Both islands belonged to Styrsö rural municipality until 1974, when they became part of Gothenburg. Within it, each was also a separate municipal township: Donsö from 1 December 1911 and Styrsö from 4 May 1923. Both townships were wound up at the end of 1959."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Båten eller bron",
+     "t": "Skärgårdsbåten från Saltholmen till Styrsö tar 15–25 minuter. Samma linje går vidare via Asperö, Köpstadsö och Styrsö till Donsö och Vrångö. Mellan Styrsö och Donsö kan du alltså välja: åka båt eller ta promenaden över bron.",
+     "src": "Styrsöbolaget",
+     "h_en": "Boat or bridge",
+     "t_en": "The archipelago boat from Saltholmen to Styrsö takes 15 to 25 minutes, and the same route carries on via Asperö, Köpstadsö and Styrsö to Donsö and Vrångö. So between Styrsö and Donsö you have a choice: take the boat, or walk across the bridge."
+    }
+   ]
   },
   {
    "name": "Styrsö Skäret",

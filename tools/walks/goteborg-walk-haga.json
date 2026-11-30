@@ -5,6 +5,20 @@
  "title_en": "Haga and Skansen Kronan",
  "teaser": "Landshövdingehus, ett gammalt badhus och en kyrka i nygotik, sedan uppför berget till tornet med kronan på taket.",
  "teaser_en": "Wood-and-stone houses, an old bathhouse and a Gothic Revival church, then up the hill to the tower with a crown on top.",
+ "pitch": "Du börjar vid fontänen på Järntorget och svänger in bland Hagas landshövdingehus, med sten nertill och trä upptill. Du passerar ett badhus från 1876 och en nygotisk kyrka med detaljer i skotsk sandsten. Sedan leder trapporna upp till Skansen Kronan, där hela staden breder ut sig under dig, innan du strosar ner längs kaféerna på Linnégatan.",
+ "pitch_en": "Start at the fountain on Järntorget and slip into Haga's streets of landshövdingehus, stone below and timber above. Pass an 1876 bathhouse and a Gothic Revival church trimmed with Edinburgh sandstone, then climb the steps to Skansen Kronan, where the whole city opens out beneath you. Finish with a slow stroll down café-lined Linnégatan to the edge of Slottsskogen.",
+ "highlights": [
+  "Landshövdingehusen på Haga Nygata",
+  "Badhuset från 1876",
+  "Utsikten från Skansen Kronan",
+  "Kaféstråket på Linnégatan"
+ ],
+ "highlights_en": [
+  "Timber-and-stone houses on Haga Nygata",
+  "The 1876 bathhouse",
+  "The view from Skansen Kronan",
+  "Café life on Linnégatan"
+ ],
  "themes": [
   "historia",
   "arkitektur"
@@ -49,6 +63,40 @@
    "src": [
     "Hagabadet",
     "Haga, Göteborg"
+   ],
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Ritat med hjälp av en badexpert",
+     "t": "Badhuset ritades av Axel Kumlien, med stadsarkitekten Victor von Gegerfelt som medhjälpare. Planerna togs fram i samråd med professor Carl Curman, som var tidens främsta expert på balneologi, alltså läran om bad och badkurer.",
+     "src": "Hagabadet",
+     "h_en": "Designed with a bathing expert",
+     "t_en": "The bathhouse was designed by Axel Kumlien, assisted by city architect Victor von Gegerfelt. The plans were drawn up together with Professor Carl Curman, the leading expert of his day in balneology, the science of baths and spa cures."
+    },
+    {
+     "k": "Historia",
+     "h": "Branden som gav en simhall",
+     "t": "År 1903 förstördes badets mellersta del i en brand. Den byggdes upp igen efter ritningar av Wilhelm Klemming, som hade varit med och byggt Sturebadet och Centralbadet i Stockholm. Det var då badet fick sin stora simhall.",
+     "src": "Hagabadet",
+     "h_en": "The fire that brought a pool",
+     "t_en": "In 1903 a fire destroyed the middle section of the baths. It was rebuilt to designs by Wilhelm Klemming, who had worked on Sturebadet and Centralbadet in Stockholm, and that is when the building got its big swimming hall."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Fri teater och ett skivbolag",
+     "t": "Kring 1970 spelade den experimentella Teater FEM i det stängda badhuset, och på 1990-talet hade Teater Trixter sin första scen här. Ovanpå badet huserade skivbolaget Radium 226.05 fram till 1993, och svartklubbar som Gambianska klubben och September höll till i huset.",
+     "src": "Hagabadet",
+     "h_en": "Fringe theatre and a record label",
+     "t_en": "Around 1970 the experimental Teater FEM performed in the closed bathhouse, and in the 1990s Teater Trixter had its first stage here. The record label Radium 226.05 was based upstairs until 1993, and after-hours clubs such as Gambianska klubben and September met in the building."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Badet som berättar om trångboddhet",
+     "t": "Hagabadet blev byggnadsminne i augusti 1997. Motiveringen var dess stora socialhistoriska värde, eftersom det visar hur folk bodde och umgicks på den tiden. Restaureringen började 1995, och i dag rymmer huset spa, friskvård, konferens och restaurang.",
+     "src": "Hagabadet",
+     "h_en": "A bathhouse that tells of cramped homes",
+     "t_en": "Hagabadet became a listed building in August 1997 because of its social history: it shows how people lived and socialised back then, when few homes had a bath. Restoration began in 1995, and today the building houses a spa, a gym, conference rooms and a restaurant."
+    }
    ]
   },
   {
@@ -79,7 +127,41 @@
    "kids": {
     "t": "Leta efter huset med ett litet torn och en rund kupol på hörnet. Räkna våningarna. Hur många är av sten och hur många av trä?",
     "t_en": "Find the house with a little tower and a round dome on the corner. Count the floors. How many are stone, and how many are wood?"
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Från Nygatan till Haga Nygata",
+     "t": "Gatan är ungefär 450 meter lång och går mellan Landsvägsgatan och Sprängkullsgatan. Från 1852 hette den bara Nygatan, och ibland Nygatan i Östra Haga. Först 1882 fastställdes namnet Haga Nygata.",
+     "src": "Haga Nygata",
+     "h_en": "From New Street to Haga Nygata",
+     "t_en": "The street runs for about 450 metres between Landsvägsgatan and Sprängkullsgatan. From 1852 it was simply called Nygatan, the New Street, sometimes Nygatan in Östra Haga. The name Haga Nygata was only made official in 1882."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "14 000 invånare blev 1 500",
+     "t": "År 1920 var Haga fullbyggt med 335 hus, och här bodde omkring 14 000 människor. Fyra av tio hus var tvåvånings trähus och en tredjedel landshövdingehus. År 1979 fanns bara 175 hus kvar och ungefär 1 500 invånare.",
+     "src": "Haga, Göteborg",
+     "h_en": "From 14,000 residents to 1,500",
+     "t_en": "By 1920 Haga was fully built up, with 335 buildings and around 14,000 people. Four in ten houses were two-storey timber houses and about a third were landshövdingehus. By 1979 only 175 buildings were left, home to around 1,500 people."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Snickaren från guldruschen",
+     "t": "Mannen bakom det första landshövdingehuset, snickaren Johannes Nilsson, utvandrade 1856 till Stockton i Kalifornien under guldruschen. Efter en explosionsolycka kom han hem 1864 och startade Arbetarnas Byggnadsförening. Man har spekulerat i att han fick idéer i Amerika.",
+     "src": "Landshövdingehus",
+     "h_en": "The carpenter from the gold rush",
+     "t_en": "The man behind the first landshövdingehus, carpenter Johannes Nilsson, emigrated in 1856 to Stockton, California, during the gold rush. After an explosion left him badly injured he returned in 1864 and founded a workers' building society. Some think he brought ideas home from America."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Albert & Herbert på Skolgatan",
+     "t": "Skrothandlarna Albert och Herbert i SVT:s populära komediserie hade sin rörelse på Skolgatan här i Haga. Far och son var förstås påhittade, men serien gjorde den slitna, gamla stadsdelen känd i hela Sverige.",
+     "src": "Haga, Göteborg",
+     "h_en": "Albert & Herbert on Skolgatan",
+     "t_en": "Albert and Herbert, the scrap-dealer father and son of the much-loved SVT comedy series, had their yard on Skolgatan here in Haga. They were made up, of course, but the show made this worn old district famous all over Sweden."
+    }
+   ]
   },
   {
    "name": "Kaponjärgatan",
@@ -90,6 +172,40 @@
    "src": [
     "Haga, Göteborg",
     "Skansen Kronan"
+   ],
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Husen skulle brännas vid krig",
+     "t": "Haga fick sin första stadsplan 1660, och 1665 bodde här ett par hundra personer. Om krig hotade skulle förstadens hus förstöras, så att fienden inte fick skydd och kanonerna fritt skottfält. Det hände 1676, under Skånska kriget.",
+     "src": "Haga, Göteborg",
+     "h_en": "Houses to be burned in wartime",
+     "t_en": "Haga got its first town plan in 1660, and by 1665 some two hundred people lived here. If war threatened, the suburb's houses were to be destroyed so the enemy would find no cover and the cannons a clear field of fire. That is exactly what happened in 1676, during the Scanian War."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Där kaponjären låg",
+     "t": "Redan 1806 beslutades att kaponjären skulle rivas, och 1868 fylldes de sista resterna igen. På dess plats byggde staden 1849 enkla arbetarbostäder. De ersattes senare av Dicksonska folkbiblioteket från 1897, ritat av Hans Hedlund.",
+     "src": "Haga, Göteborg",
+     "h_en": "Where the caponier ran",
+     "t_en": "As early as 1806 it was decided to tear down the caponier, and the last remains were filled in in 1868. In its place the city built simple workers' housing in 1849, later replaced by the Dickson public library of 1897, designed by Hans Hedlund."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Tullvaktmästarens och skräddarens hus",
+     "t": "Kvarteret Korpralen är byggnadsminne sedan 1985. Här står Tullvaktmästare Jonssons gula trähus från 1850-talet på Kaponjärgatan 5, och Skräddare Petterssons hus från 1854. Det har tre våningar av trä, något som bara var tillåtet under en kort tid.",
+     "src": "Haga, Göteborg",
+     "h_en": "The customs officer's and the tailor's houses",
+     "t_en": "The Korpralen block has been a listed site since 1985. Here is customs officer Jonsson's yellow timber house from the 1850s at Kaponjärgatan 5, and tailor Pettersson's house of 1854, with three wooden storeys, something that was only allowed for a short time."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Soporna sögs in i berget",
+     "t": "År 1985 blev Hagas sopterminal klar, i ett bergrum under Skansberget. Soporna sögs genom rör under marken från nedkasten till terminalen tre eller fyra gånger om dagen. Bland de första kvarteren som anslöts var Korpralen här.",
+     "src": "Haga, Göteborg",
+     "h_en": "Rubbish sucked into the hill",
+     "t_en": "In 1985 Haga's waste terminal opened in a cavern under Skansberget. Rubbish was sucked through underground pipes from the chutes to the terminal three or four times a day, and the Korpralen block here was among the first to be connected."
+    }
    ]
   },
   {
@@ -104,7 +220,41 @@
    "kids": {
     "t": "Tornet har en krona på taket! År 1899 fick det en krona av förgylld koppar som rymde 14 personer. Hur många i din familj skulle få plats?",
     "t_en": "The tower wears a crown! In 1899 it got a gilded copper crown big enough to hold 14 people. Would your whole family fit inside?"
-   }
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "En krona med plats för tolv",
+     "t": "Kronan sattes upp 1697. Den var av trä klädd med förgylld koppar, och så stor att tolv personer fick plats i den. Den gjordes av bildhuggaren Marcus Jäger den äldre. Dagens krona av förgylld koppar är från 1899 och rymmer fjorton personer.",
+     "src": "Skansen Kronan",
+     "h_en": "A crown that fits twelve",
+     "t_en": "The crown went up in 1697. It was made of wood clad in gilded copper by the sculptor Marcus Jäger the Elder, and was so big that twelve people could fit inside. Today's gilded copper crown dates from 1899 and holds fourteen."
+    },
+    {
+     "k": "Historia",
+     "h": "Militärmuseum i hundra år",
+     "t": "Major Claes Grill tog initiativ till att rusta upp skansen och göra den till Göteborgs militärmuseum, med vapen och uniformer. Museet öppnade den 23 november 1904 och stängde i september 2004. Grill ritade också den lilla vaktstugan med torn nedanför.",
+     "src": "Skansen Kronan",
+     "h_en": "A military museum for a century",
+     "t_en": "Major Claes Grill led the restoration of the fort and turned it into Gothenburg's military museum, full of weapons and uniforms. It opened on 23 November 1904 and closed in September 2004. Grill also designed the little turreted guardhouse below."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Lejon från Kungsporten",
+     "t": "Titta på den bågformade porten i muren. År 1839 fick den två stenlejon, som flyttades hit när stadsporten Kungsporten revs. På en häll strax norr om tornet finns Oscar II:s namnteckning inhuggen, efter hans besök en söndag i september 1905.",
+     "src": "Skansen Kronan",
+     "h_en": "Lions from the King's Gate",
+     "t_en": "Look at the arched gate in the wall. In 1839 it was given two stone lions, moved here when the city gate Kungsporten was demolished. On a rock just north of the tower, Oscar II's signature is carved, after his visit one Sunday in September 1905."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Berget köptes för 74 491 kronor",
+     "t": "Skansparken runt tornet anlades 1912, betald med 130 000 kronor ur Charles Felix Lindbergs donationsfond. År 1925 köpte staden hela berget av staten för 74 491 kronor och 18 öre. I dag är skansen festlokal och kafé.",
+     "src": "Skansen Kronan",
+     "h_en": "A hill bought for 74,491 kronor",
+     "t_en": "The park around the tower was laid out in 1912, paid for with 130,000 kronor from Charles Felix Lindberg's bequest. In 1925 the city bought the whole hill from the state for exactly 74,491 kronor and 18 öre. Today the fort is a venue and café."
+    }
+   ]
   },
   {
    "name": "Linnégatan",
@@ -118,7 +268,41 @@
    "kids": {
     "t": "Linnégatan är full av torn. Räkna hur många torn du ser på husen härifrån och ända fram till Linnéplatsen!",
     "t_en": "Linnégatan is full of towers. Count how many towers you can spot on the buildings from here all the way to Linnéplatsen!"
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Avenyn till Slottsskogen",
+     "t": "I stadsfullmäktiges papper 1882 kallades gatan Nya gatan, eller Avenyen från Järntorget till Slottsskogen. Att den alls blev av var mycket tack vare grosshandlaren Adolf W. Melin, som skänkte 50 000 kronor till bygget.",
+     "src": "Linnégatan, Göteborg",
+     "h_en": "The avenue to Slottsskogen",
+     "t_en": "In the city council papers of 1882 the street was called the New Street, or the Avenue from Järntorget to Slottsskogen. That it was built at all was largely thanks to merchant Adolf W. Melin, who gave 50,000 kronor towards it."
+    },
+    {
+     "k": "Natur",
+     "h": "Råttebäcken från Änggårdsbergen",
+     "t": "Bäcken under gatan kallades Råttebäcken i folkmun. Vattnet kom från Finnsmossen, som också kallades Näcken, uppe i Änggårdsbergen. Kulverten som byggdes var 1 300 fot lång och mynnade i älven nordväst om Järntorget.",
+     "src": "Linnégatan, Göteborg",
+     "h_en": "Rat Brook from the hills",
+     "t_en": "Locals called the brook beneath the street Råttebäcken, Rat Brook. Its water came from Finnsmossen, a bog also known as Näcken, up in the Änggården hills. The culvert built for it was 1,300 feet long and emptied into the river north-west of Järntorget."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Cykelbanor och gasljus",
+     "t": "År 1900 fick Linnégatan velocipedbanor, alltså cykelbanor, för 1 595 kronor. Den elektriska spårvagnen kom 1902 med sju hållplatser längs gatan, i dag är de fyra. Gasljuset byttes mot elektriska gatlampor den 15 oktober 1924.",
+     "src": "Linnégatan, Göteborg",
+     "h_en": "Bike lanes and gaslight",
+     "t_en": "In 1900 Linnégatan got velocipede lanes, cycle paths in other words, at a cost of 1,595 kronor. The electric tram arrived in 1902 with seven stops along the street; today there are four. The gas lamps gave way to electric street lighting on 15 October 1924."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Gatans enda trähus",
+     "t": "Villa Ideborg på nummer 32 är gatans enda träbyggnad, ett hus från 1898. Den äldsta byggnaden är Viktoriaskolan från 1870-talet, där Hagabion finns i dag. Flera gamla hus revs i början av 1980-talet och ersattes av postmoderna hus i samma storlek.",
+     "src": "Linnégatan, Göteborg",
+     "h_en": "The street's only wooden house",
+     "t_en": "Villa Ideborg at number 32, built in 1898, is the only wooden building on the street. The oldest is the 1870s Viktoria school, now home to the Hagabion cinema. Several old buildings were torn down in the early 1980s and replaced by postmodern ones of the same size."
+    }
+   ]
   },
   {
    "name": "Linnéplatsen",

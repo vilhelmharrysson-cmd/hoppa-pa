@@ -5,6 +5,20 @@
  "title_en": "Majorna and the River",
  "teaser": "Från kyrkan på Stigberget längs gamla landsvägen till Klippan, där ostindiefararna lade till och Gamla Älvsborg vaktade älven.",
  "teaser_en": "From the church on Stigberget along the old highway to Klippan, where the East Indiamen docked and Old Älvsborg guarded the river.",
+ "pitch": "Från Masthuggskyrkan ser du ut över hamnen, och sedan följer du den gamla landsvägen genom Majorna mot havet. Du står under tornet med namnen på 690 omkomna sjömän, ser kaparens timrade hus som ser ut att vara av sten och går förbi värdshuset där utvandrare tog en sista öl. Vid Klippan väntar ostindiefararnas hamn, ruinen av Gamla Älvsborg och bron högt över dig.",
+ "pitch_en": "From the hilltop Masthugget church you look out over the harbour, then follow the old road through Majorna towards the sea. Stand beneath a tower bearing the names of 690 lost sailors, see a privateer's timber house disguised as stone and pass the inn where emigrants had a last beer before America. At Klippan wait the East India harbour, the ruins of Old Älvsborg and the great bridge overhead.",
+ "highlights": [
+  "Utsikten från Masthuggskyrkan",
+  "Sjömanstornet och Sjömanshustrun",
+  "Kulturreservatet Gathenhielm",
+  "Ruinen av Gamla Älvsborg"
+ ],
+ "highlights_en": [
+  "The view from Masthugget church",
+  "The Seamen's Tower and its bronze wife",
+  "The Gathenhielm heritage quarter",
+  "The ruins of Old Älvsborg castle"
+ ],
  "themes": [
   "historia",
   "arkitektur",
@@ -49,7 +63,41 @@
    "kids": {
     "t": "Hitta tuppen högst upp på tornet! Den vrider sig efter vinden. Åt vilket håll pekar den i dag?",
     "t_en": "Find the cockerel at the very top of the tower! It turns with the wind. Which way is it pointing today?"
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Tävlingen som Ericson vann",
+     "t": "År 1907 bjöds fyra arkitekter in att tävla om den nya kyrkan, bland dem Sigfrid Ericson och Ivar Tengbom. Kyrkan skulle vara enkel och billig, men tåla hårt väder här uppe. Ericsons förslag antogs 1909. Notan landade på 526 000 kronor i stället för beräknade 365 000.",
+     "src": "Masthuggskyrkan",
+     "h_en": "The competition Ericson won",
+     "t_en": "In 1907 four architects were invited to compete for the new church, among them Sigfrid Ericson and Ivar Tengbom. It was to be simple and cheap, yet stand up to rough weather on this exposed hill. Ericson's design was chosen in 1909. The bill came to 526,000 kronor instead of the estimated 365,000."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Tegel i jätteformat",
+     "t": "Fasadens handslagna röda munktegel kommer från Börringe tegelbruk och har ovanligt stora mått, 9,5 gånger 14,5 gånger 30 centimeter. Grunden är av fältsten i mörka färger, grå, svart, violett och röd. Den fick inte hämtas från havsstranden.",
+     "src": "Masthuggskyrkan",
+     "h_en": "Bricks in giant size",
+     "t_en": "The hand-made red bricks of the facade came from the Börringe brickworks and are unusually large: 9.5 by 14.5 by 30 centimetres. The foundations are of dark fieldstone in greys, blacks, violets and reds, and the rules said none of it could be taken from the seashore."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Drakhuvuden i kyrkan",
+     "t": "Gå in och titta upp. Ljuskronorna är gjorda i smidesjärn och prydda med drakhuvuden, och taket är av timmer med snidade ornament. Kyrkan rymmer 1 050 personer, varav 250 på läktarna. De två klockorna, på 3 200 och 2 000 kilo, göts 1914 på Götaverken.",
+     "src": "Masthuggskyrkan",
+     "h_en": "Dragon heads inside",
+     "t_en": "Step inside and look up. The chandeliers are of wrought iron decorated with dragon heads, and the timber ceiling is carved with ornaments. The church seats 1,050, including 250 in the galleries. Its two bells, weighing 3,200 and 2,000 kilos, were cast at the Götaverken shipyard in 1914."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Stiftets största orgel",
+     "t": "Orgeln byggdes 1914 av Johannes Magnusson och har byggts om flera gånger, senast 2017–2018. Med 90 stämmor fördelade på fyra manualer är den den största kyrkorgeln i hela Göteborgs stift. Änglarna runt den är skurna av Henry Nilsson.",
+     "src": "Masthuggskyrkan",
+     "h_en": "The diocese's biggest organ",
+     "t_en": "The organ was built in 1914 by Johannes Magnusson and has been rebuilt several times, most recently in 2017–2018. With 90 stops across four manuals it is the largest church organ in the whole Diocese of Gothenburg. The angels around it were carved by Henry Nilsson."
+    }
+   ]
   },
   {
    "name": "Sjömanstornet",
@@ -64,7 +112,41 @@
    "kids": {
     "t": "Titta högst upp på tornet. Ser du kvinnan som spanar ut över vattnet? Hon väntar på att sjömännen ska komma hem. Vinka till henne!",
     "t_en": "Look up to the top of the tower. Can you see the woman gazing out over the water? She's waiting for the sailors to come home. Give her a wave!"
-   }
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "En kolonn som buktar ut",
+     "t": "Tornet ritades av Karl M. Bengtson, som också ritade museet. Precis som en grekisk kolonn buktar det svagt ut ungefär en tredjedel upp, så kallad entasis. Det står på en tolvkantig granitsockel, och inuti leder 192 trappsteg och en hiss upp till toppterrassen.",
+     "src": "Sjömanstornet",
+     "h_en": "A column with a subtle swell",
+     "t_en": "The tower was designed by Karl M. Bengtson, who also designed the museum. Like a Greek column it swells slightly about a third of the way up, a trick called entasis. It stands on a twelve-sided granite base, and inside, 192 steps and a lift lead up to the top terrace."
+    },
+    {
+     "k": "Historia",
+     "h": "Invigningen sändes i radio",
+     "t": "Invigningen den 14 juli 1933 sändes i radio. Anhöriga till de omkomna sjömännen var där. Landshövding Oscar von Sydow överlämnade minnesvården till staden, kungen förrättade invigningen och en manskör avslutade med psalmen Vår Gud är oss en väldig borg.",
+     "src": "Sjömanstornet",
+     "h_en": "The opening went out on radio",
+     "t_en": "The opening on 14 July 1933 was broadcast on the radio, with relatives of the drowned sailors in the crowd. Governor Oscar von Sydow handed the memorial over to the city, the king performed the ceremony, and a men's choir closed with the hymn A Mighty Fortress Is Our God."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Ivar Johnssons sjömanshustru",
+     "t": "Bronsfiguren är gjord av skulptören Ivar Johnsson och gjuten på Meyers konstgjuteri i Stockholm. Hon ska påminna om den sörjande hustrun eller modern. Men Johnsson ville också att sjömän som lämnade hamnen skulle minnas tankarna och förbönerna från dem där hemma.",
+     "src": "Kvinna vid havet",
+     "h_en": "Ivar Johnsson's sailor's wife",
+     "t_en": "The bronze figure is by sculptor Ivar Johnsson and was cast at Meyer's art foundry in Stockholm. She stands for the grieving wife or mother, but Johnsson also wanted sailors leaving the harbour to remember the thoughts and prayers of those waiting at home."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Inget klocktorn",
+     "t": "Tornet kallas ibland kampanilen, men det är fel, för en kampanil är ett klocktorn. Det bekostades av Nationalfonden för sjökrigets offer, och på sockeln står att det är rest åt minnet av sjömännen under de farofyllda åren 1914–1925. Sedan 1991 ägs det av Higab.",
+     "src": "Sjömanstornet",
+     "h_en": "Not a bell tower",
+     "t_en": "People sometimes call it the campanile, but that is wrong: a campanile is a bell tower. It was paid for by a national fund for victims of the war at sea, and the base says it honours the sailors of the perilous years 1914 to 1925. The city company Higab has owned it since 1991."
+    }
+   ]
   },
   {
    "name": "Gathenhielmska huset",
@@ -79,7 +161,41 @@
    "kids": {
     "t": "Är huset av sten eller trä? Det ser ut som sten, men det är byggt av timmer och klätt i grå träpanel. Ett riktigt lurighus!",
     "t_en": "Is this house made of stone or wood? It looks like stone, but it's really built of logs and covered in grey wooden boards. A proper trick house!"
-   }
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Sveriges första byggnadsminne",
+     "t": "När lagen om skydd för kulturhistoriskt märkliga byggnader trädde i kraft ansökte ägaren Vera Tham om skydd för huset. I juli 1943 blev det den första byggnaden i landet som skyddades enligt den nya lagen. Sedan 1987 ägs huset av Göteborgs kommun.",
+     "src": "Gathenhielmska huset",
+     "h_en": "Sweden's first listed building",
+     "t_en": "When the new law protecting buildings of historic value came into force, owner Vera Tham applied to have the house protected. In July 1943 it became the first building in the country protected under that law. The City of Gothenburg has owned it since 1987."
+    },
+    {
+     "k": "Historia",
+     "h": "Konservatorn som gifte in sig",
+     "t": "Släkten Dahlström ägde huset i 140 år. År 1916 tog Anna Dahlström initiativ till en renovering, och på 1920-talet tog konservatorn Johan Nilsson fram målningar som varit övermålade eller dolda bakom tapeter. Anna och Johan gifte sig 1920 och fortsatte arbetet tillsammans.",
+     "src": "Gathenhielmska huset",
+     "h_en": "The restorer who married in",
+     "t_en": "The Dahlström family owned the house for 140 years. In 1916 Anna Dahlström started a restoration, and in the 1920s the conservator Johan Nilsson uncovered paintings hidden under paint and wallpaper. Anna and Johan married in 1920 and carried on the work together."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Kungsrummet och Versaillessalongen",
+     "t": "Inne i huset finns Kungsrummet, som anspelar på Karl XII, fast han sägs aldrig ha besökt huset. Intill ligger Versaillessalongen med en kakelugn från husets byggtid. På övervåningen finns Stora salongen och Gobelängrummet med husets finaste målningar.",
+     "src": "Gathenhielmska huset",
+     "h_en": "The King's Room and the Versailles Salon",
+     "t_en": "Inside is the King's Room, a nod to Charles XII, although he is said never to have visited the house. Next to it is the Versailles Salon with a tiled stove from when the house was built. Upstairs are the Grand Salon and the Tapestry Room, with the finest paintings."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Gyllene suggan och Gilgal",
+     "t": "Reservatet räddades med pengar från Charles Felix Lindbergs donationsfond, privata givare och staden. Husen har namn som Gilgal, det äldsta från omkring 1700, och Stora och Lilla Klämman. Längs Allmänna vägen låg värdshusen Camelion och Gyllene suggan.",
+     "src": "Kulturreservatet Gathenhielm",
+     "h_en": "The Golden Sow and Gilgal",
+     "t_en": "The heritage area was saved with money from Charles Felix Lindberg's bequest, private donors and the city. Its houses have names like Gilgal, the oldest, from around 1700, and Big and Little Klämman. Along Allmänna vägen stood the inns Camelion and the Golden Sow."
+    }
+   ]
   },
   {
    "name": "Carl Johans kyrka",
@@ -90,6 +206,40 @@
    "src": [
     "Allmänna vägen",
     "Carl Johans kyrka"
+   ],
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Gråsten var billigare",
+     "t": "Kyrkan ritades av Fredrik Blom, och den skulle helst likna Tyska kyrkan utvändigt. I rött tegel skulle den ha kostat 30 700 riksdaler, i gråsten 27 650. Det blev gråsten, med portaler i gotländsk sandsten. Den kopparklädda lanterninen på tornet kom till 1900.",
+     "src": "Carl Johans kyrka",
+     "h_en": "Granite was cheaper",
+     "t_en": "The church was designed by Fredrik Blom and was meant to look like the German Church from the outside. In red brick it would have cost 30,700 riksdaler, in grey granite 27,650. Granite won, with portals of Gotland sandstone. The copper lantern on the tower was added in 1900."
+    },
+    {
+     "k": "Historia",
+     "h": "Kyrka i ett materialförråd",
+     "t": "Innan kyrkan fanns gick Majornas folk i Mariakyrkan, ett rödmålat förråd av trä som gjorts om till kyrka. Där var väggar och bänkar omålade. Den skulle bara användas i 20 år, men den första gudstjänsten hölls 1788 och den sista i november 1826.",
+     "src": "Carl Johans kyrka",
+     "h_en": "A church in a storehouse",
+     "t_en": "Before this church, Majorna worshipped in Mariakyrkan, a red-painted timber storehouse turned into a church, with unpainted walls and pews. It was supposed to last twenty years, but the first service was held in 1788 and the last in November 1826."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Aktier till bygget",
+     "t": "För att få ihop pengar sålde församlingen aktier på 100 riksdaler banco med sex procents ränta. Enligt kontraktet skulle varje arbetsdag börja och sluta med bön. Färdig kostade kyrkan 40 922 riksdaler, 29 skilling och 3 runstycken.",
+     "src": "Carl Johans kyrka",
+     "h_en": "Shares for the building fund",
+     "t_en": "To raise money the parish sold shares of 100 riksdaler banco at six per cent interest. The building contract said every working day had to start and end with a prayer. Finished, the church cost 40,922 riksdaler, 29 skilling and 3 runstycken."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Kungens gåvor",
+     "t": "På fasaden sitter Karl XIV Johans förgyllda monogram på blå botten. Kungen skänkte också kyrkans silver, två mässhakar och en skrud i röd sammet. I kyrkan hänger en modell av barkskeppet Örnen av Göteborg, en gåva 1950 från Gamla Majpojkars förbund.",
+     "src": "Carl Johans kyrka",
+     "h_en": "The king's gifts",
+     "t_en": "On the facade is Charles XIV John's gilded monogram on a blue ground. The king also gave the church its silver, two chasubles and a red velvet vestment. Inside hangs a model of the barque Örnen of Gothenburg, given in 1950 by an association of old Majorna boys."
+    }
    ]
   },
   {
@@ -104,7 +254,41 @@
    "kids": {
     "t": "Tänk dig: i husets fina festsal bodde en gång höns! Kan du kackla som en höna?",
     "t_en": "Imagine this: hens once lived in the house's fancy ballroom! Can you cluck like a chicken?"
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Frälsningsarmén i festsalen",
+     "t": "När värdshuset lagts ner flyttade Frälsningsarmén in och höll sina möten i den stora salen. Efter kartongfabriken och hönseriet lät staden, som nu ägde huset, rusta upp det, och från 1910 var det församlingshem för Carl Johans församling.",
+     "src": "Kustens hus",
+     "h_en": "The Salvation Army in the ballroom",
+     "t_en": "When the inn closed, the Salvation Army moved in and held its meetings in the great hall. After the cardboard factory and the hen house, the city, which now owned the building, had it restored, and from 1910 it served as the parish hall of Carl Johan's church."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Räddat två gånger",
+     "t": "När församlingshemmet flyttade skulle huset rivas. Kulturminnesföreningen Warfvet Kusten fick det upprustat för kulturella ändamål. På 1960-talet hotades det igen, men bevarades, och i dag finns även Göteborgs Konstnärsklubb här med Galleri Majnabbe.",
+     "src": "Kustens hus",
+     "h_en": "Saved twice",
+     "t_en": "When the parish moved out, the house was due to be demolished. The heritage society Warfvet Kusten got it restored for cultural use instead. It was threatened again in the 1960s but survived, and today the Gothenburg Artists' Club and Galleri Majnabbe share it with the folk song society."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Det andra Lilla Klippan",
+     "t": "Även Klippans värdshus, nere vid Klippan 12, förknippas med Jacob Wallenbergs bok. Det byggdes 1762 av timmer med rödmålade bräder, och Wallenberg skildrade väntan där i kapitlet Om Klippans behagligheter. Vilket värdshus han egentligen menade är alltså inte helt klart.",
+     "src": "Klippans värdshus",
+     "h_en": "The other Little Klippan",
+     "t_en": "The Klippan inn, down at Klippan 12, is also linked to Jacob Wallenberg's book. Built in 1762 of timber clad in red boards, it is where he described waiting in a chapter called On the Delights of Klippan. So exactly which inn he meant is not entirely settled."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "En Carnegie bakom disken",
+     "t": "Klippans värdshus arrenderades 1762–1770 av värdshusvärden James Carnegie. Sedan flyttade han in till staden och öppnade ett kaffehus vid Köpmansgatan intill Tyska kyrkan. Långt senare, 1856, köpte David Carnegie den yngre värdshuset av staden.",
+     "src": "Klippans värdshus",
+     "h_en": "A Carnegie behind the bar",
+     "t_en": "From 1762 to 1770 the Klippan inn was run by the innkeeper James Carnegie. He then moved into town and opened a coffee house on Köpmansgatan beside the German Church. Much later, in 1856, David Carnegie the Younger bought the inn from the city."
+    }
+   ]
   },
   {
    "name": "Klippan",
@@ -136,7 +320,41 @@
    "kids": {
     "t": "Här stod ett riktigt slott med kanoner och murar. Kan du se några gamla stenar från slottet under taket?",
     "t_en": "A real castle with cannons and thick walls stood right here. Can you spot any of its old stones under the roof?"
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Tio veckors norsk belägring",
+     "t": "År 1439 belägrades Älvsborg av norska styrkor, som byggde en egen skans intill borgen. Efter tio veckor gav de upp, när befälhavaren Ture Stensson fick förstärkning. Tre år tidigare hade borgen lämnats över till Engelbrekts upprorsmän, som lät bli att bränna den.",
+     "src": "Älvsborg",
+     "h_en": "A ten-week Norwegian siege",
+     "t_en": "In 1439 Norwegian forces besieged Älvsborg and built their own earthwork right next to it. After ten weeks they gave up when the Swedish commander Ture Stensson got reinforcements. Three years earlier the castle had been handed to Engelbrekt's rebels, who chose not to burn it."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Den äldsta bilden av borgen",
+     "t": "År 1502 brände den danske prinsen Kristian, sedermera Kristian II, ner träborgen, som då hade 140 mans besättning. Från samma år finns en teckning av borgen. Den gjordes av Paul Dolnstein, en tysk brobyggare som var med i belägringen som legosoldat.",
+     "src": "Älvsborg",
+     "h_en": "The oldest picture of the castle",
+     "t_en": "In 1502 the Danish prince Christian, later Christian II, burned down the wooden castle and its garrison of 140 men. A drawing of the castle survives from that very year, made by Paul Dolnstein, a German bridge builder who took part in the siege as a mercenary."
+    },
+    {
+     "k": "Historia",
+     "h": "Staden som brändes av sina egna",
+     "t": "Intill borgen låg en liten stad, Älvsborgs stad. När danskarna anföll 1563 brände svenskarna den själva, för att fienden inte skulle få fäste. Invånarna fick flytta tillbaka till Nya Lödöse, och 1571 tvingades nya invånare flytta igen, till Gullberg.",
+     "src": "Älvsborg",
+     "h_en": "A town burned by its own side",
+     "t_en": "A small town, Älvsborg, stood beside the castle. When the Danes attacked in 1563 the Swedes burned it themselves to deny the enemy a foothold. The townspeople had to move back to Nya Lödöse, and in 1571 later settlers were forced to move again, to Gullberg."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Kungsgården blev Majorna",
+     "t": "Till slottet hörde Älvsborgs kungsladugård, en kungsgård vars marker omfattade Majorna, Slottsskogen och Änggården. Längs Allmänna vägen arrenderades tomter ut till verksamheter och enkla bostäder. År 1868 blev marken en del av Göteborg.",
+     "src": "Älvsborg",
+     "h_en": "The royal farm became Majorna",
+     "t_en": "The castle had a royal farm, Älvsborgs Kungsladugård, whose land took in what is now Majorna, Slottsskogen park and Änggården. Plots along Allmänna vägen were leased out for workshops and simple homes, and in 1868 the land became part of Gothenburg."
+    }
+   ]
   },
   {
    "name": "Röda Sten",
@@ -152,7 +370,41 @@
    "kids": {
     "t": "Spana efter Draken, en skulptur av betong intill konsthallen. Den får man faktiskt måla graffiti på. Vilka färger ser du?",
     "t_en": "Look for the Dragon, a concrete sculpture next to the art centre. You're actually allowed to spray graffiti on it. What colours can you see?"
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Kättingar över älven",
+     "t": "Enligt en tradition från 1700-talet markerade stenen stadens vattenområde. I krigstid spändes grova kättingar över älven om natten, och stenen målades röd så att sjöfolket visste var spärren låg. I berget ovanför sitter fortfarande en mycket stor järnring.",
+     "src": "Röda sten",
+     "h_en": "Chains across the river",
+     "t_en": "According to an 18th-century tradition, the stone marked the edge of the city's waters. In wartime heavy chains were stretched across the river at night, and the stone was painted red so sailors knew where the barrier was. A huge iron ring is still fixed in the rock above."
+    },
+    {
+     "k": "Natur",
+     "h": "Ett päronformat flyttblock",
+     "t": "Själva stenen är ett flyttblock av rödgrå granit, päronformat och ungefär tre meter långt. Namnet Röda sten är känt sedan 1758. Forskaren Bengt Holmström har till och med föreslagit att stenen var gräns mellan Sverige och Danmark redan på 1000-talet.",
+     "src": "Röda sten",
+     "h_en": "A pear-shaped boulder",
+     "t_en": "The stone itself is a glacial boulder of reddish-grey granite, pear-shaped and about three metres long. The name Röda sten, Red Stone, is recorded from 1758. One researcher, Bengt Holmström, has even suggested it marked the border between Sweden and Denmark as early as the 11th century."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Smugglarkrog och glasbruk",
+     "t": "På 1700-talet låg en smugglarkrog längst ut på udden, där smugglarna lade till. Runt år 1800 fanns här ett glasbruk, ett grytgjuteri, salterier och flera krogar, bland annat den omtalade Hylan. Den siste som slog rep på Nya Reparebanan här dog 1869.",
+     "src": "Röda sten",
+     "h_en": "Smugglers' tavern and glassworks",
+     "t_en": "In the 1700s a smugglers' tavern stood at the tip of the point, where smugglers came ashore. Around 1800 the area had a glassworks, a pot foundry, fish-salting sheds and several taverns, including the notorious Hylan. The last ropemaker on the rope walk here died in 1869."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Katedralen och Draken",
+     "t": "Graffitikonstnärerna som tog över pannhuset lämnade spår, främst i det största rummet som i dag kallas katedralen. Konsthallen ordnar sedan 2007 Göteborgs internationella konstbiennal. Betongskulpturen Draken av Per Agelii intill huset får man lagligt måla på.",
+     "src": "Röda Sten konsthall",
+     "h_en": "The Cathedral and the Dragon",
+     "t_en": "The graffiti artists who took over the boiler house left their mark, especially in the largest room, now known as the Cathedral. Since 2007 the art centre has run the Gothenburg International Biennial for Contemporary Art. Next to the building, Per Agelii's concrete sculpture the Dragon can be painted legally."
+    }
+   ]
   },
   {
    "name": "Vagnhallen Majorna",

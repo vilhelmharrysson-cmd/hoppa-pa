@@ -398,6 +398,23 @@ button.sd-row{cursor:pointer;align-items:center}
 .tone{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 12px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
 .tone[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .rate-dlg .actions{display:flex;gap:10px;margin-top:6px}
+.near-stop{display:grid;gap:8px;padding:10px 0;border-top:1px solid var(--line)}
+.near-stop:first-child{border-top:0;padding-top:2px}
+.near-stop-h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;font-weight:700;font-size:15px}
+.near-stop-h .ic{color:var(--sea);align-self:center}
+.near-stop-h small{font-weight:500;color:var(--muted);font-size:13px}
+.near-line{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start}
+.near-line .badge{margin-top:6px}
+.near-dirs{display:grid;gap:6px}
+.near-dir{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;align-items:center;width:100%;text-align:left;border:0;background:var(--faint);color:var(--ink);border-radius:12px;padding:8px 12px;font:inherit;cursor:pointer}
+.near-dir:hover{outline:2px solid var(--accent)}
+.nd-to{font-weight:600;font-size:15px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nd-min{font-weight:800;font-size:15px;white-space:nowrap}
+.nd-min.go{color:var(--accent-ink);background:var(--accent);border-radius:8px;padding:2px 8px}
+.nd-next{grid-column:1/-1;color:var(--muted);font-size:12.5px}
+.nd-next:empty{display:none}
+.near-more{border-top:1px solid var(--line);padding-top:8px}
+.near-more>summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--muted);padding:6px 0}
 .events{display:flex;flex-direction:column;gap:8px;margin-top:6px}
 .events ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .events li>a,.events li>div{display:grid;grid-template-columns:1fr auto;gap:2px 10px;background:var(--surface);box-shadow:var(--shadow);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--ink);font-size:14px}

@@ -433,6 +433,15 @@ button.sd-row{cursor:pointer;align-items:center}
 .nd-next{grid-column:1/-1;color:var(--muted);font-size:12.5px}
 .near-more{border-top:1px solid var(--line);padding-top:8px}
 .near-more>summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--muted);padding:6px 0}
+.fcard .pitch{font-size:13px;line-height:1.35;opacity:.92;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.fcard:has(.pitch){min-height:210px}
+.walk-about{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px 16px;display:grid;gap:8px}
+.walk-about h3{margin:0;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.walk-about p{margin:0;font-size:16px;line-height:1.5}
+.wa-hl{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.wa-hl li{font-weight:600;font-size:14.5px;display:flex;align-items:center}
+.wa-hl .ic{color:#f2b705}
+#roundIntro{font-size:16px;line-height:1.5}
 .events{display:flex;flex-direction:column;gap:8px;margin-top:6px}
 .events ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .events li>a,.events li>div{display:grid;grid-template-columns:1fr auto;gap:2px 10px;background:var(--surface);box-shadow:var(--shadow);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--ink);font-size:14px}
@@ -617,6 +626,12 @@ button.sd-row{cursor:pointer;align-items:center}
         <div class="mytrain" id="myTrain" hidden aria-live="polite">
           <div><b id="myTrainName"></b><small id="myTrainInfo"></small></div>
           <div class="mt-actions"><button class="btn" type="button" id="myTrainAbout">Om tåget</button><button class="btn" type="button" id="myTrainClear" aria-label="Glöm tåget"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+        </div>
+        <div class="walk-about" id="walkAbout" hidden>
+          <h3 id="waH">Om promenaden</h3>
+          <p id="waPitch"></p>
+          <ul class="wa-hl" id="waHl"></ul>
+          <p class="muted small" id="waMeta"></p>
         </div>
         <div class="tips" id="tips">
           <h3>Om du kliver av här</h3>
@@ -965,6 +980,12 @@ button.sd-row{cursor:pointer;align-items:center}
     T.total=T.mode==="walk" && T.minutes ? T.minutes : Math.round(T.stops[T.stops.length-1].min);
     $("stopsSum").textContent = T.mode==="walk" ? tr("Punkter på promenaden") : tr("Alla guidade hållplatser");
     $("dirsPanel").hidden = T.mode==="walk";
+    if(T.mode==="walk"){
+      $("waPitch").textContent=(LANG==="en"?T.pitch_en:T.pitch)||"";
+      const ul=$("waHl"); ul.textContent=""; ((LANG==="en"?T.highlights_en:T.highlights)||[]).forEach(h=>{ const li=document.createElement("li"); label(li,"star",h); ul.appendChild(li); });
+      const bt=LANG==="en"?T.best_time_en:T.best_time;
+      $("waMeta").textContent=walkMeta(T)+" · "+tr("Start: ")+T.from+(T.startNote?" ("+T.startNote+")":"")+" · "+tr("Mål: ")+T.to+(T.endNote?" ("+T.endNote+")":"")+(bt?" · "+bt:"");
+    }
   }
 
   // ---- Turväljare --------------------------------------------------------
@@ -1055,7 +1076,10 @@ button.sd-row{cursor:pointer;align-items:center}
       if(e.ghost) label(k,"ghost",tr("Spökvandring")); else label(k,"walk",tr("Promenad"));
       const t=document.createElement("b"); t.textContent=nameOf(e);
       const m=document.createElement("small"); m.textContent=walkMeta(e)+" · "+tr("från ")+e.from;
-      const r=ratingTxt(e.group); if(r){ const rs=document.createElement("small"); rs.className="rate"; label(rs,"star",r); b.append(k,t,m,rs); } else b.append(k,t,m);
+      const pt=(LANG==="en"?e.pitch_en:e.pitch)||""; if(pt){ const pp=document.createElement("span"); pp.className="pitch"; pp.textContent=pt; b.append(pp); }
+      const pp=b.querySelector(".pitch"); b.textContent="";
+      const r=ratingTxt(e.group); b.append(k,t); if(pp) b.append(pp); b.append(m);
+      if(r){ const rs=document.createElement("small"); rs.className="rate"; label(rs,"star",r); b.append(rs); }
       b.addEventListener("click",()=>{ hit("walk",e.id); location.hash=e.id; });
       if(e.img) b.style.backgroundImage="url(\""+e.img.replace(/"/g,"%22")+"\")";
       box.appendChild(b);
@@ -1572,6 +1596,7 @@ button.sd-row{cursor:pointer;align-items:center}
     const quiet = false;   // "Läs mer" ligger nu direkt under kortet
     $("moreHint").hidden=!quiet;
     if(quiet) label($("moreHint"),"book",tr("Medan vi åker: läs mer om ")+st.name+" ›");
+    $("walkAbout").hidden = !(T.mode==="walk" && !S.started && ((LANG==="en"?T.pitch_en:T.pitch)||"").length>0);
     $("tips").querySelector("h3").textContent = T.mode==="walk" ? tr("Nära ")+st.name : S.hopped ? tr("Du har klivit av – passa på") : tr("Om du kliver av vid ")+st.name;
     hopBtn.textContent = S.hopped ? tr("Hoppa på igen") : tr("Hoppa av här"); hopBtn.hidden = T.mode==="walk";
     hopBtn.disabled = finished && !S.hopped;
@@ -2517,7 +2542,7 @@ button.sd-row{cursor:pointer;align-items:center}
     ["#featH","text","With a recorded guide"],["#allH","text","All lines"],
     ["#roundH","text","Ready-made routes"],
     ["#stampH","text","My stamp book"],
-    ["#evH","text","Happening nearby"],["#rtH","text","How was the tour?"],["#rtTagsL","text","How would you describe it? (optional)"],["#rtSend","text","Send"],["#rtLater","text","Not now"],["#rtNote","text","Anonymous. Your rating helps others find the best tours."],["#walkH","text","Hop off and walk"],["#walkSub","text","Guided walks that start and end at a stop."],["#swapL","text","Switch direction"],
+    ["#evH","text","Happening nearby"],["#waH","text","About the walk"],["#rtH","text","How was the tour?"],["#rtTagsL","text","How would you describe it? (optional)"],["#rtSend","text","Send"],["#rtLater","text","Not now"],["#rtNote","text","Anonymous. Your rating helps others find the best tours."],["#walkH","text","Hop off and walk"],["#walkSub","text","Guided walks that start and end at a stop."],["#swapL","text","Switch direction"],
     ["#tourSetH","text","This tour"],["#modeLbl","text","How should the guide follow you?"],["#guideSetH","text","The guide"],["#appSetH","text","The app"],
     ["#voiceListenL","text","Listen"],["#voiceReadL","text","Read"],["#themeLbl","text","Appearance"],
     ["#themeAuto","text","Match phone"],["#themeLight","text","Light"],["#themeDark","text","Dark"],
@@ -2627,7 +2652,9 @@ button.sd-row{cursor:pointer;align-items:center}
       const k=document.createElement("span"); k.className="rkind"; k.textContent=r.type==="dag"?tr("Dagstur"):tr("Tema");
       const t=document.createElement("b"); t.textContent=rf(r,"title");
       const m=document.createElement("small"); m.textContent=rf(r,"time")||"";
-      b.append(k,t,m); b.addEventListener("click",()=>openRound(r)); fb.appendChild(b);
+      b.append(k,t);
+      if(rf(r,"pitch")){ const pp=document.createElement("span"); pp.className="pitch"; pp.textContent=rf(r,"pitch"); b.append(pp); }
+      b.append(m); b.addEventListener("click",()=>openRound(r)); fb.appendChild(b);
       const st0=r.steps.find(x=>x.tour && byId[x.tour]);
       if(st0) fetchTour(st0.tour).then(t=>{
         const i=Math.max(0,t.stops.findIndex(x=>x.name===st0.from));
@@ -2645,7 +2672,7 @@ button.sd-row{cursor:pointer;align-items:center}
     });
   }
   function openRound(r){
-    $("roundTitle").textContent=rf(r,"title"); $("roundIntro").textContent=rf(r,"intro")||"";
+    $("roundTitle").textContent=rf(r,"title"); $("roundIntro").textContent=rf(r,"pitch")||rf(r,"intro")||"";
     $("roundMeta").textContent=(r.type==="dag"?tr("Dagstur"):tr("Temarunda"))+(r.time?" · "+rf(r,"time"):"");
     const ol=$("roundSteps"); ol.textContent="";
     r.steps.forEach(st=>{

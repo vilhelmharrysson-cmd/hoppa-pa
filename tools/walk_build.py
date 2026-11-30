@@ -81,6 +81,14 @@ def stop_lines(city, name):
     lines = json.load(open(p, encoding="utf8"))
     return sorted(k for k, v in lines.items() if name in v.get("n", []))
 
+MORE = None
+def more_cards(city, name):
+    global MORE
+    if MORE is None:
+        mp = os.path.join(HERE, "more.json")
+        MORE = json.load(open(mp, encoding="utf8")) if os.path.exists(mp) else {}
+    return MORE.get(f"{city}|{name}", [])
+
 def build(w, cache):
     pts = w["points"]
     ll = [(p["lat"], p["lon"]) for p in pts]
@@ -107,11 +115,15 @@ def build(w, cache):
                 if im["src"] not in {x["src"] for x in imgs}: imgs.append(im)
         if imgs: st["images"] = imgs[:2]
         if p.get("src"): st["src"] = p["src"]
+        more = p.get("more") or more_cards(w["city"], p["name"])       # egna Läs mer-kort, annars hållplatsens
+        if more: st["more"] = more
         stops.append(st)
     color = GHOST_COLOR if w.get("ghost") else COLOR
     t = {"id": w["id"], "group": w["id"], "city": w["city"], "mode": "walk", "line": "", "badge": "👻" if w.get("ghost") else "🚶",
          "label": w["title"], "title": w["title"], "title_en": w.get("title_en", w["title"]),
          "teaser": w.get("teaser", ""), "teaser_en": w.get("teaser_en", ""),
+         "pitch": w.get("pitch", w.get("teaser", "")), "pitch_en": w.get("pitch_en", w.get("teaser_en", "")),
+         "highlights": w.get("highlights", []), "highlights_en": w.get("highlights_en", []),
          "themes": w.get("themes", []), "tones": w.get("tones", []), "ghost": bool(w.get("ghost")), "kidsOk": bool(w.get("kids")),
          "best_time": w.get("best_time", ""), "best_time_en": w.get("best_time_en", ""),
          "vehicle": "promenad", "vehicleLong": "promenad", "operator": "", "tab": "Promenader", "guide": None,
@@ -138,7 +150,7 @@ def main():
     for t in walks:
         json.dump(t, open(os.path.join(DATA, "tours", t["id"] + ".json"), "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
         img = next((s["images"][0]["src"] for s in t["stops"] if s.get("images")), "")
-        index["tours"].append({k: t.get(k) for k in ("id", "group", "city", "mode", "line", "badge", "label", "title", "title_en", "teaser", "teaser_en",
+        index["tours"].append({k: t.get(k) for k in ("id", "group", "city", "mode", "line", "badge", "label", "title", "title_en", "teaser", "teaser_en", "pitch", "pitch_en",
                                                      "themes", "tones", "ghost", "kidsOk", "best_time", "best_time_en", "vehicleLong", "from", "to",
                                                      "variant", "color", "tab", "guide", "operator", "km", "minutes", "startLines", "endLines")}
                               | {"guided": len(t["stops"]), "img": img})

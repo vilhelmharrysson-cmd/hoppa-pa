@@ -25,6 +25,20 @@
   "stop": "Odenplan",
   "note": "Buss 2, 4, 6, 50, 53, 61, 67, 72, 94, 96, 515, 595, 697"
  },
+ "pitch": "En kvällsvandring genom Stockholms mörka sidor, där sägner och verklig historia går hand i hand. Du står på torget där Stockholms blodbad ägde rum 1520, hör om Vita frun som sägs varsla om död på slottet och går till platsen där Gustav III sköts på en maskerad. Sist kommer du till Spökslottet, där man sedan 1700-talet har talat om mystisk musik och spruckna speglar.",
+ "pitch_en": "An evening walk through Stockholm's darker side, where legend and real history go hand in hand. Stand on the square of the 1520 Stockholm Bloodbath, hear about the White Lady said to foretell royal deaths at the palace, and visit the spot where Gustav III was shot at a masked ball. You end at the Haunted Castle, where tales of eerie music and shattering mirrors go back to the 1700s.",
+ "highlights": [
+  "Blodbadets torg",
+  "Vita frun på slottet",
+  "Maskeraden där kungen sköts",
+  "Spökslottet på Drottninggatan"
+ ],
+ "highlights_en": [
+  "The square of the Bloodbath",
+  "The White Lady of the palace",
+  "The masked ball and the king",
+  "The Haunted Castle"
+ ],
  "points": [
   {
    "name": "Kornhamnstorg",
@@ -38,7 +52,41 @@
    "kids": {
     "t": "Ett hus här kallas Sju helvetets portar, för att det fick sju dörrar. Spana också efter statyn mitt på torget, en man som spänner en båge.",
     "t_en": "One house here is called the Seven Gates of Hell, just because it got seven doors. And look for the statue in the middle of the square: a man drawing a bow."
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Åkarnas torg",
+     "t": "Torget kom troligen till när stadens västra kvarter reglerades efter stora branden 1625. Under hela 1600-talet kallades det Åkaretorget, troligen för att åkarna ställde upp sina vagnar här. Namnet Kornhamns torget finns belagt från 1651.",
+     "src": "Kornhamnstorg",
+     "h_en": "The carters' square",
+     "t_en": "The square probably took shape when the western blocks were replanned after the great fire of 1625. Throughout the 1600s it was called Åkaretorget, the Carters' Square, most likely because carters parked their wagons here. The name Kornhamn, Grain Harbour, is recorded from 1651."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Stockholms äldsta burspråk",
+     "t": "Titta på von der Lindeska huset på Kornhamnstorg 51. Det byggdes 1632 åt Erik Larsson von der Linde och har Stockholms äldsta burspråk, det utskjutande fönsterpartiet på fasaden. Granne är Funckska huset från 1640-talet med sin fina portal.",
+     "src": "Kornhamnstorg",
+     "h_en": "Stockholm's oldest oriel",
+     "t_en": "Look at the von der Linde house at number 51. It was built in 1632 for Erik Larsson von der Linde and has Stockholm's oldest oriel window, the little bay jutting out from the facade. Next door is the Funck house from the 1640s with its handsome doorway."
+    },
+    {
+     "k": "Mat och fika",
+     "h": "Från apotek till krog",
+     "t": "I hörnhuset vid Triewaldsgränd, Adlersköldska huset, låg förr Apoteket Ängeln. Sedan 1969 finns Restaurang Engelen i bottenvåningen. Ett annat hus vid torget, Cederlundska huset från 1856, byggdes åt vin- och spritimportören Johan Cederlund.",
+     "src": "Kornhamnstorg",
+     "h_en": "From pharmacy to tavern",
+     "t_en": "The corner house on Triewaldsgränd once held the Angel pharmacy. Since 1969 its ground floor has been the restaurant Engelen. Another house on the square, built in 1856, belonged to wine and spirits importer Johan Cederlund."
+    },
+    {
+     "k": "Historia",
+     "h": "Bågspännaren och Engelbrekt",
+     "t": "Mitt på torget står statyn Bågspännaren av Christian Eriksson, rest 1916. Den sträcker en båge och restes till minne av Engelbrekt Engelbrektssons frihetskamp på 1400-talet. Torget mäter ungefär 140 gånger 90 gånger 90 meter, en spretig triangel.",
+     "src": "Kornhamnstorg",
+     "h_en": "The archer and Engelbrekt",
+     "t_en": "In the middle of the square stands The Archer, drawing his bow, by Christian Eriksson, put up in 1916 in memory of Engelbrekt Engelbrektsson's 15th-century fight for freedom. The square itself is a lopsided triangle, roughly 140 by 90 by 90 metres."
+    }
+   ]
   },
   {
    "name": "Tyska kyrkan",
@@ -52,7 +100,33 @@
    "kids": {
     "t": "Spana efter tuppen högst upp i tornet. Den sitter högre än allt annat i Gamla stan.",
     "t_en": "Look for the rooster right at the top of the tower. It sits higher than anything else in the Old Town."
-   }
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Frukta Gud, ära kungen",
+     "t": "Över grinden mot Tyska brinken står det med förgyllda bokstäver på tyska: Fürchtet Gott! Ehret den König! Orden kommer från första Petrusbrevet. Det är samma backe som tornspiran störtade ner i vid branden 1878.",
+     "src": "Tyska kyrkan, Stockholm",
+     "h_en": "Fear God, honour the king",
+     "t_en": "Above the gate on Tyska brinken, gilded German letters read 'Fürchtet Gott! Ehret den König!' – fear God, honour the king – from the First Epistle of Peter. It is the same steep lane the burning spire crashed into in 1878."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Ett torn från Berlin",
+     "t": "Det nya tornet efter branden ritades av Julius Raschdorff från Berlin, arkitekten bakom Berliner Dom. Den kopparklädda spiran från 1887 flankeras av fyra småtorn och kröns av den förgyllda tuppen. Fönstren fick bågar av gjutjärn.",
+     "src": "Tyska kyrkan, Stockholm",
+     "h_en": "A tower from Berlin",
+     "t_en": "The tower rebuilt after the fire was designed by Julius Raschdorff of Berlin, the architect of Berlin Cathedral. The copper-clad spire of 1887 is flanked by four turrets and topped by the gilded cockerel. The windows were given cast-iron frames."
+    },
+    {
+     "k": "Historia",
+     "h": "Källaren under kyrkan",
+     "t": "Innan kyrkan fanns här Sankta Gertruds gillestuga, där stadens tyska köpmän samlades. Vid reformationen drogs huset in till kronan och blev gudstjänstlokal. Gillehusets gamla källarvalv finns fortfarande kvar under kyrkgolvet.",
+     "src": "Tyska kyrkan, Stockholm",
+     "h_en": "The cellar beneath",
+     "t_en": "Before the church, this was the guild house of Saint Gertrude, where the city's German merchants met. At the Reformation the Crown took it over and it became a place of worship. The guild house's old vaulted cellars still survive beneath the church floor."
+    }
+   ]
   },
   {
    "name": "Stortorget",
@@ -67,7 +141,41 @@
    "kids": {
     "t": "Leta efter kanonkulan som sitter fast i muren på ett hörnhus vid torget. Ser du den?",
     "t_en": "Look for the cannonball stuck in the wall of a corner house on the square. Can you see it?"
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "En fest som blev en fälla",
+     "t": "Kristian II kröntes i Storkyrkan den 4 november 1520, och kröningsfesten på slottet pågick i tre dagar. Kungen var vänlig, kramade och skrattade. Men vid middagstid den 7 november kallades gästerna till stora salen. Portarna stängdes och ingen fick gå ut.",
+     "src": "Stockholms blodbad",
+     "h_en": "A feast that became a trap",
+     "t_en": "Christian II was crowned in Storkyrkan on 4 November 1520, and the coronation feast at the castle lasted three days. The king was all smiles and embraces. But at noon on 7 November the guests were called back to the great hall. The gates were shut and no one was allowed to leave."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Nödd och tvungen",
+     "t": "En av de anklagade, biskop Hans Brask, klarade sig. Han hade satt sitt sigill på beslutet mot ärkebiskopen men sa att han tvingats. Enligt folklig tradition låg en lapp under sigillet med orden: Härtill är jag nödd och tvungen. Rannsakningen pågick hela dagen, och på kvällen greps flera av gästerna.",
+     "src": "Stockholms blodbad",
+     "h_en": "Under duress",
+     "t_en": "One of the accused, Bishop Hans Brask, escaped. He had sealed the decree against the archbishop but claimed he was forced to. Folk tradition says a slip of paper under his seal read 'Hereto I am compelled and forced'. The hearing went on all day, and that evening several guests were arrested."
+    },
+    {
+     "k": "Historia",
+     "h": "Bålen på Södermalm",
+     "t": "Den 10 november tändes stora bål på Södermalm, där Katarina kyrkogård senare anlades, och där brändes kropparna. Även Sten Sture den yngres grav i Svartbrödraklostret grävdes upp, och hans lik kastades på bålet. Bland de avrättade fanns Gustav Vasas far.",
+     "src": "Stockholms blodbad",
+     "h_en": "The pyres on Södermalm",
+     "t_en": "On 10 November great pyres were lit on Södermalm, where Katarina churchyard was later laid out, and the bodies were burned. Even Sten Sture the Younger's grave in the Blackfriars' monastery was dug up and his corpse thrown on the fire. Among the executed was Gustav Vasa's father."
+    },
+    {
+     "k": "Historia",
+     "h": "Bödelns räkning",
+     "t": "Hur många dog? Den ansvarige bödeln, den tyske officeren Jürgen Homuth, räknade till 82 avrättade. Historikerna har länge grälat om vem som bar skulden, kungen eller ärkebiskop Gustaf Trolle. Det var inte heller torgets första avrättning: redan 1280 avrättades tre folkungar här.",
+     "src": "Stockholms blodbad",
+     "h_en": "The executioner's count",
+     "t_en": "How many died? The executioner in charge, a German officer named Jürgen Homuth, counted 82. Historians have long argued over who was to blame, the king or Archbishop Gustaf Trolle. Nor was it the square's first execution: three rebel noblemen of the Folkung clan were put to death here in 1280."
+    }
+   ]
   },
   {
    "name": "Kungliga slottet",
@@ -82,7 +190,41 @@
    "kids": {
     "t": "Det sägs att ett spöke i vit klänning går omkring i slottet. Lyssna noga. Prasslar det någonstans? Nej, det var nog bara vinden.",
     "t_en": "They say a ghost in a white dress wanders the palace. Listen carefully. Is something rustling? No, it was probably just the wind."
-   }
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Mannen som såg branden",
+     "t": "Våren 1697 skickade en avskedad flottofficer, Lars Ekerot, brev till hovpredikanten om att Stockholm snart skulle straffas med eld. Samma morgon som slottet brann var han där. Han sa sig ha sett branden i en syn, men hade alibi: han var hos en fältskär för sina liktornar. Han dog kort därefter i fängelset.",
+     "src": "Slottsbranden 1697",
+     "h_en": "The man who foresaw the fire",
+     "t_en": "In spring 1697 a dismissed naval officer, Lars Ekerot, wrote to the court preacher that Stockholm would soon be punished by fire. On the very day the castle burned he had been there. He claimed to have seen the blaze in a vision, but had an alibi: he was having his corns treated. He was kept in prison and died soon after."
+    },
+    {
+     "k": "Historia",
+     "h": "Den döde kungen räddades",
+     "t": "När branden bröt ut klockan två på eftermiddagen låg Karl XI, som dött månaden innan, lik på slottet. Officerare bar hans kropp i säkerhet till stallet på Helgeandsholmen. Den 14-årige Karl XII sägs ha varit lugn och stöttade sin farmor Hedvig Eleonora ner för trapporna.",
+     "src": "Slottsbranden 1697",
+     "h_en": "Saving a dead king",
+     "t_en": "When the fire broke out at two in the afternoon, Charles XI, who had died the month before, was lying in state in the castle. Officers carried his body to safety in the royal stables on Helgeandsholmen. The 14-year-old Charles XII is said to have stayed calm, helping his grandmother Hedvig Eleonora down the stairs."
+    },
+    {
+     "k": "Historia",
+     "h": "Brandvakterna som smet",
+     "t": "Ingen vet hur elden startade, bara att den började på vinden ovanför rikssalen. Men brandvakterna var inte på plats. En hade gått ett ärende åt brandmästaren, en annan hade gått ner till köket efter mat. Brandmästaren dömdes till gatlopp och dog av skadorna.",
+     "src": "Slottsbranden 1697",
+     "h_en": "The fire watch that wandered off",
+     "t_en": "No one knows how the fire started, only that it began in the attic above the hall of state. But the fire watch was away. One guard was running an errand for the fire master, another had slipped down to the kitchen for food. The fire master was sentenced to run the gauntlet and died of his injuries."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Rikets minne brann",
+     "t": "Av slottsbibliotekets omkring 24 500 tryckta böcker och 1 400 handskrifter räddades bara 6 000 böcker och 300 handskrifter. Medeltida brev och generalernas brev från trettioåriga kriget gick förlorade. Riksarkivet saknade sedan helt en medeltidsavdelning.",
+     "src": "Slottsbranden 1697",
+     "h_en": "The kingdom's memory burned",
+     "t_en": "Of the castle library's roughly 24,500 printed books and 1,400 manuscripts, only 6,000 books and 300 manuscripts were saved. Medieval letters and the generals' dispatches from the Thirty Years' War went up in smoke, leaving the national archives with no medieval section at all."
+    }
+   ]
   },
   {
    "name": "Kungliga Operan",
@@ -97,7 +239,41 @@
    "kids": {
     "t": "Här stod en gång ett operahus där man höll maskeradfester. Alla gästerna gömde ansiktet bakom masker. Vilken mask hade du valt?",
     "t_en": "An opera house once stood here, where people held masked balls. Every guest hid their face behind a mask. Which mask would you have chosen?"
-   }
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Skräcken vid Haga",
+     "t": "Mördarna försökte flera gånger innan maskeraden. En kväll smög Anckarström och greve Horn fram till kungens fönster på Haga. Horn tyckte att kungen redan såg dödsblek ut, i vit rock bland sina böcker. Skräcken smittade, och båda flydde tillbaka till hästarna.",
+     "src": "Mordet på Gustav III",
+     "h_en": "Terror at Haga",
+     "t_en": "The killers tried several times before the masked ball. One night Anckarström and Count Horn crept up to the king's window at Haga. Horn thought the king, sitting in a white gown among his books, already looked deathly pale. The fear spread, and both men fled back to their horses."
+    },
+    {
+     "k": "Historia",
+     "h": "Pistolsmeden kände igen dem",
+     "t": "Anckarström hade laddat två pistoler med kulor, hagel och spik, och slipat en slaktarkniv med hulling. Allt kastade han på golvet. Nästa morgon kallade polismästaren Liljensparre till sig stadens pistolsmeder. En av dem hade lagat just de pistolerna åt Anckarström två veckor tidigare.",
+     "src": "Mordet på Gustav III",
+     "h_en": "The gunsmith knew them",
+     "t_en": "Anckarström had loaded two pistols with balls, shot and nails, and sharpened a barbed butcher's knife. He dropped them all on the floor. The next morning police chief Liljensparre summoned every gunsmith in town. One had repaired those very pistols for Anckarström two weeks earlier."
+    },
+    {
+     "k": "Visste du?",
+     "h": "God afton, vackre mask",
+     "t": "Många har hört att en av de sammansvurna sa Bonsoir, beau masque, god afton vackre mask, till kungen innan skottet. Men ingenting sådant finns i förhörsprotokollen. Repliken växte troligen fram ur en bok från 1792 där Horn säger: god natt, mask.",
+     "src": "Mordet på Gustav III",
+     "h_en": "Good evening, fair mask",
+     "t_en": "Many have heard that a conspirator greeted the king with 'Bonsoir, beau masque' – good evening, fair mask – just before the shot. Nothing like it appears in the interrogation records. The line probably grew out of a book from 1792 in which Horn simply says 'good night, mask'."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Rummet som räddades",
+     "t": "När det gamla operahuset revs 1892 sparades lilla kabinettet, rummet dit kungen först bars efter skottet, och det återskapades i det nya huset. Dagens opera ritades av Axel Anderberg med Parisoperan som förebild och invigdes 1898. En journalist kallade den en trave uppstaplade cigarrlådor.",
+     "src": "Kungliga Operan",
+     "h_en": "The room that was saved",
+     "t_en": "When the old opera house was pulled down in 1892, the little cabinet where the wounded king was first carried was preserved and recreated in the new building. Today's opera, designed by Axel Anderberg after the Paris Opéra, opened in 1898. One journalist called it 'a stack of cigar boxes'."
+    }
+   ]
   },
   {
    "name": "Brunkebergstorg",
@@ -108,6 +284,40 @@
    "src": [
     "Brunkebergstorg",
     "Stortorget, Stockholm"
+   ],
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Kungen som miste tänderna",
+     "t": "Den 10 oktober 1471 stod slaget vid Brunkeberg här på åsen. Sten Sture den äldre besegrade den danske kungen Kristian I, som träffades i ansiktet av en kula och miste flera tänder. När kungens män flydde mot skeppen rasade en bro, och många drunknade.",
+     "src": "Slaget vid Brunkeberg",
+     "h_en": "The king who lost his teeth",
+     "t_en": "On 10 October 1471 the Battle of Brunkeberg was fought on this ridge. Sten Sture the Elder defeated the Danish king Christian I, who was hit in the face by a musket ball and lost several teeth. As the king's men fled for their ships a bridge collapsed, and many drowned."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Minnen i trottoaren",
+     "t": "Titta ner. I trottoaren utanför Riksbankens hus finns fem medaljer som liknar brunnslock. De påminner om slaget vid Brunkeberg och är gjorda av skulptören Bo Andersson. Sten Sture lät efter segern göra Sankt Göran och draken i Storkyrkan.",
+     "src": "Slaget vid Brunkeberg",
+     "h_en": "Memories in the pavement",
+     "t_en": "Look down. In the pavement outside the Riksbank building are five medallions that look like manhole covers. They recall the Battle of Brunkeberg and were made by sculptor Bo Andersson. After the victory Sten Sture commissioned Saint George and the Dragon in Storkyrkan."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Jeppe på berget",
+     "t": "Fyra väktare gick i skift i vårdtornet. De ringde timslag dygnet runt, blåste i lur på natten och klämtade varje kväll vårdringning, när krogarna måste sluta servera. På 1700-talet kallades väktaren Jeppe på berget, och Bellman skrev: Jeppe, blås i tornet blås!",
+     "src": "Brunkebergsåsens vårdtorn",
+     "h_en": "Jeppe on the hill",
+     "t_en": "Four watchmen worked the tower in shifts. They rang the hours day and night, blew a horn after dark and every evening sounded the curfew bell, when taverns had to stop serving. In the 1700s the watchman was nicknamed Jeppe on the Hill, and Bellman wrote: 'Jeppe, blow your horn in the tower!'"
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Tornet grävdes under",
+     "t": "Folk grävde ständigt grus ur åsen, och det underminerade vårdtornet. År 1772 kom ett stort ras, och till slut vågade ingen väktare vara kvar där. Tornet revs och åsen schaktades bort. I dag är huset från 1898 på södra sidan det enda kvar från tiden före 1960-talet.",
+     "src": "Brunkebergsåsens vårdtorn",
+     "h_en": "The tower dug from under",
+     "t_en": "People kept digging gravel out of the ridge, undermining the watchtower. A big landslide came in 1772, and in the end no watchman dared stay. The tower was torn down and the ridge levelled. Today the 1898 building on the south side is the only one left from before the 1960s."
+    }
    ]
   },
   {
@@ -122,7 +332,41 @@
    "kids": {
     "t": "Förr sålde man hö till hästarna här, därför heter det Hötorget. Kan du hitta den stora statyn framför det blå huset?",
     "t_en": "Long ago people sold hay for horses here, which is how it got its name. Can you find the big statue in front of the blue building?"
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Piskad inför folkmassan",
+     "t": "Gustav III:s mördare Anckarström piskades i tre dagar på stadens torg, och Hötorget var ett av dem. Hatet var så stort att folk samlade in pengar åt piskaren för att han skulle slå hårdare. Sedan fördes han till galgbacken utanför Skanstull och halshöggs den 27 april 1792.",
+     "src": "Jacob Johan Anckarström",
+     "h_en": "Flogged before the crowd",
+     "t_en": "Anckarström, the king's assassin, was flogged for three days on the city's squares, and Hötorget was one of them. Hatred ran so high that people collected money for the flogger to strike harder. He was then taken to the gallows hill outside Skanstull and beheaded on 27 April 1792."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Kolonnerna vänds mot torget",
+     "t": "Ivar Tengboms blå konserthus från 1926 har sin klassiska kolonnfasad mot det myllrande torget och inte mot Sveavägen, helt med avsikt. Huset räknas till de främsta exemplen på svensk 1920-talsklassicism. Vid torget låg på 1600- och 1700-talen Meyerska styckgjuteriet, där man göt kanoner.",
+     "src": "Hötorget",
+     "h_en": "Columns facing the square",
+     "t_en": "Ivar Tengbom's blue Concert Hall of 1926 turns its classical columns towards the bustling square rather than Sveavägen, quite deliberately. It is one of the finest examples of 1920s Swedish Classicism. In the 1600s and 1700s the Meyer cannon foundry stood here."
+    },
+    {
+     "k": "Mat och fika",
+     "h": "När köttet förbjöds",
+     "t": "Den 1 januari 1914 förbjöds försäljning av färskt kött på torget av sanitära skäl. Snart förbjöds även fisk, smör, ost, bröd och lagad mat, och många handlare flyttade till saluhallarna. Kvar blev grönsaker och blommor. Saluhallen under torget är från 1950-talet.",
+     "src": "Hötorget",
+     "h_en": "When meat was banned",
+     "t_en": "On 1 January 1914 the sale of fresh meat on the square was banned for hygiene reasons. Fish, butter, cheese, bread and cooked food soon followed, and many traders moved into the market halls. Vegetables and flowers stayed. The food hall beneath the square dates from the 1950s."
+    },
+    {
+     "k": "Natur",
+     "h": "Ett träd för framtiden",
+     "t": "Nedanför Konserthuset växer en ask som kallas Framtidsträdet. Den planterades 1986 till det första Framtidsmötet som föreningen Globträdet ordnade och fungerar som en mångkulturell mötesplats. Varje söndag är det loppmarknad på torget.",
+     "src": "Hötorget",
+     "h_en": "The Tree of the Future",
+     "t_en": "Below the Concert Hall grows an ash tree known as the Tree of the Future. It was planted in 1986 for the first Future Meeting organised by the Globträdet association and serves as a multicultural meeting place. Every Sunday the square hosts a flea market."
+    }
+   ]
   },
   {
    "name": "Adolf Fredriks kyrka",
@@ -137,7 +381,41 @@
    "kids": {
     "t": "Här finns en gammal kyrkogård. Gå tyst och försiktigt förbi, och titta upp på den runda kupolen på kyrkans tak.",
     "t_en": "There's an old churchyard here. Walk past quietly and carefully, and look up at the round dome on the church roof."
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Byggd runt ett träkapell",
+     "t": "Kung Adolf Fredrik lade grundstenen 1768, och kyrkan fick hans namn. På platsen stod då ett träkapell från 1674, helgat åt Sankt Olof. Den nya kyrkan byggdes runt kapellet, som användes under hela byggtiden. Invigningen skedde den 27 november 1774.",
+     "src": "Adolf Fredriks kyrka",
+     "h_en": "Built around a wooden chapel",
+     "t_en": "King Adolf Frederick laid the foundation stone in 1768, and the church took his name. A wooden chapel from 1674, dedicated to Saint Olaf, stood on the site. The new church was built around it, and the chapel stayed in use throughout. It was consecrated on 27 November 1774."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Sanningen befrias från lögnen",
+     "t": "Sergels Cartesiusmonument föreställer Sanningen, i form av ett jordklot, som befrias från Lögnen. Sergel gjorde även altartavlan, som visar Jesu uppståndelse. Dopfunten är ovanlig: den är helt i kristall från Orrefors och formgiven av Liss Eriksson.",
+     "src": "Adolf Fredriks kyrka",
+     "h_en": "Truth freed from falsehood",
+     "t_en": "Sergel's Descartes monument shows Truth, as a globe, being freed from Falsehood. Sergel also made the altarpiece of the Resurrection. The font is unusual too: it is made entirely of Orrefors crystal, designed by Liss Eriksson."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Kända namn på kyrkogården",
+     "t": "Här vilar många kända personer: skulptören Sergel, målaren Elias Martin, statsministern Hjalmar Branting, upptäcktsresanden Sven Hedin och skådespelarna Anders de Wahl och Thor Modéen. Och skalden Bengt Lidner.",
+     "src": "Adolf Fredriks kyrka",
+     "h_en": "Famous names in the churchyard",
+     "t_en": "Many well-known people rest here: the sculptor Sergel, the painter Elias Martin, prime minister Hjalmar Branting, explorer Sven Hedin, and the actors Anders de Wahl and Thor Modéen. So does the poet Bengt Lidner."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Klockspelet fyra gånger om dagen",
+     "t": "Sedan 1977 har kyrkan ett klockspel med 24 klockor i två oktaver, gjutna av Gösta Bergholtz i Sigtuna. Fyra gånger om dagen spelar det melodier automatiskt, och det kan också spelas för hand. Kyrkan rymmer omkring 800 personer.",
+     "src": "Adolf Fredriks kyrka",
+     "h_en": "Bells four times a day",
+     "t_en": "Since 1977 the church has had a carillon of 24 bells across two octaves, cast by Gösta Bergholtz in Sigtuna. Four times a day it plays tunes automatically, and it can also be played by hand. The church seats about 800 people."
+    }
+   ]
   },
   {
    "name": "Spökslottet",
@@ -151,7 +429,41 @@
    "kids": {
     "t": "Leta efter bokstäverna ovanför grinden. Det är byggherrens monogram, hans initialer. Vilka bokstäver kan du se?",
     "t_en": "Look for the letters above the gate. They're the builder's monogram, his initials. Which letters can you make out?"
-   }
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Ritat i Hamburg",
+     "t": "Hans Petter Scheffler anlitade en okänd byggmästare i sin hemstad Hamburg. Huset fick två flyglar mot gatan och en hög prydnadsgavel av tyskt ursprung. Det eleganta stucktaket i stora salen är troligen gjort av Giuseppe Marchi, som många ur högadeln anlitade.",
+     "src": "Schefflerska palatset",
+     "h_en": "Designed in Hamburg",
+     "t_en": "Hans Petter Scheffler hired an unknown master builder from his home town of Hamburg. The house was given two wings towards the street and a tall ornamental gable of German origin. The elegant stucco ceiling in the great hall is probably by Giuseppe Marchi, a favourite of the high nobility."
+    },
+    {
+     "k": "Mat och fika",
+     "h": "Teknologernas kafé",
+     "t": "Till palatset hörde en timrad byggnad i hörnet mot Kungstensgatan. Där låg Café Petissan 1870–1907, kallat Teknologcaféet eftersom Tekniska högskolan låg vid samma korsning. När Stockholms högskola skulle byggas 1907 flyttades huset till Skansen, där det står i Stadskvarteren.",
+     "src": "Schefflerska palatset",
+     "h_en": "The engineering students' café",
+     "t_en": "A timber building on the corner of Kungstensgatan belonged to the palace. From 1870 to 1907 it housed Café Petissan, known as the Engineers' Café because the Royal Institute of Technology stood at the same crossing. When Stockholm University College was to be built in 1907, it was moved to Skansen, where it stands in the Town Quarter."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Bruegel bakom fönstren",
+     "t": "Johan Adolf Berg, som dog 1884, testamenterade 347 målningar till Stockholms högskola. Samlingen hänger i paradvåningen, med verk av bland andra Pieter Bruegel den yngre, Tiepolo, Alexander Roslin och Pehr Hilleström. Här finns också konstglas från Orrefors.",
+     "src": "Schefflerska palatset",
+     "h_en": "Bruegel behind the windows",
+     "t_en": "Johan Adolf Berg, who died in 1884, left 347 paintings to Stockholm University College. They hang in the state rooms, with works by Pieter Bruegel the Younger, Tiepolo, Alexander Roslin and Pehr Hilleström among others. There is also a collection of Orrefors art glass."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Från änka till universitet",
+     "t": "Huset var privatbostad till 1924. De sista femtio åren ägdes det av Lars Johan Hiertas änka Wilhelmina och deras döttrar. Sedan donerades det till Stockholms högskola, och i dag har pensionerade professorer kontor här. Spökerierna finns med hos Almqvist och i en novell av Anders Fager.",
+     "src": "Schefflerska palatset",
+     "h_en": "From widow to university",
+     "t_en": "The house was a private home until 1924, owned for its last fifty years by the widow of newspaper man Lars Johan Hierta and their daughters. It was then given to Stockholm University College, and today retired professors have offices here. The hauntings appear in Almqvist and in a short story by Anders Fager."
+    }
+   ]
   },
   {
    "name": "Odenplan",
@@ -161,6 +473,40 @@
    "story_en": "Here at Odenplan our ghost walk comes to an end. We've gone from the square of the Bloodbath, past the White Lady and the fatal masked ball, to the shattered mirrors of the Haunted Castle. Perhaps you felt a cold breath on the back of your neck somewhere along the way. Or perhaps it was just the dark. Not far from here stands Stockholm's old observatory, built by the Royal Academy of Sciences in 1753. Astronomers once studied the heavens there. Do look up at the stars for a moment before you head home. Thank you for walking with us. Sleep well tonight, if you can.",
    "src": [
     "Odenplan"
+   ],
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Helikopterkrasch på Odenplan",
+     "t": "I Bo Widerbergs film Mannen på taket från 1976 störtar en helikopter ner i uppgången till en underjordisk toalett här på Odenplan. Torget fick också ge namn åt rapparen Mange Schmidts album Odenplan, Stockholm 1988 från 2009.",
+     "src": "Odenplan",
+     "h_en": "Helicopter crash on Odenplan",
+     "t_en": "In Bo Widerberg's 1976 thriller The Man on the Roof, a helicopter crashes into the entrance of an underground public toilet right here on Odenplan. The square also gave its name to rapper Mange Schmidt's 2009 album Odenplan, Stockholm 1988."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Kyrka ritad av en slottsarkitekt",
+     "t": "Gustaf Vasa kyrka ritades av Agi Lindegren, som annars brukade rita slott. Han valde italiensk nybarock, och kupolen är över 60 meter hög. Med 1 500 sittplatser var den en av Stockholms största kyrkor när den invigdes den 10 juni 1906.",
+     "src": "Odenplan",
+     "h_en": "A church by a palace architect",
+     "t_en": "Gustaf Vasa church was designed by Agi Lindegren, who normally designed palaces. He chose Italian Neo-Baroque, and the dome rises more than 60 metres. With 1,500 seats it was one of Stockholm's largest churches when it opened on 10 June 1906."
+    },
+    {
+     "k": "Natur",
+     "h": "En botanisk trädgård vid torget",
+     "t": "Strax söder om kyrkans plats anlade Peter Jonas Bergius 1759 en botanisk trädgård, Bergielund. År 1885 flyttades den till Frescati norr om innerstaden och fick namnet Bergianska trädgården.",
+     "src": "Odenplan",
+     "h_en": "A botanic garden by the square",
+     "t_en": "Just south of where the church stands, Peter Jonas Bergius laid out a botanic garden, Bergielund, in 1759. In 1885 it moved to Frescati north of the centre and became the Bergius Botanic Garden."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Torget utan adresser",
+     "t": "Odenplan har inga egna gatuadresser. De hör i stället till Odengatan, Karlbergsvägen och Upplandsgatan. Odengatan var för övrigt först tänkt att heta Rörstrandboulevarden. Från 2017 finns här också en pendeltågsstation.",
+     "src": "Odenplan",
+     "h_en": "The square with no addresses",
+     "t_en": "Odenplan has no street addresses of its own; they belong to Odengatan, Karlbergsvägen and Upplandsgatan instead. Odengatan, by the way, was originally going to be called Rörstrand Boulevard. Since 2017 there has also been a commuter rail station here."
+    }
    ]
   }
  ]

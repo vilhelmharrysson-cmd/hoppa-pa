@@ -27,6 +27,20 @@
   "stop": "Hornsgatan/Rosenlundsgatan",
   "note": "Buss 4, 66, 74, 94, 190, 191, 192"
  },
+ "pitch": "Klättra uppför Bastugatan till Monteliusvägen, där Riddarfjärden, Kungsholmen och Gamla stan breder ut sig nedanför dig. Längs vägen möter du människorna som bodde på berget, från Blåmålaren Eugène Jansson till Ivar Lo-Johansson, och du kliver förbi en hiss som sprängdes in i klippan. Sedan går det nedför till Tors fiske på Mariatorget och skuldfängelset Bysis.",
+ "pitch_en": "Climb Bastugatan to Monteliusvägen, where Riddarfjärden, Kungsholmen and the Old Town spread out below you. On the way you meet the people who lived up here, from Eugène Jansson, the painter of blue dusk, to the writer Ivar Lo-Johansson, and pass a lift blasted into the cliff. Then it's downhill to Thor's fountain on Mariatorget and Bysis, the old debtors' prison.",
+ "highlights": [
+  "Utsikten från Monteliusvägen",
+  "Blåmålarens Riddarfjärden",
+  "Mariahissen i berget",
+  "Tors fiske på Mariatorget"
+ ],
+ "highlights_en": [
+  "The view from Monteliusvägen",
+  "The Blue Painter's Riddarfjärden",
+  "The lift built into the cliff",
+  "Thor's fountain on Mariatorget"
+ ],
  "points": [
   {
    "name": "Slussen",
@@ -36,6 +50,32 @@
    "story_en": "Welcome to Söder! This walk takes you up onto the heights of Mariaberget, along one of the finest views in Stockholm, and then down to Mariatorget and Hornsgatan. We start at Slussen, where Lake Mälaren meets the salt water of the Baltic. There have been four locks here over the centuries, and the newest lock channel is called Victoriaslussen. The bridge to the Old Town is officially Slussbron, but people often call it the Golden Bridge. And did you know that the border between the provinces of Uppland and Södermanland runs right through here? Now let's head up to Södermalmstorg.",
    "src": [
     "Slussen"
+   ],
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "Namnet Slussen är från 1935",
+     "t": "Först när den ombyggda trafikplatsen invigdes 1935 började namnet Slussen användas för hela området på stadens officiella kartor. Innan dess syftade Slussen bara på själva slussanläggningen i Söderström. Trafikplatsen från 1935 fanns kvar intakt ända till juni 2016.",
+     "src": "Slussen",
+     "h_en": "The name dates from 1935",
+     "t_en": "Only when the rebuilt interchange opened in 1935 did the name Slussen, the Lock, start to be used for the whole area on official maps. Before that it meant just the lock itself in Söderström. The 1935 interchange survived intact until June 2016."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Saltskador redan på 1940-talet",
+     "t": "Trafikapparaten från 1935 var modern när den byggdes, men redan i mitten av 1940-talet hade den saltskadade betongdäck och läckor. På 1990-talet blev underhållet rena brandkårsutryckningar. Nya Slussen ritas av Foster+Partners tillsammans med Berg Arkitektkontor.",
+     "src": "Slussen",
+     "h_en": "Salt damage by the 1940s",
+     "t_en": "The 1935 interchange was state of the art, but by the mid-1940s its concrete decks were salt-damaged and leaking. By the 1990s maintenance had become constant emergency repair. The new Slussen is designed by Foster+Partners with Berg Arkitektkontor."
+    },
+    {
+     "k": "Natur",
+     "h": "Gammal sluss blev fiskväg",
+     "t": "Nils Ericsons gamla sluss finns kvar i sin ursprungliga konstruktion. Sedan juli 2024 fungerar den efter en ombyggnad som fiskvandringsled, så att fisken kan ta sig mellan Mälaren och Saltsjön. Intill ligger det nya Vattentorget med fyra låga broar.",
+     "src": "Slussen",
+     "h_en": "An old lock for the fish",
+     "t_en": "Nils Ericson's old lock survives in its original form. Since July 2024, after a rebuild, it has served as a fish pass so fish can move between Lake Mälaren and the Baltic. Beside it lies the new Water Square with its four low bridges."
+    }
    ]
   },
   {
@@ -47,6 +87,40 @@
    "src": [
     "Södermalmstorg",
     "Stadsmuseet i Stockholm"
+   ],
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Ett skepp startade museet",
+     "t": "Det var fyndet av Riddarholmsskeppet som fick staden att grunda Stadsmuseet 1937. Museet öppnade för allmänheten 1942 och är i dag Sveriges största kommunala museum, med omkring 300 000 föremål och över fyra miljoner fotografier.",
+     "src": "Stadsmuseet i Stockholm",
+     "h_en": "A shipwreck started the museum",
+     "t_en": "It was the discovery of the Riddarholmen ship that led the city to found its City Museum in 1937. It opened to the public in 1942 and is now Sweden's largest municipal museum, with about 300,000 objects and more than four million photographs."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Lik i Tessinsalen",
+     "t": "Huset började byggas 1663 som huvudkontor för utrikeshandeln, men redan 1669 var den perioden över och det blev stadshus. I museets Tessinsal fanns kring år 1700 en anatomisk teater, där man dissekerade lik inför publik.",
+     "src": "Stadsmuseet i Stockholm",
+     "h_en": "Corpses in the Tessin Hall",
+     "t_en": "The building was begun in 1663 as headquarters for foreign trade, but by 1669 that era was over and it became a town hall. Around 1700 the museum's Tessin Hall held an anatomical theatre, where corpses were dissected in front of an audience."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Kullersten under asfalten",
+     "t": "När Slussen började byggas om 2013 hittade arkeologer, flera meter under dagens gata, kullerstenarna i Brunnsbacken. Den ledde ner till torgets 1700-talsbrunn och syns på Johan Sevenboms tavla från 1770-talet. Under den låg en ännu äldre, medeltida gatubeläggning.",
+     "src": "Södermalmstorg",
+     "h_en": "Cobbles beneath the asphalt",
+     "t_en": "When work on the new Slussen began in 2013, archaeologists found the cobbles of Brunnsbacken several metres below today's street. The lane led down to the square's 18th-century well and appears in a Johan Sevenbom painting from the 1770s. Under it lay an even older, medieval street."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Spårvagnarnas vändplats",
+     "t": "Spårvagnar har gått vid Södermalmstorg sedan 1889. Från 1933 till 1950 vände Enskedebanan och Örbybanan i en vändplan under torget. Efter Slussens ombyggnad och fram till 1964 vände linjerna mot Mälarhöjden och Fruängen uppe på själva torget.",
+     "src": "Södermalmstorg",
+     "h_en": "Where the trams turned",
+     "t_en": "Trams have run past Södermalmstorg since 1889. From 1933 to 1950 the Enskede and Örby lines turned in a loop beneath the square. After Slussen was rebuilt, and until 1964, the lines to Mälarhöjden and Fruängen turned on the square itself."
+    }
    ]
   },
   {
@@ -59,6 +133,40 @@
     "Mariahissen",
     "Laurinska huset",
     "Bastugatan"
+   ],
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Ånga, gotik och 200 lampor",
+     "t": "Gustaf Dahl ritade hissen i nygotisk stil med spetsbågar och torn. Först sprängdes 22 500 kubikmeter berg bort. Två hisskorgar för 15 personer gick i en halv meter per sekund, drivna av en ångmaskin. Huset hade över 200 glödlampor och en egen dynamo.",
+     "src": "Mariahissen",
+     "h_en": "Steam, Gothic and 200 bulbs",
+     "t_en": "Gustaf Dahl designed the lift in Gothic Revival style with pointed arches and towers. First, 22,500 cubic metres of rock had to be blasted away. Two cars for 15 people each rose at half a metre a second, powered by a steam engine. The building had over 200 light bulbs and its own dynamo."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Bron provades av intagna",
+     "t": "Gångbryggan av järn över Bastugatan och det spetsiga tornet tillverkades på Atlas verkstäder. Bryggan sägs ha provbelastats av intagna från Dihlströmska arbetsinrättningen. Mot slutet åkte bara 50 personer om dagen, och mittornet revs på 1940-talet.",
+     "src": "Mariahissen",
+     "h_en": "Tested by inmates",
+     "t_en": "The iron footbridge over Bastugatan and the pointed tower were made at the Atlas works. The bridge is said to have been load-tested by inmates of the Dihlström workhouse. Towards the end only about 50 people a day used the lift, and the central tower was torn down in the 1940s."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Tornet kom tillbaka",
+     "t": "Huset förföll och hotades av rivning, men staden köpte det 1961. På 1970-talet renoverades det, och mittornet byggdes upp igen som en exakt kopia. Då fanns här också en musikscen för den tidens musikrörelse. I dag rymmer huset kontor och festlokaler.",
+     "src": "Mariahissen",
+     "h_en": "The tower returns",
+     "t_en": "The building decayed and faced demolition, but the city bought it in 1961. It was restored in the 1970s and the central tower rebuilt as an exact copy. Back then it also housed a stage for the alternative music movement. Today it holds offices and party venues."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Vänner i Laurinska huset",
+     "t": "Hanna Paulis berömda målning Vänner, med Ellen Key i centrum, målades med paret Paulis lägenhet här som bakgrund. Huset kallas också Mälarpalatset och ritades av Valfrid Karlson. Senare har bland andra Putte Wickman, Eva Dahlgren och Robyn bott här.",
+     "src": "Laurinska huset",
+     "h_en": "Friends in the Laurin House",
+     "t_en": "Hanna Pauli's famous painting Friends, with Ellen Key at its centre, was painted with the Paulis' flat here as its setting. The building, also called the Mälaren Palace, was designed by Valfrid Karlson. Later residents include Putte Wickman, Eva Dahlgren and Robyn."
+    }
    ]
   },
   {
@@ -74,7 +182,41 @@
    "kids": {
     "t": "Titta noga på stenmurarna längs vägen. Kan du hitta bitar av gamla kvarnstenar? De malde en gång mjöl i en väderkvarn här uppe.",
     "t_en": "Look closely at the stone walls along the path. Can you find pieces of old millstones? They once ground flour in a windmill up here."
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Tjugo år av protester",
+     "t": "Stigen fanns med i en detaljplan redan 1977, men grannarna protesterade. Många hade använt sluttningen som egen trädgård och var rädda för insyn. Först 20 år senare byggdes vägen, efter en ny dragning utanför stödmurarna. Den kostade 14 miljoner kronor, dubbelt mot budget.",
+     "src": "Monteliusvägen",
+     "h_en": "Twenty years of protest",
+     "t_en": "The path was in a city plan as early as 1977, but neighbours protested. Many had used the slope as a private garden and feared being overlooked. It was built twenty years later, rerouted outside the retaining walls, and cost 14 million kronor, twice the budget."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Ett hål i golvet för flygeln",
+     "t": "Ture Rangström kom hit första gången 1905, en ung man i sombrero. När han flyttat in gick flygeln inte att få upp till övervåningen, så man slog hål i väggar och golv. Hans dotter Villemo föddes här 1910 och bodde kvar hela sitt liv, till 2007.",
+     "src": "Rangströmska gården",
+     "h_en": "A hole in the floor for the piano",
+     "t_en": "Ture Rangström first came here in 1905, a young man in a sombrero. Once he moved in, the grand piano would not go up to the first floor, so walls and floors were knocked through. His daughter Villemo was born here in 1910 and lived here her whole life, until 2007."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "En tidig glasveranda",
+     "t": "Det första lilla stenhuset byggdes 1792, eftersom inga nya trähus fick byggas på Mariaberget efter Mariabranden. Revisorn Isak Henrik Sandahl köpte gården 1860 och byggde glasverandan. Han använde huset som sommarnöje, ett tidigt exempel på en sommarbostad med glasveranda.",
+     "src": "Rangströmska gården",
+     "h_en": "An early glass veranda",
+     "t_en": "The first small stone house went up in 1792, as no new wooden homes were allowed on Mariaberget after the great fire. Auditor Isak Henrik Sandahl bought the place in 1860 and added the glass veranda. He used it as a summer retreat, an early example of a summer house with a glazed veranda."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Byggd för tiotusentals",
+     "t": "Vägen och räckena dimensionerades för att tåla tiotusentals besökare, om det skulle vara evenemang på Riddarfjärden. När den byggdes passade staden på att restaurera alla Mariabergets stödmurar. Allt material lyftes på plats med kranar från Söder Mälarstrand.",
+     "src": "Monteliusvägen",
+     "h_en": "Built for the crowds",
+     "t_en": "The path and railings were built to take tens of thousands of visitors during events on Riddarfjärden. While building it the city also restored all of Mariaberget's retaining walls. Every bit of material was lifted into place by cranes from the quay below."
+    }
+   ]
   },
   {
    "name": "Mälarborgen",
@@ -90,7 +232,41 @@
    "kids": {
     "t": "Leta efter bokstäverna S och N högt uppe på husets gavel. Det är byggmästarens initialer, en sorts signatur på huset.",
     "t_en": "Look for the letters S and N high up on the gable of the house. They're the builder's initials, a sort of signature on the building."
-   }
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Byggmästarens initialer",
+     "t": "Mälarborgen restes av byggmästaren Sven Nilsson, som också var byggherre, efter ritningar av Gustaf Hermansson. Leta efter hans initialer S N och årtalet i ankarjärnen på gaveln. Tegelfasaderna har spritputsade fält och målade sköldar och blommor.",
+     "src": "Mälarborgen",
+     "h_en": "The builder's initials",
+     "t_en": "Mälarborgen was built by master builder Sven Nilsson, who was also the developer, to designs by Gustaf Hermansson. Look for his initials S N and the year in the iron wall anchors on the gable. The brick facades are broken up by rendered panels and painted shields and flowers."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Pojken som inte kom till Paris",
+     "t": "Eugène Jansson växte upp i ett fattigt hem. Vid 14 års ålder fick han scharlakansfeber, som gav honom nedsatt hörsel och ett njurlidande för livet. Hans jämnåriga studerade i Paris, men det hade han inte råd med. Ändå hänger han i dag på Musée d'Orsay.",
+     "src": "Eugène Jansson",
+     "h_en": "The boy who never got to Paris",
+     "t_en": "Eugène Jansson grew up poor. At fourteen he caught scarlet fever, which left him hard of hearing and with lifelong kidney trouble. His peers studied in Paris, but he could not afford it. Even so, his work hangs today in the Musée d'Orsay."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Från blå skymning till atleter",
+     "t": "Efter sekelskiftet bytte Jansson motiv. Han målade nakna, muskulösa män på badhusbryggor, med modeller från Flottans badhus på Skeppsholmen. Jansson var homosexuell när det var olagligt, och efter hans död brände familjen all hans korrespondens.",
+     "src": "Eugène Jansson",
+     "h_en": "From blue dusk to athletes",
+     "t_en": "After 1900 Jansson changed subject. He painted naked, muscular men on bathing jetties, finding models at the navy bathhouse on Skeppsholmen. Jansson was gay at a time when it was illegal, and after his death his family burned all his letters."
+    },
+    {
+     "k": "Historia",
+     "h": "Inspirerad av Munch",
+     "t": "Jansson tog intryck av Edvard Munch, vars målningar han såg när de ställdes ut i Stockholm 1894. Konstnären Richard Bergh kallade honom vår mest utpräglat moderne atmosfärmålare. Grannhuset Bastugatan 40, där Jansson bodde till sin död, har samma byggherre som Mälarborgen.",
+     "src": "Eugène Jansson",
+     "h_en": "Inspired by Munch",
+     "t_en": "Jansson was influenced by Edvard Munch, whose paintings he saw when they were shown in Stockholm in 1894. Fellow artist Richard Bergh called him 'our most thoroughly modern painter of atmosphere'. Next door, Bastugatan 40, where Jansson lived until his death, was built by the same man as Mälarborgen."
+    }
+   ]
   },
   {
    "name": "Ivar Los park",
@@ -106,7 +282,41 @@
    "kids": {
     "t": "Leta efter den gamla ihåliga asken vid ingången från Bastugatan. Lekplatsen här visar hur livet på landet såg ut förr.",
     "t_en": "Find the old hollow ash tree by the entrance from Bastugatan. The playground here shows what life in the countryside was like long ago."
-   }
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Ett påhittat namn?",
+     "t": "Ivar Lo-Johansson hette från början Ivar Johansson och började kalla sig Ivar Lo 1923. Han sa att Lo var ett soldatnamn i släkten. Men forskare har inte hittat någon släkting med det namnet, och litteraturforskaren Lars Furuland tror att han helt enkelt tog det.",
+     "src": "Ivar Lo-Johansson",
+     "h_en": "A made-up name?",
+     "t_en": "Ivar Lo-Johansson was born Ivar Johansson and began calling himself Ivar Lo in 1923. He said Lo was an old soldier's name in the family. But researchers have found no relative by that name, and literary scholar Lars Furuland concluded that he simply took it."
+    },
+    {
+     "k": "Historia",
+     "h": "Han hjälpte till att avskaffa statarna",
+     "t": "Genombrottet kom 1933 med Godnatt, jord. Ivar Lo reste runt bland statarna och skrev i fackförbundstidningen Lantarbetaren. Det bidrog till att statarsystemet avskaffades 1945. Innan han blev författare hade han varit bland annat brevbärare, stenhuggare och gårdfarihandlare.",
+     "src": "Ivar Lo-Johansson",
+     "h_en": "He helped end the statare system",
+     "t_en": "His breakthrough came in 1933 with the novel Godnatt, jord. Ivar Lo toured the estates where farmhands were paid in kind and wrote for the union paper Lantarbetaren, helping end the system in 1945. Before becoming a writer he had been a postman, stonecutter and pedlar, among other jobs."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Från roman till film",
+     "t": "Flera av hans böcker blev film. Kungsgatan filmatiserades 1943, Alf Sjöberg gjorde Bara en mor 1949 och Godnatt, jord blev tv-serie 1979. Hans testamente instiftade Ivar Lo-Johanssons personliga pris, som efter Nobelpriset är det största till en svensk författare.",
+     "src": "Ivar Lo-Johansson",
+     "h_en": "From page to screen",
+     "t_en": "Several of his books were filmed: Kungsgatan in 1943, Alf Sjöberg's Bara en mor in 1949, and Godnatt, jord became a TV series in 1979. His will created Ivar Lo-Johansson's personal prize, which after the Nobel is the largest award for a Swedish writer."
+    },
+    {
+     "k": "Natur",
+     "h": "Pulka och en ihålig ask",
+     "t": "Parken är fortfarande mest en lekplats. Vid ingången från Bastugatan står en gammal ihålig ask, och på vintern rekommenderar kommunen södra slänten för pulkaåkning. År 2017 fick parken en temalekplats av konstnären Tor Svae, med livet på landet förr som tema.",
+     "src": "Ivar Los park",
+     "h_en": "Sledges and a hollow ash",
+     "t_en": "The park is still mostly a playground. By the Bastugatan entrance stands an old hollow ash, and in winter the city recommends the south slope for sledging. In 2017 artist Tor Svae added a themed playground showing country life in the old days."
+    }
+   ]
   },
   {
    "name": "Maria Magdalena kyrka",
@@ -117,6 +327,40 @@
    "src": [
     "Maria Magdalena kyrka, Stockholm",
     "Carl Michael Bellman"
+   ],
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Taube och Ulla Winblad",
+     "t": "På kyrkogården vilar visdiktarna Evert Taube och Lasse Lucidor, skalden Erik Johan Stagnelius och Maria Kristina Kiellström, känd som Bellmans Ulla Winblad. Kyrkogården har använts sedan 1350-talet, när ett begravningskapell byggdes här.",
+     "src": "Maria Magdalena kyrka, Stockholm",
+     "h_en": "Taube and Ulla Winblad",
+     "t_en": "In the churchyard lie the songwriters Evert Taube and Lasse Lucidor, the poet Erik Johan Stagnelius and Maria Kristina Kiellström, better known as Bellman's Ulla Winblad. The ground has been used for burials since the 1350s, when a funeral chapel stood here."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Ett lite snett torn",
+     "t": "Dagens torn stod klart först 1825 och ritades av Carl Fredrik Sundvall. Det står något snett mot kyrkans mittaxel och är 55 meter högt, med 180 trappsteg till utsiktsplattformen. Tessins spira från 1676 var slankare och har kallats kanske den vackraste spira Stockholm ägt.",
+     "src": "Maria Magdalena kyrka, Stockholm",
+     "h_en": "A slightly crooked tower",
+     "t_en": "Today's tower was only finished in 1825, to a design by Carl Fredrik Sundvall. It stands a little askew to the church's axis and is 55 metres high, with 180 steps to the viewing platform. Tessin's slimmer spire of 1676 has been called perhaps the most beautiful Stockholm ever had."
+    },
+    {
+     "k": "Historia",
+     "h": "Polhems urverk",
+     "t": "Ett av kyrkans första tornur drevs av ett urverk från Christopher Polhems Stjärnsunds manufakturverk. Det står i dag på Tekniska museet. Storklockan göts om 1898 av metall från de klockor som smälte i branden 1759.",
+     "src": "Maria Magdalena kyrka, Stockholm",
+     "h_en": "Polhem's clockwork",
+     "t_en": "One of the church's early tower clocks ran on clockwork from Christopher Polhem's works at Stjärnsund. It is now in the National Museum of Science and Technology. The great bell was recast in 1898 from metal of the bells that melted in the fire of 1759."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Sveriges största i sitt slag",
+     "t": "Orgelfasaden ritades 1774 av Carl Fredrik Adelcrantz och räknas till den svenska rokokons bästa. Orgeln bakom har 50 stämmor och är landets största senromantiska svenskbyggda orgel med originaldisposition. Västportalen av Tessin den yngre överlevde branden 1759.",
+     "src": "Maria Magdalena kyrka, Stockholm",
+     "h_en": "Largest of its kind",
+     "t_en": "The organ front was designed in 1774 by Carl Fredrik Adelcrantz and is counted among the finest of Swedish Rococo. The organ behind it has 50 stops and is the country's largest late-Romantic Swedish-built organ with its original layout. Tessin the Younger's west doorway survived the fire of 1759."
+    }
    ]
   },
   {
@@ -132,7 +376,41 @@
    "kids": {
     "t": "Hitta Tor med hammaren mitt i fontänen. Vad är det han har fått på kroken? Räkna också ödlorna som sprutar vatten.",
     "t_en": "Find Thor with his hammer in the middle of the fountain. What has he caught on his fishing line? And count the lizards spraying water."
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Kungens tornerspel",
+     "t": "Innan torget fanns låg här trädgårdarna till Daurerska egendomen, där Bellman föddes 1740. På 1700-talet höll Gustav III ett av sina tornerspel här, 1777. Här tackade kungen också stadens borgarmilis för deras vakttjänst under ryska kriget 1788–1790.",
+     "src": "Mariatorget",
+     "h_en": "The king's tournament",
+     "t_en": "Before the square existed, this was part of the gardens of the Daurer estate, where Bellman was born in 1740. In 1777 Gustav III staged one of his tournaments here. It was also here that the king thanked the citizens' militia for guarding the city during the Russian war of 1788 to 1790."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Inte imponerad av Versailles",
+     "t": "Anders Wissler studerade fontäner bland annat i Versailles, men blev inte särskilt imponerad. Nog var det storslagna anläggningar, men inte har man lust att se det en gång till, skrev han hem från Paris 1905. Hans egen Tors fiske gjuter vattnet in i själva dramat.",
+     "src": "Tors fiske",
+     "h_en": "Not impressed by Versailles",
+     "t_en": "Anders Wissler studied fountains in places like Versailles, but was not much taken with them. 'Grand installations, certainly, but one has no wish to see them twice,' he wrote home from Paris in 1905. In his own Thor's Fishing the jets of water become part of the drama."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Benny Anderssons hotell",
+     "t": "Hotel Rival vid torget ägs av Benny Andersson och öppnade 2003 som Sveriges första livsstilshotell. Biografen Rival invigdes 1937 med en prolog av Karl Gerhard och hade då 1 218 platser. Den 4 juli 2008 hade filmen Mamma Mia! premiär här.",
+     "src": "Hotel Rival",
+     "h_en": "Benny Andersson's hotel",
+     "t_en": "Hotel Rival on the square is owned by Abba's Benny Andersson and opened in 2003 as Sweden's first lifestyle hotel. The Rival cinema opened in 1937 with a prologue by revue star Karl Gerhard and 1,218 seats. On 4 July 2008 the film Mamma Mia! had its premiere here."
+    },
+    {
+     "k": "Historia",
+     "h": "Spionarkiv i källarbaren",
+     "t": "Från oktober 1944 användes källarbaren i dåvarande Hotel Aston för Operation Stella Polaris. Finländsk signalspaningspersonal sorterade och mikrofilmade här underrättelsematerial som förts över till Sverige i krigets slutskede. Materialet brändes 1960.",
+     "src": "Hotel Rival",
+     "h_en": "A spy archive in the basement bar",
+     "t_en": "From October 1944 the basement bar of what was then Hotel Aston was used for Operation Stella Polaris. Finnish signals intelligence staff sorted and microfilmed secret material smuggled to Sweden at the end of the war. The archive was burned in 1960."
+    }
+   ]
   },
   {
    "name": "Hornsgatan/Rosenlundsgatan",
@@ -143,6 +421,32 @@
    "src": [
     "Stockholms Bysättningshäkte",
     "Carl Michael Bellman"
+   ],
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Biografen som blev studio",
+     "t": "Grannhuset på Hornsgatan 78 rymde biografen Rixi från 1933 till 1971. Sedan byggde Lasse Holm och två vänner om salongen till inspelningsstudion KMH Studios. Där spelades delar av Abbas Ring Ring in, och Frida gjorde större delen av Frida ensam med Benny Andersson som producent.",
+     "src": "Ingridstudion",
+     "h_en": "The cinema that became a studio",
+     "t_en": "Next door at Hornsgatan 78 the Rixi cinema ran from 1933 to 1971. Then Lasse Holm and two friends turned the auditorium into KMH Studios. Parts of Abba's Ring Ring were recorded here, and Frida made most of Frida ensam with Benny Andersson producing."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Kramgoa låtar och Dancing Queen",
+     "t": "På 1970-talet var KMH en ren dansbandsfabrik där Vikingarna spelade in Kramgoa låtar. I december 1975 spelade Roger Palm in ett hi-hat-pålägg till Dancing Queen här. På 1980-talet gjordes Carolas Främling, som sägs ha sålt en miljon exemplar i Sverige.",
+     "src": "Ingridstudion",
+     "h_en": "Dance bands and Dancing Queen",
+     "t_en": "In the 1970s KMH was a dance-band factory where Vikingarna recorded their Kramgoa låtar albums. In December 1975 Roger Palm overdubbed a hi-hat on Dancing Queen here. In the 1980s Carola's Främling was made here, reportedly selling a million copies in Sweden."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Ingrid och Herbie Hancock",
+     "t": "Sedan 2011 heter studion Ingrid, efter Ingrid Bergman och lokalens tid som biograf, och drivs av Björn Yttling och Pontus Winnberg. Lykke Li och Chrissie Hynde har spelat in här. Redan 1995 spelade Herbie Hancock piano i studion. Torget utanför fick namnet Bysistorget 2005.",
+     "src": "Ingridstudion",
+     "h_en": "Ingrid and Herbie Hancock",
+     "t_en": "Since 2011 the studio has been called Ingrid, after Ingrid Bergman and its cinema past, and is run by Björn Yttling and Pontus Winnberg. Lykke Li and Chrissie Hynde have recorded here, and back in 1995 Herbie Hancock played piano in the studio. The square outside was named Bysistorget in 2005."
+    }
    ]
   }
  ]

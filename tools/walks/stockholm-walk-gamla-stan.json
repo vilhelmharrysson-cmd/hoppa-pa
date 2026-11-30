@@ -26,6 +26,20 @@
   "stop": "Kungsträdgården",
   "note": "Buss 2, 57, 69, 76, 96, 190–195, spårvagn 7"
  },
+ "pitch": "Gå från kungarnas gravkyrka på Riddarholmen, där Evert Taube i brons pekar ut över Riddarfjärden, in i gränderna och kläm dig genom Stockholms smalaste, bara 90 centimeter bred. Du står på torget där blodbadet skedde, letar upp kanonkulan i husväggen och slutar vid slottet och körsbärsträden i Kungsträdgården, med sju sekler av Stockholm i benen.",
+ "pitch_en": "Start at the church where Sweden's kings are buried, where a bronze Evert Taube gestures across the water, then squeeze through Stockholm's narrowest alley, just 90 centimetres wide. Stand on the square of the Stockholm Bloodbath, hunt for the cannonball lodged in a wall, and finish by the Royal Palace and the cherry trees of Kungsträdgården with seven centuries of the city underfoot.",
+ "highlights": [
+  "Stockholms smalaste gränd, 90 cm",
+  "Kanonkulan på Stortorget",
+  "Kungagravarna i Riddarholmskyrkan",
+  "Evert Taube vid Riddarfjärden"
+ ],
+ "highlights_en": [
+  "Stockholm's narrowest alley, 90 cm",
+  "The cannonball on Stortorget",
+  "The royal tombs of Riddarholmen",
+  "Evert Taube by the water"
+ ],
  "points": [
   {
    "name": "Riddarhustorget",
@@ -36,6 +50,32 @@
    "src": [
     "Riddarhustorget",
     "Riddarholmsbron"
+   ],
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Stadens första paradgata",
+     "t": "När Gamla stan reglerades efter branden 1625 anlades också stadens första paradgata, Stora Nygatan. Den går spikrakt från Kornhamnstorg i söder hit till Riddarhustorget i norr. Titta söderut längs den, så ser du hur rak den nya staden skulle bli.",
+     "src": "Riddarhustorget",
+     "h_en": "The city's first grand avenue",
+     "t_en": "When the Old Town was replanned after the fire of 1625, the city also got its first grand avenue, Stora Nygatan. It runs dead straight from Kornhamnstorg in the south to Riddarhustorget in the north. Look down it and you can see how orderly the new town was meant to be."
+    },
+    {
+     "k": "Historia",
+     "h": "Mobben och riksmarskalken",
+     "t": "Den 20 juni 1810 mördades riksmarskalken Axel von Fersen den yngre här på torget av en ursinnig folkmobb. Han anklagades för att ha förgiftat den svenske kronprinsen Karl August. Det var samma torg där Gustav III:s mördare Anckarström piskades 1792.",
+     "src": "Riddarhustorget",
+     "h_en": "The mob and the Marshal of the Realm",
+     "t_en": "On 20 June 1810 the Marshal of the Realm, Axel von Fersen the Younger, was beaten to death on this square by an enraged mob. He had been accused of poisoning the Swedish crown prince Karl August. It was on this same square that Gustav III's assassin Anckarström had been flogged in 1792."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Plats för Gustav Vasa",
+     "t": "År 1765 skänkte Riddarhuset en del av sin tomt till staden, så att torget kunde bli större och få en staty av Gustav Vasa. När torget gjordes om 1914–1916 flyttades statyn till sin nuvarande plats. I dag är torget en hårt trafikerad plats i Myntgatans förlängning.",
+     "src": "Riddarhustorget",
+     "h_en": "Room for Gustav Vasa",
+     "t_en": "In 1765 the House of Nobility gave part of its plot to the city so the square could grow and hold a statue of Gustav Vasa. When the square was remodelled in 1914 to 1916 the statue was moved to where it stands now. Today the square is a busy junction at the end of Myntgatan."
+    }
    ]
   },
   {
@@ -50,7 +90,33 @@
    "kids": {
     "t": "Kan du se åt vilket håll Evert Taube pekar? Han visar mot Södermalm, där han bodde. Titta också efter lutan i hans hand.",
     "t_en": "Can you see which way Evert Taube is pointing? He's showing you Södermalm, where he lived. Can you spot the lute in his hand too?"
-   }
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Skulptören Willy Gordon",
+     "t": "Bronsstatyn är gjord av skulptören Willy Gordon och restes till hundraårsminnet av Taubes födelse. Taube var en folkkär artist in i det sista. Varje sommar fram till 1970-talet uppträdde han på Gröna Lund, och efter hans död förde sonen Sven-Bertil Taube traditionen vidare.",
+     "src": "Evert Taubes terrass",
+     "h_en": "Sculpted by Willy Gordon",
+     "t_en": "The bronze is the work of sculptor Willy Gordon and marked the centenary of Taube's birth. Taube stayed a beloved performer to the end: every summer until the 1970s he played at Gröna Lund, and after his death his son Sven-Bertil Taube carried on the tradition."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Solbåten vid vattnet",
+     "t": "Taube är inte ensam på terrassen. Vid dess sydvästra del står skulpturen Solbåten av skulptören Christian Berg, rest redan 1966. Terrassen ligger mellan Wrangelska palatset och Riddarfjärden och är en del av Norra Riddarholmshamnen.",
+     "src": "Evert Taubes terrass",
+     "h_en": "The Sun Boat by the water",
+     "t_en": "Taube has company here. At the south-western corner stands Solbåten, the Sun Boat, by sculptor Christian Berg, put up back in 1966. The terrace sits between the Wrangel Palace and Riddarfjärden and is part of the northern Riddarholmen harbour."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Majbrasan sedan 1977",
+     "t": "Valborgsbrasan här har en lång tradition. Sedan 1977 har Södermalms socialdemokratiska partikrets ordnat majbrasa på Riddarholmen och senare på just Evert Taubes terrass. Bara pandemiåren 2020–2022 blev det inget bål.",
+     "src": "Evert Taubes terrass",
+     "h_en": "A bonfire since 1977",
+     "t_en": "The Walpurgis Night bonfire has deep roots here. Since 1977 the Social Democrats' Södermalm branch has lit a May bonfire on Riddarholmen, and later on this very terrace. Only the pandemic years of 2020 to 2022 went without one."
+    }
+   ]
   },
   {
    "name": "Riddarholmskyrkan",
@@ -65,7 +131,41 @@
    "kids": {
     "t": "Titta upp på tornet. Spetsen är inte av sten, den är gjord av gjutjärn, full av små hål som spets. Inne i kyrkan ligger många kungar begravda.",
     "t_en": "Look up at the tower. The spire isn't stone, it's cast iron, full of little holes like lace. Lots of kings are buried inside this church."
-   }
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Munkarna fick inte ha torn",
+     "t": "Gråbrödernas kyrka byggdes utan torn, eftersom franciskanernas regler förbjöd torn på klosterkyrkor. Tornet kom senare. Johan III gav det en kopparklädd träspira, kanske 65 meter hög. Dagens spira av gjutjärn kommer från Åkers styckebruk och hade en förebild i katedralen i Rouen.",
+     "src": "Riddarholmskyrkan",
+     "h_en": "Friars weren't allowed towers",
+     "t_en": "The Greyfriars built their church without a tower, because Franciscan rules banned towers on friary churches. The tower came later. John III gave it a copper-clad wooden spire, perhaps 65 metres tall. Today's cast-iron spire came from the Åker cannon foundry and was inspired by Rouen Cathedral."
+    },
+    {
+     "k": "Historia",
+     "h": "Krigsbyten under valven",
+     "t": "År 1817 flyttades Statens trofésamling hit vid en högtidlig ceremoni. Erövrade fanor hängde i gravkoren och runt pelarna. Det mesta fördes till Armémuseum 1906, men ett urval fanor och troféer fanns kvar i kyrkan ända in på 1970-talet.",
+     "src": "Riddarholmskyrkan",
+     "h_en": "War trophies under the vaults",
+     "t_en": "In 1817 the state's collection of war trophies was moved here in a grand ceremony. Captured banners hung in the burial chapels and around the pillars. Most went to the Army Museum in 1906, but some flags and trophies stayed in the church until the early 1970s."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Julotta med scouter",
+     "t": "Riddarholmen var en egen församling fram till 1807. Sedan dess är kyrkan grav- och minneskyrka, och vanliga gudstjänster hålls nästan aldrig. Undantagen är en julotta som Stockholms scoutdistrikt har ordnat sedan 1937 och en katolsk mässa den 7 juni till minne av drottning Josefina.",
+     "src": "Riddarholmskyrkan",
+     "h_en": "Christmas dawn with the Scouts",
+     "t_en": "Riddarholmen was a parish of its own until 1807. Since then the church has served as a burial and memorial church, and regular services are almost never held. The exceptions are a Christmas dawn service run by the Stockholm Scouts since 1937 and a Catholic Mass on 7 June in memory of Queen Josephine."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "En spira i 2 000 delar",
+     "t": "Kyrkan är 90,8 meter hög från högkoret till korsets topp. Statens fastighetsverk meddelade 2025 att den 42 meter höga gjutjärnsspiran ska monteras ner i 2 000 delar och restaureras, eftersom den innehåller PCB och asbest. Arbetet beräknas vara klart 2028.",
+     "src": "Riddarholmskyrkan",
+     "h_en": "A spire in 2,000 pieces",
+     "t_en": "The church rises 90.8 metres from the high choir to the top of the cross. In 2025 the National Property Board announced that the 42-metre cast-iron spire would be taken down in 2,000 pieces and restored, since it contains PCBs and asbestos. The work is expected to finish in 2028."
+    }
+   ]
   },
   {
    "name": "Västerlånggatan",
@@ -79,7 +179,41 @@
    "kids": {
     "t": "Leta efter en röd stentavla på en husvägg, med gammaldags bokstäver. Den visade en gång var två landskap möttes!",
     "t_en": "Look for a red stone sign on a wall, with old-fashioned letters. It once showed where two provinces met!"
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Hette Stora Smedjegatan",
+     "t": "På 1400-talet kallades gatan longagatuna waestan mwr, långa gatan väster om muren, men också Allmänningsgatan. Mot slutet av 1500-talet hette den Westra longgatun. Den har även kallats Stora Smedjegatan och Stadssmedjegatan, innan namnet Västerlånggatan fastställdes 1885.",
+     "src": "Västerlånggatan",
+     "h_en": "Once Great Smithy Street",
+     "t_en": "In the 1400s this was 'the long street west of the wall', and sometimes simply the common street. By the late 1500s it was Westra longgatun. It has also been called Great Smithy Street and Town Smithy Street, before the name Västerlånggatan was fixed in 1885."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Grannar på nummer 28 och 31",
+     "t": "På Västerlånggatan 28 bodde Erik XIV:s mäktige rådgivare Jöran Persson på 1560-talet. Nummer 31 kallas Olof Palmes och makarna Myrdals hus. Och på nummer 45 låg på 1700-talet Källaren Rostock, som en tid drevs av Valentin Sabbath och som Bellman sjöng om.",
+     "src": "Västerlånggatan",
+     "h_en": "Neighbours at 28 and 31",
+     "t_en": "At number 28 lived Jöran Persson, the powerful adviser of King Erik XIV, in the 1560s. Number 31 is known as the house of Olof Palme and of Alva and Gunnar Myrdal. And at number 45 stood the 18th-century tavern Källaren Rostock, run for a time by Valentin Sabbath and celebrated by Bellman."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Butiker med lång historia",
+     "t": "Vid Västerlånggatan 40 har Åströms kappaffär legat sedan 1911, en av få kvar från tiden som kappgatan. Gustaf Mellbin på nummer 47 har sålt sybehör och damunderkläder sedan 1888. Och Apoteket Korpen på nummer 16 är Gamla stans enda kvarvarande apotek.",
+     "src": "Västerlånggatan",
+     "h_en": "Shops with long memories",
+     "t_en": "Åström's coat shop at number 40 has been here since 1911, one of the last survivors of the street's days as 'coat street'. Gustaf Mellbin at number 47 has sold haberdashery and lingerie since 1888. And the Korpen pharmacy at number 16 is the only pharmacy left in the Old Town."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Järnpelare 1863–1904",
+     "t": "Det är ibland svårt att se om ett hus här är från 1600- eller 1800-talet, eftersom många butiksfasader byggdes om på 1800-talet. Det var modernt att sätta gjutjärnspelare mellan de nya stora skyltfönstren. De första kom 1863 i kvarteret Cephalus och de sista 1904 i kvarteret Ulysses.",
+     "src": "Västerlånggatan",
+     "h_en": "Iron columns, 1863–1904",
+     "t_en": "It can be hard to tell whether a house here dates from the 1600s or the 1800s, because so many shopfronts were remodelled in the 19th century. The fashion was cast-iron columns between big new display windows. The first went up in 1863 in the Cephalus block, the last in 1904 in the Ulysses block."
+    }
+   ]
   },
   {
    "name": "Mårten Trotzigs gränd",
@@ -94,7 +228,41 @@
    "kids": {
     "t": "Gränden är bara 90 centimeter bred. Sträck ut armarna, kan du nästan nudda båda väggarna? Räkna trappstegen på vägen upp, det ska bli 36.",
     "t_en": "This alley is only 90 centimetres wide. Stretch out your arms, can you almost touch both walls? Count the steps on the way up. There should be 36."
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Trånga trappgränden",
+     "t": "Gränden har kanske kallats Trångsund redan på medeltiden. År 1544 omtalas den som den tronge trappe grenden. På Petrus Tillaeus karta från 1733 heter den Trotz gränd, så senast då hade Mårten Trotzigs namn fastnat. Namnet fastställdes officiellt först 1949.",
+     "src": "Mårten Trotzigs gränd",
+     "h_en": "The narrow stair alley",
+     "t_en": "The alley may have been called Trångsund, 'narrow strait', as early as the Middle Ages. In 1544 it is mentioned as 'the narrow stair alley'. On Petrus Tillaeus' map of 1733 it is Trotz gränd, so by then Mårten Trotzig's name had stuck. The name was only made official in 1949."
+    },
+    {
+     "k": "Historia",
+     "h": "Järnet gav torget namn",
+     "t": "Järntorget hette först Korntorget, efter säden som lagrades här. Det äldsta säkra belägget för namnet Järntorget är från 1489. Hit kom stångjärn från Mälarhamnarna för export, och stadens järnvåg stod intill. År 1662 flyttade vågen till Södermalm.",
+     "src": "Järntorget, Stockholm",
+     "h_en": "Named after iron",
+     "t_en": "Järntorget was first the Grain Square, after the corn stored here. The earliest sure record of the name Iron Square is from 1489. Bar iron arrived from the Lake Mälaren ports for export, and the city's iron weighing house stood next door. In 1662 the scales moved to Södermalm."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Ett av Nordens första bankhus",
+     "t": "Vid torgets sydöstra sida står Södra Bankohuset, byggt 1675–1735 för Riksbanken. Tre arkitekter avlöste varandra: Tessin den äldre, Tessin den yngre och Carl Hårleman. Det var en av de första byggnaderna i norra Europa som uppfördes direkt för bankändamål.",
+     "src": "Järntorget, Stockholm",
+     "h_en": "One of the North's first banks",
+     "t_en": "On the south-east side of the square stands Södra Bankohuset, built 1675 to 1735 for the national bank. Three architects took turns: Tessin the Elder, Tessin the Younger and Carl Hårleman. It was one of the first buildings in northern Europe designed specifically as a bank."
+    },
+    {
+     "k": "Mat och fika",
+     "h": "Taubes stamkrog runt hörnet",
+     "t": "Evert Taubes staty här står inte av en slump. Hans stamkrog Den gyldene freden ligger bara ett tjugotal meter bort. Karl IX beordrade 1605 att ett halvdussin värdshus skulle öppnas i staden för att hjälpa handeln, och fem av dem hamnade runt Järntorget.",
+     "src": "Järntorget, Stockholm",
+     "h_en": "Taube's local round the corner",
+     "t_en": "Taube's statue is here for a reason: his favourite tavern, Den gyldene freden, is only about twenty metres away. In 1605 King Charles IX ordered half a dozen inns to open in the city to help trade, and five of them ended up around Järntorget."
+    }
+   ]
   },
   {
    "name": "Tyska kyrkan",
@@ -108,7 +276,41 @@
    "kids": {
     "t": "Titta högst upp i tornet. Där sitter en guldtupp. Den är den allra högsta punkten i hela Gamla stan.",
     "t_en": "Look right at the top of the tower. There's a golden rooster up there, the very highest point in the whole Old Town."
-   }
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Två pelare mitt i kyrkan",
+     "t": "Byggmästaren Hans Jacob Kristler från Strasbourg, som också byggde palatset Makalös, gjorde 1638–1642 om kapellet till en tvåskeppig hallkyrka. Två mäktiga sandstenspelare bär valven, just där svenska kyrkor brukar ha mittgången. Därför känns rummet ovanligt brett.",
+     "src": "Tyska kyrkan, Stockholm",
+     "h_en": "Two pillars in the middle",
+     "t_en": "Master builder Hans Jacob Kristler from Strasbourg, who also built the Makalös palace, turned the chapel into a two-aisled hall church in 1638 to 1642. Two mighty sandstone pillars carry the vaults right where Swedish churches usually have their central aisle, which makes the room feel unusually wide."
+    },
+    {
+     "k": "Historia",
+     "h": "Kungens egen läktare",
+     "t": "Nicodemus Tessin den äldre var själv medlem i församlingen. År 1672 ritade han en kungaläktare åt änkedrottning Hedvig Eleonora och den unge Karl XI. Den kröns av små putti med kungens monogram, och i taket finns en målning av David Klöcker Ehrenstrahl, också han församlingsmedlem.",
+     "src": "Tyska kyrkan, Stockholm",
+     "h_en": "The king's own gallery",
+     "t_en": "Nicodemus Tessin the Elder belonged to the congregation. In 1672 he designed a royal gallery for the dowager queen Hedvig Eleonora and the young Charles XI. It is crowned by little putti holding the king's monogram, and its ceiling was painted by David Klöcker Ehrenstrahl, another member."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Orgeln som kom tillbaka",
+     "t": "Kyrkans 1600-talsorgel fick dekor av Mårten Redtmer, huvudskulptör på regalskeppet Vasa. På 1700-talet såldes den, och huvuddelen står sedan 1779 i Övertorneå kyrka. År 2004 invigdes en noggrann rekonstruktion här på läktaren, byggd av Grönlunds Orgelbyggeri.",
+     "src": "Tyska kyrkan, Stockholm",
+     "h_en": "The organ that came home",
+     "t_en": "The church's 17th-century organ was decorated by Mårten Redtmer, chief carver on the warship Vasa. It was sold in the 1700s, and most of it has stood in Övertorneå church in the far north since 1779. In 2004 a careful reconstruction, built by Grönlunds Orgelbyggeri, was inaugurated in the gallery here."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Ett tio meter högt altare",
+     "t": "Barockaltaret är nästan tio meter högt och skapades 1641–1659 av Marcus Hebel från Holstein. I medaljonger syns givarna, köpmannen Hans Bremer, som byggde Grillska huset vid Stortorget, och hans hustru. Predikstolen i ebenholts och alabaster skänktes 1660.",
+     "src": "Tyska kyrkan, Stockholm",
+     "h_en": "A ten-metre altar",
+     "t_en": "The Baroque altarpiece is almost ten metres tall and was made in 1641 to 1659 by Marcus Hebel from Holstein. Medallions show the donors: merchant Hans Bremer, who built the Grill House on Stortorget, and his wife. The ebony and alabaster pulpit was a gift in 1660."
+    }
+   ]
   },
   {
    "name": "Stortorget",
@@ -122,7 +324,41 @@
    "kids": {
     "t": "Leta efter en svart kanonkula som sitter fast i en husvägg vid torget. Den har suttit där sedan 1795!",
     "t_en": "Look for a black cannonball stuck in the wall of a house on the square. It's been there since 1795!"
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Kopparmatte på skampålen",
+     "t": "Mellan 1603 och 1776 stod Kopparmatte på torget. Figuren höll en piska i höger hand och stod ovanpå torgets skampåle, som en varning till alla som funderade på att begå brott. År 1776 flyttades han till Packaretorget, nuvarande Norrmalmstorg.",
+     "src": "Stortorget, Stockholm",
+     "h_en": "Copper Matt on the pillory",
+     "t_en": "From 1603 to 1776 a figure called Kopparmatte, Copper Matt, stood on the square. Whip raised in his right hand, he topped the pillory as a warning to anyone tempted by crime. In 1776 he was moved to Packaretorget, today's Norrmalmstorg."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Brunnen som nådde Mälaren",
+     "t": "Stortorgsbrunnen ritades av Erik Palmstedt 1778, samtidigt som Börshuset byggdes. Den grävdes så djup att den sägs ha nått ner till Mälarens yta. När brunnen sinat flyttades brunnshuset 1857, men 1953 kom det tillbaka hit som ett monument.",
+     "src": "Stortorget, Stockholm",
+     "h_en": "A well down to lake level",
+     "t_en": "The well was designed by Erik Palmstedt in 1778, while the Stock Exchange was being built. It was reportedly dug so deep that it reached the level of Lake Mälaren. When it ran dry the well house was moved away in 1857, but in 1953 it returned here as a monument."
+    },
+    {
+     "k": "Mat och fika",
+     "h": "Bara mjölk fick säljas",
+     "t": "Erik XIV bestämde 1563 att all handel skulle ske här på Stortorget. Med tiden flyttade torghandeln till Järntorget och Kornhamnstorg, och 1849 förbjöds all försäljning utom mjölk. Här sålde också Carin Ersdotter mjölk, den så kallade vackra dalkullan.",
+     "src": "Stortorget, Stockholm",
+     "h_en": "Only milk allowed",
+     "t_en": "In 1563 King Erik XIV ruled that all trade should happen here on Stortorget. Over time the market moved to Järntorget and Kornhamnstorg, and in 1849 everything except milk was banned. Carin Ersdotter, remembered as 'the beautiful Dalecarlian girl', sold her milk here."
+    },
+    {
+     "k": "Mat och fika",
+     "h": "Källaren i Huset Kulan",
+     "t": "Kanonkulan har gett namn åt hörnhuset, som kallas Huset Kulan. Möbelhandlaren Carl Adolph Grevesmühl lät bygga det gustavianska borgarhuset 1795. Sedan 1938 finns restaurangen Stortorgskällaren i huset, alldeles under kulan.",
+     "src": "Stortorget, Stockholm",
+     "h_en": "The cellar under the cannonball",
+     "t_en": "The cannonball gave the corner house its name, Huset Kulan, the Ball House. Furniture dealer Carl Adolph Grevesmühl built this Gustavian townhouse in 1795. Since 1938 it has housed the restaurant Stortorgskällaren, right below the ball."
+    }
+   ]
   },
   {
    "name": "Storkyrkan",
@@ -137,7 +373,41 @@
    "kids": {
     "t": "Om kyrkan är öppen, leta efter riddaren som slåss mot en drake. Han har suttit på sin häst i över 500 år.",
     "t_en": "If the church is open, look for the knight fighting a dragon. He's been sitting on his horse for more than 500 years."
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Draken som var Danmark",
+     "t": "Sankt Göran och draken var Sten Sture den äldres tack för segern i slaget vid Brunkeberg 1471. Han tillskrev Sankt Görans hjälp segern. Riddaren föreställer Sten, jungfrun är Sverige och draken den danske kungen Kristian. En kopia i brons står på Köpmanbrinken.",
+     "src": "Slaget vid Brunkeberg",
+     "h_en": "The dragon was Denmark",
+     "t_en": "Saint George and the Dragon was Sten Sture the Elder's thank-you for victory at the Battle of Brunkeberg in 1471, which he credited to Saint George. The knight is Sten, the maiden is Sweden and the dragon is the Danish king Christian. A bronze copy stands on Köpmanbrinken nearby."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Fångar ringde i klockorna",
+     "t": "Fram till 1909 ringdes Storkyrkans klockor av fångar som kommenderades dit. Sedan tog elmotorer över. Minsta klockan, Prästklockan, är från 1400-talet och Stockholms äldsta kyrkklocka. Storklockan från 1638 väger 5,2 ton.",
+     "src": "Storkyrkan",
+     "h_en": "Prisoners rang the bells",
+     "t_en": "Until 1909 Storkyrkan's bells were rung by prisoners ordered up the tower. Then electric motors took over. The smallest bell, the Priest's Bell, dates from the 1400s and is Stockholm's oldest church bell. The great bell of 1638 weighs 5.2 tonnes."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Två kungliga bröllop",
+     "t": "Här vigdes kung Carl XVI Gustaf och Silvia Sommerlath den 19 juni 1976. Exakt 34 år senare, den 19 juni 2010, vigdes kronprinsessan Victoria och Daniel Westling i samma kyrka. Inför det bröllopet rengjordes kyrkan för 12,4 miljoner kronor.",
+     "src": "Storkyrkan",
+     "h_en": "Two royal weddings",
+     "t_en": "King Carl XVI Gustaf married Silvia Sommerlath here on 19 June 1976. Exactly 34 years later, on 19 June 2010, Crown Princess Victoria married Daniel Westling in the same church. Before that wedding the interior was cleaned at a cost of 12.4 million kronor."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Medeltid inuti, barock utanpå",
+     "t": "Inne är kyrkan gotisk, men fasaden fick 1736–1742 ett barockt utseende under stadsarkitekten Johan Eberhard Carlberg, för att passa ihop med det nya slottet. Leta efter Ålpelaren inne i kyrkan, där två lejon slåss om en ål. Reliefen gjordes av Adam van Düren.",
+     "src": "Storkyrkan",
+     "h_en": "Medieval inside, Baroque outside",
+     "t_en": "Inside the church is Gothic, but in 1736 to 1742 city architect Johan Eberhard Carlberg gave the exterior a Baroque face to match the new palace. Look inside for the Eel Pillar, where two lions fight over an eel. The relief was carved by Adam van Düren."
+    }
+   ]
   },
   {
    "name": "Slottsbacken",
@@ -153,7 +423,33 @@
    "kids": {
     "t": "Titta efter vakterna vid slottet. Högvakten har vaktat här i över 500 år. Kan du också hitta den spetsiga stenstoden vid kyrkan?",
     "t_en": "Look out for the guards at the palace. The Royal Guard has kept watch here for over 500 years. Can you also find the tall pointy stone pillar by the church?"
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Sanden och Stallbacken",
+     "t": "Namnet Slotz bakken finns redan 1478. På medeltiden kallades området söder om slottet Tre Kronor Sanden, en bred obebyggd grusbacke ner till Saltsjön. På 1470-talet hette det också Stallbacken, efter slaktbodarna som låg vid nuvarande Källargränd.",
+     "src": "Slottsbacken",
+     "h_en": "The Sand and the Stall Slope",
+     "t_en": "The name Slotz bakken, Castle Hill, appears as early as 1478. In the Middle Ages the area south of Tre Kronor castle was called the Sand, a broad bare gravel slope down to the sea. In the 1470s it was also the Stall Slope, after the butchers' stalls near today's Källargränd."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Kyrkan kunde gärna rivas",
+     "t": "Efter fälttåget 1790 ville Gustav III resa en ärestod över sig själv högst upp på backen, ungefär där Storkyrkan står. Både kungen och arkitekten Erik Palmstedt tyckte att kyrkan kunde rivas. Vid vattnet planerades en ny teater. Det enda som blev av var kungens staty vid Skeppsbron.",
+     "src": "Slottsbacken",
+     "h_en": "The church could go",
+     "t_en": "After his campaign of 1790 Gustav III wanted a monument to himself at the top of the hill, roughly where Storkyrkan stands. Both the king and his architect Erik Palmstedt thought the church could be torn down. A new theatre was planned by the water. All that came of it was the king's statue at Skeppsbron."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Bollhus, salt och telegraf",
+     "t": "Här har stått hus som inte finns kvar, som Stora Bollhuset från 1627, rivet 1793, och Saltkompaniets hus från 1647, rivet 1868. Samma år byggdes Stockholms telegrafstation längst ner mot Skeppsbron. Sedan 2018 står Karl XIV Johans staty, som förr stod vid Slussen, här på backen.",
+     "src": "Slottsbacken",
+     "h_en": "Ball games, salt and telegraphs",
+     "t_en": "Buildings that are long gone once stood here, such as the Great Ball House of 1627, demolished in 1793, and the Salt Company's house of 1647, demolished in 1868. That same year the city's telegraph station went up at the foot of the hill. Since 2018 the statue of Charles XIV John, which used to stand at Slussen, has been here."
+    }
+   ]
   },
   {
    "name": "Kungsträdgården",
@@ -163,6 +459,40 @@
    "story_en": "We've crossed Strömbron, and here we are at Kungsträdgården, the King's Garden. The palace of Makalös once stood here. Back then the park was a walled pleasure garden for the court only, with armed guards at the gates. Ordinary people were let in only in the 1700s, and it became a lively place of fun that Bellman sang about. In May 1971 the famous Battle of the Elms was fought here, over the trees by Molin's Fountain. And the Japanese cherry trees were planted in 1997–98, when Stockholm was European Capital of Culture. Thanks for walking with me through the Old Town! Several bus lines and tram 7 leave from here.",
    "src": [
     "Kungsträdgården"
+   ],
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Kungens kålland",
+     "t": "Redan Erik av Pommern ska ha haft en kålodling här. Gustav Vasa, Erik XIV och senare kungar sägs ha kallat in utländska trädgårdsmästare för att plantera rara träd och örter. På Karl XI:s tid fanns en vattenkonst med vatten från Träsksjön.",
+     "src": "Kungsträdgården",
+     "h_en": "The king's cabbage patch",
+     "t_en": "Eric of Pomerania is said to have grown cabbages here. Gustav Vasa, Erik XIV and later kings reportedly brought in foreign gardeners to plant rare trees and herbs. In the days of Charles XI there was a fountain fed with water from the lake Träsksjön."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Den hette Karl XIII:s torg",
+     "t": "Sedan Karl XIV Johan rest en staty av sin adoptivfar beslöts genom ett kungligt brev 1822 att parken skulle heta Karl XIII:s torg. Statyn är gjord av Erik Gustaf Göthe, och de fyra lejonen runt den modellerades av Bengt Erland Fogelberg och kom på plats 1824.",
+     "src": "Kungsträdgården",
+     "h_en": "Once Charles XIII Square",
+     "t_en": "After Charles XIV John put up a statue of his adoptive father, a royal letter of 1822 renamed the park Charles XIII Square. The statue is by Erik Gustaf Göthe, and the four lions around it were modelled by Bengt Erland Fogelberg and set in place in 1824."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Fontänen från utställningen",
+     "t": "År 1866 hölls Stockholmsutställningen här, Sveriges första internationella konst- och industriutställning. Där visades Johan Peter Molins fontän som gipsmodell. Efter en allmän insamling restes den i brons den 25 september 1873, mellan de två kungastatyerna.",
+     "src": "Kungsträdgården",
+     "h_en": "The fountain from the fair",
+     "t_en": "In 1866 the park hosted the Stockholm Exhibition, Sweden's first international art and industry fair. Johan Peter Molin's fountain was shown there as a plaster model. After a public fundraising drive it was cast in bronze and unveiled on 25 September 1873, between the two royal statues."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Alléer för två operastjärnor",
+     "t": "Parkens västra allé heter sedan 1998 Jussi Björlings allé och den östra sedan 2007 Birgit Nilssons allé. Kungliga Operan ligger alldeles intill. På vintern finns en konstfrusen isbana, som har legat här sedan november 1962.",
+     "src": "Kungsträdgården",
+     "h_en": "Avenues for two opera stars",
+     "t_en": "The park's western avenue has been named after tenor Jussi Björling since 1998, and the eastern after soprano Birgit Nilsson since 2007. The Royal Opera is right next door. In winter there is an artificial ice rink, which has been here since November 1962."
+    }
    ]
   }
  ]

@@ -26,6 +26,20 @@
   "stop": "Allmänna gränd",
   "note": "Båt 80, 82 (Djurgårdsfärjan)"
  },
+ "pitch": "Drygt två kilometer från de fornnordiska gudarna på Djurgårdsbron till färjan i Allmänna gränd. På vägen möter du Vasa, skeppet som sjönk på sin jungfrufärd och låg 333 år på botten, Astrid Lindgrens sagovärld på Junibacken, Skansen och Gröna Lund. Du slutar bland trähusen i Djurgårdsstaden, där dödgrävarens dörr bara är en och en halv meter hög.",
+ "pitch_en": "Just over two kilometres from the Norse gods on Djurgården Bridge to the ferry at Allmänna gränd. Along the way you meet Vasa, the warship that sank on her maiden voyage and lay 333 years on the seabed, Astrid Lindgren's storybook world at Junibacken, Skansen and the Gröna Lund fairground. You end among the wooden houses of Djurgårdsstaden, where the gravedigger's door is barely a metre and a half tall.",
+ "highlights": [
+  "Fornnordiska gudar på bron",
+  "Regalskeppet Vasa",
+  "Sagotåget på Junibacken",
+  "Trähusen i Djurgårdsstaden"
+ ],
+ "highlights_en": [
+  "Norse gods on the bridge",
+  "The warship Vasa",
+  "The Story Train at Junibacken",
+  "Djurgårdsstaden's wooden houses"
+ ],
  "points": [
   {
    "name": "Djurgårdsbron",
@@ -39,7 +53,41 @@
    "kids": {
     "t": "Räkna gudarna på bron! Kan du hitta Tor med sin hammare och Freja med en fågel i handen?",
     "t_en": "Count the gods on the bridge! Can you spot Thor with his hammer, and Freya holding a bird?"
-   }
+   },
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "Gustav Vasa vid Vädla",
+     "t": "Enligt traditionen visade Gustav Vasa prov på sitt mod i slaget vid Vädla 1517, just där brons norra fäste ligger i dag. Det kan ha funnits en bro här redan på 1620-talet, och 1661 byggdes en bro som finns med på en karta från 1696.",
+     "src": "Djurgårdsbron",
+     "h_en": "Gustav Vasa at Vädla",
+     "t_en": "Tradition says Gustav Vasa proved his courage at the Battle of Vädla in 1517, right where the bridge's northern end stands today. There may have been a bridge here as early as the 1620s, and one built in 1661 appears on a map from 1696."
+    },
+    {
+     "k": "Historia",
+     "h": "Från trä till järn",
+     "t": "Efter bron som brast 1745 kom en ny träbro 1825, även den i uselt skick. År 1849 ersattes den av en järnbro med tre valv, ritad av Peter Georg Sundius och Georg Theodor Chiewitz, med gjutjärn från Brevens bruk. Den användes fram till 1885.",
+     "src": "Djurgårdsbron",
+     "h_en": "From timber to iron",
+     "t_en": "After the bridge that gave way in 1745 came a new wooden bridge in 1825, also in a sorry state. In 1849 it was replaced by a three-arched iron bridge designed by Peter Georg Sundius and Georg Theodor Chiewitz, with cast iron from the Brevens works. It served until 1885."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Gudar gjutna i zink",
+     "t": "Dagens bro konstruerades av ingenjören Carl Frænell, och arkitekten Erik Josephson formgav brofästena och kandelabrarna. Gudarna är gjutna i koppargalvaniserad zink av Meyers konstgjuteri. Adlersparre inspirerades av Viktor Rydbergs Fädernas gudasaga från 1887.",
+     "src": "Djurgårdsbron",
+     "h_en": "Gods cast in zinc",
+     "t_en": "Today's bridge was engineered by Carl Frænell, while architect Erik Josephson designed the abutments and lamp standards. The gods were cast in copper-plated zinc by Meyer's art foundry. Adlersparre drew on Viktor Rydberg's popular retelling of Norse myth, Fädernas gudasaga, from 1887."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Förstärkt på tre månader",
+     "t": "Bron gjordes bred nog för Strandvägens spårvagnar, med dubbla spår. När trafiken ökade behövde den förstärkas 1977, och arbetet tog bara tre månader. Mälarvarvet på Långholmen byggde de 58 meter långa delarna. I dag går både Spårväg City och Djurgårdslinjen över bron.",
+     "src": "Djurgårdsbron",
+     "h_en": "Strengthened in three months",
+     "t_en": "The bridge was built wide enough for Strandvägen's trams, with double tracks. As traffic grew it had to be strengthened in 1977, a job that took just three months, with 58-metre sections built at the Mälarvarvet yard on Långholmen. Today trams of both the City line and the Djurgården line cross it."
+    }
+   ]
   },
   {
    "name": "Nordiska museet",
@@ -49,6 +97,40 @@
    "story_en": "The huge, castle-like building here is the Nordic Museum. It was designed by Isak Gustaf Clason and built between 1889 and 1907. The man behind it was Artur Hazelius, who also founded Skansen. In the summer of 1872 he set off on his first collecting trip, determined to save a folk culture he feared was about to vanish. He had unpaid helpers all over the country, and he called them his gatherers. To one of them in Dalarna he wrote: where you have to pay, haggle as much as you can. Inside, in a great hall more than 126 metres long, sits Carl Milles' colossal Gustav Vasa, carved in painted and gilded oak.",
    "src": [
     "Nordiska museet"
+   ],
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Byggarna i stenen",
+     "t": "Runt huvudentrén finns skulpturer av Carl Eldh. I frontonen sitter Moder Svea och tar emot gåvor från folket. Enligt medeltida sed finns också byggarna med, uthuggna i kapitälen: byggmästaren Håkan Larsson med en ritning, snickarbasen med fogsvans och en plåtslagare i keps.",
+     "src": "Nordiska museet",
+     "h_en": "The builders in stone",
+     "t_en": "Carl Eldh's sculptures frame the main entrance. In the pediment Mother Svea receives gifts from the people. Following medieval custom, the builders themselves are carved into the capitals: master builder Håkan Larsson with a drawing, the head carpenter with his saw and a tinsmith in a cap."
+    },
+    {
+     "k": "Historia",
+     "h": "Tävlingen vann en tysk",
+     "t": "Den internationella arkitekttävlingen 1883 vanns av tysken Wilhelm Manchot. Förslaget bearbetades av Magnus Isaeus och efter hans död av Clason. Huset skulle bli ett nordiskt renässansslott med fyra längor runt en borggård, men pengarna räckte bara till en del.",
+     "src": "Nordiska museet",
+     "h_en": "A German won the competition",
+     "t_en": "The international design competition of 1883 was won by German architect Wilhelm Manchot. His plan was reworked by Magnus Isaeus and, after his death, by Clason. It was meant to be a Nordic Renaissance palace with four wings around a courtyard, but the money only stretched to part of it."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Sex miljoner bilder",
+     "t": "Museet har över 1,5 miljoner föremål. I arkivet finns också Sveriges största kulturhistoriska fotosamling, med omkring sex miljoner bilder. Den äldsta är från 1844. Hazelius motto, Känn dig själv, är fortfarande museets logotyp.",
+     "src": "Nordiska museet",
+     "h_en": "Six million pictures",
+     "t_en": "The museum holds more than 1.5 million objects. Its archive also keeps Sweden's largest cultural-history photo collection, about six million images, the oldest from 1844. Hazelius' motto, Know Thyself, is still the museum's logo."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Startade på Drottninggatan",
+     "t": "Den 24 oktober 1873 öppnade Hazelius Skandinavisk-Etnografiska samlingen på Drottninggatan 71. Samlingarna växte snabbt, och 1880 blev de Nordiska museet. Museet och Skansen var samma institution ända till 1963, och över 30 000 föremål på Skansen tillhör fortfarande museet.",
+     "src": "Nordiska museet",
+     "h_en": "It began on Drottninggatan",
+     "t_en": "On 24 October 1873 Hazelius opened his Scandinavian Ethnographic Collection at Drottninggatan 71. It grew fast, and in 1880 it became the Nordic Museum. The museum and Skansen were one institution until 1963, and over 30,000 objects at Skansen still belong to the museum."
+    }
    ]
   },
   {
@@ -63,7 +145,41 @@
    "kids": {
     "t": "Inne på Junibacken står Pippis hus, Villa Villekulla. Vilken av Astrid Lindgrens figurer gillar du mest?",
     "t_en": "Inside Junibacken you'll find Pippi Longstocking's house, Villa Villekulla. Which of Astrid Lindgren's characters is your favourite?"
-   }
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Draken som blev för läskig",
+     "t": "I Sagotåget fanns först en draken Katla i latex som rörde sig och vrålade, alldeles nära vagnarna. Hon skrämde så många små barn att scenen gjordes om 2006. Nu ser man Katla på avstånd, som Skorpan och Jonatan gör, och den nya draken i metall står helt still.",
+     "src": "Junibacken",
+     "h_en": "A dragon too scary",
+     "t_en": "The Story Train once had a latex Katla that moved and roared right next to the carriages. She frightened so many small children that the scene was rebuilt in 2006. Now you see Katla from a distance, as Rusky and Jonathan do, and the new metal dragon stays perfectly still."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Byggt av teaterfolk",
+     "t": "Miljöerna i Sagotåget bygger på illustrationer av Marit Törnqvist, som också ledde bygget. All scenografi är handgjord av dekorhantverkare från Sveriges främsta teatrar. Ljudspåret finns på tolv språk. Sagotorget gestaltades av konstnären Tor Svae.",
+     "src": "Junibacken",
+     "h_en": "Made by theatre craftspeople",
+     "t_en": "The Story Train's worlds are based on illustrations by Marit Törnqvist, who also led the build. Every piece of scenery was handmade by set builders from Sweden's leading theatres. The soundtrack comes in twelve languages. The Story Square was designed by artist Tor Svae."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Teater i Villa Villekulla",
+     "t": "Vid Sagotågets ändstation ligger Villa Villekulla-rummet med Pippis hus, ritat av Marit Törnqvist. Där spelar Junibackens egen teaterensemble, ungefär 1 600 föreställningar om året.",
+     "src": "Junibacken",
+     "h_en": "Theatre at Villa Villekulla",
+     "t_en": "At the end of the Story Train ride is the Villa Villekulla room with Pippi's house, designed by Marit Törnqvist. Junibacken's own theatre company performs there, about 1,600 shows a year."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Från Pettson till Emil",
+     "t": "Junibacken har haft en lång rad tillfälliga utställningar, från Pettson och Findus och Trazan och Banarne till Karlsson på taket när Astrid Lindgren fyllde hundra. Utställningen om Elsa Beskow finns i dag på Arlanda, terminal 5. Sedan 2023 visas Emils snickerboa.",
+     "src": "Junibacken",
+     "h_en": "From Pettson to Emil",
+     "t_en": "Junibacken has staged a long line of exhibitions, from Pettson and Findus and Trazan and Banarne to Karlsson-on-the-Roof for Astrid Lindgren's centenary. The Elsa Beskow show now lives at Arlanda Airport, Terminal 5. Since 2023 Emil's carpentry shed has been on display."
+    }
+   ]
   },
   {
    "name": "Vasamuseet",
@@ -78,7 +194,41 @@
    "kids": {
     "t": "Titta upp på museets tak. Där står master, och den högsta är precis lika hög som skeppet Vasas största mast skulle ha varit.",
     "t_en": "Look up at the museum roof. There are masts up there, and the tallest one is exactly as high as the Vasa's biggest mast would have been."
-   }
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Lejon, kejsare och en ung kung",
+     "t": "Vasa var smyckat med omkring 500 skulpturer, alla målade i bjärta färger. Galjonsfiguren är ett tre meter stort lejon, och på sidorna stod romerska kejsare. Högst upp på akterspegeln syns Gustav II Adolf som ung pojke, med en alldeles för stor krona.",
+     "src": "Regalskeppet Vasa",
+     "h_en": "Lions, emperors and a boy king",
+     "t_en": "Vasa was decorated with some 500 sculptures, all painted in bright colours. The figurehead is a three-metre lion, and Roman emperors lined the bow. At the very top of the stern Gustavus Adolphus appears as a young boy, about to receive a crown far too big for him."
+    },
+    {
+     "k": "Historia",
+     "h": "Ett hemgjort blylod",
+     "t": "Den 25 augusti 1956 hittade amatörforskaren Anders Franzén vraket med ett enkelt blylod som han gjort själv. Myndigheterna var först ointresserade, så han lobbade i flera år, bland annat hos kungen. Studenter från Helsingfors hann placera en statyett av löparen Paavo Nurmi på vraket före lyftet.",
+     "src": "Regalskeppet Vasa",
+     "h_en": "A home-made lead weight",
+     "t_en": "On 25 August 1956 amateur researcher Anders Franzén found the wreck with a simple lead sounding weight he had made himself. The authorities were unimpressed, so he lobbied for years, even writing to the king. Before the lift, students from Helsinki managed to plant a figurine of runner Paavo Nurmi on the wreck."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Sprutad i sjutton år",
+     "t": "Först visades Vasa i Wasavarvet, ett provisoriskt museum av glas, betong och aluminium. Taket höjdes i omgångar när skeppet växte. Där besprutades Vasa med konserveringsmedlet PEG i 17 år, medan besökarna gick runt i dimman. Sedan fick skeppet torka i nio år.",
+     "src": "Regalskeppet Vasa",
+     "h_en": "Sprayed for seventeen years",
+     "t_en": "At first Vasa was shown in the Wasavarvet, a temporary museum of glass, concrete and aluminium whose roof was raised in stages as the ship grew. There she was sprayed with the preservative PEG for 17 years while visitors walked through the mist. Then she was left to dry for nine more."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Museet som skulle ligga på Beckholmen",
+     "t": "Byggnaden ritades av Månsson och Dahlbäck och fick Kasper Salinpriset 1990. Fasaderna är träpanel i falurött, svart, blått, brunt och gult. Alla gillade inte platsen. En riksdagsman ville hellre ha museet på Beckholmen, för att inte bryta strandlinjen.",
+     "src": "Vasamuseet",
+     "h_en": "It could have been on Beckholmen",
+     "t_en": "The building, by Månsson and Dahlbäck, won the Kasper Salin Prize in 1990. Its timber panels are painted Falu red, black, blue, brown and yellow. Not everyone liked the site: one MP argued it should go on Beckholmen instead, so as not to break the shoreline."
+    }
+   ]
   },
   {
    "name": "Liljevalchs konsthall",
@@ -92,7 +242,41 @@
    "kids": {
     "t": "Titta högt upp på den långa pelaren. Där står en bågskytt som siktar mot himlen.",
     "t_en": "Look right up to the top of the tall column. There's an archer up there, aiming at the sky."
-   }
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Swedish grace i betong",
+     "t": "Liljevalchs räknas till den moderna arkitekturens genombrottsverk i Sverige. Stommen är av armerad betong, och största salen, Skulpturhallen, har 8,5 meter i tak och ett kassettak av betong. De flesta salar får dagsljus uppifrån, vilket var unikt för sin tid.",
+     "src": "Liljevalchs konsthall",
+     "h_en": "Swedish Grace in concrete",
+     "t_en": "Liljevalchs is counted among the breakthrough works of modern architecture in Sweden. Its frame is reinforced concrete, and the largest room, the Sculpture Hall, is 8.5 metres high with a coffered concrete ceiling. Most rooms are lit from above, something unique at the time."
+    },
+    {
+     "k": "Historia",
+     "h": "Prinsen i juryn",
+     "t": "Arkitekttävlingen 1913 fick 32 förslag, och i juryn satt bland andra prins Eugen. Första priset delades mellan Carl Bergsten och Cyrillus Johansson. Bergsten fick uppdraget, eftersom hans förslag var billigare. Fasaderna var först tänkta att bli ljusgröna.",
+     "src": "Liljevalchs konsthall",
+     "h_en": "A prince on the jury",
+     "t_en": "The 1913 competition drew 32 entries, and Prince Eugen sat on the jury. First prize was shared by Carl Bergsten and Cyrillus Johansson. Bergsten got the job because his design was cheaper. The facades were originally meant to be pale green."
+    },
+    {
+     "k": "Mat och fika",
+     "h": "Blå porten i trädgården",
+     "t": "Bakom konsthallen ligger en kringbyggd, blommande trädgård. På andra sidan den finns serveringen Blå porten, där man kan äta både inne och ute i trädgården. Serveringen har en egen ingång från Djurgårdsvägen.",
+     "src": "Liljevalchs konsthall",
+     "h_en": "Blå porten in the garden",
+     "t_en": "Behind the art hall lies an enclosed, flowering garden. Across it is the café-restaurant Blå porten, where you can eat indoors or out among the flowers. It has its own entrance from Djurgårdsvägen."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Ett skeppsvrak i schaktet",
+     "t": "Tillbyggnaden Liljevalchs+, ritad av Wingårdh Arkitektkontor med konstnären Ingegerd Råman, invigdes 2021. Under bygget hittades ett flera hundra år gammalt skeppsvrak. Taket har 166 lanterniner. Budgeten var 130 miljoner kronor, men slutnotan blev 584 miljoner.",
+     "src": "Liljevalchs konsthall",
+     "h_en": "A shipwreck in the foundations",
+     "t_en": "The extension Liljevalchs+, by Wingårdh Architects with artist Ingegerd Råman, opened in 2021. During construction a centuries-old shipwreck turned up. The roof has 166 skylights. The budget was 130 million kronor, but the final bill came to 584 million."
+    }
+   ]
   },
   {
    "name": "Gröna Lund",
@@ -107,7 +291,41 @@
    "kids": {
     "t": "Lyssna! Hör du skrik och skratt från berg- och dalbanorna? Gröna Lund har sju stycken.",
     "t_en": "Listen! Can you hear screams and laughter from the roller coasters? Gröna Lund has seven of them."
-   }
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Hendrix, Marley och Abba",
+     "t": "På Stora scen har världsartister som Louis Armstrong, Jimi Hendrix, Bob Marley, Paul McCartney och Abba spelat. Varje sommar fram till 1970-talet uppträdde Evert Taube här, och efter hans död förde sonen Sven-Bertil traditionen vidare. Varje år blir det över 60 konserter.",
+     "src": "Gröna Lund",
+     "h_en": "Hendrix, Marley and Abba",
+     "t_en": "Louis Armstrong, Jimi Hendrix, Bob Marley, Paul McCartney and Abba have all played the main stage. Every summer until the 1970s Evert Taube performed here, and after his death his son Sven-Bertil kept the tradition going. More than 60 concerts take place each year."
+    },
+    {
+     "k": "Historia",
+     "h": "Kärlek mellan rivalerna",
+     "t": "Från 1924 låg konkurrenten Nöjesfältet mittemot. Under tivolikriget blev John Lindgren, son till Nöjets ägare, kär i Ninni, dotter till Gröna Lunds chef Gustaf Nilsson. De vågade inte visa det förrän båda fäderna dött 1940. Paret gifte sig 1942 och drev sedan Gröna Lund.",
+     "src": "Gröna Lund",
+     "h_en": "Love between rivals",
+     "t_en": "From 1924 the rival fair Nöjesfältet stood across the street. During the fairground war John Lindgren, son of its owner, fell for Ninni, daughter of Gröna Lund's boss Gustaf Nilsson. They kept it secret until both fathers died in 1940, married in 1942 and later ran Gröna Lund together."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Branden 1935",
+     "t": "Natten mellan den 22 och 23 mars 1935 började det brinna i ett skjul, och elden spred sig snabbt. Skrattsalongen och den nya Skräckexpressen förstördes helt. Samma år byggdes spöktåget upp igen under namnet Blå Tåget, och det går fortfarande.",
+     "src": "Gröna Lund",
+     "h_en": "The fire of 1935",
+     "t_en": "On the night of 22 to 23 March 1935 a shed caught fire and the flames spread fast. The Laughing Hall and the new Horror Express were destroyed. That same year the ghost train was rebuilt as the Blue Train, and it is still running."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Karusellen från 1883",
+     "t": "Den klassiska Cirkuskarusellen med handsnickrade och handmålade djur har anor från tivolits första år, 1883. Kärlekstunneln och Lustiga huset är från 1917. Högst är kättingflygaren Eclipse, som snurrar 121 meter över marken.",
+     "src": "Gröna Lund",
+     "h_en": "A carousel from 1883",
+     "t_en": "The classic Circus Carousel, with hand-carved, hand-painted animals, dates back to the park's first year, 1883. The Tunnel of Love and the Fun House are from 1917. Highest of all is the Eclipse swing ride, spinning 121 metres above the ground."
+    }
+   ]
   },
   {
    "name": "Skansen",
@@ -122,7 +340,41 @@
    "kids": {
     "t": "Sommaren 1930 fick besökarna rida på en elefant på Skansen! Sedan köpte Skansen en egen elefant som fick heta Lunkentuss.",
     "t_en": "In the summer of 1930, visitors to Skansen could ride an elephant! Later Skansen bought an elephant of its own, and named her Lunkentuss."
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Idén kom från Halland",
+     "t": "Samma år som Nordiska museet fick sin stiftelse besökte Hazelius riksdagsmannen Alfred Bexell i Halland. Bexell hade köpt och flyttat Bålastugan, ett gammalt allmogehem från 1700-talet, och bevarat det som landets första friluftsmuseum. Stugan finns i dag på Varbergs museum.",
+     "src": "Skansen",
+     "h_en": "The idea came from Halland",
+     "t_en": "The same year the Nordic Museum foundation was set up, Hazelius visited MP Alfred Bexell in Halland. Bexell had bought and moved Bålastugan, an 18th-century farmhouse, and kept it as Sweden's first open-air museum. The cottage is now part of Varberg Museum."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Från tre hektar till trettio",
+     "t": "Det första området var bara 29 493 kvadratmeter, kring Bollnästorget och Fågeldammarna. Redan 1892 köptes Belvedere kring Bredablick till, och Skansen blev mer än sex gånger så stort. I dag omfattar området 30 hektar. År 1901 köptes även Stockholms Tivolis gamla mark.",
+     "src": "Skansen",
+     "h_en": "From three hectares to thirty",
+     "t_en": "The first site was just 29,493 square metres around Bollnästorget and the bird ponds. In 1892 the Belvedere area around Bredablick was added, making Skansen more than six times bigger. Today it covers 30 hectares. In 1901 it also bought the old grounds of Stockholm's Tivoli."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Elefanten Lunkentuss",
+     "t": "Sommaren 1930 lånade Skansen en elefant som besökarna fick rida på. Succén gjorde att man 1932 köpte en egen, den asiatiska elefantkon Rani, som här döptes om till Lunkentuss. Skansen räknas som djurpark sedan 1924, när ett nytt djurhus byggdes.",
+     "src": "Skansen",
+     "h_en": "Lunkentuss the elephant",
+     "t_en": "In summer 1930 Skansen borrowed an elephant that visitors could ride. It was such a hit that in 1932 the park bought its own, an Asian cow elephant called Rani, renamed Lunkentuss here. Skansen has counted as a zoo since 1924, when a new animal house was built."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Prins Eugens altartavla",
+     "t": "Djurgårdskyrkan byggdes 1828 som gåva av skeppsredaren John Burgman. Det fanns ingen bro, och föräldrarna ville inte färja barnen till skolan. År 1876 gick 217 barn här. Altartavlan Den signande solen målades av prins Eugen, och Hjalmar Gullberg skrev texten på kyrkklockan.",
+     "src": "Djurgårdskyrkan",
+     "h_en": "Prince Eugen's altarpiece",
+     "t_en": "Djurgården church was a gift in 1828 from shipowner John Burgman. There was no bridge, and parents did not want to ferry their children to school, so 217 pupils were taught here in 1876. The altarpiece, The Blessing Sun, was painted by Prince Eugen, and poet Hjalmar Gullberg wrote the words on the church bell."
+    }
+   ]
   },
   {
    "name": "Djurgårdsstaden",
@@ -136,7 +388,41 @@
    "kids": {
     "t": "Leta efter det lilla röda huset på Långa gatan, med en dörr som bara är en och en halv meter hög. Skulle du komma in utan att böja dig?",
     "t_en": "Look for the little red house on Långa gatan with a door just a metre and a half high. Could you get in without ducking?"
-   }
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Skampålens torg",
+     "t": "Där Breda gatan slutar ligger Skampålens torg. Här stod en skampåle i form av en båtsman, och den dömde fästes vid en halskedja. Figuren stals en höstnatt 1849. Vid torget står en liten röd stuga från 1749 med kikhål i fönsterluckorna.",
+     "src": "Djurgårdsstaden",
+     "h_en": "Pillory Square",
+     "t_en": "Where Breda gatan ends is Pillory Square. A pillory shaped like a sailor stood here, and offenders were fastened by a chain around the neck. The figure was stolen one autumn night in 1849. By the square is a little red cottage from 1749 with peepholes in its shutters."
+    },
+    {
+     "k": "Mat och fika",
+     "h": "Kringlan på hörnet",
+     "t": "I hörnet av Breda gatan och Långa gatan står gamla Djurgårdsbageriet, med namnet på fasaden och en kringla på hörnet. Det gula stenhuset byggdes 1852 åt bagaren Johan Thiel. Redan 1736 bakade sockerbagaren Kurou på samma plats.",
+     "src": "Djurgårdsstaden",
+     "h_en": "The pretzel on the corner",
+     "t_en": "On the corner of Breda gatan and Långa gatan stands the old Djurgård Bakery, its name on the facade and a pretzel sign on the corner. The yellow stone house was built in 1852 for baker Johan Thiel. As early as 1736 a confectioner named Kurou was baking on the same spot."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Bellman och en deckare",
+     "t": "Apotekshuset på Lilla Allmänna gränd 9 är från 1740-talet. Skeppsbyggaren af Chapman har bott där, och väggmålningarna med allegorier inspirerade Bellman till några av Fredmans epistlar. Längs Östra Varvsgatan utspelar sig Stieg Trenters deckare Kalla handen.",
+     "src": "Djurgårdsstaden",
+     "h_en": "Bellman and a crime novel",
+     "t_en": "The Apothecary House at Lilla Allmänna gränd 9 dates from the 1740s. Shipbuilder af Chapman lived there, and its allegorical wall paintings inspired Bellman in some of Fredman's Epistles. Stieg Trenter's crime novel Kalla handen is set along Östra Varvsgatan."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Fjorton sjukstugor",
+     "t": "Den första bebyggelsen var fjorton små sjukstugor för båtsmän. År 1736 fick området en stadsplan av Petrus Tillaeus. Här bodde varvsarbetare och tjärvräkare, som kontrollerade tjära. I dag bor omkring 200 personer i husen, som ägs av AB Stadsholmen.",
+     "src": "Djurgårdsstaden",
+     "h_en": "Fourteen sick cottages",
+     "t_en": "The first buildings were fourteen small sick cottages for sailors. In 1736 Petrus Tillaeus drew up a street plan. Shipyard workers lived here, along with tar inspectors. Today about 200 people live in the houses, which are owned by the city company AB Stadsholmen."
+    }
+   ]
   },
   {
    "name": "Allmänna gränd",
@@ -148,6 +434,32 @@
     "Allmänna gränd",
     "Gröna Lund",
     "Regalskeppet Vasa"
+   ],
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Avgift vid Rundstyckesgrinden",
+     "t": "Grinden vid Djurgårdsvägen där man betalade inträde hette Rundstyckesgrinden. Djurgården hörde på den tiden inte till Stockholms stad. På 1860-talet breddades gatan och lindar planterades. Gatan hette Allmänna Gatan 1806 och Allmänna Gränd 1844.",
+     "src": "Allmänna gränd",
+     "h_en": "The Bread Roll Gate",
+     "t_en": "The gate on Djurgårdsvägen where you paid to enter was called Rundstyckesgrinden, the Bread Roll Gate. In those days Djurgården was not even part of the city of Stockholm. In the 1860s the street was widened and lime trees planted. It was Allmänna Gatan in 1806 and Allmänna Gränd by 1844."
+    },
+    {
+     "k": "Mat och fika",
+     "h": "Tyrol och Bellmansro",
+     "t": "Vid Gröna Lund ligger restaurang Tyrol och Gröna Lund-teatern. I Tyrols torn sitter 20 konstglasfönster från 1942 av Armand Rossander, med motiv från tivolit. På gatans västra sida finns bland annat Wärdshuset Bellmansro.",
+     "src": "Gröna Lund",
+     "h_en": "Tyrol and Bellmansro",
+     "t_en": "By Gröna Lund stand the restaurant Tyrol and the Gröna Lund theatre. Tyrol's tower holds 20 art-glass windows from 1942 by Armand Rossander, showing scenes from the fairground. On the west side of the street is the old inn Wärdshuset Bellmansro."
+    },
+    {
+     "k": "Historia",
+     "h": "Vasas besättning fick en grav",
+     "t": "Vasa kantrade och sjönk på 32 meters djup, bara 120 meter från stranden. Vid utgrävningen hittades skelett från 15 personer. De begravdes på Galärvarvskyrkogården den 10 augusti 1963, 335 år efter förlisningen, och graven pryddes med ett av Vasas ankaren. År 1989 öppnades den igen för nya undersökningar.",
+     "src": "Regalskeppet Vasa",
+     "h_en": "A grave for Vasa's crew",
+     "t_en": "Vasa capsized and sank in 32 metres of water, only 120 metres from shore. Excavators found the skeletons of 15 people. They were buried in the Galärvarvet cemetery on 10 August 1963, 335 years after the sinking, the grave marked by one of Vasa's anchors. In 1989 it was reopened for new research."
+    }
    ]
   }
  ]

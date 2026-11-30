@@ -6,6 +6,8 @@
   "title": "Varven längs älven",
   "intro": "Göta älv var en gång kantad av stora varv. Den här rundan tar dig med älvfärjorna mellan Eriksberg, Lindholmen och Lundby, där varvshallarna i dag har blivit kontor, sporthallar och tv-hus.",
   "time": "ca 1,5 timmar",
+  "pitch": "Häng med älvfärjorna över Göta älv och möt varvsepoken på nära håll. Du står vid foten av Eriksbergskranen, drygt 70 meter hög, glider förbi Lindholmen där fartyg byggdes i över hundra år och går genom Lundby, där SVT sänder från glashuset Kanalhuset och de gamla varvshallarna i dag fylls av curling och handboll. Färjor och spårvagnar på samma biljett.",
+  "pitch_en": "Hop on the river ferries and see how Gothenburg's shipbuilding past lives on. Stand beneath the Eriksberg crane, more than 70 metres tall, cross to Lindholmen, where ships were built for over a century, and walk through Lundby, where TV is broadcast from the glass Kanalhuset and old shipyard halls now host curling and handball. Ferries and trams on one ticket.",
   "steps": [
    {
     "tour": "goteborg-tram-11-saltholmen",
@@ -58,6 +60,8 @@
   "title": "Kvarnar, vävstolar och kullager",
   "intro": "Från forsen i Mölndal till SKF i Gamlestaden: en resa genom industrierna som byggde Göteborg. Spårvagn 4 går genom hela berättelsen, med gamla fabriker som fått nytt liv längs vägen.",
   "time": "ca 3 timmar",
+  "pitch": "Följ spårvagn 4 genom industrierna som byggde Göteborg. Du står vid forsen i Mölndals kvarnby, där vattenkraften drivit kvarnar i flera hundra år och där det i dag finns museum och kaféer, ser textilfabrikerna i Krokslätt med nytt liv och avslutar bland mat och design i Gamlestadens fabriker, nära platsen där SKF grundades 1907.",
+  "pitch_en": "Ride tram 4 through the industries that built Gothenburg. Start by the rapids in Mölndal's mill village, where water power has driven mills for centuries and a museum and cafés now line the stream, see Krokslätt's textile mills reborn, and finish among food and design in the Gamlestaden factories, close to where SKF was founded in 1907.",
   "steps": [
    {
     "tour": "goteborg-tram-4-molndals-innerstad",
@@ -104,6 +108,8 @@
   "title": "Skansar, vallgrav och fästningar",
   "intro": "Göteborg byggdes för att försvaras. Följ spåren efter skansarna på bergen, vallgraven runt innerstaden och fästningen Gamla Älvsborg vid älvmynningen.",
   "time": "ca 2,5 timmar",
+  "pitch": "Upptäck Göteborg som den fästningsstad den byggdes för att vara. Du kliver upp till Skansen Lejonet med sitt förgyllda lejon och till Skansen Kronan med utsikt över hela stan, ser vallgraven slingra sig vid Grönsakstorget och letar rester av Gamla Älvsborg vid Klippan, fästningen som löstes ut från danskarna 1619. Hem tar du färjan uppför älven.",
+  "pitch_en": "Discover Gothenburg as the fortified city it was built to be. Climb to Skansen Lejonet with its gilded lion and to Skansen Kronan for views across town, trace the old moat at Grönsakstorget and seek out the remains of Älvsborg fortress at Klippan, bought back from the Danes in 1619. Then ride the ferry home up the river.",
   "steps": [
    {
     "tour": "goteborg-tram-1-ostra-sjukhuset",
@@ -156,6 +162,8 @@
   "title": "Musik, bio och idrottsidoler",
   "intro": "Låtar om spårvagnen, biografer som blivit butiker och arenor där läktarna gungade. En runda för dig som gillar musik, film och idrott.",
   "time": "ca 2 timmar",
+  "pitch": "Musik, film och idrottsminnen längs spårvagnslinjerna. Ta en fika vid Mariaplan i Majorna, där spårvagn 11 har fått en egen låt, hälsa på boxaren Ingemar Johansson i brons och gå förbi Nya Ullevi, där läktarna gungade när Springsteen spelade 1985. Sedan hör du om Abba och Kiss på Scandinavium och om Jussi Björling vid Liseberg.",
+  "pitch_en": "Music, film and sporting legends along the tram lines. Grab a coffee at Mariaplan in Majorna, where tram 11 has a song of its own, greet heavyweight champion Ingemar Johansson in bronze and pass Nya Ullevi, where the stands shook under Springsteen in 1985. Then hear about ABBA and Kiss at Scandinavium and Jussi Björling at Liseberg.",
   "steps": [
    {
     "tour": "goteborg-tram-11-saltholmen",
@@ -204,6 +212,8 @@
   "title": "1900-talets nya stadsdelar",
   "intro": "När Göteborg växte byggdes nya stadsdelar med torg, skolor och grönområden. Åk från 1950-talets Kortedala och 1970-talets Bergsjön till Guldheden och Frölunda Torg.",
   "time": "ca 3 timmar",
+  "pitch": "Se hur Göteborg byggde sina nya stadsdelar. På Kortedala museum står en tvårummare kvar precis som när arbetarfamiljerna flyttade in på 1950-talet, i Bergsjön heter gatorna efter rymden och kulturhuset från 1970 har musikstudio och ateljéer. Sedan bär spårvagn 7 dig tvärs genom stan till Guldhedstorget och Frölunda Torg, ett av Sveriges första stora köpcentrum i förort.",
+  "pitch_en": "See how post-war Gothenburg built its new suburbs. At the Kortedala museum a two-room flat is preserved just as the first working families found it in the 1950s, Bergsjön's streets are named after outer space, and its 1970 culture house has a music studio and artists' studios. Then tram 7 carries you right across the city to Guldheden and Frölunda Torg, one of Sweden's first big suburban malls.",
   "steps": [
    {
     "tour": "goteborg-tram-7-komettorget",
@@ -250,6 +260,8 @@
   "title": "Från park till hav",
   "intro": "Börja bland växthus och dammar i Botaniska trädgården och sluta ute bland öarna. Spårvagnen tar dig från stadens gröna lungor till seglarhamnen och skärgården.",
   "time": "ca 3,5 timmar",
+  "pitch": "Från växthusens fuktiga värme till havsbrisen i skärgården på en och samma tur. Du strövar genom Botaniska trädgårdens japanska dal och klippträdgård, går längs bryggorna i Långedrag där Vinga fyr syns en klar dag, och avslutar med en båttur bland öarna, förbi Knarrholmen och Stora Förö med gravröse och fynd från stenåldern.",
+  "pitch_en": "From the warm, damp air of the greenhouses to the sea breeze among the islands, all in one outing. Wander the Japanese valley and rock garden of the Botanical Garden, stroll the jetties at Långedrag, where Vinga lighthouse shows on a clear day, and finish with a boat loop through the archipelago past Knarrholmen and Stora Förö, with its burial cairn and Stone Age finds.",
   "steps": [
    {
     "tour": "goteborg-tram-2-axel-dahlstroms-torg",
@@ -298,6 +310,8 @@
   "title": "Hoppa på i 3 timmar: Avenyn och Haga",
   "intro": "Klassiska Göteborg på en förmiddag. Kulturtorget Götaplatsen, en promenad nerför Avenyn och kanelbullar i Haga.",
   "time": "ca 3 timmar",
+  "pitch": "Klassiska Göteborg på en förmiddag. Du åker uppför Avenyn till Poseidon på Götaplatsen, omgiven av Konstmuseet, Konserthuset och Stadsteatern, och flanerar sedan ner längs paradgatan. I Haga väntar Haga Nygata med små butiker, kaféer och en kanelbulle stor som en assiett, innan du strosar vidare till Järntorget.",
+  "pitch_en": "Classic Gothenburg in a single morning. Ride up the Avenyn boulevard to Poseidon on Götaplatsen, framed by the art museum, concert hall and city theatre, then stroll back down. In Haga, browse the little shops and cafés of Haga Nygata and take on a cinnamon bun the size of a side plate before wandering on to Järntorget.",
   "steps": [
    {
     "tour": "goteborg-tram-4-molndals-innerstad",
@@ -334,6 +348,8 @@
   "title": "Hoppa på i 3 timmar: Blåvalen och Akvariet",
   "intro": "En dag för barnfamiljer med djur och dammar i Slottsskogen, en uppstoppad blåval och sjöfart vid Stigbergstorget.",
   "time": "ca 3 timmar",
+  "pitch": "En dag med djur, valar och sjöfart som passar barnfamiljer. I Slottsskogen hälsar ni på djuren vid dammarna, och på Naturhistoriska museet står ni öga mot öga med en uppstoppad blåval från 1865. Sedan bär det av till Sjöfartsmuseet Akvariet och statyn av sjömanshustrun som spanar ut över älven från Sjömanstornet.",
+  "pitch_en": "A day of animals, whales and seafaring made for families. Meet the animals by the ponds in Slottsskogen park, then come face to face with a stuffed blue whale from 1865 at the Natural History Museum. After that, head to the Maritime Museum and Aquarium and look for the sailor's wife statue gazing out over the river from her tower.",
   "steps": [
    {
     "tour": "goteborg-tram-1-opaltorget",
@@ -376,6 +392,8 @@
   "title": "Hoppa på i 3 timmar: Kville och Ramberget",
   "intro": "Över älven till Hisingen för lunch i saluhallen och en av stadens bästa utsikter, och sedan tillbaka till Operan vid Lilla Bommen.",
   "time": "ca 3 timmar",
+  "pitch": "Följ med över Hisingsbron till andra sidan älven. I Kville saluhall äter du lunch eller fyller kassen vid diskarna med fisk, skaldjur och bröd, och efter en kort men brant promenad uppför Ramberget ligger hela Göteborg och älven framför dig. Rundan slutar vid Lilla Bommen med Läppstiftet, Operan och Barken Viking från 1906.",
+  "pitch_en": "Cross the Hisingsbron lift bridge to the other side of the river. Have lunch or fill a bag at Kville market hall, with its fish, seafood and bakery counters, then make the short, steep climb up Ramberget for one of the best views of Gothenburg and the river. You finish at Lilla Bommen beside the Lipstick tower, the Opera and the 1906 sailing ship Viking.",
   "steps": [
    {
     "tour": "goteborg-tram-6-varmfrontsgatan",
@@ -412,6 +430,8 @@
   "title": "Hoppa på i 3 timmar: Ut till Brännö",
   "intro": "Spårvagn och båt på samma biljett. Åk ut till bilfria Brännö i södra skärgården, bada från klipporna och ta båten tillbaka.",
   "time": "ca 3 timmar",
+  "pitch": "Spårvagn och båt på samma biljett tar dig ut till bilfria Brännö. På vägen ser du fåren beta på Rivö, och väl framme väntar klippor att bada från och bryggan vars sommardanser är kända i hela Göteborg. På vägen hem hör du om Älvsborgsbron, som var Sveriges längsta hängbro när den invigdes 1966.",
+  "pitch_en": "One ticket covers both tram and boat out to car-free Brännö. Watch for sheep grazing on Rivö along the way, then swim from the rocks and see the jetty whose summer dances are famous across Gothenburg. On the way back you'll hear about Älvsborgsbron, Sweden's longest suspension bridge when it opened in 1966.",
   "steps": [
    {
     "tour": "goteborg-tram-11-saltholmen",
@@ -450,6 +470,8 @@
   "title": "Kvarnar, varv och dieselmotorer",
   "intro": "Längs Saltsjön och Hammarby sjö låg Stockholms tunga industri: varv, kvarnar, motorfabriker och glödlampsfabriker. Rundan går med båt, buss och spårvagn genom platser där verkstäderna blivit bostäder, kulturhus och en hel ny stadsdel.",
   "time": "ca 2,5 timmar",
+  "pitch": "Se hur Stockholms tunga industri har fått nytt liv. Från båten glider Saltsjöqvarn förbi, du strosar bland Finnboda varvs gamla verkstäder och kliver in i Dieselverkstaden, där Atlas Diesel byggde motorer och där det i dag finns bibliotek, klätterhall och bio. Längs Hammarby sjö väntar Lumafabriken, där glödlampor en gång tillverkades.",
+  "pitch_en": "Watch Stockholm's heavy industry come back to life. From the boat you pass the great Saltsjöqvarn mill, then wander Finnboda's old shipyard buildings and step into Dieselverkstaden, where Atlas Diesel built engines and you now find a library, climbing wall and cinema. Along Hammarby sjö waits the Luma factory, where light bulbs were once made.",
   "steps": [
    {
     "tour": "stockholm-boat-80-ropsten",
@@ -502,6 +524,8 @@
   "title": "Asplund, Stadshuset och stjärnhusen",
   "intro": "En resa genom hundra år av Stockholmsarkitektur: från Gunnar Asplunds bibliotek och Stadshuset från 1923 till Ricardo Bofills båge och Backström och Reinius stjärnhus i Gröndal. Du byter mellan buss och Tvärbanan och kliver av där husen syns bäst.",
   "time": "ca 3 timmar",
+  "pitch": "Hundra år av Stockholmsarkitektur, från buss och Tvärbanan. Du ställer dig i Asplunds runda låneshall i Stadsbiblioteket, besöker Stadshuset från 1923 där Nobelbanketten hålls i Blå hallen, går under Ricardo Bofills väldiga båge på Söder och slutar bland Backström och Reinius stjärnhus i Gröndal, de första i Sverige.",
+  "pitch_en": "A century of Stockholm architecture by bus and light rail. Stand in Asplund's circular lending hall at the City Library, visit the 1923 City Hall, where the Nobel banquet is held in the Blue Hall, walk beneath Ricardo Bofill's sweeping crescent on Södermalm and end among Backström and Reinius's star-shaped blocks in Gröndal, the first of their kind in Sweden.",
   "steps": [
    {
     "walk": "Starta vid Odenplan och gå till Stadsbiblioteket på Sveavägen (5 min), ritat av Gunnar Asplund och känt för sin runda låneshall. Vid torget ligger också Gustav Vasa kyrka.",
@@ -576,6 +600,8 @@
   "title": "Abba, Cornelis och Filmstaden",
   "intro": "Stockholm är fullt av musik- och filmminnen. Rundan går från Kafé 44 och Cornelisparken på Söder, förbi studiorna där Abba spelade in, till Filmstaden i Råsunda där närmare 400 svenska långfilmer spelades in.",
   "time": "ca 3,5 timmar",
+  "pitch": "Följ Stockholms musik- och filmminnen från Söder till Råsunda. Du går genom Cornelisparken, ser Kafé 44 i den gamla kapsylfabriken och Benny Anderssons Hotel Rival vid Mariatorget, och står utanför studion där Abba spelade in större delen av The Album. Sist väntar Filmstaden, där närmare 400 svenska långfilmer spelades in.",
+  "pitch_en": "Trace Stockholm's music and film memories from Södermalm to Råsunda. Walk through the park named after Cornelis Vreeswijk, pass Kafé 44 in an old bottle-cap factory and Benny Andersson's Hotel Rival, and stand outside the studio where ABBA recorded most of The Album. The last stop is Filmstaden, where nearly 400 Swedish feature films were shot.",
   "steps": [
    {
     "tour": "stockholm-bus-2-barnangen",
@@ -648,6 +674,8 @@
   "title": "Saltsjön, Djurgården och Nackareservatet",
   "intro": "Stockholm är byggt på vatten och omgivet av skog. Rundan tar båt ut längs Saltsjön till Blockhusudden, fortsätter genom Kungliga nationalstadsparken på Djurgården och slutar vid Källtorpssjön mitt i Nackareservatet.",
   "time": "ca 4 timmar",
+  "pitch": "En dag där vatten och skog tar över. Du åker båt längs Saltsjön till Blockhusudden och Thielska galleriet, rullar genom Djurgården som i flera hundra år var kungens jaktpark och tar färjan förbi Skeppsholmen med en av de finaste vyerna mot Gamla stan. Sist hamnar du vid Källtorpssjön i Nackareservatet, där en fem kilometer lång led går runt sjön.",
+  "pitch_en": "A day where water and forest take over. Ride the boat along Saltsjön to Blockhusudden and the Thiel Gallery, roll through Djurgården, for centuries the king's hunting park, and take the ferry past Skeppsholmen for one of the finest views of Gamla stan. You end at Källtorpssjön in the Nacka nature reserve, where a five-kilometre trail circles the lake.",
   "steps": [
    {
     "tour": "stockholm-boat-80-ropsten",
@@ -700,6 +728,8 @@
   "title": "Från Slottsbacken till Gustav III:s Haga",
   "intro": "Kungarnas Stockholm: slottet som ersatte Tre Kronor, Riddarhuset och Riddarholmskyrkan, och Gustav III:s Haga med Finnstugorna och resterna av ett slott och ett stall som aldrig blev färdiga.",
   "time": "ca 3 timmar",
+  "pitch": "Följ kungarna genom Stockholm. Du går uppför Slottsbacken till slottet som byggdes efter att Tre Kronor brunnit, vidare genom Gamla stans gränder till Riddarhuset och Riddarholmskyrkan, där kungar begravts i flera hundra år. I Hagaparken ser du modellen av Gustav III:s planerade slott och grunden till stallet som aldrig blev färdigt.",
+  "pitch_en": "Follow Sweden's kings through Stockholm. Climb Slottsbacken to the palace built after Tre Kronor burned down, then wind through the lanes of Gamla stan to the House of Nobility and Riddarholmen Church, where monarchs have been buried for centuries. In Haga Park, see a model of the grand palace Gustav III planned and the foundations of a stable that was never finished.",
   "steps": [
    {
     "tour": "stockholm-bus-2-barnangen",
@@ -756,6 +786,8 @@
   "title": "ABC-staden och miljonprogrammet",
   "intro": "Efter andra världskriget växte nya förorter fram i Västerort. Rundan går till Vällingby, planerad som ABC-staden med arbete, bostad och centrum, och vidare till Tensta som byggdes under miljonprogrammet.",
   "time": "ca 3,5 timmar",
+  "pitch": "Upptäck hur efterkrigstidens Stockholm planerade framtiden. I Vällingby går du genom ABC-stadens centrum med biografen Fontänen och Medborgarhuset Trappan från 1956, och i Tensta kliver du in i en lägenhet som ser ut precis som 1969, när förorten byggdes. På vägen hem hör du om Rinkeby, vars tunnelbanestation är smyckad med vikingakonst.",
+  "pitch_en": "See how post-war Stockholm planned its future. In Vällingby, walk through the 'ABC town' centre with the Fontänen cinema and the stepped Trappan civic hall, both from 1956, and in Tensta step into a flat kept exactly as it was in 1969, when the suburb was built. On the way home you'll hear about Rinkeby, whose metro station is decorated with Viking art.",
   "steps": [
    {
     "tour": "stockholm-bus-198-backlura",
@@ -792,6 +824,8 @@
   "title": "Djurgården med barnen",
   "intro": "En lättsam dag för barnfamiljer: spårvagn ut till Skansen med nordiska djur, en tur förbi Gröna Lund och färja tillbaka till Slussen.",
   "time": "ca 3 timmar",
+  "pitch": "En lättsam dag på Djurgården för hela familjen. Spårvagnen rullar över Djurgårdsbron förbi Vasamuseet till Skansen, världens äldsta friluftsmuseum, där nordiska djur och gamla gårdar från hela Sverige väntar. Sedan spanar ni in Gröna Lund, Sveriges äldsta nöjespark, och tar färjan tillbaka till Slussen via Skeppsholmen.",
+  "pitch_en": "An easy-going Djurgården day for the whole family. The tram rolls over Djurgårdsbron and past the Vasa Museum to Skansen, the world's oldest open-air museum, with Nordic animals and old farmsteads from all over Sweden. Then take a peek at Gröna Lund, Sweden's oldest amusement park, and ride the ferry back to Slussen via Skeppsholmen.",
   "steps": [
    {
     "tour": "stockholm-tram-7-waldemarsudde",
@@ -828,6 +862,8 @@
   "title": "Hoppa på till Drottningholm",
   "intro": "Ut till världsarvet Drottningholm på Lovön med två bussar. Promenera längs Långa raden från 1780-talet och åk samma väg tillbaka.",
   "time": "ca 3 timmar",
+  "pitch": "Två bussar räcker för att ta dig ut till världsarvet Drottningholm på Lovön. Över Nockebybron når du Långa raden, anlagd på 1780-talet när Gustav III ville göra Drottningholm till en liten stad, och Kavaljershuset där hovets kavaljerer bodde. En lugn utflykt med kunglig historia och Mälaren runt omkring.",
+  "pitch_en": "Two buses are all it takes to reach the World Heritage Site of Drottningholm on Lovön island. Cross Nockebybron and stroll Långa raden, laid out in the 1780s when Gustav III wanted to turn Drottningholm into a small town, past the house where the court's gentlemen once lived. A relaxed outing steeped in royal history, with Lake Mälaren all around.",
   "steps": [
    {
     "tour": "stockholm-bus-198-backlura",
@@ -866,6 +902,8 @@
   "title": "Lidingöbanan och båten hem",
   "intro": "Buss till Ropsten, Lidingöbanan till AGA:s gula optiktorn och sedan en lång båttur längs Lidingö, Nacka och Djurgården tillbaka till Nybroplan.",
   "time": "ca 3 timmar",
+  "pitch": "Buss, spårvagn och båt i en och samma runda. Lidingöbanan tar dig över Lidingöbron till AGA:s gula optiktorn, byggt 1943 bland annat för ubåtsperiskop, i området som döpts efter uppfinnaren Gustaf Dalén. Hem åker du en lång båttur förbi Nacka strand och Milles vattenbåge, Kvarnholmen och Finnboda in till Nybroplan.",
+  "pitch_en": "Bus, tram and boat in a single loop. The Lidingö line carries you over Lidingöbron to AGA's yellow optics tower, built in 1943 partly for submarine periscopes, in a district named after the inventor Gustaf Dalén. Then settle in for a long boat ride home past Nacka strand and Milles's water arch, Kvarnholmen and Finnboda to Nybroplan.",
   "steps": [
    {
     "tour": "stockholm-bus-76-ropsten",
@@ -904,6 +942,8 @@
   "title": "Bellmanskällan och Skinnarviksberget",
   "intro": "Buss längs Söder och ut till Mälarhöjden, där Jakobs stege leder ner till Mälaren och Bellmanskällan porlar. På vägen tillbaka kliver du av på Söder för innerstadens högsta naturliga utsiktspunkt.",
   "time": "ca 3 timmar",
+  "pitch": "Två av Stockholms vackraste platser vid vattnet, båda en kort bussresa bort. I Mälarhöjden går du nerför Jakobs stege, 187 granitsteg mot Mälaren, till Bellmanskällan som enligt traditionen är källan i Fredmans epistel nr 82. Sist kliver du upp på Skinnarviksberget, innerstadens högsta naturliga punkt, med Riddarfjärden och Stadshuset under dig.",
+  "pitch_en": "Two of Stockholm's loveliest waterside spots, each a short bus ride away. In Mälarhöjden, descend Jakobs stege, 187 granite steps down to Lake Mälaren, to the spring said to be the one Bellman sang of in Fredman's Epistle no. 82. Finish on top of Skinnarviksberget, the inner city's highest natural point, with Riddarfjärden and City Hall spread out below.",
   "steps": [
    {
     "tour": "stockholm-bus-191-norsborg",

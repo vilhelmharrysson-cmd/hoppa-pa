@@ -1,4 +1,4 @@
-"""Bygger promenaderna ("Hoppa av och gå") och lägger in dem i public/data.
+"""Bygger promenaderna (guidade promenader till fots) och lägger in dem i public/data.
 
 Körs efter gtfs_build.py (före enrich.py) i den nattliga GitHub Action, och går att köra lokalt:
 
@@ -119,6 +119,9 @@ def build(w, cache):
         if more: st["more"] = more
         stops.append(st)
     color = GHOST_COLOR if w.get("ghost") else COLOR
+    # start och mål: en hållplats om promenaden börjar vid en, annars första och sista punkten
+    start = w.get("start", {}).get("stop") or w.get("start", {}).get("name") or pts[0]["name"]
+    end = w.get("end", {}).get("stop") or w.get("end", {}).get("name") or pts[-1]["name"]
     t = {"id": w["id"], "group": w["id"], "city": w["city"], "mode": "walk", "line": "", "badge": "👻" if w.get("ghost") else "🚶",
          "label": w["title"], "title": w["title"], "title_en": w.get("title_en", w["title"]),
          "teaser": w.get("teaser", ""), "teaser_en": w.get("teaser_en", ""),
@@ -128,8 +131,8 @@ def build(w, cache):
          "best_time": w.get("best_time", ""), "best_time_en": w.get("best_time_en", ""),
          "vehicle": "promenad", "vehicleLong": "promenad", "operator": "", "tab": "Promenader", "guide": None,
          "speedKmh": SPEED_KMH, "dwellSec": 25, "route": route, "stops": stops, "looks": [],
-         "from": w["start"]["stop"], "to": w["end"]["stop"], "startNote": w["start"].get("note", ""), "endNote": w["end"].get("note", ""),
-         "startLines": stop_lines(w["city"], w["start"]["stop"]), "endLines": stop_lines(w["city"], w["end"]["stop"]),
+         "from": start, "to": end, "startNote": w.get("start", {}).get("note", ""), "endNote": w.get("end", {}).get("note", ""),
+         "startLines": stop_lines(w["city"], w.get("start", {}).get("stop", "")), "endLines": stop_lines(w["city"], w.get("end", {}).get("stop", "")),
          "km": round(km, 1), "minutes": minutes, "variant": "", "color": color,
          "source": "Fakta: svenska Wikipedia och Hoppa på:s kunskapsbank. Gångvägen: © OpenStreetMaps bidragsgivare (ODbL), OSRM. Bilder: Wikimedia Commons."}
     return t

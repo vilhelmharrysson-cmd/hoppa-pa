@@ -1,4 +1,4 @@
-# Promenader ("Hoppa av och gå")
+# Promenader
 
 En fil per promenad: `tools/walks/<id>.json`. `tools/walk_build.py` gör om dem till turer i public/data.
 
@@ -16,9 +16,11 @@ En fil per promenad: `tools/walks/<id>.json`. `tools/walk_build.py` gör om dem 
   "kids": true,                           // passar barn
   "best_time": "",                        // t.ex. "Efter mörkrets inbrott"
   "best_time_en": "",
-  "start": {"stop": "Järntorget", "note": "Spårvagn 1, 3, 6, 9, 11"},   // stop = exakt hållplatsnamn ur public/data/lines-<stad>.json
+  // start och end är valfria. Börjar eller slutar promenaden nära en hållplats anges den, så visar appen
+  // "Promenad härifrån" där och "Hit kommer du med …" i promenaden. stop = exakt namn ur public/data/lines-<stad>.json.
+  "start": {"stop": "Järntorget", "note": "Spårvagn 1, 3, 6, 9, 11"},
   "end":   {"stop": "Linnéplatsen", "note": "Spårvagn 1, 2, 6, 7, 8"},
-  "points": [                             // i gångordning; första punkten = starthållplatsen, sista = sluthållplatsen
+  "points": [                             // i gångordning
     {"name": "Järntorget", "lat": 57.69967, "lon": 11.95270,
      "story": "Svensk text, 350–700 tecken, skriven för att läsas upp …",
      "story_en": "Idiomatic English, not a literal translation …",

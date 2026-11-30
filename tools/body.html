@@ -428,7 +428,7 @@
   function icoEl(n){ const s=document.createElementNS(NS,"svg"); s.setAttribute("class","ic"); s.setAttribute("aria-hidden","true");
     const u=document.createElementNS(NS,"use"); u.setAttribute("href","#i-"+n); s.appendChild(u); return s; }
   function label(e,n,text){ e.textContent=""; if(n) e.appendChild(icoEl(n)); e.appendChild(document.createTextNode(text)); return e; }
-  const BADGE_ICO={"✈":"plane","🚆":"train","🚶":"walk"};
+  const BADGE_ICO={"✈":"plane","🚆":"train","🚶":"walk","👻":"ghost"};
   function putBadge(e,txt){ const n=BADGE_ICO[txt]; e.textContent=""; if(n){ e.appendChild(icoEl(n)); e.setAttribute("aria-label",n==="plane"?"Flyg":"Tåg"); } else e.textContent=txt; return e; }
   function el(tag,attrs,parent){ const e=document.createElementNS(NS,tag); for(const k in attrs) e.setAttribute(k,attrs[k]); (parent||svg).appendChild(e); return e; }
   const playBtn=$("play"), hopBtn=$("hop"), listenBtn=$("listen"), stopAudioBtn=$("stopAudio"), list=$("stopList");
@@ -476,7 +476,7 @@
     T.v=T.speedKmh/3.6;
     // tidtabell: körtid + uppehåll vid varje hållplats
     T.stops.forEach((st,i)=>{ st.min=(st.s-T.stops[0].s)/T.v/60 + i*T.dwellSec/60; });
-    T.total=Math.round(T.stops[T.stops.length-1].min);
+    T.total=T.mode==="walk" && T.minutes ? T.minutes : Math.round(T.stops[T.stops.length-1].min);
   }
 
   // ---- Turväljare --------------------------------------------------------

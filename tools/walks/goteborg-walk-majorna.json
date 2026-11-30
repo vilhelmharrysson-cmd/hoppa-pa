@@ -1,0 +1,168 @@
+{
+ "id": "goteborg-walk-majorna",
+ "city": "Göteborg",
+ "title": "Majorna och älven",
+ "title_en": "Majorna and the River",
+ "teaser": "Från kyrkan på Stigberget längs gamla landsvägen till Klippan, där ostindiefararna lade till och Gamla Älvsborg vaktade älven.",
+ "teaser_en": "From the church on Stigberget along the old highway to Klippan, where the East Indiamen docked and Old Älvsborg guarded the river.",
+ "themes": [
+  "historia",
+  "arkitektur",
+  "konst"
+ ],
+ "tones": [
+  "upplysande",
+  "barnvänlig"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "",
+ "best_time_en": "",
+ "start": {
+  "stop": "Stigbergstorget",
+  "note": "Spårvagn 3, 9, 11"
+ },
+ "end": {
+  "stop": "Vagnhallen Majorna",
+  "note": "Spårvagn 3, 9, 13"
+ },
+ "points": [
+  {
+   "name": "Stigbergstorget",
+   "lat": 57.69936,
+   "lon": 11.93573,
+   "story": "Välkommen till Stigbergstorget, porten till Majorna! Härifrån går vi genom gamla sjöfartskvarter ända ut till älvmynningen vid Klippan. Torget fick sitt namn kring 1850, efter läget på krönet av Stigbergsliden, och namnet Stigberget finns nedskrivet redan 1593. På torgets södra sida stod förr Skandalhuset, ett femvånings stenhus som fick sitt namn för att det var så mycket högre än grannen. Det revs 1938, och funkishuset som byggdes i stället är i dag kulturhuset Oceanen. I ett av husen på norra sidan låg biografen Fyren, och sedan 1986 finns skivbutiken Bengans där. Först går vi uppför, till kyrkan på berget.",
+   "story_en": "Welcome to Stigbergstorget, the gateway to Majorna! From here we'll walk through the old seafaring districts all the way out to the river mouth at Klippan. The square got its name around 1850 from its spot at the top of the Stigberg slope, and the name Stigberget was already written down in 1593. On the south side there once stood the Scandal House, a five-storey stone building that earned its name by towering so far above its neighbour. It came down in 1938, and the modernist building that replaced it is now the Oceanen arts centre. On the north side, one of the buildings housed the Fyren cinema, and since 1986 it's been home to Bengans, the record shop. First, though, we're heading uphill to the church on the rock.",
+   "src": [
+    "Stigbergstorget"
+   ]
+  },
+  {
+   "name": "Masthuggskyrkan",
+   "lat": 57.69707,
+   "lon": 11.93745,
+   "story": "Här uppe står Masthuggskyrkan, en av stadens stora sevärdheter. Den ritades av Sigfrid Ericson i nationalromantisk stil och invigdes i oktober 1914. Men klockorna hade börjat ringa redan i augusti. Den 2 augusti 1914 klämtade de, tillsammans med stadens alla andra kyrkklockor, för att kungöra den allmänna mobiliseringen. Tornet är 60 meter högt, precis som Tyska kyrkans. Högst upp sitter en tupp, 127 meter över havet, som vrider sig och fungerar som vindflöjel. Fasaderna är av handslaget rött tegel. Inne i kyrkan finns en modell av fullriggaren Java. Vänd dig om och titta ut över hamnen innan vi går ner igen.",
+   "story_en": "Up here stands Masthuggskyrkan, one of the great sights of the city. Sigfrid Ericson designed it in the National Romantic style, and it was consecrated in October 1914. But its bells had already rung that August. On the 2nd of August 1914 they tolled along with every other church bell in town to announce Sweden's general mobilisation. The tower is 60 metres high, exactly the same as the German Church. Right at the top sits a cockerel, 127 metres above sea level, which swivels round as a weathervane. The walls are hand-made red brick. Inside you'll find a model of the full-rigged ship Java. Before we head back down, turn around and take in the view over the harbour.",
+   "src": [
+    "Masthuggskyrkan"
+   ],
+   "kids": {
+    "t": "Hitta tuppen högst upp på tornet! Den vrider sig efter vinden. Åt vilket håll pekar den i dag?",
+    "t_en": "Find the cockerel at the very top of the tower! It turns with the wind. Which way is it pointing today?"
+   }
+  },
+  {
+   "name": "Sjömanstornet",
+   "lat": 57.6995,
+   "lon": 11.93247,
+   "story": "Nu har vi kommit ner till Sjöfartsmuseet Akvariet. Här reser sig Sjömanstornet, 44 meter högt, format som en grekisk kolonn i gult tegel. Det invigdes av kung Gustaf V i juli 1933, samtidigt som museet. Tornet är ett minnesmärke över svenska sjömän som omkom under första världskriget. Gå fram till sockeln. Här står namnen på 690 sjömän och 98 fartyg som förliste, i den ordning fartygen gick under. Titta sedan upp. Allra överst står en kvinna i brons och spanar ut över vattnet. Hon heter Kvinna vid havet, men alla kallar henne Sjömanshustrun. Hon är fem meter hög och kom på plats först 1934, eftersom en strejk försenade arbetet.",
+   "story_en": "We've come down to the Maritime Museum, and here rises the Seamen's Tower, 44 metres tall and shaped like a Greek column in yellow brick. King Gustaf V unveiled it in July 1933, on the same day the museum opened. It's a memorial to the Swedish sailors who lost their lives in the First World War. Walk up to the base. Carved here are the names of 690 seamen and 98 ships that went down, listed in the order the ships were lost. Then look up. At the very top a bronze woman stands gazing out over the water. Her real name is Woman by the Sea, but everyone calls her the Sailor's Wife. She's five metres tall, and she only went up in 1934, after a strike held up the work.",
+   "src": [
+    "Sjömanstornet",
+    "Kvinna vid havet"
+   ],
+   "kids": {
+    "t": "Titta högst upp på tornet. Ser du kvinnan som spanar ut över vattnet? Hon väntar på att sjömännen ska komma hem. Vinka till henne!",
+    "t_en": "Look up to the top of the tower. Can you see the woman gazing out over the water? She's waiting for the sailors to come home. Give her a wave!"
+   }
+  },
+  {
+   "name": "Gathenhielmska huset",
+   "lat": 57.69864,
+   "lon": 11.9341,
+   "story": "Tillbaka vid torget står Gathenhielmska huset, ett av Göteborgs fem äldsta profana hus, alltså hus som inte är kyrkor. Det byggdes på 1740-talet, med all sannolikhet av Johan Busck och hans hustru Anna Thalena, syster till Lars Gathenhielm. Gathenhielm var kapare för kungen och fick 1717 marken här av Karl XII, som tack för sina framgångar. Titta på fasaden. Huset ser ut att vara av sten, men det är timrat. Den grå träpanelen och de kraftiga pilastrarna lurar ögat. Här börjar Kulturreservatet Gathenhielm, som skapades 1936 efter protester mot att området skulle rivas. Härifrån följer vi Allmänna vägen västerut.",
+   "story_en": "Back by the square stands the Gathenhielm House, one of the five oldest non-church buildings in Gothenburg. It went up in the 1740s, almost certainly built by Johan Busck and his wife Anna Thalena, sister of Lars Gathenhielm. Gathenhielm was a privateer, licensed by the crown to raid enemy ships, and in 1717 King Karl XII gave him this land as a reward for his success. Take a good look at the front. It looks like stone, doesn't it? It's actually built of logs. The grey wooden cladding and the chunky pilasters are there to fool the eye. This is where the Gathenhielm heritage reserve begins, created in 1936 after locals protested against plans to demolish the area. From here we follow Allmänna vägen west.",
+   "src": [
+    "Gathenhielmska huset",
+    "Kulturreservatet Gathenhielm"
+   ],
+   "kids": {
+    "t": "Är huset av sten eller trä? Det ser ut som sten, men det är byggt av timmer och klätt i grå träpanel. Ett riktigt lurighus!",
+    "t_en": "Is this house made of stone or wood? It looks like stone, but it's really built of logs and covered in grey wooden boards. A proper trick house!"
+   }
+  },
+  {
+   "name": "Carl Johans kyrka",
+   "lat": 57.69625,
+   "lon": 11.9231,
+   "story": "Vi har följt Allmänna vägen, en del av den gamla landsvägen från Göteborg ut till Klippan. Namnet betyder att vägen var öppen för alla och sköttes med allmänna medel. Innan Karl Johansgatan drogs fram 1882 var det här Majornas huvudgata. Gatan slutar vid Carl Johans kyrka på Sågberget. Kyrkan invigdes första advent 1826 och var den första permanenta kyrkan i Majorna. Den har fått namn efter kung Karl XIV Johan, som något år före invigningen hade besökt porterbryggeriet här i närheten. När grundstenen lades 1824 avlossades sextiofyra kanonskott. Inne i kyrkan finns en altartavla och ett golvur som räddades när Varvskyrkan brann 1820.",
+   "story_en": "We've been walking along Allmänna vägen, the Common Road, part of the old highway from Gothenburg out to Klippan. The name means it was open to everyone and kept up with public money. Until Karl Johansgatan was built in 1882, this was Majorna's main street. It ends here at Carl Johan's Church on Sågberget hill. The church was consecrated on Advent Sunday 1826, the first permanent church in Majorna. It's named after King Karl XIV Johan, who had visited the porter brewery nearby a year or so before. When the foundation stone was laid in 1824, they fired a sixty-four-gun salute. Inside are an altarpiece and a long-case clock rescued when the old shipyard church burned down in 1820.",
+   "src": [
+    "Allmänna vägen",
+    "Carl Johans kyrka"
+   ]
+  },
+  {
+   "name": "Kustens hus",
+   "lat": 57.69389,
+   "lon": 11.91639,
+   "story": "Uppe på Majnabbeberget står Kustens hus, ett trähus i två våningar byggt i vinkel, troligen på 1780-talet av Kustens varv. Kring 1810 blev det värdshus, kallat Kustens värdshus eller Gibraltar. Det anses vara samma värdshus som skeppsprästen Jacob Wallenberg kallade Lilla Klippan i sin bok Min son på galejan, om resan med skeppet Finland som lämnade Göteborg 1769. Här samlades sjöfolk och resande, och i festsalen hölls bröllop, baler och maskerader. Utvandrare tog gärna en öl här innan båten gick till Amerika. Senare blev huset kartongfabrik och till och med hönseri. I dag håller Visans Vänner till här.",
+   "story_en": "Up on Majnabbe hill stands the Coast House, a two-storey wooden building set at a right angle, probably built in the 1780s by the Kusten shipyard. Around 1810 it became an inn, known as the Coast Inn or Gibraltar. It's thought to be the very inn that the ship's chaplain Jacob Wallenberg called Little Klippan in his book My Son in the Galley, about his voyage on the ship Finland, which left Gothenburg in 1769. Sailors and travellers gathered here, and the ballroom saw weddings, balls and masquerades. Emigrants liked to have one last beer here before their boat left for America. Later the house became a cardboard factory and even a henhouse. These days it's home to a society of folk-song lovers.",
+   "src": [
+    "Kustens hus"
+   ],
+   "kids": {
+    "t": "Tänk dig: i husets fina festsal bodde en gång höns! Kan du kackla som en höna?",
+    "t_en": "Imagine this: hens once lived in the house's fancy ballroom! Can you cluck like a chicken?"
+   }
+  },
+  {
+   "name": "Klippan",
+   "lat": 57.69137,
+   "lon": 11.90982,
+   "story": "Nu är vi nere vid Klippan, som kan kallas Göteborgs första riktiga hamn. Längre in kom de stora skeppen inte, för älven var för grund. Här lastades varorna om till mindre båtar som tog dem in till staden. Och här hade Ostindiska kompaniet sin hamn för skeppen som kom hem från Kina. Huset på Klippan 6 byggdes 1792 som kompaniets kontor. I den välvda källaren sitter fortfarande stora krokar i taket, där ox- och svinkroppar hängdes innan de fördes ombord. På den lilla klippan bredvid står Sankta Birgittas kapell, som David Carnegie lät bygga 1857 för dem som bodde och arbetade vid hans bruk, med ett kapell i Skottland som förebild.",
+   "story_en": "Now we're down at Klippan, which you could call Gothenburg's first proper harbour. The big ships couldn't sail any further in, because the river was too shallow, so cargo was moved onto smaller boats here to be taken into town. This was also where the Swedish East India Company kept its harbour for ships returning from China. The building at Klippan 6 went up in 1792 as the company's office. Down in its vaulted cellar the big hooks are still in the ceiling, where sides of beef and pork hung before they were carried aboard. On the little rock next door stands St Birgitta's Chapel, which David Carnegie had built in 1857 for the people who lived and worked at his factories, modelled on a chapel back in Scotland.",
+   "src": [
+    "Klippan, Göteborg",
+    "Ostindiska kompaniets corps-de-logi",
+    "Sankta Birgittas kapell, Göteborg",
+    "Klippans kulturreservat"
+   ],
+   "kids": {
+    "t": "Kapellet uppe på klippan är byggt av rött tegel. Kan du hitta klockstapeln som står en bit bort från kyrkan?",
+    "t_en": "The chapel up on the rock is made of red brick. Can you find the bell tower that stands on its own, a little way from the church?"
+   }
+  },
+  {
+   "name": "Gamla Älvsborg",
+   "lat": 57.68978,
+   "lon": 11.90714,
+   "story": "Under det skyddande taket här ligger resterna av Gamla Älvsborg. Slottet vaktade Göta älvs mynning från 1300-talet till 1600-talet. Den första borgen var av trä och nämns redan 1366. Under Erik XIV blev den en stenborg. Danskarna erövrade fästningen både 1563 och 1612, och båda gångerna fick Sverige betala en stor lösensumma för att få tillbaka den. Andra gången kostade det en miljon riksdaler silvermynt. 1660 beslöt regeringen att slottet skulle sprängas, och namnet flyttades till den nya fästningen Nya Älvsborg. Titta på den borgliknande byggnaden med torn intill. Det är toppsockerfabriken från 1901, och i huvudentrén sitter en inmurad sten från slottet, daterad 1588.",
+   "story_en": "Under the protective roof here lie the remains of Old Älvsborg. This castle guarded the mouth of the Göta River from the 1300s to the 1600s. The first fortress was made of wood and is mentioned as early as 1366. Under King Erik XIV it became a stone castle. The Danes captured it twice, in 1563 and in 1612, and both times Sweden had to pay a huge ransom to get it back. The second time it cost a million silver riksdaler. In 1660 the government decided to blow the castle up, and its name moved on to the new fortress, New Älvsborg. Now look at the castle-like building with towers right next door. That's the sugar-loaf factory from 1901, and set into its main entrance is a stone from the castle, dated 1588.",
+   "src": [
+    "Älvsborg",
+    "Klippans kulturreservat"
+   ],
+   "kids": {
+    "t": "Här stod ett riktigt slott med kanoner och murar. Kan du se några gamla stenar från slottet under taket?",
+    "t_en": "A real castle with cannons and thick walls stood right here. Can you spot any of its old stones under the roof?"
+   }
+  },
+  {
+   "name": "Röda Sten",
+   "lat": 57.68914,
+   "lon": 11.9016,
+   "story": "Nu står vi under Älvsborgsbron, vid Röda Sten. Bron invigdes 1966, och dess spann på nästan 418 meter var då landets längsta. Tegelbyggnaden framför dig är ett pannhus från 1940, som gav värme åt industrierna här, bland annat Carnegieska bruken. På 80- och 90-talen stod det övergivet och fylldes av svartklubbar, konserter och ravefester. Sedan 1996 är det Röda Sten konsthall. Namnet kommer från en rödmålad sten, ett flyttblock på 20 till 30 ton som ligger vid strandkanten en bit västerut. Ingen vet säkert varför den är röd. En sägen säger att en officer dödades där, en annan att stenen var ett sjömärke.",
+   "story_en": "Now we're standing under the Älvsborg Bridge, at Röda Sten, the Red Stone. The bridge opened in 1966, and its main span of almost 418 metres was then the longest in Sweden. The brick building in front of you is a boiler house from 1940 that heated the industries around here, the Carnegie works among them. In the 80s and 90s it stood empty and filled up with illegal clubs, gigs and raves. Since 1996 it's been the Röda Sten art centre. The name comes from a red-painted stone, a boulder of twenty to thirty tonnes, lying at the water's edge a little further west. Nobody knows for sure why it's red. One story says an officer was killed there; another says it was a marker for ships.",
+   "src": [
+    "Röda sten",
+    "Röda Sten konsthall",
+    "Älvsborgsbron"
+   ],
+   "kids": {
+    "t": "Spana efter Draken, en skulptur av betong intill konsthallen. Den får man faktiskt måla graffiti på. Vilka färger ser du?",
+    "t_en": "Look for the Dragon, a concrete sculpture next to the art centre. You're actually allowed to spray graffiti on it. What colours can you see?"
+   }
+  },
+  {
+   "name": "Vagnhallen Majorna",
+   "lat": 57.68899,
+   "lon": 11.91264,
+   "story": "Vi går tillbaka längs Klippan till hållplatsen Vagnhallen Majorna, och här slutar vår promenad. Strax norr om hållplatsen, nere i kulturreservatet, ligger Ankarsmedjan. Där smiddes ankare och kättingar till Ostindiska kompaniets skepp. Byggnaden sägs vara från 1770-talet, och väggarna av gråsten är en aln och nio tum tjocka, runt åttio centimeter. På 1880-talet arbetade fångarna från Nya Varvet här. I dag är det en restaurang. Nu har du gått från kyrkan på Stigberget hela vägen ut till älvens mynning. Tack för sällskapet, och välkommen tillbaka till Majorna!",
+   "story_en": "We stroll back along Klippan to the Vagnhallen Majorna stop, and this is where our walk ends. Just north of the stop, down in the heritage reserve, is the Anchor Forge. Anchors and chains for the East India Company's ships were forged there. The building is said to date from the 1770s, and its fieldstone walls are about eighty centimetres thick. In the 1880s convicts from the Nya Varvet prison worked there. Today it's a restaurant. You've walked all the way from the church on Stigberget to the mouth of the river. Thanks for your company, and do come back to Majorna!",
+   "src": [
+    "Ankarsmedjan"
+   ]
+  }
+ ]
+}

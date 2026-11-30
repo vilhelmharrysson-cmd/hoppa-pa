@@ -48,7 +48,7 @@ def foot_route(pts):
 
 def images_for(titles, cache):
     """Wikipedia-titel → [bild] (Commons, fri licens). Bara titlar som inte redan slagits upp frågas efter."""
-    todo = [t for t in titles if t not in cache]
+    todo = [] if os.environ.get("WALK_NO_IMAGES") else [t for t in titles if t not in cache]
     if todo:
         try:
             from wiki_images import wikidata_images, commons, clean, FREE
@@ -68,7 +68,8 @@ def images_for(titles, cache):
                                   "license": lic, "page": ii.get("descriptionurl", ""), "title": clean(m.get("ObjectName", {}).get("value", ""))[:100]}
             for t in todo:
                 f = page.get(t)
-                cache[t] = [info[f]] if f in info else []
+                if f in info: cache[t] = [info[f]]
+                elif page: cache[t] = []        # uppslaget lyckades men artikeln saknar fri bild; tomt svar = strypt, försök igen nästa gång
         except Exception as e:
             print("  bilder: kunde inte hämta:", e)
     return cache
@@ -108,7 +109,7 @@ def build(w, cache):
         if p.get("src"): st["src"] = p["src"]
         stops.append(st)
     color = GHOST_COLOR if w.get("ghost") else COLOR
-    t = {"id": w["id"], "group": w["id"], "city": w["city"], "mode": "walk", "line": "", "badge": "🚶",
+    t = {"id": w["id"], "group": w["id"], "city": w["city"], "mode": "walk", "line": "", "badge": "👻" if w.get("ghost") else "🚶",
          "label": w["title"], "title": w["title"], "title_en": w.get("title_en", w["title"]),
          "teaser": w.get("teaser", ""), "teaser_en": w.get("teaser_en", ""),
          "themes": w.get("themes", []), "tones": w.get("tones", []), "ghost": bool(w.get("ghost")), "kidsOk": bool(w.get("kids")),

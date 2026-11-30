@@ -1,0 +1,433 @@
+{
+ "id": "goteborg-walk-slottsskogen",
+ "draft": true,
+ "city": "Göteborg",
+ "title": "Slottsskogen runt",
+ "title_en": "Around Slottsskogen",
+ "teaser": "Blåvalen på museet, stjärnkikarna på berget och sälar, pingviner och älgar i stadens stora park.",
+ "teaser_en": "The blue whale at the museum, telescopes on the hill, and seals, penguins and elk in the city's great park.",
+ "pitch": "Du börjar vid parkens gamla huvudentré och kliver in hos en blåval som strandade 1865. Sedan går du upp till Sveriges enda folkobservatorium, hälsar på dovhjortar, älgar, humboldtpingviner och knubbsälar och vilar vid Stora dammen, där kvinnor i nykterhetsrörelsen öppnade kafé 1909. Allt i en park som är gratis och öppen dygnet runt.",
+ "pitch_en": "Start at the park's old main entrance and meet a blue whale that ran aground in 1865. Then climb to Sweden's only public observatory, say hello to fallow deer, elk, Humboldt penguins and harbour seals, and rest by the Big Pond, where women from the temperance movement opened a café in 1909. All in a park that is free and open day and night.",
+ "highlights": [
+  "Blåvalen på Naturhistoriska museet",
+  "Sälar, pingviner och älgar i djurparken",
+  "Sveriges enda folkobservatorium",
+  "Landskapsstugorna på Malmgårdskullarna"
+ ],
+ "highlights_en": [
+  "The blue whale at the Natural History Museum",
+  "Seals, penguins and elk in the animal park",
+  "Sweden's only public observatory",
+  "Old country cottages on the Malmgården hills"
+ ],
+ "themes": [
+  "natur",
+  "historia"
+ ],
+ "tones": [
+  "barnvänlig",
+  "upplysande",
+  "rolig"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "En torr dag, gärna på förmiddagen",
+ "best_time_en": "A dry day, ideally in the morning",
+ "start": {
+  "stop": "Linnéplatsen",
+  "note": "Spårvagn 1, 2, 6. Buss 25, 63, X2"
+ },
+ "end": {
+  "stop": "Linnéplatsen",
+  "note": "Spårvagn 1, 2, 6. Buss 25, 63, X2"
+ },
+ "points": [
+  {
+   "name": "Linnéplatsen",
+   "lat": 57.68997,
+   "lon": 11.95205,
+   "story": "Välkommen till Slottsskogen! Här vid Linnéplatsen börjar vårt varv genom stadens stora park. 137 hektar skog, ängar och dammar, gratis och öppet dygnet runt. Namnet kommer från Älvsborgs slott. I flera hundra år hörde skogen till slottet och kungen. Först 1868 fick staden marken, på villkor att den blev park. Det fanns de som ville ha ett tivoli som i Köpenhamn, men en park vann. Den skulle kännas som en svensk, uppröjd skogsbacke. Titta på gräsmattan intill. Sju färgglada betongpelare slingrar sig upp mot himlen. Skulpturen heter Gemenskap. Nu går vi uppför backen till museet.",
+   "story_en": "Welcome to Slottsskogen! Right here at Linnéplatsen we begin our loop through the city's great park: 137 hectares of woodland, meadows and ponds, free and open day and night. The name means Castle Forest, after Älvsborg Castle down by the river. For centuries this forest belonged to the castle and the king. Only in 1868 did the city get the land, on condition that it became a park. Some wanted a pleasure garden like Tivoli in Copenhagen, but the park won, designed to feel like a Swedish woodland hillside, just cleared a little. Look at the lawn next to you: seven brightly coloured concrete pillars twist up towards the sky. The sculpture is called Gemenskap, Togetherness. Now let's head up the hill to the museum.",
+   "src": [
+    "Slottsskogen",
+    "Linnéplatsen"
+   ],
+   "kids": {
+    "t": "Räkna pelarna i den färgglada skulpturen. Hur många olika färger hittar du?",
+    "t_en": "Count the pillars in the colourful sculpture. How many different colours can you find?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Kungens tillstånd 1624",
+     "t": "År 1624 bad stadens råd Gustav II Adolf om att få använda skogen. Kungen lät göteborgarna med fruar och barn roa sig här om somrarna, men bara om de inte högg ner skogen, fällde djur eller brukade ”någon annan motwillighet”.",
+     "src": "Slottsskogen",
+     "h_en": "The king's permission in 1624",
+     "t_en": "In 1624 the city council asked Gustavus Adolphus for the use of the forest. The king let the people of Gothenburg, with their wives and children, enjoy themselves here in summer, as long as they didn't fell trees, kill animals or get up to any other mischief."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Förbjudet för pigor och matroser",
+     "t": "En kungörelse från 1776 lät bara borgerskapet och ”hederligare inwånare” promenera på ett litet område. Gesäller, matroser, drängar, pigor och krögare fick bara gå på vägen genom skogen. Platsen ansågs otrygg, och namnet Slåss-skogen började dyka upp.",
+     "src": "Slottsskogen",
+     "h_en": "No maids or sailors allowed",
+     "t_en": "A proclamation of 1776 let only the burghers and more respectable residents stroll in one small area. Journeymen, sailors, farmhands, maids and innkeepers had to keep to the road through the forest. The place was thought unsafe, and people began calling it the Brawling Forest."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Entrén som gjordes om",
+     "t": "Vid parkens huvudentré låg tidigt en lång, smal träbyggnad som liknade en repslagarbana. Den användes som äggkläckningsanstalt. År 1962 byggdes entrén om: den gamla infarten i en båge försvann och blev gräsmatta och refug.",
+     "src": "Slottsskogen",
+     "h_en": "An entrance remade",
+     "t_en": "Early on, a long, narrow wooden building that looked like a ropewalk stood by the park's main entrance. It was used for hatching eggs. In 1962 the entrance was rebuilt, and the old curved driveway gave way to lawn and a traffic island."
+    }
+   ]
+  },
+  {
+   "name": "Naturhistoriska museet",
+   "lat": 57.6901,
+   "lon": 11.9495,
+   "story": "Här uppe på höjden, som förr kallades Ekebacken, ligger Naturhistoriska museet. Det invigdes i juli 1923. Därinne väntar stadens mest berömda djur: en ung blåval som strandade i Askimsviken 1865. Den kallas Malmska valen. Några gånger om året öppnar museet valen, och då kan man sitta inuti den. I samma hus står en afrikansk elefant. Konservatorn David Sjölander arbetade med den i tre år och använde 80 000 stålspikar för att hålla skinnet på plats. Titta på museets vägg. Det gula klotet är solen i en modell av solsystemet, där jorden bara är sex millimeter stor. En av planeterna möter vi snart.",
+   "story_en": "Up here on the hill once called Oak Hill stands the Natural History Museum, opened in July 1923. Inside waits the most famous animal in town: a young blue whale that ran aground in Askim Bay in 1865, known as the Malm Whale. A few times a year the museum opens the whale up, and you can actually sit inside it. In the same building stands an African elephant. The taxidermist David Sjölander spent three years on it and used 80,000 steel nails just to hold the skin in place. Now look at the museum wall. That yellow ball is the Sun, in a scale model of the solar system where the Earth is only six millimetres across. We'll meet one of the planets a little later.",
+   "src": [
+    "Göteborgs naturhistoriska museum"
+   ],
+   "kids": {
+    "t": "Hitta det gula klotet på väggen. Det är solen! I den här modellen är jorden bara sex millimeter, ungefär som en liten ärta.",
+    "t_en": "Find the yellow ball on the wall. That's the Sun! In this model the Earth is only six millimetres wide, about the size of a small pea."
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Natur vann över konst",
+     "t": "Museet grundades redan 1833 och fick två rum i Ostindiska huset. När det blev för trångt beslöt stadsfullmäktige 1914, med 46 röster mot 8, att det nya huset skulle få naturhistoria och inte konst. Arkitekt blev Ernst Torulf.",
+     "src": "Göteborgs naturhistoriska museum",
+     "h_en": "Nature beat art",
+     "t_en": "The museum was founded back in 1833, with two rooms in the East India House. When space ran out, the city council voted 46 to 8 in 1914 that the new building should hold natural history rather than art. The architect was Ernst Torulf."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Dioramor som aldrig öppnats",
+     "t": "Olof Gyllings stora dioramor visar fem svenska naturmiljöer, bland annat fågelberget på Stora Karlsö och Hornborgasjön. Det tog tio år att bygga dem. När han var klar 1923 tätade han väggarna med tjärade fogar, och förseglingen har inte brutits sedan dess.",
+     "src": "Göteborgs naturhistoriska museum",
+     "h_en": "Dioramas sealed for a century",
+     "t_en": "Olof Gylling's great dioramas show five Swedish landscapes, including the bird cliffs of Stora Karlsö and Lake Hornborga. They took ten years to make. When he finished in 1923 he sealed the walls with tarred joints, and the seal has never been broken."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "En deckare bland dioramorna",
+     "t": "Marie Hermanson har skrivit kriminalromanen Längst in i skogen, som kom 2024. Den utspelar sig 1926, mest här på museet, där en flicka som heter Alice försvinner bland dioramorna. Bokens titel kan syfta på dioramornas förvirrande djupverkan.",
+     "src": "Göteborgs naturhistoriska museum",
+     "h_en": "A mystery among the dioramas",
+     "t_en": "Marie Hermanson's crime novel Längst in i skogen, Deep in the Forest, came out in 2024. It is set in 1926, mostly here at the museum, where a girl named Alice vanishes among the dioramas. The title may hint at their dizzying illusion of depth."
+    }
+   ]
+  },
+  {
+   "name": "Plikta",
+   "lat": 57.68968,
+   "lon": 11.94599,
+   "story": "Nu är vi vid Plikta, parkens stora lekplats. Ett konstigt namn, eller hur? Ingen vet säkert var det kommer ifrån. En förklaring är så kallade plikttavlor, skyltar som förbjöd folk att spela boll eller ens gå på gräset. Historikern Robert Garellick menar att det odlades säd här före 1900, och att en skylt sa att det var vid plikt förbjudet att beträda området. Plikt betydde böter. Lustigt nog blev det just här man spelade boll. År 1905 tog idrottsklubben Wega, en kvartersklubb från Vegagatorna och Masthugget, platsen i besittning och spelade sina första fotbollsmatcher här.",
+   "story_en": "This is Plikta, the park's big playground. Odd name, isn't it? Nobody knows for sure where it comes from. One theory points to so-called fine boards, signs that banned people from playing ball or even stepping on the grass. The local historian Robert Garellick thinks grain was grown here before 1900, and that a sign warned that walking on the field was forbidden on pain of a fine. Funnily enough, this is exactly where people ended up playing ball. In 1905 the sports club Wega, a neighbourhood team from Vegagatan and Masthugget, took over the field and played its very first football matches here.",
+   "src": [
+    "Slottsskogen"
+   ],
+   "kids": {
+    "t": "Förr var det förbjudet att ens gå på gräset här. Nu får du springa, klättra och gunga så mycket du vill!",
+    "t_en": "Long ago you weren't even allowed to walk on the grass here. Now you can run, climb and swing as much as you like!"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Löparbanor på lekplatsen",
+     "t": "Wega hade också en aktiv friidrottssektion som präglade Plikta fram till 1923. År 1946 bad klubben staden att åter få använda platsen för ungdomsidrott. Efter några år fanns här löparbanor, hoppgropar och planer för fotboll och handboll, mest för skolorna.",
+     "src": "Slottsskogen",
+     "h_en": "Running tracks at the playground",
+     "t_en": "Wega also had a busy athletics section that kept Plikta lively until 1923. In 1946 the club asked the city if it could use the ground for youth sport again. A few years later there were running tracks, jumping pits and pitches for football and handball, mostly for schools."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Där Gunder Hägg sprang",
+     "t": "Friidrotten flyttade 1923 till Slottsskogsvallen i parkens södra hörn, som invigdes den 12 maj 1923 av kronprins Gustaf Adolf. Där satte Gunder Hägg världsrekord på en engelsk mil den 1 juli 1942, början på hans långa rad av världsrekord.",
+     "src": "Slottsskogsvallen",
+     "h_en": "Where Gunder Hägg ran",
+     "t_en": "In 1923 athletics moved to Slottsskogsvallen in the park's southern corner, opened on 12 May that year by Crown Prince Gustaf Adolf. There, on 1 July 1942, Gunder Hägg set a world record for the mile, the start of his famous run of world records."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Backhoppning i parken",
+     "t": "I södra delen av Slottsskogen invigdes hoppbacken Bragebacken redan 1902. Den ersattes 1924 av en ny backe med samma namn. I dag är det gamla backhoppningstornet en skidbacke, och på toppen av höjden står ett utsiktstorn i trä.",
+     "src": "Slottsskogen",
+     "h_en": "Ski jumping in the park",
+     "t_en": "Down in the south of the park, the Bragebacken ski jump opened as early as 1902. It was replaced in 1924 by a new jump with the same name. Today the old jumping hill is a ski slope, and a wooden lookout tower stands at the top of the height."
+    }
+   ]
+  },
+  {
+   "name": "Slottsskogsobservatoriet",
+   "lat": 57.69122,
+   "lon": 11.94334,
+   "story": "Nu har vi klättrat upp till Stora Utsikten, 80 meter över havet och parkens högsta punkt. Här ligger Slottsskogsobservatoriet, Sveriges enda folkobservatorium. Det betyder att det finns till för alla. På sommaren visar de solen, och resten av året natthimlen: månen, Saturnus ringar och Jupiters månar. Visningarna är gratis. Det första observatoriet här var ett träskjul på 16 kvadratmeter från 1929. Det nya huset användes första gången i november 1985, när Halleys komet kom tillbaka. Och kommer du ihåg solen på museets vägg? Här uppe ligger planeten Jupiter, i samma modell av solsystemet.",
+   "story_en": "We've climbed up to Stora Utsikten, the Great Lookout, 80 metres above sea level and the highest point in the park. Here stands the Slottsskogen Observatory, Sweden's only public observatory, which means it exists for everyone. In summer they show you the Sun, and the rest of the year the night sky: the Moon, the rings of Saturn, the moons of Jupiter. And it's free. The first observatory up here, from 1929, was a wooden shed of just 16 square metres. The new building was first used in November 1985, just as Halley's Comet came back. And remember the Sun on the museum wall? Up here is the planet Jupiter, in the very same model of the solar system.",
+   "src": [
+    "Slottsskogsobservatoriet",
+    "Slottsskogen",
+    "Göteborgs naturhistoriska museum"
+   ],
+   "kids": {
+    "t": "Leta upp planeten Jupiter här uppe. Kommer du ihåg solen på museets vägg? Så långt bort ligger Jupiter i modellen!",
+    "t_en": "Look for the planet Jupiter up here. Remember the Sun on the museum wall? That's how far away Jupiter is in the model!"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Träskjulet från 1929",
+     "t": "Tack vare en donation av Barthold Lundén 1926 kunde det första observatoriet byggas. Det invigdes den 4 september 1929, och första visningen hölls nio dagar senare. Första föreståndaren var läroverksadjunkten Otto Holmberg. Träskjulet stod kvar till sommaren 1985.",
+     "src": "Slottsskogsobservatoriet",
+     "h_en": "The wooden shed of 1929",
+     "t_en": "A donation from Barthold Lundén in 1926 paid for the first observatory. It opened on 4 September 1929, and the first public viewing came nine days later. Its first director was a schoolteacher, Otto Holmberg. The wooden shed stood until the summer of 1985."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Vattentornet Kikar'n",
+     "t": "Uppe på Stora Utsikten byggdes en vattenreservoar med vattentorn 1899. Tornet kallas i folkmun Kikar'n och står cirka 135 meter från observatoriet. Berget här är röd, sprickig göteborgsgnejs, medan den mörka slottsskogsgrönstenen tar vid lite längre västerut.",
+     "src": "Slottsskogen",
+     "h_en": "The water tower called the Spyglass",
+     "t_en": "A reservoir and water tower were built on Stora Utsikten in 1899. Locals call the tower Kikar'n, the Spyglass, and it stands about 135 metres from the observatory. The rock here is red, cracked Gothenburg gneiss, while a dark greenstone takes over a little further west."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Teleskop från Hasselblad",
+     "t": "Hösten 1969 fick observatoriet en ny linskikare, betald av Victor Hasselblad AB, och samtidigt el och telefon. Sommaren 2003 kom ett stort spegelteleskop med 30 centimeters öppning, en gåva från Erna och Victor Hasselblads stiftelse.",
+     "src": "Slottsskogsobservatoriet",
+     "h_en": "Telescopes from Hasselblad",
+     "t_en": "In autumn 1969 the observatory got a new refracting telescope paid for by the camera maker Victor Hasselblad AB, and electricity and a telephone at the same time. In summer 2003 came a large reflecting telescope with a 30-centimetre mirror, a gift from the Erna and Victor Hasselblad Foundation."
+    },
+    {
+     "k": "Historia",
+     "h": "Skålgropar från Masthugget",
+     "t": "Vid planen framför utsiktstornet ligger två stora block av gnejs. I det närmaste syns tre grunda skålgropar, i det bortre åtta. Stenarna hittades 1932 vid Vattugatan i Masthugget och flyttades hit.",
+     "src": "Slottsskogen",
+     "h_en": "Ancient cup marks from Masthugget",
+     "t_en": "By the open ground in front of the lookout tower lie two big gneiss boulders. The nearer one has three shallow cup marks carved into it, the further one eight. The stones were found in 1932 on Vattugatan in Masthugget and moved up here."
+    }
+   ]
+  },
+  {
+   "name": "Djurgårdarna",
+   "lat": 57.68655,
+   "lon": 11.93995,
+   "story": "Nu är vi framme vid djurgårdarna uppe på åsen. Platsen kallades förr Kohagen. Det första hägnet här var en hjorthage, som invigdes 1891 med tio dovhjortar från Skottland. Men hjortar i den här skogen är ingen ny idé. Redan på medeltiden hölls dovhjortar här, och 1579 hämtades nya hjortar från England, troligen för att förbättra stammen i kungens gamla park. År 1902 fick parken en ung älg i gåva. I dag går här älgar, dovhjortar och skogsren, men också gamla svenska lantraser som linderödssvin och gutefår. Slottsskogens djurpark räknas som en av de äldsta i Sverige.",
+   "story_en": "Here we are at the animal enclosures up on the ridge, a spot once known as the Cow Pasture. The first enclosure was a deer park, opened in 1891 with ten fallow deer from Scotland. But deer in this forest were nothing new. Fallow deer were kept here in the Middle Ages, and in 1579 fresh deer were brought over from England, probably to improve the herd in the king's old park. In 1902 someone gave the park a young elk. Today you'll find elk, fallow deer and forest reindeer, along with old Swedish farm breeds such as Linderöd pigs and Gute sheep. Slottsskogen's animal park is counted among the oldest in Sweden.",
+   "src": [
+    "Slottsskogen"
+   ],
+   "kids": {
+    "t": "Hur många olika djur kan du räkna i hagarna? Leta särskilt efter älgen, skogens kung.",
+    "t_en": "How many different animals can you count in the enclosures? Look out especially for the elk, king of the forest."
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Gotlandsruss sedan 1923",
+     "t": "I början av 1900-talet köptes ren och rådjur in, och alla djuren fick hus i nationalromantisk stil. Till jubileumsutställningen i Göteborg 1923 fick parken ett antal gotlandsruss, och deras ättlingar hålls fortfarande här i parken.",
+     "src": "Slottsskogen",
+     "h_en": "Gotland ponies since 1923",
+     "t_en": "In the early 1900s reindeer and roe deer were bought in, and every animal got a house in the National Romantic style. For Gothenburg's jubilee exhibition in 1923 the park received a group of Gotland ponies, and their descendants still live here."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Mannen som räknade ekar",
+     "t": "Skogens väktare kallades förr hejderidare. År 1780 räknade hejderidaren Grönbom och en löjtnant från amiralitetet till 7 268 ekar i Slottsskogen. Av dem dög 1 486 till skeppsvirke, och de flesta ekarna växte på Högåsen.",
+     "src": "Slottsskogen",
+     "h_en": "The man who counted oaks",
+     "t_en": "The forest's warden used to be called a hejderidare. In 1780 the warden Grönbom and a naval lieutenant counted 7,268 oaks in Slottsskogen. Of those, 1,486 were good enough for shipbuilding timber, and most of the oaks grew on a ridge called Högåsen."
+    },
+    {
+     "k": "Natur",
+     "h": "Bin och rhododendron",
+     "t": "Sluttningen väster om djurgårdarna röjdes 1966 och planterades med rhododendron. Det blev Azaleadalen. Det har funnits bikupor i Slottsskogen sedan åtminstone tidigt 1900-tal, och i dag har Göteborgs Biodlareförening en observationskupa i dalen.",
+     "src": "Slottsskogen",
+     "h_en": "Bees and rhododendrons",
+     "t_en": "In 1966 the slope west of the enclosures was cleared and planted with rhododendrons, creating the Azalea Valley. There have been beehives in Slottsskogen since at least the early 1900s, and today the Gothenburg beekeepers' society keeps an observation hive in the valley."
+    }
+   ]
+  },
+  {
+   "name": "Pingvindammen",
+   "lat": 57.68485,
+   "lon": 11.93676,
+   "story": "Nu står vi på åsens västra sida, vid pingvindammen. Här simmar humboldtpingviner. De kommer från Sydamerika, där de häckar längs Perus och Chiles kuster. Arten är utrotningshotad, och därför föds den upp i djurparker över hela världen. I Sverige kan du bara se dem här och i Borås djurpark. Titta hur de simmar. Precis som andra pingviner använder de magen. Huset bredvid är Fågelhuset från 1980-talet. Och ovanför dammen ligger Svanhuset, byggt redan 1897. Fram till sekelskiftet var svanarna och hjortarna de enda djuren i hela Slottsskogen.",
+   "story_en": "Now we're on the western side of the ridge, by the penguin pond. These are Humboldt penguins, from South America, where they breed along the coasts of Peru and Chile. The species is endangered, so it's bred in zoos all over the world. In Sweden you can only see them here and at Borås Zoo. Watch them swim: like other penguins, they use their bellies. The building next to the pond is the Bird House from the 1980s. And above the pond stands the Swan House, built as early as 1897. Until the turn of the century, the swans and the deer were the only animals in the whole of Slottsskogen.",
+   "src": [
+    "Humboldtpingvin",
+    "Slottsskogen"
+   ],
+   "kids": {
+    "t": "Humboldtpingvinen är bara 65–70 centimeter lång. Är du längre eller kortare än en pingvin?",
+    "t_en": "A Humboldt penguin is only 65 to 70 centimetres tall. Are you taller or shorter than a penguin?"
+   },
+   "more": [
+    {
+     "k": "Natur",
+     "h": "Uppkallad efter en havsström",
+     "t": "Humboldtpingvinen har fått sitt namn efter den kalla Humboldtströmmen där den lever, och strömmen är i sin tur uppkallad efter den tyske upptäcktsresanden Alexander von Humboldt. Pingvinen har ett slags kammar på tungan som hjälper den att hålla fast bytet.",
+     "src": "Humboldtpingvin",
+     "h_en": "Named after an ocean current",
+     "t_en": "The Humboldt penguin is named after the cold Humboldt Current where it lives, and the current in turn is named after the German explorer Alexander von Humboldt. The penguin has little ridges on its tongue that help it grip its prey."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Fågelhuset vid Säldammsbacken",
+     "t": "Fågelhuset ligger vid korsningen mellan Vedbacken och Säldammsbacken, utanför den gamla trädgårdsmästarbostaden från 1881. Det byggdes 1983–84 av Fritidsförvaltningen i Göteborg, efter ritningar av Semrén Arkitektkontor.",
+     "src": "Slottsskogen",
+     "h_en": "The Bird House on Seal Pond Hill",
+     "t_en": "The Bird House stands where Vedbacken meets Säldammsbacken, outside the old head gardener's house from 1881. It was built in 1983 and 1984 by the city's leisure department, to designs by Semrén Architects."
+    },
+    {
+     "k": "Visste du?",
+     "h": "En hotad art",
+     "t": "Humboldtpingvinen räknas som sårbar. Väderfenomenet El Niño 1982–83 gjorde att världens bestånd sjönk från omkring 20 000 till runt 5 000–6 000 fåglar. Pingvinerna bygger bo i hålor i sand eller guano och lägger två ägg per kull.",
+     "src": "Humboldtpingvin",
+     "h_en": "A species under threat",
+     "t_en": "The Humboldt penguin is classed as vulnerable. The El Niño of 1982 and 1983 cut the world population from about 20,000 birds to around 5,000 or 6,000. The penguins nest in burrows in sand or guano and lay two eggs at a time."
+    }
+   ]
+  },
+  {
+   "name": "Säldammen",
+   "lat": 57.684,
+   "lon": 11.9421,
+   "story": "Här är Säldammen, i en dal mitt på åsen. Parkens första säl kom redan 1902. Den blev genast publikens favorit, men det fanns ingen riktig damm, och den dog snart. Då erbjöd sig direktör James Keiller 1905 att betala för en säldamm. Sedan dess har dammen byggts om flera gånger, och i dag bor här knubbsälar. Knubbsälen är Bohusläns landskapsdjur och kan stanna under vattnet i en halvtimme, fast oftast dyker den bara upp igen efter fem till tio minuter. Gå sedan en bit mot Stora dammen och titta på berget. Där sitter en relief från 1905, ett minnesmärke över August Kobb, mannen som ledde arbetet när parken anlades.",
+   "story_en": "This is the Seal Pond, in a little valley in the middle of the ridge. The park's first seal arrived in 1902. It was an instant crowd favourite, but there was no proper pond, and it soon died. So in 1905 the businessman James Keiller offered to pay for a seal pond. It has been rebuilt several times since, and today it's home to harbour seals, the provincial animal of Bohuslän. A harbour seal can stay underwater for half an hour, though usually it pops back up after five to ten minutes. Then walk on a little towards the Big Pond and look at the rock face. There's a relief from 1905, a memorial to August Kobb, who led the work when the park was laid out.",
+   "src": [
+    "Slottsskogen",
+    "Knubbsäl"
+   ],
+   "kids": {
+    "t": "Håll andan när en säl dyker! Vem orkar längst, du eller sälen?",
+    "t_en": "Hold your breath when a seal dives! Who lasts longer, you or the seal?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Björnarna vid Björngårdsvillan",
+     "t": "År 1902 skänkte grosshandlare Morits Fraenkel två unga björnar till parken. De fick en inhägnad med en utsprängd grotta nära restaurangen, som därför fick heta Björngårdsvillan i folkmun. Den sista björnen i Slottsskogen, en äldre hona, dog 1931.",
+     "src": "Slottsskogen",
+     "h_en": "The bears of Björngårdsvillan",
+     "t_en": "In 1902 the merchant Morits Fraenkel gave the park two young bears. They got a fenced enclosure with a cave blasted into the rock near the restaurant, which people started calling Björngårdsvillan, the Bear Yard Villa. The last bear in Slottsskogen, an old female, died in 1931."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Barnens zoo öppnar 1971",
+     "t": "Strax ovanför Björngårdsvillan ligger Barnens zoo, som invigdes den 28 april 1971. Det kom till efter en motion i stadsfullmäktige av Harry Hjörne och bestod av åtta byggnader på ungefär 1 500 kvadratmeter. Bygget kostade omkring 400 000 kronor.",
+     "src": "Slottsskogen",
+     "h_en": "The children's zoo opens in 1971",
+     "t_en": "Just above Björngårdsvillan is Barnens zoo, the children's zoo, opened on 28 April 1971. It came about after a motion in the city council by Harry Hjörne and was made up of eight buildings on about 1,500 square metres. It cost around 400,000 kronor."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Säl-Fia, en ungdomsbok",
+     "t": "Säldammen har till och med en egen roman. Osborn Bladinis ungdomsbok Säl-Fia kom ut 1984 och utspelar sig just här vid Slottsskogens säldamm. Boken gavs ut av förlaget Opal i Bromma och illustrerades av Kenneth Derlow.",
+     "src": "Slottsskogen",
+     "h_en": "Säl-Fia, the seal-pond novel",
+     "t_en": "The Seal Pond even has its own novel. Osborn Bladini's book for young readers, Säl-Fia, came out in 1984 and is set right here by Slottsskogen's seal pond. It was published by Opal in Bromma and illustrated by Kenneth Derlow."
+    }
+   ]
+  },
+  {
+   "name": "Stora dammen och Villa Belparc",
+   "lat": 57.68332,
+   "lon": 11.947,
+   "story": "Nu är vi vid Stora dammen. Det vita huset vid stranden heter i dag Villa Belparc, men många säger fortfarande Vita bandet. Här stod först en restaurang i trä, Vinterpaviljongen. År 1909 beslöt stadsfullmäktige, med ordförandens utslagsröst, att all sprit skulle förbjudas i Slottsskogen. Den 30 april samma år startade den kvinnliga nykterhetsrörelsen Vita bandet servering här. Vintern 1936–37 byggdes det nuvarande huset, ett av Göteborgs första i funkisstil. Titta på det långa fönsterbandet som binder ihop den kubiska matsalen och kaféet med den rundade fasaden. Och tänk dig flamingor i dammen. De stod här om somrarna ända fram till 2010.",
+   "story_en": "We've reached the Big Pond. The white building on the shore is called Villa Belparc today, but plenty of people still call it Vita bandet, the White Ribbon. First there was a wooden restaurant here, the Winter Pavilion. In 1909 the city council decided, on the chairman's casting vote, to ban all spirits in Slottsskogen. On 30 April that year the women's temperance movement, the White Ribbon, started serving food here. The present building went up in the winter of 1936 and 1937, one of Gothenburg's very first in the functionalist style. See the long band of windows tying together the boxy dining room and the café with its rounded front? And picture flamingos in the pond. They spent their summers here right up until 2010.",
+   "src": [
+    "Slottsskogen"
+   ],
+   "kids": {
+    "t": "Förr stod flamingor i dammen om somrarna. Kan du stå på ett ben som en flamingo medan någon räknar till tio?",
+    "t_en": "Flamingos used to spend their summers in this pond. Can you stand on one leg like a flamingo while someone counts to ten?"
+   },
+   "more": [
+    {
+     "k": "Mat och fika",
+     "h": "Glögg på skridskoisen",
+     "t": "Vid stranden av Stora dammen stod förr Cloetta-paviljongen, ett litet trähus från Göteborgsutställningen 1891. På vintern, när folk åkte skridskor på isen, sålde man glögg och varm punsch därifrån. Mellan krigen flyttades huset till Budskär vid Särö.",
+     "src": "Slottsskogen",
+     "h_en": "Mulled wine on the ice",
+     "t_en": "The Cloetta Pavilion, a little wooden house from the 1891 Gothenburg exhibition, once stood on the shore of the Big Pond. In winter, when people went skating on the ice, it served mulled wine and hot punch. Between the wars the house was moved to Budskär, near Särö."
+    },
+    {
+     "k": "Mat och fika",
+     "h": "Lemonad och mandelmjölk 1775",
+     "t": "Den första serveringen i området nämns redan 1775. Det var en bod som sålde lemonad, mandelmjölk och viner. Den brukade öppna i maj och stängde först på sommarens sista dag. Från 1877 och fram till nykterhetsepoken 1909 hade källarmästare Ludvig Larsson alla serveringsrättigheter i parken.",
+     "src": "Slottsskogen",
+     "h_en": "Lemonade and almond milk in 1775",
+     "t_en": "The first refreshment stand in the area is mentioned as early as 1775. It was a booth selling lemonade, almond milk and wine. It usually opened in May and didn't close until the very last day of summer. From 1877 until the temperance era began in 1909, the restaurateur Ludvig Larsson held every licence to serve food and drink in the park."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Ett röse av scoutstenar",
+     "t": "Mellan Vita bandet och Hallandsstugan står ett monument över Ebbe Lieberath, den svenska scoutrörelsens fader, invigt 1959. En stor sten vilar på tre mindre, omgiven av ett röse där ungefär hundra scoutkårer har skickat in var sin ingraverad sten.",
+     "src": "Slottsskogen",
+     "h_en": "A cairn of scout stones",
+     "t_en": "Between Vita bandet and the Halland cottage stands a memorial to Ebbe Lieberath, father of the Swedish scout movement, unveiled in 1959. One big stone rests on three smaller ones, surrounded by a cairn to which around a hundred scout troops each sent an engraved stone."
+    }
+   ]
+  },
+  {
+   "name": "Smålandsstugan",
+   "lat": 57.68619,
+   "lon": 11.94877,
+   "story": "Nu är vi uppe på Malmgårdskullarna, bland landskapsstugorna. Alla husen här är ditflyttade, och idén påminner om Skansen i Stockholm. Smålandsstugan är en ryggåsstuga från 1750-talet. Smålands gille köpte den 1904 i Femsjö socken och flyttade hit den. Folk bodde i stugan ända till 1965, då bristen på moderna bekvämligheter blev för stor. Bredvid står en hög klockstapel som en gång hörde till Stockaryds gamla kyrka. Den invigdes här 1910. Runt omkring ligger fler gårdar: Dalslandsstugan, Hallandsgården och Gräfsnäsgården, där folkdansarna håller till.",
+   "story_en": "We're up on the Malmgården hills now, among the country cottages. Every house here was moved from somewhere else, a bit like Skansen in Stockholm. The Småland cottage is a ridge-roofed house from the 1750s. The Småland guild bought it in 1904 in the parish of Femsjö and moved it here. People actually lived in it until 1965, when the lack of modern comforts finally became too much. Next to it stands a tall wooden bell tower that once belonged to the old church at Stockaryd, inaugurated here in 1910. Around you are more farmhouses: the Dalsland cottage, the Halland farm and Gräfsnäsgården, where the folk dancers meet.",
+   "src": [
+    "Slottsskogen"
+   ],
+   "kids": {
+    "t": "Någon bodde i Smålandsstugan ända till 1965, utan dusch och utan modernt kök. Hur skulle du klara det?",
+    "t_en": "Someone lived in the Småland cottage until 1965, with no shower and no modern kitchen. How would you manage?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Stolsnickarnas gård",
+     "t": "Hallandsgården är från slutet av 1700-talet och kommer från Knipereds by i Lindome socken i norra Halland. Där bodde flera generationer stolsnickare. Gården flyttades hit 1946–47. Dalslandsstugan byggdes 1827 i Steneby socken och kom hit 1936.",
+     "src": "Slottsskogen",
+     "h_en": "The chairmakers' farm",
+     "t_en": "The Halland farm dates from the late 1700s and comes from the village of Knipered in Lindome, northern Halland, where generations of chairmakers lived. It was moved here in 1946 and 1947. The Dalsland cottage was built in 1827 in Steneby parish and arrived in 1936."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Gården som kom sist",
+     "t": "Gräfsnäsgården, vars äldsta delar är från 1700-talet, var den sista stugan som flyttades hit, 1968. På platsen låg från början landeriet Stora Malmgården, som 1892 fick ge plats åt Prippska villan. I dag används gården av Folkdansringen Göteborg.",
+     "src": "Slottsskogen",
+     "h_en": "The last farm to arrive",
+     "t_en": "Gräfsnäsgården, whose oldest parts date from the 1700s, was the last cottage to be moved here, in 1968. The spot was originally the country estate of Stora Malmgården, which made way for the Pripp villa in 1892. Today the farm is used by the Gothenburg folk dance association."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Parkens egen polisstation",
+     "t": "En bit härifrån står parkens gamla polisstation från 1905, ritad av Emil Billing. Den var bemannad till mitten av 1950-talet och kallades Polisvakta. År 1983 tog Göteborgs Polismäns Pensionärsförening över huset.",
+     "src": "Slottsskogen",
+     "h_en": "The park's own police station",
+     "t_en": "A short way from here stands the park's old police station from 1905, designed by Emil Billing. It was staffed until the mid-1950s and known as the Police Watch. In 1983 the Gothenburg police pensioners' association took over the building."
+    }
+   ]
+  },
+  {
+   "name": "Linnéplatsen",
+   "lat": 57.68997,
+   "lon": 11.95205,
+   "story": "Nu är vi tillbaka vid Linnéplatsen, där vi började. Vi har mött blåvalen och elefanten på museet, klättrat upp till planeten Jupiter vid observatoriet, hälsat på älgar, pingviner och sälar och tittat ut över Stora dammen. När parken fyllde hundra år i maj 1974 kom 100 000 besökare hit på en enda dag. Du är i gott sällskap. Slå dig gärna ner på gräset en stund innan du går vidare. Tack för att du gick med mig!",
+   "story_en": "And here we are, back at Linnéplatsen where we started. We've met the blue whale and the elephant at the museum, climbed up to the planet Jupiter at the observatory, said hello to elk, penguins and seals, and looked out over the Big Pond. When the park turned one hundred in May 1974, 100,000 people came here in a single day. You're in good company. Why not sit down on the grass for a while before you head off? Thanks for walking with me!",
+   "src": [
+    "Slottsskogen"
+   ],
+   "kids": {
+    "t": "Vilket djur var din favorit i dag? Rita det när du kommer hem!",
+    "t_en": "Which animal was your favourite today? Draw it when you get home!"
+   }
+  }
+ ]
+}

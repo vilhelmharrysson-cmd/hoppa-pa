@@ -1,0 +1,424 @@
+{
+ "id": "goteborg-walk-eriksberg",
+ "draft": true,
+ "city": "Göteborg",
+ "title": "Varvsstranden från Färjenäs till Lindholmen",
+ "title_en": "The shipyard shore, Färjenäs to Lindholmen",
+ "teaser": "Kyrkoruinen från det första Göteborg, den orange bockkranen och varvsarbetarnas trähus på ett gammalt borgberg.",
+ "teaser_en": "A church ruin from the very first Gothenburg, the giant orange crane, and shipyard workers' cottages on an old castle hill.",
+ "pitch": "Du börjar vid en kyrkoruin från det första Göteborg, som brann 1611, och ställer dig under Eriksbergskranen, nästan 110 meter bred. Sedan följer du kajen längs älven, kliver över bron till den gamla ön Lindholmen och går upp bland varvsarbetarnas trähus på Slottsberget, där en kungaborg låg på 1300-talet. Du slutar vid piren där varvet byggde omkring 1 100 fartyg.",
+ "pitch_en": "Start at a church ruin from the very first Gothenburg, burned down in 1611, and stand beneath the Eriksberg crane, almost 110 metres wide. Then follow the quays along the river, cross the bridge onto the old island of Lindholmen and climb among the shipyard workers' cottages on Slottsberget, where a royal castle stood in the 1300s. You finish at the pier where the yard built some 1,100 ships.",
+ "highlights": [
+  "Kyrkoruinen från Karl IX:s Göteborg",
+  "Under Eriksbergs bockkran",
+  "Trähusen på Slottsberget",
+  "Aftonstjärnan, stadens äldsta biohus"
+ ],
+ "highlights_en": [
+  "The church ruin from Charles IX's Gothenburg",
+  "Beneath the Eriksberg gantry crane",
+  "The wooden cottages on Slottsberget",
+  "Aftonstjärnan, the city's oldest cinema building"
+ ],
+ "themes": [
+  "historia",
+  "arkitektur"
+ ],
+ "tones": [
+  "upplysande",
+  "barnvänlig"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "En klar kväll, när bockkranen är upplyst",
+ "best_time_en": "A clear evening, when the crane is lit up",
+ "end": {
+  "stop": "Lindholmspiren",
+  "note": "Båt 285 (Älvsnabben) och 286 till Stenpiren i centrum"
+ },
+ "points": [
+  {
+   "name": "Kyrkoruinen på Färjenäs",
+   "lat": 57.6976,
+   "lon": 11.90472,
+   "story": "Välkommen till Färjenäs! Vi står på Kvarnberget, som förr hette Tjuvskårsberget. Härifrån går vi österut längs älven, förbi två gamla storvarv. Men först något som kanske förvånar dig. Det första Göteborg låg här. Hertig Karl, sedermera Karl IX, började 1603 planera en handelsstad här på Hisingen, och holländare fick bosätta sig på mycket förmånliga villkor. Staden växte snabbt, till ett hundratal hus, flera kyrkor och ett rådhus. Men 1611 brändes den ner av danska trupper. Här uppe på berget finns fortfarande en kyrkoruin kvar från den staden. Nästa Göteborg byggdes en bit uppströms, där det ligger i dag.",
+   "story_en": "Welcome to Färjenäs! We're standing on Kvarnberget, the Mill Hill, which used to be called Thieves' Gully Hill. From here we'll head east along the river, past two of the great old shipyards. But first, something that might surprise you. The very first Gothenburg stood right here. In 1603 Duke Charles, later King Charles IX, began planning a trading town here on Hisingen, and Dutch settlers were invited on very generous terms. The town grew fast, to around a hundred houses, several churches and a town hall. But in 1611 Danish troops burned it to the ground. Up here on the hill, a church ruin from that town still survives. The next Gothenburg was built a little way upriver, where it stands today.",
+   "src": [
+    "Färjestaden, Göteborg",
+    "Karl IX:s Göteborg"
+   ],
+   "kids": {
+    "t": "Leta upp stenarna efter kyrkan. Staden här brann för mer än 400 år sedan!",
+    "t_en": "Find the old stones of the church. The town here burned down more than 400 years ago!"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Privilegier i 53 punkter",
+     "t": "Den 14 mars 1603 fick staden tillfälliga privilegier i sju punkter, men de permanenta, i 53 punkter, skrevs under först 1607. Holländaren Cornelius Corneliusson fick i november 1603 ansvaret för att bygga upp staden. Handeln skulle ge kronan pengar till krigen mot Polen och Ryssland.",
+     "src": "Karl IX:s Göteborg",
+     "h_en": "A charter in 53 articles",
+     "t_en": "On 14 March 1603 the town got a temporary charter of seven articles, but the permanent one, with 53, wasn't signed until 1607. In November 1603 a Dutchman, Cornelius Corneliusson, was put in charge of building the town. Its trade was meant to fund the crown's wars against Poland and Russia."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Sista färjan till Klippan",
+     "t": "Namnet Färjenäs kommer av färjan som gick från ett näs här över till Klippan, nära Älvsborgs slott. Färjorna gick ända till den 1 april 1967 klockan nio, då den sista, John E. Olson, lade ut. Älvsborgsbron hade tagit över, och färjan byggdes om till containerkran.",
+     "src": "Färjestaden, Göteborg",
+     "h_en": "The last ferry to Klippan",
+     "t_en": "Färjenäs means Ferry Point, after the ferry that crossed from a headland here to Klippan, near Älvsborg Castle. The ferries ran until nine o'clock on 1 April 1967, when the last one, the John E. Olson, cast off. The new Älvsborg Bridge had taken over, and the ferry was turned into a container crane."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Färjan Bonnafröjda",
+     "t": "Först gick roddfärjor och dragfärjor här. År 1874 levererade Eriksbergs varv en ångslup med en motor på tolv hästkrafter, Färjenäsfärjan, som fick smeknamnet Bonnafröjda. Skepparen Adolf Danielsson förde den fram till 1893.",
+     "src": "Färjestaden, Göteborg",
+     "h_en": "The ferry called Bonnafröjda",
+     "t_en": "At first there were rowing ferries and cable ferries here. In 1874 the Eriksberg yard delivered a twelve-horsepower steam launch, the Färjenäs ferry, nicknamed Bonnafröjda, roughly Farmers' Delight. Its skipper, Adolf Danielsson, ran it until 1893."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Evert Taubes syster",
+     "t": "På 1930-talet låg flera villor på Kvarnberget och grannberget Strömsberget. I en av villorna på Strömsberget bodde familjen Parrow. Fru Parrow var konstnär och syster till Evert Taube. Konstnären Filip Wahlström ägde villa Gunninge vid Flemingsgatan.",
+     "src": "Färjestaden, Göteborg",
+     "h_en": "Evert Taube's sister",
+     "t_en": "In the 1930s there were several villas on Kvarnberget and on the neighbouring hill, Strömsberget. One villa on Strömsberget belonged to the Parrow family. Mrs Parrow was an artist and the sister of the beloved songwriter Evert Taube. The painter Filip Wahlström owned Villa Gunninge on Flemingsgatan."
+    }
+   ]
+  },
+  {
+   "name": "Eriksbergs bockkran",
+   "lat": 57.6975,
+   "lon": 11.90889,
+   "story": "Nu står du vid foten av Eriksbergskranen. Den orange bockkranen är drygt 70 meter hög och nästan 110 meter bred. Den stod klar sommaren 1969 och kunde lyfta 450 ton. Med den kunde varvet montera fartyg på upp till 500 000 ton i dockan intill. Kranbalken tillverkades av Nohab i Trollhättan, i åtta delar som fraktades hit på pråm. Men tio år senare var det slut. Varvskrisen kom, och 1979 levererade varvet sitt sista fartyg. Kranen fick stå kvar. Sedan 2012 är den byggnadsminne och den enda kvarvarande kranen av sitt slag i Sverige. Från början var den förresten grönmålad.",
+   "story_en": "Now you're standing at the foot of the Eriksberg crane. This orange gantry crane is over 70 metres tall and almost 110 metres wide. It was finished in the summer of 1969 and could lift 450 tonnes, which let the yard assemble ships of up to 500,000 tonnes in the dock right beside it. The great beam was made by Nohab in Trollhättan, in eight sections brought here by barge. But just ten years later it was all over. The shipyard crisis hit, and in 1979 the yard delivered its last ship. The crane was allowed to stay. Since 2012 it has been a listed monument, the only crane of its kind left in Sweden. And by the way, it was originally painted green.",
+   "src": [
+    "Eriksbergs bockkran",
+    "Eriksbergs Mekaniska Verkstad"
+   ],
+   "kids": {
+    "t": "Ställ dig under kranen och titta rakt upp. Den är nästan 110 meter bred, ungefär lika lång som en fotbollsplan!",
+    "t_en": "Stand under the crane and look straight up. It's almost 110 metres wide, about as long as a football pitch!"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Kockumskranen för en dollar",
+     "t": "Eriksbergskranen är en av få stora varvskranar i världen som inte skrotades när varven lades ner. Kranen vid Uddevallavarvet gick till skrot 1986, och Kockumskranen i Malmö såldes 2002 till Hyundai i Sydkorea för en dollar.",
+     "src": "Eriksbergs bockkran",
+     "h_en": "The Kockums crane for a dollar",
+     "t_en": "The Eriksberg crane is one of the few big shipyard cranes in the world that wasn't scrapped when the yards closed. The Uddevalla yard's crane was scrapped in 1986, and the Kockums crane in Malmö was sold to Hyundai in South Korea in 2002 for one dollar."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Bungyjump från 84 meter",
+     "t": "År 1993 gjordes bockkranen om till en utsiktsattraktion, och på sommarhalvåret kunde man dessutom hoppa bungyjump från den. Med sina 84 meter över havet var kranen då Sveriges högsta plats för bungyjump.",
+     "src": "Eriksbergs bockkran",
+     "h_en": "Bungee jumping from 84 metres",
+     "t_en": "In 1993 the crane became a lookout attraction, and in the summer months you could even bungee jump from it. At 84 metres above sea level, it was the highest bungee jump in Sweden."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Gult och grönt inuti",
+     "t": "Kranens form styrs helt av funktionen. Som byggnadsminne får den inte rivas, flyttas eller byggas om utan Länsstyrelsens tillstånd. Inte ens den invändiga färgsättningen i gult och grönt, typisk för 1960-talets industribyggen, får ändras.",
+     "src": "Eriksbergs bockkran",
+     "h_en": "Yellow and green inside",
+     "t_en": "The crane's shape is dictated entirely by its function. As a listed monument it can't be demolished, moved or altered without the county's permission. Not even the yellow and green paintwork on the inside, typical of 1960s industrial structures, may be changed."
+    },
+    {
+     "k": "Historia",
+     "h": "Dockan från 1959",
+     "t": "Kranen var en del av en stor utbyggnad av byggdockan, som hade varit i drift sedan 1959. Monteringen började i januari 1969, i mitten av maj stod stålet på plats, och efter semestern i juli togs kranen i bruk som komplement till kranarna längs dockans sidor.",
+     "src": "Eriksbergs bockkran",
+     "h_en": "The dock from 1959",
+     "t_en": "The crane was part of a big expansion of the building dock, in use since 1959. Assembly began in January 1969, the steel was in place by mid-May, and after the summer holidays in July the crane went into service alongside the cranes on either side of the dock."
+    }
+   ]
+  },
+  {
+   "name": "Eriksbergshallen",
+   "lat": 57.70134,
+   "lon": 11.91443,
+   "story": "Den stora hallen framför dig är Eriksbergshallen. Här låg Eriksbergs Mekaniska Verkstad, och i dag rymmer hallen evenemang för omkring 2 000 personer. Allt började 1850 med en liten verkstad som galvaniserade järn åt skeppsredare. 1873 levererades det första fartyget, bogserångslupen Aktiv. På 1950- och 60-talen var Eriksberg landets mest lönsamma varv. Folk kallade det Torpet, medan konkurrenten Götaverken kallades Herrgårn. När staten tog över 1975 arbetade 6 000 personer här. Den 15 juni 1979 levererades det sista fartyget, produkttankern Atland. Titta upp mot det höga huset bakom hallen. Det står där kvarnen Tre Lejons silo en gång stod.",
+   "story_en": "The huge hall in front of you is Eriksbergshallen. This was the Eriksberg engineering works, and today the hall hosts events for around 2,000 people. It all began in 1850 with a small workshop galvanising iron for shipowners. In 1873 it delivered its first vessel, a steam tug called Aktiv. In the 1950s and 60s Eriksberg was the most profitable shipyard in the country. People called it Torpet, the Cottage, while its rival Götaverken was known as Herrgårn, the Manor. When the state took over in 1975, 6,000 people worked here. On 15 June 1979 the last ship was delivered, the product tanker Atland. Now look up at the tall building behind the hall. It stands where the silo of the Three Lions mill once rose.",
+   "src": [
+    "Eriksbergshallen",
+    "Eriksbergs Mekaniska Verkstad",
+    "Juvelkvarnen"
+   ],
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Broström tar över 1915",
+     "t": "Fram till 1910-talet var Eriksberg det minsta av stadens tre varv. År 1915 köpte redaren Dan Broström aktiemajoriteten för 1,2 miljoner kronor. Samma år byggdes två stapelbäddar i betong och Göteborgs första flytdocka. Den 3 maj 1927 härjades varvet svårt av en brand.",
+     "src": "Eriksbergs Mekaniska Verkstad",
+     "h_en": "Broström takes over in 1915",
+     "t_en": "Until the 1910s Eriksberg was the smallest of the city's three shipyards. In 1915 the shipowner Dan Broström bought a majority stake for 1.2 million kronor. That same year two concrete slipways were built, along with Gothenburg's first floating dock. On 3 May 1927 a fire badly damaged the yard."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Tankfartyg på 460 000 ton",
+     "t": "I mitten av 1950-talet, när tankfartygen närmade sig 40 000 dödviktston, trodde många att gränsen var nådd. Eriksberg byggde till slut tankfartyg på 460 000 dödviktston i mitten av 1970-talet. Rekordåret 1974 sjösattes sammanlagt 821 840 dödviktston.",
+     "src": "Eriksbergs Mekaniska Verkstad",
+     "h_en": "Tankers of 460,000 tonnes",
+     "t_en": "In the mid-1950s, as tankers approached 40,000 deadweight tonnes, many thought that was the limit. By the mid-1970s Eriksberg was building tankers of 460,000 tonnes. In the record year of 1974 the yard launched a total of 821,840 deadweight tonnes."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Kvarnen Tre Lejon",
+     "t": "På berget bakom varvet låg spannmålskvarnen Tre Lejon, i dag kallad Juvelkvarnen. Den togs i drift 1915 och ägdes från 1925 av KF, tills den lades ned 2001. Kvarnen blev bostäder, och 2018 revs silon. I dess ställe kom höghuset Kronjuvelen, 80 meter högt.",
+     "src": "Juvelkvarnen",
+     "h_en": "The Three Lions mill",
+     "t_en": "On the hill behind the yard stood the Three Lions grain mill, now called Juvelkvarnen, the Jewel Mill. It started up in 1915 and was owned from 1925 by the Swedish co-op until it closed in 2001. The mill became flats, and in 2018 the silo came down, replaced by the 80-metre Kronjuvelen tower."
+    }
+   ]
+  },
+  {
+   "name": "Sörhallskajen",
+   "lat": 57.7027,
+   "lon": 11.9217,
+   "story": "Vi följer kajen österut. Berget till vänster är Sörhallsberget, ungefär 35 meter högt. Det har fått sitt namn efter egendomen Sörhallen, eller Sandviken, från 1700-talet. Här låg sillmagasin, salterier, ett trankokeri och lastbryggor. Tänk dig doften när sillen kokades till tran! Egendomen ägdes av köpmannen Hans Jacob Backman, och utanför pålverket låg segelsällskapet Fram med sina båtar. Men den 15 juni 1897 brann hela anläggningen ner i en storbrand. Längre fram svänger kajen in längs en hamnbassäng. På andra sidan inloppet låg förr Lundby Mekaniska Verkstad.",
+   "story_en": "Let's follow the quay east. The hill on your left is Sörhallsberget, about 35 metres high. It's named after an 18th-century estate called Sörhallen, or Sandviken. Down here were herring stores, salting houses, a train-oil boilery and loading jetties. Imagine the smell when the herring was boiled down for oil! The estate belonged to a Gothenburg merchant, Hans Jacob Backman, and the Fram sailing club moored its boats just off the wooden piling. Then, on 15 June 1897, a great fire burned the whole place to ashes. Up ahead the quay turns in along a harbour basin. On the far side of its entrance stood another engineering works, Lundby Mekaniska Verkstad.",
+   "src": [
+    "Sannegårdshamnen"
+   ],
+   "kids": {
+    "t": "Här kokade man sill till tran för länge sedan. Hur tror du att det luktade? Hålla för näsan eller inte?",
+    "t_en": "Long ago people boiled herring into oil right here. What do you think it smelled like? Would you hold your nose?"
+   },
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "Kvarnens brygga i älven",
+     "t": "När kvarnen Tre Lejon byggdes fanns ingen kaj längs älvstranden. I stället byggdes en brygga rakt ut i älven, helt i trä, med omkring 600 grova furupålar. På bryggan stod en pneumatisk elevator som kunde suga upp 80 ton spannmål i timmen direkt ur fartygen.",
+     "src": "Juvelkvarnen",
+     "h_en": "The mill's pier in the river",
+     "t_en": "When the Three Lions mill was built there was no quay along the riverbank. So a pier was built straight out into the river, entirely of timber, on around 600 thick pine piles. On it stood a pneumatic elevator that could suck 80 tonnes of grain an hour straight out of a ship's hold."
+    },
+    {
+     "k": "Visste du?",
+     "h": "500 ton mjöl om dygnet",
+     "t": "Kvarnen kunde lagra 4 000 ton spannmål och mala 500 ton per dygn. Den byggdes av byggmästaren Lars Hansson från Arvika efter ritningar av arkitekten Per Lennart Håkanson. Den kostade 1,3 miljoner kronor, cirka 100 000 mer än beräknat på grund av första världskriget.",
+     "src": "Juvelkvarnen",
+     "h_en": "500 tonnes of grain a day",
+     "t_en": "The mill could store 4,000 tonnes of grain and grind 500 tonnes a day. It was built by a master builder from Arvika, Lars Hansson, to designs by the architect Per Lennart Håkanson. It cost 1.3 million kronor, about 100,000 more than planned because of rising prices during the First World War."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Från kvarn till 200 bostäder",
+     "t": "Byggbolaget JM köpte området år 2000. Från 2004 byggdes kvarnen och silobyggnaden Mjölner om till bostäder, och ett nytt hus, Tre Lejon, byggdes intill. Kvarnen fick 59 lägenheter och Magasinet 108. Totalt blev det 200 nya hem.",
+     "src": "Juvelkvarnen",
+     "h_en": "From mill to 200 homes",
+     "t_en": "The builder JM bought the site in 2000. From 2004 the mill and the silo building Mjölner were converted into flats, and a new block called Tre Lejon went up next door. The mill got 59 flats and the old warehouse 108. In all, 200 new homes were created."
+    }
+   ]
+  },
+  {
+   "name": "Sannegårdshamnen",
+   "lat": 57.70497,
+   "lon": 11.9253,
+   "story": "Nu står vi vid Sannegårdsbron, över Sannegårdshamnen. Hamnen invigdes den 17 januari 1914 och är nästan 700 meter lång. Här hanterades kol och koks, senare containrar och salt. I dag ligger fritidsbåtar vid bryggorna. Men vattnet här är äldre än hamnen. Bassängen är en rest av Kvillen, kanalen som en gång gjorde Lindholmen till en ö. Ön var bevuxen med lindar, därav namnet, och ända till 1855 var den skild från Hisingen. När vi går över bron kliver vi alltså ut på den gamla holmen. Och bron är inte helt fast. En liten del av den är en klaffbro, så att segelbåtar kan ta sig in och ut.",
+   "story_en": "We're at the Sannegården Bridge, spanning Sannegården harbour. The harbour opened on 17 January 1914 and is almost 700 metres long. Coal and coke were handled here, later containers and salt. Today pleasure boats line the jetties. But the water here is older than the harbour. The basin is what's left of the Kvillen, the channel that once made Lindholmen an island. The island was covered in lime trees, hence the name, Lime Islet, and until 1855 it was cut off from Hisingen. So when we cross this bridge, we're stepping onto the old island. And the bridge isn't entirely fixed. One small section is a drawbridge, so sailing boats can get in and out.",
+   "src": [
+    "Sannegårdshamnen",
+    "Lindholmen, Göteborg"
+   ],
+   "kids": {
+    "t": "Leta efter klaffbron, den lilla del av bron som kan fällas upp för segelbåtar. Kan du se var den börjar och slutar?",
+    "t_en": "Look for the drawbridge, the little part of the bridge that can be raised for sailing boats. Can you spot where it starts and ends?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Hamnbanan kom 1914",
+     "t": "Samtidigt som hamnen byggdes lät staden anlägga en industri- och hamnjärnväg, Hamnbanan. Den öppnade för trafik 1914, från Tingstads municipalsamhälle till Sannegården. Samma år drogs också ett industrispår från Sannegårdens station till den nya kvarnen.",
+     "src": "Juvelkvarnen",
+     "h_en": "The harbour railway arrives",
+     "t_en": "While the harbour was being built, the city also laid an industrial and harbour railway, Hamnbanan. It opened in 1914, running from Tingstad to Sannegården. That same year a siding was laid from Sannegården station to the new grain mill."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Kajskjul 146",
+     "t": "På 1960-talet gjordes hamnens östra sida om till en hamn för styckegods. Kajskjul 146 byggdes 1963, med en lageryta på cirka 1 500 kvadratmeter. Samma år blev också den första etappen av nya lagringsytor norr om Ceresgatan klar.",
+     "src": "Sannegårdshamnen",
+     "h_en": "Quay shed 146",
+     "t_en": "In the 1960s the harbour's eastern side was turned into a general cargo port. Quay shed 146 went up in 1963, with about 1,500 square metres of storage. The first stage of new storage yards north of Ceresgatan was finished the same year."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Inte samma som Kvillebäcken",
+     "t": "Kanalen runt holmen hette Kvillen, och den ska inte förväxlas med Kvillebäcken, som rinner strax österut. Kanalen fanns kvar, helt eller delvis, åtminstone till 1864. Sannegårdshamnen är det som återstår av den i dag.",
+     "src": "Lindholmen, Göteborg",
+     "h_en": "Not the same as Kvillebäcken",
+     "t_en": "The channel around the islet was called the Kvillen, not to be confused with the Kvillebäcken stream just to the east. The channel survived, in whole or in part, until at least 1864. Sannegården harbour is what remains of it today."
+    }
+   ]
+  },
+  {
+   "name": "Slottsberget",
+   "lat": 57.70472,
+   "lon": 11.93083,
+   "story": "Välkommen upp på Slottsberget. Här låg en gång en kungaborg. År 1333 daterade kung Magnus Eriksson ett brev på ”vår befästa Lindholmen”. Borgen fanns här sedan åtminstone 1250, och den gavs som morgongåva till drottning Blanka. Men 1410 var den så förfallen att ingen kunde bo där. Under 1870-talet byggde varvsarbetarna sina små trähus här uppe, helt utan stadsplan, nästan som ett fiskeläge i Bohuslän. På 1960-talet ville varvet spränga bort hela berget för att bygga en ny torrdocka. Det blev protester, och Evert Taube var en av dem som engagerade sig. Till slut var det varvskrisen som räddade berget.",
+   "story_en": "Welcome up onto Slottsberget, Castle Hill. A royal castle once stood here. In 1333 King Magnus Eriksson dated a letter at \"our fortified Lindholmen\". The castle had been here since at least 1250, and it was given to Queen Blanche as a morning gift on her marriage. But by 1410 it was so run down that nobody could live in it. In the 1870s the shipyard workers built their little wooden houses up here, with no town plan at all, almost like a fishing village in Bohuslän. In the 1960s the shipyard wanted to blast away the entire hill to make room for a new dry dock. People protested, the songwriter Evert Taube among them. In the end it was the shipyard crisis that saved the hill.",
+   "src": [
+    "Slottsberget",
+    "Lindholmen, Göteborg"
+   ],
+   "kids": {
+    "t": "Borgen är helt borta i dag. Blunda och tänk dig torn och murar här uppe. Hur såg din borg ut?",
+    "t_en": "The castle is completely gone today. Close your eyes and imagine towers and walls up here. What does your castle look like?"
+   },
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "Fyra rum för 60 kronor",
+     "t": "När varven lagts ner fick konstnärer, studenter och allt färre varvsarbetare bo kvar på berget. Fyra rum och kök, utan vatten och avlopp, kostade 60 kronor i månaden. På 1980-talet kunde husen köpas billigt med tomträtt, och det dyraste gick för 75 000 kronor.",
+     "src": "Slottsberget",
+     "h_en": "Four rooms for 60 kronor",
+     "t_en": "Once the yards had closed, artists, students and a dwindling number of shipyard workers were allowed to stay on the hill. Four rooms and a kitchen, with no running water or drains, cost 60 kronor a month. In the 1980s the houses could be bought cheaply on leasehold, the dearest for 75,000 kronor."
+    },
+    {
+     "k": "Historia",
+     "h": "Nära 800 varvsarbetare",
+     "t": "Lindholmens varv blomstrade under 1870-talets högkonjunktur. Antalet arbetare steg till nära 800, och omsättningen var 1,5 miljoner kronor. Det var just då som de flesta av arbetarbostäderna här på Slottsberget byggdes.",
+     "src": "Lindholmens varv",
+     "h_en": "Nearly 800 shipyard workers",
+     "t_en": "The Lindholmen yard boomed in the 1870s. Its workforce grew to nearly 800, with a turnover of 1.5 million kronor. That was exactly when most of the workers' houses here on Slottsberget were built."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Bönder fick det mesta",
+     "t": "År 1844 gick bolaget som ägde Lindholmens säteri i konkurs, och egendomen ropades in av handelshuset Mattsson & Braunes. Nästan allt, 31 av 32 delar, gick genast vidare till två storbönder som fortsatte med jordbruk. På den lilla del som blev kvar växte varvet upp.",
+     "src": "Lindholmens varv",
+     "h_en": "Farmers got most of it",
+     "t_en": "In 1844 the company that owned the Lindholmen manor went bankrupt, and the estate was bought at auction by the trading house Mattsson & Braunes. Almost all of it, 31 parts out of 32, went straight on to two big farmers who kept farming. The shipyard grew up on the small piece that was left."
+    }
+   ]
+  },
+  {
+   "name": "Aftonstjärnan",
+   "lat": 57.70695,
+   "lon": 11.93274,
+   "story": "Huset här på hörnet heter Aftonstjärnan. Det byggdes av en nykterhetsklubb med samma namn. Deras första samlingslokal brann ner i juni 1902, och den 1 mars 1903 invigdes det här huset, som ett Folkets hus. Från 1915 hyrdes en av salarna ut för film. Det gör Aftonstjärnan till det äldsta hus i Göteborg där man fortfarande visar film. Men det var nära att försvinna. På 1940-talet blev det karamellkokeri, sedan lager, och i mitten av 1980-talet var det nästan rivningsfärdigt. En nybildad förening rustade upp det, och 1994 visades Cinema Paradiso på nyinvigningen. Titta på bostadsdelen: sten nertill och trä upptill.",
+   "story_en": "The building on this corner is called Aftonstjärnan, the Evening Star. It was built by a temperance club of the same name. Their first meeting hall burned down in June 1902, and on 1 March 1903 this building opened as a people's hall. From 1915 one of its halls was rented out for showing films, which makes Aftonstjärnan the oldest building in Gothenburg that still shows films. But it very nearly disappeared. In the 1940s it became a sweet factory, then a warehouse, and by the mid-1980s it was almost ready for demolition. A newly formed society restored it, and when it reopened in 1994 the first film was Cinema Paradiso. Look at the housing wing: stone below, timber above.",
+   "src": [
+    "Aftonstjärnan (teater)"
+   ],
+   "kids": {
+    "t": "Här har man visat film sedan 1915, i över hundra år. Vilken film skulle du vilja se här?",
+    "t_en": "Films have been shown here since 1915, for more than a hundred years. Which film would you like to watch here?"
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Två hus i vinkel",
+     "t": "Aftonstjärnan består av två huskroppar i vinkel vid hörnet av Gjutaregatan och Plåtslagaregatan. Bostadsdelen är ett landshövdingehus med nästan triangulär planform. Föreningshuset är helt av tegel, med slätputsad fasad och spritputsad bottenvåning.",
+     "src": "Aftonstjärnan (teater)",
+     "h_en": "Two buildings at an angle",
+     "t_en": "Aftonstjärnan is made up of two wings set at an angle on the corner of Gjutaregatan and Plåtslagaregatan, Founders' Street and Platers' Street. The housing wing is a stone-and-timber landshövdingehus with an almost triangular footprint. The hall itself is brick, smooth-rendered above a roughcast ground floor."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Biografen Loppis och Kent Andersson",
+     "t": "Den gamla biografen i området hette Loppis, och den låg i Aftonstjärnans hus. Långt senare, åren 1996–2004, använde dramatikern Kent Andersson huset som teaterscen för sina årliga, nyskrivna revyer.",
+     "src": "Aftonstjärnan (teater)",
+     "h_en": "The Loppis cinema and Kent Andersson",
+     "t_en": "The neighbourhood's old cinema was called Loppis, and it was housed right here in Aftonstjärnan. Much later, from 1996 to 2004, the playwright Kent Andersson used the building as the stage for his newly written revue each year."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Byggnadsminne sedan 1995",
+     "t": "Tillsammans med det kommunala Bostadsbolaget rustade föreningen tillbaka huset till dess ursprungliga utseende. Den 20 mars 1995 blev Aftonstjärnan byggnadsminne, och under 2000-talet anpassades lokalerna för personer med funktionsnedsättning.",
+     "src": "Aftonstjärnan (teater)",
+     "h_en": "Listed since 1995",
+     "t_en": "Together with the city housing company Bostadsbolaget, the society restored the building to how it first looked. On 20 March 1995 Aftonstjärnan became a listed building, and in the 2000s the halls were made accessible for disabled visitors."
+    }
+   ]
+  },
+  {
+   "name": "Backa teater",
+   "lat": 57.70592,
+   "lon": 11.93604,
+   "story": "Den gamla industribyggnaden här är Backa teater. Förr var det en plåtverkstad. I dag är det en av Sveriges ledande teatrar för barn och unga. Teatern föddes 1978, när Eva Bergman och Ulf Dohlsten grundade Skolteaterensemblen på initiativ av Göteborgs stadsteater. De hade ingen egen scen i början och spelade ofta i Backa kulturhus. Det är därför den heter Backa teater, fast den ligger på Lindholmen. År 1989 flyttade ensemblen in i en gammal bultfabrik vid Backaplan, och hösten 2007 kom den hit. Teatern har alltså vandrat från fabrik till verkstad. Där det förr hamrades plåt spelas nu teater för barn och unga.",
+   "story_en": "This old industrial building is Backa Teater. It used to be a sheet-metal workshop; today it's one of Sweden's leading theatres for children and young people. It was born in 1978, when Eva Bergman and Ulf Dohlsten founded a school theatre company at the suggestion of Gothenburg's city theatre. At first they had no stage of their own and often performed at the Backa arts centre. That's why it's called Backa Teater, even though it's here on Lindholmen. In 1989 the company moved into an old bolt factory near Backaplan, and in autumn 2007 it came here. So the theatre has wandered from factory to workshop. Where sheet metal was once hammered, children and teenagers now come to see plays.",
+   "src": [
+    "Backa teater"
+   ],
+   "kids": {
+    "t": "Om du fick sätta upp en pjäs om varvet, vad skulle den handla om? Vem skulle spela kranen?",
+    "t_en": "If you could put on a play about the shipyard, what would it be about? Who would play the crane?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Nationalscen i tre år",
+     "t": "År 1997 utsåg regeringen Backa teater till nationell scen för barn och ungdom under tre år. Teatern är en konstnärligt fristående del av Göteborgs stadsteater och har bara haft ett fåtal konstnärliga ledare sedan starten.",
+     "src": "Backa teater",
+     "h_en": "National stage for three years",
+     "t_en": "In 1997 the government named Backa Teater the national stage for children and young people for three years. The theatre is an artistically independent part of Gothenburg's city theatre and has had only a handful of artistic directors since it began."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Fyra konstnärliga ledare",
+     "t": "Grundaren Eva Bergman ledde teatern från 1979 till 2001. Därefter tog Alexander Öberg över fram till 2006 och Mattias Andersson mellan 2006 och 2020. Sedan 2020 är Lars Melin konstnärlig ledare.",
+     "src": "Backa teater",
+     "h_en": "Four artistic directors",
+     "t_en": "The founder, Eva Bergman, led the theatre from 1979 to 2001. Alexander Öberg then took over until 2006, followed by Mattias Andersson from 2006 to 2020. Since 2020 the artistic director has been Lars Melin."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Från varv till campus",
+     "t": "Runt teatern ligger i dag Lindholmen Science Park, med omkring 275 företag och 9 000 anställda. Här samarbetar Chalmers, Göteborgs universitet och IT-universitetet med företag som Volvo Cars, Ericsson och SVT, inom mobilt internet, fordon och media.",
+     "src": "Lindholmen Science Park",
+     "h_en": "From shipyard to campus",
+     "t_en": "Around the theatre today is Lindholmen Science Park, with about 275 companies and 9,000 employees. Here Chalmers, the University of Gothenburg and the IT University work with companies such as Volvo Cars, Ericsson and SVT on mobile internet, vehicles and media."
+    }
+   ]
+  },
+  {
+   "name": "Lindholmspiren",
+   "lat": 57.70555,
+   "lon": 11.93973,
+   "story": "Nu är vi framme vid Lindholmspiren, vid vattnet där Lindholmens varv låg. Allt började 1844, när handelshuset Mattsson & Braunes köpte marken. Svärsonen Theodor Wilhelm Tranchell förstod att en muddrad älvstrand skulle passa för ett varv. Det första fartyget, briggen Aurora, sjösattes 1848. Fram till 1976 levererade varvet omkring 1 100 fartyg, och 1890 var det Göteborgs största företag, med 1 426 anställda. Det sista fartyget byggdes här 1974. I dag ser du kontor, skolor och Karlatornet, Sveriges högsta hus. Vi har gått från det första Göteborg, under kranen och upp på borgberget. Tack för att du gick med mig!",
+   "story_en": "And here we are at Lindholmspiren, by the water where the Lindholmen shipyard once stood. It all began in 1844, when the trading house Mattsson & Braunes bought the land. A son-in-law, Theodor Wilhelm Tranchell, realised that a dredged riverbank would be perfect for a shipyard. The first vessel, the brig Aurora, was launched in 1848. By 1976 the yard had delivered around 1,100 ships, and in 1890 it was Gothenburg's biggest employer, with 1,426 people. The last ship was built here in 1974. Today you see offices, schools and Karlatornet, the tallest building in Sweden. We've walked from the very first Gothenburg, under the great crane and up the castle hill. Thanks for walking with me!",
+   "src": [
+    "Lindholmens varv",
+    "Lindholmen, Göteborg"
+   ],
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Pansarbåten och kungen",
+     "t": "Under lång tid var flottan varvets storkund. Den 29 mars 1898 sjösattes pansarbåten Niord här, i närvaro av kung Oscar II. Redan på 1880-talet räknades Lindholmen som landets förnämsta varv, med ett produktionsvärde dubbelt så stort som Götaverkens.",
+     "src": "Lindholmens varv",
+     "h_en": "The armoured ship and the king",
+     "t_en": "For a long time the navy was the yard's biggest customer. On 29 March 1898 the coastal defence ship Niord was launched here, with King Oscar II looking on. Already in the 1880s Lindholmen was counted as the finest shipyard in the country, with output worth twice that of Götaverken."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Tankfartyg till Kaspiska havet",
+     "t": "Teknikchefen Sven Almqvist skaffade order genom sina kontakter med Ludvig Nobel i Ryssland. På 1880-talet byggde Lindholmen tankfartyg för olja på Kaspiska havet och Volga, och under flera år arbetade över 1 000 personer på varvet.",
+     "src": "Lindholmens varv",
+     "h_en": "Tankers for the Caspian Sea",
+     "t_en": "The technical director, Sven Almqvist, won orders through his contacts with Ludvig Nobel in Russia. In the 1880s Lindholmen built oil tankers for the Caspian Sea and the Volga, and for several years more than 1,000 people worked at the yard."
+    },
+    {
+     "k": "Historia",
+     "h": "Från 1 426 till 40",
+     "t": "När moderbolaget Motala Verkstad gick i konkurs 1891 stoppades driften i över ett år. Året innan hade varvet haft 1 426 anställda, men i slutet av 1891 hade så många fått gå att bara 40 var kvar i arbete.",
+     "src": "Lindholmens varv",
+     "h_en": "From 1,426 to 40",
+     "t_en": "When the parent company, Motala Verkstad, went bankrupt in 1891, work stopped for more than a year. The year before, the yard had employed 1,426 people. By the end of 1891 so many had been let go that only 40 were still working."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Sveriges största tågfärja",
+     "t": "År 1910 levererade Lindholmen tågfärjan Konung Gustaf V för Statens Järnvägar, för linjen Trelleborg–Sassnitz. Det specialkonstruerade fartyget på 3 000 ton var det dittills största som byggts i Sverige.",
+     "src": "Lindholmens varv",
+     "h_en": "Sweden's biggest train ferry",
+     "t_en": "In 1910 Lindholmen delivered the train ferry Konung Gustaf V to the Swedish State Railways for the Trelleborg to Sassnitz route. The purpose-built 3,000-tonne ship was the largest yet built in Sweden."
+    }
+   ]
+  }
+ ]
+}

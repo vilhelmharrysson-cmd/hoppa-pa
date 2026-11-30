@@ -1,0 +1,473 @@
+{
+ "id": "goteborg-walk-vallgraven",
+ "draft": true,
+ "city": "Göteborg",
+ "title": "Inom vallgraven och Avenyn",
+ "title_en": "Inside the Moat and up the Avenue",
+ "teaser": "Från skeppet på Stenpiren förbi kanonförrådet, Ostindiska huset och kungen som pekar, över vallgraven och uppför Avenyn till Poseidon.",
+ "teaser_en": "From the ship on the Stone Pier past the old arsenal, the East India House and the pointing king, across the moat and up the Avenue to Poseidon.",
+ "pitch": "Börja vid skeppet Kalmar Nyckel på Stenpiren och gå in i den gamla staden innanför vallgraven: Kronhusets pelarlösa sal, Ostindiska kompaniets hus vid kanalen och kungen som pekar ut var Göteborg ska ligga. Smaka dig fram i Saluhallen, möt Kopparmärra och Storan, och promenera sedan uppför Avenyn till Poseidon på Götaplatsen.",
+ "pitch_en": "Start at the sailing ship Kalmar Nyckel on the Stone Pier and step into the old town inside the moat: the pillarless hall of Kronhuset, the East India Company's house on the canal and the king pointing out where Gothenburg should stand. Graze your way through the Market Hall, meet the Copper Mare and the Grand Theatre, then stroll up the Avenue to Poseidon on Götaplatsen.",
+ "highlights": [
+  "Ostindiska huset vid Stora Hamnkanalen",
+  "Kungen som pekar på Gustaf Adolfs torg",
+  "Stora Saluhallen från 1889",
+  "Poseidon på Götaplatsen"
+ ],
+ "highlights_en": [
+  "The East India House on the Great Harbour Canal",
+  "The pointing king on Gustaf Adolfs torg",
+  "The 1889 Market Hall",
+  "Poseidon on Götaplatsen"
+ ],
+ "themes": [
+  "historia",
+  "arkitektur",
+  "mat",
+  "konst"
+ ],
+ "tones": [
+  "upplysande",
+  "rolig",
+  "barnvänlig"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "En förmiddag på vardagen, när Saluhallen är öppen",
+ "best_time_en": "A weekday morning, when the Market Hall is open",
+ "start": {
+  "stop": "Stenpiren",
+  "note": "Spårvagn 1, 11. Buss 61, 114, X2, X5, X6. Båt 285, 286, 287"
+ },
+ "end": {
+  "stop": "Götaplatsen",
+  "note": "Buss 18, 60"
+ },
+ "points": [
+  {
+   "name": "Stenpiren och Delawaremonumentet",
+   "lat": 57.70641,
+   "lon": 11.95665,
+   "story": "Välkommen till Stenpiren! Härifrån går vi genom gamla Göteborg innanför vallgraven och sedan hela vägen uppför Avenyn till Götaplatsen. Piren byggdes av sten 1844 och 1845. Förut låg här en smal träbrygga, en av stadens första kajer, och härifrån gick alla skärgårdsbåtar. Titta på den höga pelaren med ett skepp i fulla segel högst upp. Det är Delawaremonumentet av Carl Milles. Skeppet heter Kalmar Nyckel, och monumentet minns kolonin Nya Sverige i Nordamerika. Originalet står i Wilmington i USA. Den här kopian i brons har stått här sedan 1958. Nu går vi in mot staden.",
+   "story_en": "Welcome to Stenpiren, the Stone Pier! From here we'll wander through old Gothenburg inside the moat, then all the way up the Avenue to Götaplatsen. The pier was built in stone in 1844 and 1845. Before that there was a narrow wooden jetty here, one of the city's very first quays, and every boat to the archipelago left from this spot. Look at the tall column with a ship in full sail on top. That's the Delaware Monument by Carl Milles. The ship is the Kalmar Nyckel, and the monument remembers New Sweden, the Swedish colony in North America. The original stands in Wilmington in the United States. This bronze copy has been here since 1958. Right, let's head into town.",
+   "src": [
+    "Stenpiren",
+    "Delawaremonumentet"
+   ],
+   "kids": {
+    "t": "Titta högst upp på pelaren. Åt vilket håll pekar skeppets för? Mot väster, mot Amerika.",
+    "t_en": "Look right up at the top of the column. Which way is the ship pointing? West, towards America."
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Avtäckt inför en president",
+     "t": "Originalet avtäcktes i Wilmington den 27 juni 1938, när det var 300 år sedan Nya Sverige grundades. Kronprins Gustav Adolf, kronprinsessan Louise och prins Bertil var där, liksom USA:s president Franklin D. Roosevelt. Monumentet bekostades genom en stor insamling.",
+     "src": "Delawaremonumentet",
+     "h_en": "Unveiled before a president",
+     "t_en": "The original was unveiled in Wilmington on 27 June 1938, 300 years after New Sweden was founded. Crown Prince Gustaf Adolf, Crown Princess Louise and Prince Bertil were there, and so was President Franklin D. Roosevelt. It was paid for by a large public collection."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Tjugo år i packlårar",
+     "t": "Kopian beställdes av Kooperativa förbundet, som köpte Milles gipsmodell för 15 000 kronor och lät gjuta den i brons för 35 000. Den skulle stå på Kvarnholmen vid inloppet till Stockholm. I stället blev den liggande i sina packlårar i 20 år, tills en medlem av Delawares historiska sällskap föreslog Göteborg.",
+     "src": "Delawaremonumentet",
+     "h_en": "Twenty years in packing crates",
+     "t_en": "The copy was ordered by the Swedish Cooperative Union, which bought Milles' plaster model for 15,000 kronor and had it cast in bronze for 35,000. It was meant for Kvarnholmen at the entrance to Stockholm. Instead it lay in its crates for 20 years, until a member of the Delaware Historical Society suggested Gothenburg."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Piren som kapades",
+     "t": "År 1900 var Stenpiren 151 meter lång. När Götaverken 1973 behövde mer svängrum vid sin flytdocka, och segelrännan måste flyttas, kapades piren med 42 meter. Dess kajlängd i dag är 215 meter, och vattnet är tre till sex meter djupt.",
+     "src": "Stenpiren",
+     "h_en": "The pier that was cut short",
+     "t_en": "In 1900 the pier was 151 metres long. In 1973 the Götaverken shipyard needed more room to turn ships at its floating dock, and the shipping lane had to move, so 42 metres were cut off the pier. Today it has 215 metres of quay, in water three to six metres deep."
+    },
+    {
+     "k": "Visste du?",
+     "h": "En röd lykta för vandrare",
+     "t": "År 1893 föreslogs en lanterna med rött sken längst ut på piren. Den skulle lysa åt alla håll och varna fotgängare på piren. Ångbåtarnas befälhavare hade dessutom ständigt klagat över hur svårt det var att hitta rätt när de kom in om natten.",
+     "src": "Stenpiren",
+     "h_en": "A red lantern for walkers",
+     "t_en": "In 1893 someone proposed a red lantern at the end of the pier, shining in every direction to warn people walking out along it. Steamship captains had also been complaining endlessly about how hard it was to find their berths when they came in at night."
+    }
+   ]
+  },
+  {
+   "name": "Kronhuset",
+   "lat": 57.70786,
+   "lon": 11.96356,
+   "story": "Här ligger Kronhuset, det stora röda tegelhuset. Det byggdes mellan 1643 och 1654 som stadens tyghus, ett förråd för kanoner, vapen och spannmål. Det första teglet beställdes från Holland. Titta på väggarna. Ser du de kraftiga strävpelarna? Det finns tjugoåtta. De behövs, för den stora salen i bottenvåningen har inga bärande pelare alls. Våningarna ovanför hänger i takstolen, som vilar på murarna. Och salen har varit kyrka. Från 1680 samlades stadens soldater här till gudstjänst. Den sista hölls den 25 mars 1898, när regementena hade flyttat från staden.",
+   "story_en": "This is Kronhuset, the Crown House, the big red-brick building. It went up between 1643 and 1654 as the city's arsenal, a store for cannons, weapons and grain. The first bricks were ordered from Holland. Have a look at the walls. See those heavy buttresses? There are twenty-eight of them. They're needed, because the great hall on the ground floor has no supporting pillars at all. The floors above actually hang from the roof trusses, which rest on the walls. And that hall has been a church. From 1680 the city's soldiers gathered here for Sunday service. The last one was held on 25 March 1898, after the regiments had moved away.",
+   "src": [
+    "Kronhuset"
+   ],
+   "kids": {
+    "t": "Räkna strävpelarna på en av långsidorna. Det ska bli tolv. Gå sedan in på gården bland de gula bodarna.",
+    "t_en": "Count the buttresses along one of the long sides. You should get twelve. Then go into the courtyard among the little yellow workshops."
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Fem våningar, fem förråd",
+     "t": "Varje våning hade sin uppgift. På andra våningen förvarades kanoner, gevär och handvapen. Tredje våningen var för soldaternas kläder och utrustning, fjärde för sjukvårdens förråd och femte för ränslar och kokkärl. På 1700-talet murades en del fönster igen.",
+     "src": "Kronhuset",
+     "h_en": "Five floors, five stores",
+     "t_en": "Every floor had its job. The second held cannons, muskets and small arms. The third stored the soldiers' clothing and kit, the fourth medical supplies and the fifth knapsacks and cooking pots. In the 1700s some of the windows were bricked up."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Smedja blev krukmakeri",
+     "t": "De gula Kronhusbodarna runt gården byggdes 1756–1769. I de östra fanns smedja, hjulmakare och verkstad, och de västra var lager och brandhus. Efter en restaurering öppnade de igen 1971, och sedan dess har här funnits hantverkare som krukmakare och urmakare.",
+     "src": "Kronhuset",
+     "h_en": "From smithy to pottery",
+     "t_en": "The yellow workshops around the courtyard, the Kronhusbodarna, were built between 1756 and 1769. The eastern ones held a smithy, a wheelwright and a workshop, while the western ones were storehouses and a fire station. They reopened after restoration in 1971 and have housed craftspeople such as potters and watchmakers ever since."
+    },
+    {
+     "k": "Historia",
+     "h": "Stenlejon från stadsporten",
+     "t": "Fram till 1996 var bottenvåningen ett stadshistoriskt museum. Vid entrén stod två stenlejon från den gamla Kungsporten, och längs väggarna fanns bland annat stadens nyckelskåp från 1783 och en modellkarta över Älvsborgsön från 1682.",
+     "src": "Kronhuset",
+     "h_en": "Stone lions from the city gate",
+     "t_en": "Until 1996 the ground floor was a museum of city history. Two stone lions from the old King's Gate flanked the entrance, and the displays included the city's key cupboard from 1783 and a model map of Älvsborg island dated 1682."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Blåsmusik i rikssalen",
+     "t": "Rikssalen restaurerades för en miljon kronor och återinvigdes av kung Gustav VI Adolf den 17 maj 1957. Mellan 1997 och 2020 var den hem för Göteborg Wind Orchestra, en professionell blåsorkester, och användes då mest som konsertsal.",
+     "src": "Kronhuset",
+     "h_en": "Brass in the great hall",
+     "t_en": "The great hall was restored for a million kronor and reopened by King Gustaf VI Adolf on 17 May 1957. Between 1997 and 2020 it was home to the Göteborg Wind Orchestra, a professional wind band, and was used mainly as a concert hall."
+    }
+   ]
+  },
+  {
+   "name": "Ostindiska huset",
+   "lat": 57.70635,
+   "lon": 11.96344,
+   "story": "Nu står vi vid Stora Hamnkanalen. Det långa, ståtliga huset är Ostindiska huset. Svenska Ostindiska kompaniet byggde det som kontor och magasin, efter att kvarteret brunnit 1746. Titta upp mot frisen under taket. Där står att byggnaden restes år 1750. Men helt färdigt var huset först 1762. Bara till huvudbyggnaden gick det åt 937 000 tegelstenar. Sedan gick affärerna sämre. År 1807 bjöds huset ut på auktion, i husets egen auktionssal två trappor upp. Kompaniet upplöstes 1813. I dag är det här Göteborgs stadsmuseum.",
+   "story_en": "We're now on the Great Harbour Canal. The long, stately building is the East India House. The Swedish East India Company built it as offices and warehouses after this block burned down in 1746. Look up at the frieze under the roof: it says the building was raised in 1750. But it wasn't actually finished until 1762. The main wing alone took 937,000 bricks. Then business turned sour. In 1807 the building went up for auction, in its own auction room two floors up, and the company was wound up in 1813. Today this is the Gothenburg City Museum.",
+   "src": [
+    "Ostindiska huset"
+   ],
+   "kids": {
+    "t": "Leta efter årtalet 1750 i texten under taket. Hittar du också ordet Museum?",
+    "t_en": "Find the year 1750 in the lettering under the roof. Can you also spot the word Museum?"
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Ritningar via Stockholm",
+     "t": "Stadsingenjören Bengt Wilhelm Carlberg ritade huset, men han måste skicka ritningarna till Stockholm för att godkännas av arkitekten Carl Hårleman. Hårleman påverkade resultatet så mycket att båda i dag anses ha satt sin prägel på huset.",
+     "src": "Ostindiska huset",
+     "h_en": "Plans sent to Stockholm",
+     "t_en": "City engineer Bengt Wilhelm Carlberg drew the house, but he had to send his plans to Stockholm for approval by the architect Carl Hårleman. Hårleman shaped the result so much that both men are now credited with the design."
+    },
+    {
+     "k": "Historia",
+     "h": "Kronprinsen på besök",
+     "t": "I oktober 1766 besökte Gustav III, då fortfarande kronprins, kompaniets lokaler när han var i Göteborg. Med sig hade han sin blivande drottning, Sofia Magdalena. Enligt kompaniet självt kostade hela huset 150 000 riksdaler specie.",
+     "src": "Ostindiska huset",
+     "h_en": "A visit from the crown prince",
+     "t_en": "In October 1766 the future Gustav III, then still crown prince, toured the company's premises while in Gothenburg, together with his bride-to-be, Sofia Magdalena. According to the company itself, the whole building cost 150,000 riksdaler specie."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Huset som delades med lott",
+     "t": "Vid auktionen 1807 bjöd kommerserådet Niklas Björnberg högst, 70 300 riksdaler banco. Han köpte halva huset för egen del och halva för kompaniets räkning. Sedan fick lotten avgöra vem som fick vad. Björnberg fick den östra delen och kompaniet den västra.",
+     "src": "Ostindiska huset",
+     "h_en": "A house split by drawing lots",
+     "t_en": "At the 1807 auction, the merchant Niklas Björnberg made the highest bid, 70,300 riksdaler banco. He bought half for himself and half on behalf of the company, and then they drew lots. Björnberg got the eastern half, the company the western."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Från naturalier till stadsmuseum",
+     "t": "År 1835 hyrde ett naturhistoriskt museum två rum här. Från 1861 var huset Göteborgs museum, med natur, konst och historia. Naturen flyttade till Slottsskogen 1923 och konsten till Götaplatsen 1925. Stadsmuseet öppnade här 1993.",
+     "src": "Ostindiska huset",
+     "h_en": "From curiosities to city museum",
+     "t_en": "In 1835 a natural history museum rented two rooms here. From 1861 the building was the Gothenburg Museum, with nature, art and history under one roof. Natural history moved to Slottsskogen park in 1923, art to Götaplatsen in 1925, and the City Museum opened here in 1993."
+    }
+   ]
+  },
+  {
+   "name": "Gustaf Adolfs torg",
+   "lat": 57.70712,
+   "lon": 11.96682,
+   "story": "Det här är Gustaf Adolfs torg, som fram till 1854 hette Stora torget. Mitt på står Göteborgs grundare, kung Gustav II Adolf, i brons. Statyn är gjord av Bengt Erland Fogelberg och avtäcktes i november 1854. Den är stadens äldsta offentliga konstverk. Kungen pekar ner mot marken, men blicken är långt borta. Det ska vara ögonblicket när han sa: Här ska staden ligga! Runt torget står stadens makt. Rådhuset ritades av Nicodemus Tessin den äldre och stod klart 1672. Gunnar Asplunds tillbyggnad från 1936 kallades först för en katastrof. I dag räknas den som ett fint exempel på tidig funktionalism.",
+   "story_en": "This is Gustaf Adolfs torg, known as the Great Square until 1854. In the middle stands the city's founder, King Gustavus Adolphus, in bronze. The statue is by Bengt Erland Fogelberg and was unveiled in November 1854, which makes it Gothenburg's oldest public artwork. The king points down at the ground while gazing far away. It's meant to be the moment he declared: this is where the city shall stand! Around the square stands the city's power. The Town Hall was designed by Nicodemus Tessin the Elder and finished in 1672. When Gunnar Asplund's extension opened in 1936, people called it a disaster. Today it's admired as a fine example of early modernism.",
+   "src": [
+    "Gustaf Adolfs torg, Göteborg",
+    "Göteborgs rådhus"
+   ],
+   "kids": {
+    "t": "Gör som kungen: peka ner mot marken och säg Här ska staden ligga! Åt vilket håll tittar han själv?",
+    "t_en": "Do what the king does: point at the ground and say: this is where the city shall stand! Which way is he looking?"
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Sex figurer på Börsen",
+     "t": "Börsen på torgets norra sida ritades av Pehr Johan Ekman och invigdes 1849. Högst upp på fasaden står sex figurer gjutna i zink: Idogheten, Lyckan, Handeln, Sjöfarten, Rikedomen och Industrien. Handeln är Mercurius med sin stav och Sjöfarten är Neptunus med treudd.",
+     "src": "Börsen, Göteborg",
+     "h_en": "Six figures on the Exchange",
+     "t_en": "The Exchange on the north side of the square was designed by Pehr Johan Ekman and opened in 1849. Along the top of its façade stand six zinc figures: Diligence, Fortune, Trade, Shipping, Wealth and Industry. Trade is Mercury with his staff, and Shipping is Neptune with his trident."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Börsen som sjunker",
+     "t": "Under Börsen är leran 20 till 50 meter djup, så huset står på pålar. En mätning 1985 visade att det sjunker några millimeter om året, mest mot Postgatan. Mellan två av husets hörn skiljer det ungefär 40 centimeter i golvhöjd.",
+     "src": "Börsen, Göteborg",
+     "h_en": "The sinking Exchange",
+     "t_en": "Beneath the Exchange the clay is 20 to 50 metres deep, so the building stands on piles. A survey in 1985 found it sinking a few millimetres a year, most of all towards Postgatan. Between two of its corners the floor level differs by about 40 centimetres."
+    },
+    {
+     "k": "Historia",
+     "h": "Torget som översvämmades",
+     "t": "På 1600-talet stod torget och gatorna omkring helt under vatten vid hårda stormar och högt vatten i älven. Först omkring år 1700, när gatorna hade höjts med ungefär 2,4 meter, var faran i stort sett över. Vid torget stod också länge en spöpåle, som togs bort 1850.",
+     "src": "Gustaf Adolfs torg, Göteborg",
+     "h_en": "The square that flooded",
+     "t_en": "In the 1600s the square and the streets around it flooded completely in storms or when the river rose. Only around 1700, after the streets had been raised by about 2.4 metres, was the danger more or less over. A whipping post also stood by the square until 1850."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Stadens första p-automater",
+     "t": "Göteborgs första parkeringsautomater sattes upp utanför Börsen 1955. Det kostade 25 öre för en halvtimme. På torgets östra sida står tre 23 meter höga flaggstänger från 1932, med reliefer av bland annat Kronhuset och Skansen Kronan på bronsfötterna.",
+     "src": "Gustaf Adolfs torg, Göteborg",
+     "h_en": "The city's first parking meters",
+     "t_en": "Gothenburg's first parking meters went up outside the Exchange in 1955, at 25 öre per half hour. On the east side of the square stand three 23-metre flagpoles from 1932, their bronze bases decorated with reliefs of city landmarks such as Kronhuset and Skansen Kronan."
+    }
+   ]
+  },
+  {
+   "name": "Kungsportsplatsen och Kopparmärra",
+   "lat": 57.70451,
+   "lon": 11.9696,
+   "story": "Här vid Kungsportsplatsen låg en av stadens tre portar, Kungsporten. Här togs tull på folk och varor som skulle in i staden, och på andra våningen fanns ett häkte. Porten revs på 1830-talet. Ryttaren i brons är kung Karl IX, av skulptören John Börjeson. Statyn invigdes av Oscar II i september 1904. Göteborgarna kallar den Kopparmärra. Det är göteborgshumor. Kungen rider nämligen på en hingst, inte på ett sto. Och statyn är inte av koppar utan av brons. Titta på piedestalen. Där står kungens valspråk på latin: Jehova är min tröst.",
+   "story_en": "Here at Kungsportsplatsen stood one of the city's three gates, the King's Gate. Tolls were taken on people and goods coming into town, and there was a lock-up on the upper floor. The gate was torn down in the 1830s. The bronze rider is King Charles IX, by the sculptor John Börjeson, unveiled by King Oscar II in September 1904. Locals call it Kopparmärra, the Copper Mare. That's Gothenburg humour for you: the king is actually riding a stallion, not a mare, and the statue isn't copper but bronze. Look at the pedestal. It carries the king's motto in Latin: Jehovah is my comfort.",
+   "src": [
+    "Kopparmärra",
+    "Kungsportsplatsen"
+   ],
+   "kids": {
+    "t": "Är det en märr, alltså ett sto? Nej, det är en hingst! Titta på svärdet. Det är inte det första. Det gamla blev stulet.",
+    "t_en": "Is the horse a mare? No, it's a stallion! Now look at the sword. It isn't the original. The first one was stolen."
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Svärdet som stals",
+     "t": "Natten till den 27 oktober 1977 stal ett par unga män svärdet som hängde vid ryttarens höft. Ett år senare lät man gjuta ett nytt i Partille. Det väger 30 kilo, är 190 centimeter långt och kostade omkring 20 000 kronor.",
+     "src": "Kopparmärra",
+     "h_en": "The stolen sword",
+     "t_en": "On the night of 27 October 1977, two young men stole the sword hanging at the rider's hip. A year later a foundry in Partille cast a new one. It weighs 30 kilos, is 190 centimetres long and cost about 20,000 kronor."
+    },
+    {
+     "k": "Historia",
+     "h": "En provryttare av trä",
+     "t": "I december 1900 rullades en tolv meter hög träställning runt i staden för att hitta bästa platsen. Statyn hamnade mitt i Östra Hamngatan. Trafiken ökade, och vintern 1935–1936 flyttades den ett tiotal meter till sin nuvarande plats och vändes då mot väster.",
+     "src": "Kopparmärra",
+     "h_en": "A wooden test rider",
+     "t_en": "In December 1900 a twelve-metre wooden frame was wheeled around town to find the best spot. The statue ended up in the middle of Östra Hamngatan. As traffic grew, it was moved about ten metres to where it stands now in the winter of 1935 to 1936, and turned to face west."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "En vattenreservoar under hästen",
+     "t": "Där statyn står låg mellan 1797 och 1899 en vattenreservoar som rymde 700 tunnor vatten. Den invigdes med musik, pukor och trumpeter. Mot slutet blev den poliklinik, innan den revs när Östra Hamnkanalen fylldes igen.",
+     "src": "Kungsportsplatsen",
+     "h_en": "A reservoir beneath the horse",
+     "t_en": "From 1797 to 1899 a water reservoir holding 700 barrels stood on this spot. It was opened with music, kettledrums and trumpets. Towards the end it became an outpatient clinic, before it was torn down when the East Harbour Canal was filled in."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Lika hög som ryttaren",
+     "t": "Bronsen väger 6 659 kilo och består av 88 procent koppar och 12 procent tenn. Piedestalen är 5,6 meter hög, lika hög som själva ryttaren. Statyn restaurerades 2018 för omkring 4,5 miljoner kronor och vaxades för att behålla sin gröna färg.",
+     "src": "Kopparmärra",
+     "h_en": "As tall as the rider",
+     "t_en": "The bronze weighs 6,659 kilos: 88 per cent copper and 12 per cent tin. The pedestal is 5.6 metres tall, exactly as tall as the rider. The statue was restored in 2018 for around 4.5 million kronor and waxed to keep its green colour."
+    }
+   ]
+  },
+  {
+   "name": "Stora Saluhallen",
+   "lat": 57.70353,
+   "lon": 11.96788,
+   "story": "Framför dig ligger Stora Saluhallen vid Kungstorget. Ända till 1848 var det Stora torget, där Gustav Adolf står, som var stadens salutorg. Inför statyn flyttade handeln hit. Hallen byggdes 1888 och 1889 efter ritningar av arkitekten Hans Hedlund. Det var redaktören S. A. Hedlund som tog initiativet. Från början fanns här 89 salustånd och tolv öppna saluplatser. Gå gärna in och titta upp mot det välvda taket. Här säljs ost, fisk, kött, bröd och frukt. Ett par av handlarna har varit med sedan tidigt. En ostbutik räknar sina anor från 1888.",
+   "story_en": "In front of you is the Great Market Hall on Kungstorget. Until 1848 the city's market was held on the Great Square, where Gustavus Adolphus stands. When the statue was planned, the trading moved here. The hall was built in 1888 and 1889 to plans by the architect Hans Hedlund, on the initiative of the newspaper editor S. A. Hedlund. At first it had 89 stalls and twelve open trading spots. Do step inside and look up at the vaulted roof. They sell cheese, fish, meat, bread and fruit here, and some traders go back a long way: one cheesemonger traces its history to 1888.",
+   "src": [
+    "Stora Saluhallen",
+    "Gustaf Adolfs torg, Göteborg"
+   ],
+   "more": [
+    {
+     "k": "Historia",
+     "h": "En basar runt torget",
+     "t": "Redan 1850 byggdes en halvcirkelformad basarlänga runt kanalsidan av Kungstorget. Saluhallen kom till som ett komplement på torgets norra sida knappt fyrtio år senare. Basarlängan stod kvar ända till november 1966, då den revs.",
+     "src": "Stora Saluhallen",
+     "h_en": "A bazaar around the square",
+     "t_en": "As early as 1850 a semicircular row of bazaar stalls was built along the canal side of Kungstorget. The market hall was added almost forty years later, on the north side of the square. The bazaar row survived until November 1966, when it was torn down."
+    },
+    {
+     "k": "Mat och fika",
+     "h": "Uthyrd på en enda auktion",
+     "t": "Den 25 januari 1889 hölls en auktion om platserna i hallen. Alla bodar utom sex hyrdes ut samma dag, för sammanlagt 46 305 kronor om året. Redan 1890 beslöt man att bygga ut med 44 nya stånd längs yttersidorna.",
+     "src": "Stora Saluhallen",
+     "h_en": "Let out in a single auction",
+     "t_en": "On 25 January 1889 the stalls were auctioned off. All but six were let that very day, for a total of 46,305 kronor a year. By 1890 the city had already decided to add 44 more stalls along the outer walls."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Renovering med överraskningar",
+     "t": "Hallen renoverades 2009–2012. Bjälklaget visade sig vara i mycket sämre skick än väntat, så arbetet blev försenat. Under rivningen hittade man gamla skyltar och texter från en svunnen tid. Saluhallen återinvigdes den 12 december 2012.",
+     "src": "Stora Saluhallen",
+     "h_en": "A renovation full of surprises",
+     "t_en": "The hall was renovated between 2009 and 2012. The floor structure turned out to be in far worse shape than expected, which caused delays, and old signs and lettering from a bygone age came to light. The hall reopened on 12 December 2012."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Hallen kostade mer än tänkt",
+     "t": "Bygget beräknades först till 250 000 kronor, men summan fick ökas med 60 000. Den Renströmska fonden bidrog med 75 000 kronor. Hallen är statligt byggnadsminne sedan 1985 och ägs av fastighetsbolaget Higab.",
+     "src": "Stora Saluhallen",
+     "h_en": "Over budget",
+     "t_en": "The hall was first budgeted at 250,000 kronor, but another 60,000 had to be added. The Renström fund chipped in 75,000 kronor. It has been a listed state monument since 1985 and is owned by the property company Higab."
+    }
+   ]
+  },
+  {
+   "name": "Stora Teatern",
+   "lat": 57.70261,
+   "lon": 11.97072,
+   "story": "Vi har gått över vallgraven och lämnat den gamla befästa staden. Det vita huset i parken är Stora Teatern, som göteborgarna kallar Storan. Den invigdes 1859 under namnet Nya Theatern och var den första stora stenbyggnaden utanför vallgraven. Arkitekten Bror Malmberg hämtade idéer från hovteatern i Dresden, och salongen och scenen ligger under samma tak. Den runda salongen finns kvar i ursprungligt skick. I november 1872 provspelade en ung skribent här för den fruktade teaterdirektören Wilhelm Åhman. Han hette August Strindberg, och våren därpå fick han en mindre roll.",
+   "story_en": "We've crossed the moat and left the old fortified town behind. The white building in the park is the Grand Theatre, which locals just call Storan. It opened in 1859 as the New Theatre and was the first big stone building outside the moat. The architect, Bror Malmberg, took his ideas from the court theatre in Dresden, with the auditorium and the stage under one roof. The round auditorium survives just as it was built. In November 1872 a young writer auditioned here for the much-feared theatre director Wilhelm Åhman. His name was August Strindberg, and the following spring he got a small part.",
+   "src": [
+    "Stora Teatern"
+   ],
+   "kids": {
+    "t": "Storan är vit. Lägg märke till vilken färg husen har uppe vid Götaplatsen, där promenaden slutar.",
+    "t_en": "Storan is white. Watch out for what colour the buildings are up at Götaplatsen, where the walk ends."
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Räddad på en dag",
+     "t": "Våren 1917 såldes teatern, och den skulle byggas om till biograf. Den 16 mars ingrep bankdirektören Axel Fromell. Samma dag fick han ihop garantier för en miljon kronor. Konsortiet köpte teatern för 900 000 kronor, och Göteborgs-Posten kunde skriva: Storan förblir teater!",
+     "src": "Stora Teatern",
+     "h_en": "Saved in a single day",
+     "t_en": "In spring 1917 the theatre was sold and about to be turned into a cinema. On 16 March the banker Axel Fromell stepped in and raised guarantees of a million kronor that same day. His group bought the theatre for 900,000 kronor, and the local paper announced: Storan stays a theatre!"
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Operettens hem",
+     "t": "Från 1920 till 1994 var Storan stadens främsta scen för opera, operett och musikal. Här spelades bland annat Vita Hästen, My Fair Lady och Spelman på taket. År 1979 hade Animalen av Lars Johan Werle och Tage Danielsson urpremiär här. Sedan flyttade musikteatern till Göteborgsoperan.",
+     "src": "Stora Teatern",
+     "h_en": "Home of operetta",
+     "t_en": "From 1920 to 1994 Storan was the city's leading stage for opera, operetta and musicals, with hits such as White Horse Inn, My Fair Lady and Fiddler on the Roof. In 1979 Animalen by Lars Johan Werle and Tage Danielsson premiered here. Then musical theatre moved to the new Gothenburg Opera."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Sextio gaslågor",
+     "t": "Bildhuggaren Carl Ahlborn smyckade salongen med förgyllda ornament, takmålningar och stuck. Den stora ljuskronan hade från början sextio gaslågor. Sommaren 1886 fick teatern elektriskt ljus i salongen och på scenen.",
+     "src": "Stora Teatern",
+     "h_en": "Sixty gas flames",
+     "t_en": "The sculptor Carl Ahlborn decorated the auditorium with gilded ornament, ceiling paintings and stucco. The great chandelier originally burned sixty gas flames. In summer 1886 electric light was installed in the auditorium and on stage."
+    },
+    {
+     "k": "Visste du?",
+     "h": "En teater på lera",
+     "t": "Teatern står på ett lerlager som är 20 till 30 meter tjockt, grundlagt på träpålar som inte når fast botten. I början av 1900-talet märkte man att huset sjönk, och 1944 förstärktes den västra delen med elva justerbara betongpålar.",
+     "src": "Stora Teatern",
+     "h_en": "A theatre built on clay",
+     "t_en": "The theatre sits on a layer of clay 20 to 30 metres thick, on wooden piles that don't reach solid ground. In the early 1900s it was found to be settling, and in 1944 the western part was shored up with eleven adjustable concrete piles."
+    }
+   ]
+  },
+  {
+   "name": "Avenyn vid Vasagatan",
+   "lat": 57.70065,
+   "lon": 11.97445,
+   "story": "Nu går vi uppför Kungsportsavenyn, som alla bara kallar Avenyn. Den är ungefär 840 meter lång och stadens paradgata. Namnet var omstritt från början. Ordet aveny lät främmande och utländskt, tyckte många. År 1882 beslöt man att gatan i stället skulle heta Kungsportsgatan. Då skrev ett trettiotal husägare och hyresgäster och protesterade. De skulle ju få betala för att ändra sina adresser igen. Några månader senare fick gatan tillbaka sitt namn. De breda trottoarerna var från början förträdgårdar. Och den första butiken öppnade först 1914.",
+   "story_en": "We're now walking up Kungsportsavenyn, which everyone just calls Avenyn, the Avenue. It's about 840 metres long and the city's grand boulevard. The name was controversial from the start. Avenue sounded strange and foreign to many people. In 1882 the council decided to rename it Kungsportsgatan instead. Then some thirty landlords and tenants wrote in to protest. After all, they'd have to pay to change their addresses all over again. A few months later the street got its old name back. The wide pavements were originally front gardens, and the very first shop didn't open until 1914.",
+   "src": [
+    "Kungsportsavenyn"
+   ],
+   "kids": {
+    "t": "Räkna dina steg härifrån upp till statyn av Poseidon. Hur många blir det?",
+    "t_en": "Count your steps from here up to the statue of Poseidon. How many do you get?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Trädgårdar blev boulevard",
+     "t": "Där Avenyn går låg förr plantager och trädgårdar, främst till landeriet Kristinelund. Staden löste in marken 1875. Det första kvarteret längs gatan, Kalmarehus, byggdes 1872–1873. Gatan var först tänkt att vika av snett mot Södra Vägen.",
+     "src": "Kungsportsavenyn",
+     "h_en": "Gardens turned boulevard",
+     "t_en": "The Avenue runs through what used to be orchards and gardens, mostly belonging to the Kristinelund estate, which the city bought in 1875. The first block along the street, Kalmarehus, went up in 1872 and 1873. At first the street was meant to veer off diagonally towards Södra Vägen."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Förlängd till utställningen",
+     "t": "Först till Jubileumsutställningen 1923 drogs Avenyn ända upp till Götaplatsen. Porten till Lorensbergsparken, som tidigare avslutade gatan, flyttades då. Den 1 december 1978 stängdes delen mellan Vasagatan och Kristinelundsgatan för biltrafik.",
+     "src": "Kungsportsavenyn",
+     "h_en": "Extended for the exhibition",
+     "t_en": "Only for the great Jubilee Exhibition of 1923 was the Avenue extended all the way up to Götaplatsen, and the gateway to Lorensberg Park, which had ended the street, was moved. On 1 December 1978 the stretch between Vasagatan and Kristinelundsgatan was closed to cars."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Avenyn i sång och tv",
+     "t": "På 1970-talet ordnade tidningen GT tävlingen Musik på Avenyn. Rockbandet Häxfeber släppte låten Avenyn 1980, och 1985 gjorde Ingvar Oldsberg tv-programmet Avenyn upp och ner. En biografi om bandet Tages heter Från Avenyn till Abbey Road.",
+     "src": "Kungsportsavenyn",
+     "h_en": "The Avenue in song and on TV",
+     "t_en": "In the 1970s the newspaper GT ran a contest called Music on the Avenue. The rock band Häxfeber released a song called Avenyn in 1980, and in 1985 Ingvar Oldsberg made the TV show Avenyn upp och ner. A biography of the sixties band Tages is called From the Avenue to Abbey Road."
+    }
+   ]
+  },
+  {
+   "name": "Götaplatsen och Poseidon",
+   "lat": 57.69718,
+   "lon": 11.97959,
+   "story": "Nu är vi framme vid Götaplatsen, där Avenyn tar slut. Platsen byggdes till Jubileumsutställningen 1923, när Göteborg fyllde trehundra år. Konstmuseet med sina sju höga valv stod klart då. Stadsteatern kom 1934 och Konserthuset 1935. Titta runt. Gult tegel överallt, och husen blir högre ju närmare konstmuseet du kommer. Mitt på står Poseidon av Carl Milles, sju meter hög. En septemberkväll 1931 avtäcktes han inför tjugotusen åskådare. Många tyckte först att han var ful. Från kungen som pekade ut staden vid kanalen har du gått hela vägen hit. Tack för att du gick med!",
+   "story_en": "And here we are at Götaplatsen, where the Avenue ends. The square was built for the Jubilee Exhibition of 1923, when Gothenburg turned three hundred. The Art Museum, with its seven tall arches, was ready by then. The City Theatre followed in 1934 and the Concert Hall in 1935. Look around: yellow brick everywhere, and the buildings get taller the closer they are to the museum. In the middle stands Poseidon by Carl Milles, seven metres tall. He was unveiled one September evening in 1931 in front of twenty thousand people, and plenty of them thought he was ugly. From the king pointing out the city by the canal, you've walked all the way here. Thanks for coming along!",
+   "src": [
+    "Götaplatsen",
+    "Poseidon med brunnskar"
+   ],
+   "kids": {
+    "t": "Poseidon håller något i varje hand. En fisk och en snäcka! Kan du hitta hummern och krabban i brunnen?",
+    "t_en": "Poseidon is holding something in each hand: a fish and a shell! Can you find the lobster and the crab in the fountain?"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Skulle ha hetat Neptunus",
+     "t": "Statyn var från början tänkt att heta Neptunus, havsgudens romerska namn. Brunnskaret göts i Stockholm, men själva Poseidon göts i Köpenhamn. Brunnen stod på plats redan 1927, fyra år innan guden kom upp på sin snäcka.",
+     "src": "Poseidon med brunnskar",
+     "h_en": "He was meant to be Neptune",
+     "t_en": "The statue was first meant to be called Neptune, the Roman name for the sea god. The basin was cast in Stockholm, but Poseidon himself was cast in Copenhagen. The fountain was in place by 1927, four years before the god climbed onto his shell."
+    },
+    {
+     "k": "Historia",
+     "h": "Sprängladdningen 1981",
+     "t": "Natten mellan den 8 och 9 augusti 1981 placerade någon en sprängladdning runt Poseidons ena vad. Ett stort stycke metall sprängdes bort, men statyn stod kvar. Han har också klätts ut många gånger, bland annat till chalmerist i vit labbrock.",
+     "src": "Poseidon med brunnskar",
+     "h_en": "The bomb of 1981",
+     "t_en": "On the night of 8 August 1981, someone strapped an explosive charge around one of Poseidon's calves. A big chunk of metal was blown away, but the statue stayed standing. He's also been dressed up many times, for instance as a Chalmers engineering student in a white lab coat."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Blank sedan 2011",
+     "t": "Hösten och vintern 2011 restaurerades Poseidon. Rost, alger och mossa togs bort och vattenledningarna byttes. Ett särskilt vax togs fram bara för honom, och den tidigare matta ytan började glänsa.",
+     "src": "Poseidon med brunnskar",
+     "h_en": "Shiny since 2011",
+     "t_en": "In autumn and winter 2011 Poseidon was restored: rust, algae and moss were cleaned off and the old water pipes replaced. A special wax was developed just for him, and his once dull surface began to shine."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Astrid Lindgren öppnade biblioteket",
+     "t": "Stadsbiblioteket vid Götaplatsen, en gul tegelbyggnad, invigdes den 2 april 1967 av Astrid Lindgren. Två dagar senare kom de första låntagarna. Den 15 juni 1950 startade dessutom det första Midnattssolsrallyt, senare Svenska Rallyt, härifrån.",
+     "src": "Stadsbiblioteket Göteborg",
+     "h_en": "Opened by Astrid Lindgren",
+     "t_en": "The City Library on Götaplatsen, another yellow-brick building, was opened by Astrid Lindgren on 2 April 1967, and the first borrowers came in two days later. And on 15 June 1950 the very first Midnight Sun Rally, later the Swedish Rally, set off from this square."
+    }
+   ]
+  }
+ ]
+}

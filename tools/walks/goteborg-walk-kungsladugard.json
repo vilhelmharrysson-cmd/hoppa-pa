@@ -1,0 +1,342 @@
+{
+ "id": "goteborg-walk-kungsladugard",
+ "draft": true,
+ "city": "Göteborg",
+ "title": "Kungsladugård runt",
+ "title_en": "Around Kungsladugård",
+ "teaser": "Landshövdingehus i kvarter med blomnamn, en skola som avslutar gatan, sjöfolkets tegelhus och en koloniträdgård från första världskriget.",
+ "teaser_en": "Stone-and-timber houses in blocks named after flowers, a school that closes off a street, a brick home for seafarers and allotments from the First World War.",
+ "pitch": "Du börjar vid rondellen på Mariaplan och går en runda genom stadsdelen som byggdes på kungens gamla åkermark. Du ser ett bronsträd med rinnande vatten, kvarter av landshövdingehus med blomnamn och en gata som är ritad för att sluta i en gul skola. Vid Plaskis badar barnen på sommaren. Sedan väntar sjöfolkets tegelhus, en kyrka som en syförening sparade ihop till och en koloniträdgård vid Slottsskogens kant, innan du är tillbaka bland kaféerna på Mariaplan.",
+ "pitch_en": "Start at the roundabout on Mariaplan and loop through a neighbourhood built on the king's old farmland. You'll see a bronze tree with running water, blocks of landshövdingehus named after wild flowers, and a street designed to end in a yellow school. At Plaskis, the big paddling pool, children splash about in summer. Then come a grand brick home for seafarers, a church a sewing circle saved up for, and allotment gardens on the edge of Slottsskogen park, before you're back among the cafés on Mariaplan.",
+ "highlights": [
+  "Bronsträdet Vårdträdet",
+  "Landshövdingehus i kvarter med blomnamn",
+  "Kungsladugårdsskolan och Plaskis",
+  "Broströmska stiftelsens tegelhus",
+  "Slottsskogskolonin"
+ ],
+ "highlights_en": [
+  "The bronze Care Tree",
+  "Landshövdingehus in blocks named after flowers",
+  "Kungsladugård School and the Plaskis pool",
+  "The Broström Foundation's brick houses",
+  "The Slottsskogen allotments"
+ ],
+ "themes": [
+  "historia",
+  "arkitektur"
+ ],
+ "tones": [
+  "upplysande",
+  "barnvänlig"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "En sommardag, när Plaskis är fylld",
+ "best_time_en": "A summer's day, when the Plaskis paddling pool is full",
+ "start": {
+  "stop": "Mariaplan",
+  "note": "Spårvagn 3, 11, 13"
+ },
+ "end": {
+  "stop": "Mariaplan",
+  "note": "Spårvagn 3, 11, 13"
+ },
+ "points": [
+  {
+   "name": "Mariaplan",
+   "lat": 57.6869,
+   "lon": 11.9212,
+   "story": "Välkommen till Mariaplan, hjärtat i Kungsladugård! Härifrån gör vi en runda genom stadsdelen. Vi ser landshövdingehus, en skola som avslutar en hel gata, ett påkostat tegelhus för sjöfolk och en koloniträdgård från första världskriget. Stadsdelen har fått sitt namn efter Älvsborgs kungsladugård. Det var kungens gård, som försåg Älvsborgs slott med bland annat hästar och spannmål. Själva torget fick namnet Mariaplan 1918, eftersom Mariagatan slutar här. Men varför gatan heter Maria vet ingen. Titta dig omkring. Butiker, kaféer och en bokhandel, nästan som i en liten stad.",
+   "story_en": "Welcome to Mariaplan, the heart of Kungsladugård! From here we'll make a loop through the neighbourhood, taking in landshövdingehus, a school that closes off an entire street, a grand brick home for seafarers and allotments dating from the First World War. The district is named after the Älvsborg royal farm, the king's estate that supplied Älvsborg Castle with horses, grain and more. The square itself was named Mariaplan in 1918, because this is where Mariagatan ends. But why that street is called Maria, nobody knows. Have a look around: shops, cafés and a bookshop, almost like a small town of its own.",
+   "src": [
+    "Mariaplan",
+    "Kungsladugård, Göteborg"
+   ],
+   "kids": {
+    "t": "Mariaplan är en rondell. Räkna hur många gator som möts här!",
+    "t_en": "Mariaplan is a roundabout. Count how many streets meet here!"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Ladugårdstorg som inte blev",
+     "t": "Namnberedningen föreslog först att platsen skulle heta Ladugårdstorg, efter Älvsborgs kungsladugård. Det blev i stället Mariaplan. På torgets östra sida låg förr biografen Röda sten.",
+     "src": "Mariaplan",
+     "h_en": "The square that wasn't Barn Square",
+     "t_en": "The street-naming committee first suggested calling this spot Ladugårdstorg, Barn Square, after the royal farm. It ended up as Mariaplan instead. On the east side of the square there used to be a cinema called Röda Sten."
+    },
+    {
+     "k": "Historia",
+     "h": "Bytt mot tre skepp och 60 kanoner",
+     "t": "Den 24 maj 1716 skänkte Karl XII kungsladugårdens ägor till Göteborgs stad. I gengäld skulle staden skaffa tre skepp och 60 kanoner till sitt försvar. Marken blev en del av Göteborg 1868, men ännu i början av 1900-talet var området mest jordbruksmark.",
+     "src": "Kungsladugård, Göteborg",
+     "h_en": "Swapped for three ships and 60 cannons",
+     "t_en": "On 24 May 1716 King Charles XII gave the royal farm's land to the city of Gothenburg. In return the city had to provide three ships and 60 cannons for its defence. The land became part of the city in 1868, but even in the early 1900s it was still mostly fields."
+    }
+   ]
+  },
+  {
+   "name": "Dalheimers hus",
+   "lat": 57.68945,
+   "lon": 11.918,
+   "story": "Det stora huset här vid bergets fot är Dalheimers hus. Det bygger på en gåva. Godsägaren Fritz Dalheimer testamenterade 1922 halva sin förmögenhet till Göteborg och halva till Stockholm. Pengarna skulle ge hem och vård åt blinda, döva och rörelsehindrade. Huset stod klart 1974, med bad, gym och restaurang. Restaurangen heter Fritz, efter givaren. Titta nu på planen framför huset. Där står Vårdträdet, en skulptur av Lars Stocks från 1991. Det är ett kastanjeträd i brons, flera meter högt, där vattnet rinner. Inne i skulpturen sitter en kopparplatta med en dikt om den gamla hästkastanjen.",
+   "story_en": "The big building here at the foot of the hill is Dalheimer's House, and it began with a gift. In 1922 a landowner called Fritz Dalheimer left half his fortune to Gothenburg and half to Stockholm, to provide homes and care for people who were blind, deaf or disabled. The house was finished in 1974, with a pool, a gym and a restaurant, which is called Fritz after the donor. Now look at the open space in front of the house. That's the Care Tree, a sculpture by Lars Stocks from 1991: a chestnut tree in bronze, several metres high, with water running through it. Inside the sculpture is a copper plaque with a poem about the old horse chestnut.",
+   "src": [
+    "Dalheimers hus",
+    "Gråberget, Göteborg"
+   ],
+   "kids": {
+    "t": "Ett träd av metall med vatten i! Gå runt det. Om vattnet är på, kan du se var det rinner?",
+    "t_en": "A metal tree with water in it! Walk around it. If the water's on, can you see where it runs?"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Fyren på Gråberget",
+     "t": "Berget bakom huset heter Gråberget och når 75 meter över havet. Här stod från 1880 en fyr, först av trä och från 1910 ett 36 meter högt järntorn. Tillsammans med fyren på sockerfabriken vid Klippan visade den fartygen vägen in i hamnen. Järntornet togs ner 1966.",
+     "src": "Gråberget, Göteborg",
+     "h_en": "The lighthouse on Gråberget",
+     "t_en": "The hill behind the house is Gråberget, 75 metres above sea level. From 1880 a lighthouse stood up here, first made of wood and from 1910 a 36-metre iron tower. Together with a light on the sugar refinery at Klippan, it guided ships into the harbour. The iron tower came down in 1966."
+    },
+    {
+     "k": "Historia",
+     "h": "Nödbostäderna på berget",
+     "t": "Våren 1919 stod Ekedalens nödbostäder klara uppe på Gråberget, elva paviljonger med 62 bostäder. Från början fanns varken vatten eller avlopp. Från 1950 revs de efter hand, och några paviljonger flyttades och blev samlingslokaler, bland annat Majgården.",
+     "src": "Gråberget, Göteborg",
+     "h_en": "Emergency homes on the hill",
+     "t_en": "In the spring of 1919 the Ekedalen emergency housing was finished up on Gråberget: eleven pavilions with 62 homes. At first there was no running water or drains. From 1950 they were gradually cleared, and a few pavilions were moved and became community halls, among them Majgården."
+    }
+   ]
+  },
+  {
+   "name": "Jaegerdorffsplatsen",
+   "lat": 57.691,
+   "lon": 11.9156,
+   "story": "Här vid Jaegerdorffsplatsen börjar Kungsladugårds stora område av landshövdingehus. Spana efter hus där den nedersta våningen är av sten och de två övre av trä. Det var ett göteborgskt knep. Enligt reglerna fick trähus bara ha två våningar. Men 1875 gav landshövdingen dispens för ett hus med en våning i sten under, och därav kommer namnet. Här i Kungsladugård byggdes stora kvarter med ljusa innergårdar mellan 1917 och 1935. Kvarteret precis här är nummer ett i stadsdelen och heter Blåklinten. Alla kvarteren fick växtnamn, som Rödklinten, Styvmorsviolen, Gullvivan och Kungsljuset.",
+   "story_en": "Here at Jaegerdorffsplatsen, Kungsladugård's great spread of landshövdingehus begins. Look for buildings where the ground floor is stone and the two floors above are wood. It was a Gothenburg trick. The rules said wooden houses could only be two storeys high. But in 1875 the county governor, the landshövding, granted an exemption for a house with a stone storey underneath, and that's where the name comes from. Here in Kungsladugård, big blocks with bright courtyards went up between 1917 and 1935. The block right here is number one in the district, and it's called Blåklinten, the Cornflower. Every block was named after a plant, such as Red Campion, Wild Pansy, Cowslip and Mullein.",
+   "src": [
+    "Landshövdingehus",
+    "Kungsladugård, Göteborg"
+   ],
+   "kids": {
+    "t": "Alla kvarter här har blomnamn. Vilket blomnamn skulle du ge ditt eget hus?",
+    "t_en": "Every block here has a flower name. What flower would you name your own house after?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Förbjudna efter 1945",
+     "t": "1936 slutade Göteborg att tillåta nya områden med landshövdingehus, och 1945 förbjöds de helt, eftersom de kunde brinna lätt i ett krig. De sista byggdes 1947. Då bodde nästan hälften av stadens invånare i den här typen av hus.",
+     "src": "Landshövdingehus",
+     "h_en": "Banned after 1945",
+     "t_en": "In 1936 Gothenburg stopped allowing new areas of landshövdingehus, and in 1945 they were banned outright because they could burn too easily in wartime. The last ones were finished in 1947. By then almost half the city's population lived in houses like these."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Räddade från rivning",
+     "t": "På 1960- och 70-talen revs många landshövdingehus, men protester stoppade en del av rivningarna. Familjebostäder köpte upp och rustade husen i Majorna och Kungsladugård. Renoveringen av kvarteret Kungsljuset här i stadsdelen fick pris av Per och Alma Olssons fond.",
+     "src": "Landshövdingehus",
+     "h_en": "Saved from the wrecking ball",
+     "t_en": "In the 1960s and 70s many landshövdingehus were torn down, but protests halted some of the demolitions. The municipal housing company Familjebostäder bought up and restored the houses in Majorna and Kungsladugård, and its renovation of the Kungsljuset block here won an award from the Per and Alma Olsson foundation."
+    }
+   ]
+  },
+  {
+   "name": "Älvsborgsgatan",
+   "lat": 57.68775,
+   "lon": 11.91562,
+   "story": "Titta längs Älvsborgsgatan, mot sydost. Längst bort, på en höjd, ser du en stor gul byggnad med ett litet torn på taket. Det är ingen slump. Hela stadsdelen planerades av stadsplaneraren Albert Lilienberg, och hans plan fastställdes 1916. Lilienberg ville inte att blicken skulle försvinna ut i intet. Därför slutar gatan i en vacker byggnad, en så kallad fondbyggnad. Han blandade breda esplanader med svängda smågator och små platser, så att varje hörn skulle kännas som ett eget rum. Det är just den enhetliga planen som gör att Kungsladugård i dag räknas som en kulturmiljö av riksintresse.",
+   "story_en": "Look down Älvsborgsgatan, towards the southeast. At the far end, up on a rise, you'll see a big yellow building with a little tower on the roof. That's no accident. The whole district was laid out by the town planner Albert Lilienberg, whose plan was approved in 1916. Lilienberg didn't want your gaze to drift off into nothing, so the street ends in a handsome building, what planners call a terminating vista. He mixed broad avenues with curving little streets and small squares, so that every corner would feel like a room of its own. It's precisely this consistent plan that makes Kungsladugård a heritage environment of national interest today.",
+   "src": [
+    "Albert Lilienberg",
+    "Kungsladugård, Göteborg"
+   ],
+   "kids": {
+    "t": "Gatan pekar rakt mot ett stort gult hus. Det är en skola! Ser du det lilla tornet på taket? Där sitter en skolklocka.",
+    "t_en": "The street points straight at a big yellow building. It's a school! Can you see the little tower on the roof? There's a school bell up there."
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Albert Lilienberg",
+     "t": "Albert Lilienberg var förste stadsingenjör i Göteborg 1907–1927 och sedan stadsplanedirektör i Stockholm. Han inspirerades av österrikaren Camillo Sitte och hans idé om det slutna rummet. I Göteborg gjorde han också planer för bland annat Johanneberg, Kålltorp och början till Götaplatsen.",
+     "src": "Albert Lilienberg",
+     "h_en": "Albert Lilienberg",
+     "t_en": "Albert Lilienberg was Gothenburg's chief city engineer from 1907 to 1927 and later head of town planning in Stockholm. He was inspired by the Austrian Camillo Sitte and his idea of the enclosed urban room. In Gothenburg he also drew up plans for Johanneberg, Kålltorp and the beginnings of Götaplatsen, among others."
+    },
+    {
+     "k": "Visste du?",
+     "h": "En gata för tåg",
+     "t": "I Lilienbergs plan från 1916 ritades Kungsladugårdsgatan dubbelt så bred som den blev. Tanken var att förbereda för en framtida järnväg mellan hamnen och staden. Den blev aldrig av.",
+     "src": "Kungsladugårdsgatan",
+     "h_en": "A street built for trains",
+     "t_en": "In Lilienberg's 1916 plan, Kungsladugårdsgatan was drawn twice as wide as it ended up. The idea was to leave room for a future railway between the harbour and the city. It never happened."
+    }
+   ]
+  },
+  {
+   "name": "Kungsladugårdsskolan och Plaskis",
+   "lat": 57.68545,
+   "lon": 11.9199,
+   "story": "Här är du framme vid den gula skolan. Kungsladugårdsskolan ritades 1930 av arkitekten Ragnar Ossian Swensson och invigdes i december 1932. Då gick här omkring 1 700 elever! Skolan har en aula i art déco, som först kallades Högtidssalen. Det var något nytt för folkskolorna i Göteborg. Nedanför skolan ligger den stora grunda dammen som alla kallar Plaskis. Den anlades samtidigt som skolan. På sommaren plaskar barnen här, och när dammen är tömd blir den en yta för skateboard och inlines. Titta på den himmelsblå kulan. Den heter Boll och är gjord av Berit Lindfeldt. Samma blå färg finns på dammens botten.",
+   "story_en": "Here you are at the yellow school. Kungsladugård School was designed in 1930 by the architect Ragnar Ossian Swensson and opened in December 1932, with around 1,700 pupils! It has an Art Deco assembly hall, originally called the Ceremonial Hall, which was something new for Gothenburg's elementary schools. Below the school lies the big shallow pool everyone calls Plaskis, built at the same time as the school. In summer children splash about in it, and when it's drained it turns into a spot for skateboards and rollerblades. Look at the sky-blue sphere. It's called Ball, by Berit Lindfeldt, and the same blue is painted on the bottom of the pool.",
+   "src": [
+    "Kungsladugårdsskolan",
+    "Kungsladugård, Göteborg"
+   ],
+   "kids": {
+    "t": "Plaskis! Är det sommar? Då kan du doppa tårna. Är dammen tom? Titta då på den blå botten. Är den lika blå som kulan?",
+    "t_en": "Plaskis! Is it summer? Then dip your toes in. Is the pool empty? Then look at the blue bottom. Is it as blue as the ball?"
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Lejon över dörrarna",
+     "t": "Skolans fasad är murad i gult tegel, och mitt på taket sitter en takryttare med skolklocka. På gårdssidan finns halvmåneformade reliefer med lejon ovanför de två huvudingångarna. Stilen är mest tjugotalsklassicism, men de enkla, tydliga formerna pekar mot funktionalismen.",
+     "src": "Kungsladugårdsskolan",
+     "h_en": "Lions over the doors",
+     "t_en": "The school is built of yellow brick, with a little roof turret holding the school bell in the middle. On the playground side, half-moon reliefs with lions sit above the two main entrances. The style is mostly 1920s classicism, but the plain, clear shapes point towards functionalism."
+    },
+    {
+     "k": "Historia",
+     "h": "En skola för blivande lärare",
+     "t": "När Göteborg fick en statlig lärarhögskola 1962 blev högstadiet här lärarutbildningens försöksskola. I dag går cirka 600 elever i skolan, från förskoleklass till årskurs 6.",
+     "src": "Kungsladugårdsskolan",
+     "h_en": "A school for trainee teachers",
+     "t_en": "When Gothenburg got a state teacher-training college in 1962, the upper years here became its experimental school. Today about 600 children go here, from preschool class up to year 6."
+    }
+   ]
+  },
+  {
+   "name": "Broströmska stiftelsen",
+   "lat": 57.68392,
+   "lon": 11.92563,
+   "story": "Längs Kungsladugårdsgatan står de här ståtliga husen i mörkt tegel med skiffertak. De flesta hus i stadsdelen är landshövdingehus, men vid de breda huvudgatorna ville Lilienberg ha påkostade och monumentala hus. Det här är Broströmska stiftelsens hus, byggda 1924 efter ritningar av Andrew Persson. Pengarna kom från arvingarna till redaren Axel Broström och hans hustru Mathilda. De drygt hundra lägenheterna var till för folk som arbetade inom sjöfarten, i hamnen, i tullen, vid järnvägen eller posten, och för deras änkor. Än i dag bor här hyresgäster med anknytning till sjöfarten.",
+   "story_en": "Along Kungsladugårdsgatan stand these stately buildings in dark brick with slate roofs. Most houses in the district are landshövdingehus, but on the broad main streets Lilienberg wanted grander, more monumental buildings. These belong to the Broström Foundation and were built in 1924 to designs by Andrew Persson. The money came from the heirs of the shipowner Axel Broström and his wife Mathilda. The hundred or so flats were meant for people working in shipping, the harbour, customs, the railways or the post office, and for their widows. Even today some of the tenants have links to the sea.",
+   "src": [
+    "Broströmska stiftelsen",
+    "Kungsladugårdsgatan"
+   ],
+   "kids": {
+    "t": "Titta på portarna. Det finns sex stycken, med nummer från 17 till 27. Vilken port skulle du vilja bo i?",
+    "t_en": "Look at the doorways. There are six of them, numbered 17 to 27. Which one would you like to live behind?"
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Från vänergaleas till rederi",
+     "t": "Axel Broström föddes 1838 i Kristinehamn och började med sjöfart 1865, med vänergaleasen Mathilda. 1882 flyttade han till Göteborg, och 1890 bildade han Ångfartygs AB Tirfing, som blev moderbolag i Broströmskoncernen. Hans son var redaren Dan Broström.",
+     "src": "Axel Broström",
+     "h_en": "From lake schooner to shipping empire",
+     "t_en": "Axel Broström was born in Kristinehamn in 1838 and went into shipping in 1865 with a little Lake Vänern sailing barge called Mathilda. In 1882 he moved to Gothenburg, and in 1890 he founded the steamship company Tirfing, which became the parent of the Broström shipping group. His son was the shipowner Dan Broström."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Byggnadsminne sedan 2017",
+     "t": "Husen blev byggnadsminne den 3 mars 2017. De är mycket välbevarade, både utvändigt och invändigt. Samlingssalen är unik i sin utformning och är ett monument över redaren Axel Broström.",
+     "src": "Broströmska stiftelsen",
+     "h_en": "Listed since 2017",
+     "t_en": "The buildings were listed as a historic monument on 3 March 2017. They're remarkably well preserved, inside and out, and the assembly hall, unique in its design, is a memorial to the shipowner Axel Broström."
+    }
+   ]
+  },
+  {
+   "name": "Kungsladugårds kyrka",
+   "lat": 57.68101,
+   "lon": 11.92727,
+   "story": "Den här enkla kyrkan i rött tegel är Kungsladugårds kyrka. Den invigdes den 16 december 1960 av biskop Bo Giertz. Och den har en fin historia. En stor del av pengarna samlades in av en syförening, under trettio år. Arkitekt var Anders Berglund. Både predikstolen och dopfunten är murade i samma tegel som fasaden, och altaret, predikstolen och korset har mosaiker av konstnären Gun Setterdahl. Här har du också kommit till stadsdelens södra del. Söder om stenstadens kvarter byggdes samtidigt en trädgårdsstad, med villor, parhus och radhus.",
+   "story_en": "This simple red-brick church is Kungsladugård Church, consecrated on 16 December 1960 by Bishop Bo Giertz. And it has a lovely backstory: much of the money was raised by a sewing circle, over thirty years. The architect was Anders Berglund. Both the pulpit and the font are built from the same brick as the walls, and the altar, pulpit and cross are decorated with mosaics by the artist Gun Setterdahl. You've now reached the southern part of the district. South of the apartment blocks, a garden suburb of villas, semi-detached houses and terraces was built at the same time.",
+   "src": [
+    "Kungsladugårds kyrka",
+    "Kungsladugård, Göteborg"
+   ],
+   "kids": {
+    "t": "Kyrkan byggdes med pengar som en syförening samlade ihop i trettio år. Hur gammal skulle du vara om trettio år?",
+    "t_en": "This church was paid for with money a sewing circle collected for thirty years. How old would you be in thirty years?"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Orgel och klockstapel",
+     "t": "Den mekaniska orgeln byggdes av A. Magnusson Orgelbyggeri och installerades 1966. Den har tio stämmor fördelade på två manualer och pedal. Klockstapeln i tegel betalades med pengar ur en kommunal fond.",
+     "src": "Kungsladugårds kyrka",
+     "h_en": "Organ and bell tower",
+     "t_en": "The mechanical organ was built by A. Magnusson Orgelbyggeri and installed in 1966. It has ten stops spread over two keyboards and pedals. The brick bell tower was paid for from a municipal fund."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Fyra miljöer av riksintresse",
+     "t": "Fyra miljöer i Kungsladugård räknas som kulturhistoriskt riksintresse: landshövdingehusen, Kungsladugårdskolonin, Kungsladugårds egnahem och bostadshusen vid Svaleboplatsen. Det beror till stor del på att stadsplanen genomfördes så enhetligt.",
+     "src": "Kungsladugård, Göteborg",
+     "h_en": "Four protected environments",
+     "t_en": "Four areas of Kungsladugård are classed as being of national heritage interest: the landshövdingehus blocks, the allotment gardens, the Kungsladugård garden suburb and the apartment buildings at Svaleboplatsen. That's largely because the town plan was carried out so consistently."
+    }
+   ]
+  },
+  {
+   "name": "Slottsskogskolonin",
+   "lat": 57.68591,
+   "lon": 11.92965,
+   "story": "Här vid Slottsskogens kant ligger Slottsskogskolonin, med små stugor och odlingslotter. Den grundades 1916, mitt under första världskriget. Då var det brist på mat, och koloniträdgårdar blev viktiga för att stadsborna skulle kunna odla själva. Först hette den Godhemskolonien, sedan Kungsladugårdskolonien. 1969 bytte man till dagens namn. Man tyckte att kopplingen till Slottsskogen var värdefull, för att kolonin skulle få finnas kvar. I dag finns här 154 lotter. Gå gärna en sväng på gångarna, men visa hänsyn. Det här är någons trädgård.",
+   "story_en": "Here on the edge of Slottsskogen park lie the Slottsskogen allotments, with their little cottages and vegetable plots. They were founded in 1916, in the middle of the First World War, when food was scarce and allotments became vital so that city dwellers could grow their own. They were first called Godhemskolonien, then Kungsladugårdskolonien, and in 1969 they took today's name, because the link to Slottsskogen was thought to help the gardens survive. There are 154 plots today. Feel free to stroll along the paths, but be considerate: this is someone's garden.",
+   "src": [
+    "Slottsskogskolonin"
+   ],
+   "kids": {
+    "t": "Spana in stugorna! Kan du hitta en med flagga, en med mycket blommor och en med ett grönsaksland?",
+    "t_en": "Check out the cottages! Can you find one with a flag, one covered in flowers and one with a vegetable patch?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Världsrekord i Slottsskogen",
+     "t": "En bit söderut i Slottsskogen ligger Slottsskogsvallen, invigd den 12 maj 1923 under Jubileumsutställningen. Där satte Gunder Hägg världsrekord på en engelsk mil den 1 juli 1942, det första i hans långa svit av världsrekord.",
+     "src": "Slottsskogsvallen",
+     "h_en": "A world record in the park",
+     "t_en": "A little way south in Slottsskogen lies the Slottsskogsvallen stadium, opened on 12 May 1923 during Gothenburg's Jubilee Exhibition. There, on 1 July 1942, Gunder Hägg set a world record for the mile, the first in his long run of world records."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Ängen som gav idén till en park",
+     "t": "Längre norrut längs Slottsskogens västkant ligger idrottsplatsen Majvallen, invigd den 5 juni 1949. Platsen kallades förr Söderlingska ängen, efter orgelbyggaren Johan Nikolaus Söderling, den förste som föreslog att Slottsskogen skulle bli en park.",
+     "src": "Majvallen",
+     "h_en": "The meadow behind a park",
+     "t_en": "Further north along the western edge of Slottsskogen is the Majvallen sports ground, opened on 5 June 1949. The site used to be called Söderling's Meadow, after the organ builder Johan Nikolaus Söderling, the first person to suggest turning Slottsskogen into a park."
+    }
+   ]
+  },
+  {
+   "name": "Mariaplan",
+   "lat": 57.6869,
+   "lon": 11.9212,
+   "story": "Nu är du tillbaka på Mariaplan, där vi började. Vi har gått förbi bronsträdet vid berget som en gång hade en fyr, genom kvarteren med blomnamn och längs gatan som slutar i den gula skolan vid Plaskis. Vi har sett sjöfolkets tegelhus, syföreningens kyrka och kolonin som föddes ur matbristen. Och allt det här var en gång åkermark under kungens gård. Slå dig ner på ett kafé runt torget, eller fortsätt in i Slottsskogen. Tack för att du gick med mig!",
+   "story_en": "And here you are, back on Mariaplan where we started. We've passed the bronze tree below the hill that once had a lighthouse, wandered through the blocks with flower names and followed the street that ends at the yellow school above Plaskis. We've seen the seafarers' brick houses, the sewing circle's church and the allotments born of wartime hunger. And all of it was once farmland belonging to the king. Grab a seat at one of the cafés around the square, or carry on into Slottsskogen. Thanks for walking with me!",
+   "src": [
+    "Mariaplan"
+   ],
+   "kids": {
+    "t": "Kommer du ihåg hur många gator som möttes i rondellen? Räkna igen och se om du hade rätt!",
+    "t_en": "Do you remember how many streets met at the roundabout? Count again and see if you were right!"
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Mariaplan i musiken",
+     "t": "Flera låtar handlar om platsen. Konstprojektet Det mekaniska undret gjorde låten Mariaplan med Svartbjörn, som 2011 valdes in bland Göteborgs-Postens 130 bästa låtar. Vissångaren Clas Kristiansson har skrivit visan Sommar på Mariaplan.",
+     "src": "Mariaplan",
+     "h_en": "Mariaplan in song",
+     "t_en": "Several songs are about this square. The art project Det mekaniska undret made a song called Mariaplan with Svartbjörn, picked in 2011 as one of the local paper Göteborgs-Posten's 130 best songs. The folk singer Clas Kristiansson wrote a ballad called Summer on Mariaplan."
+    },
+    {
+     "k": "Historia",
+     "h": "Silverkällan",
+     "t": "I Kungsladugård fanns förr Silverkällan, en stadsbrunn med välsmakande, nästan kristallklart vatten. Under torra somrar kom folk långväga ifrån, och vattumän bar hem vatten mot betalning. Källan lades igen i början av 1880-talet.",
+     "src": "Kungsladugård, Göteborg",
+     "h_en": "The Silver Spring",
+     "t_en": "Kungsladugård once had the Silver Spring, a public well with sweet, almost crystal-clear water. In dry summers people came from far and wide, and water carriers would fetch it home for a fee. The spring was filled in during the early 1880s."
+    }
+   ]
+  }
+ ]
+}

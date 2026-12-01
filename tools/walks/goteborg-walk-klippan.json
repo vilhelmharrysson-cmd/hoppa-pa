@@ -1,0 +1,375 @@
+{
+ "id": "goteborg-walk-klippan",
+ "draft": true,
+ "city": "Göteborg",
+ "title": "Klippan och Nya Varvet",
+ "title_en": "Klippan and Nya Varvet",
+ "teaser": "Ostindiska kompaniets hamn, ett skotskt kapell och en sockerfabrik som ser ut som en borg, sedan längs vattnet ut till den gamla örlogshamnen.",
+ "teaser_en": "The East India Company's harbour, a Scottish chapel and a sugar refinery built like a castle, then along the water to the old naval base.",
+ "pitch": "Du börjar vid kajen där Göteborgs första hamn låg och går genom Klippans kulturreservat. Här finns Ostindiska kompaniets sjöbod, en smedja för ankare och ett kapell som en skotsk bruksägare lät bygga. Du ser porterbruket, sockerfabriken som ser ut som en borg och resterna av Älvsborgs slott. Sedan går du under Älvsborgsbron, förbi den mytomspunna röda stenen och längs strandvägen ut till Nya Varvet, där kungens krigsskepp en gång låg.",
+ "pitch_en": "Start on the quay where Gothenburg's first real harbour lay and wander through the Klippan heritage reserve: the East India Company's warehouse, a smithy that forged anchors, and a chapel built by a Scottish industrialist. Pass the old porter brewery, a sugar refinery dressed up as a castle and the remains of Älvsborg Castle. Then duck under the Älvsborg Bridge, past the mysterious red stone, and follow the shore path out to Nya Varvet, where the king's warships once lay at anchor.",
+ "highlights": [
+  "Ostindiska kompaniets sjöbod från 1775",
+  "Sankta Birgittas kapell",
+  "Sockerfabriken som ser ut som en borg",
+  "Röda stenen och strandvägen",
+  "Örlogshamnen Nya Varvet"
+ ],
+ "highlights_en": [
+  "The East India Company's 1775 warehouse",
+  "St Brigid's Chapel",
+  "The sugar refinery built like a castle",
+  "The red stone and the shore path",
+  "The old naval base at Nya Varvet"
+ ],
+ "themes": [
+  "historia",
+  "arkitektur"
+ ],
+ "tones": [
+  "upplysande",
+  "barnvänlig"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "En klar dag, för utsikten över älvmynningen",
+ "best_time_en": "A clear day, for the view down the river mouth",
+ "start": {
+  "stop": "Klippans Färjeläge",
+  "note": "Båt 285 (Älvsnabben) från Stenpiren. Buss 30, 90 och 190 till Klippan"
+ },
+ "end": {
+  "stop": "Nya Varvets Torg",
+  "note": "Buss 91"
+ },
+ "points": [
+  {
+   "name": "Klippans hamn",
+   "lat": 57.6924,
+   "lon": 11.9112,
+   "story": "Välkommen till Klippan, längst ut i Majorna där älven blir bred! Härifrån går vi genom Klippans kulturreservat, förbi ett skotskt kapell och en sockerfabrik som ser ut som en borg. Sedan följer vi vattnet ut till Nya Varvet. Klippan kan kallas Göteborgs första riktiga hamn. Längre in kom de stora skeppen inte, för älven var för grund. Här lastades allt om till mindre båtar som tog varorna in till staden. Och hit kom Ostindiska kompaniets skepp hem från Kina. Titta ut över vattnet. På andra sidan ligger Eriksberg på Hisingen.",
+   "story_en": "Welcome to Klippan, at the far end of Majorna where the river opens wide! From here we'll walk through the Klippan heritage reserve, past a Scottish chapel and a sugar refinery that looks like a castle, then follow the water out to Nya Varvet. You could call Klippan Gothenburg's first real harbour. Big ships couldn't get any further upstream, because the river was too shallow. So everything was unloaded here onto smaller boats that carried the goods into town. And this is where the Swedish East India Company's ships came home from China. Look out across the water. On the far side is Eriksberg, on the island of Hisingen.",
+   "src": [
+    "Klippan, Göteborg"
+   ],
+   "kids": {
+    "t": "Titta efter båtar på älven. Hur många ser du? Förr kunde stora segelskepp från Kina ligga här.",
+    "t_en": "Look for boats on the river. How many can you see? Long ago, big sailing ships from China tied up right here."
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Ett namn från medeltiden",
+     "t": "Namnet kommer av ett litet berg, Lilla Klippan eller Skinnareklippan, som delvis bildade själva hamnplatsen. Klippan nämns redan i Karlskrönikan från 1450-talet. Ett annat berg, Stora Klippan, har för länge sedan jämnats med marken.",
+     "src": "Klippan, Göteborg",
+     "h_en": "A medieval name",
+     "t_en": "The name comes from a small rocky hill, Little Klippan or Skinnareklippan, which partly formed the harbour itself. Klippan is already mentioned in the Karl Chronicle from the 1450s. Another hill, Big Klippan, was levelled long ago."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Färjan till Hisingen",
+     "t": "I början av 1600-talet startade den första färjeförbindelsen över Göta älv, mellan Klippan och Färjestaden på Hisingen. Den reguljära färjetrafiken här upphörde först när Älvsborgsbron hade öppnat.",
+     "src": "Klippan, Göteborg",
+     "h_en": "The ferry to Hisingen",
+     "t_en": "In the early 1600s the first ferry service across the Göta älv started up, between Klippan and Färjestaden on Hisingen. The regular ferry from here only stopped running once the Älvsborg Bridge had opened."
+    }
+   ]
+  },
+  {
+   "name": "Ankarsmedjan",
+   "lat": 57.69131,
+   "lon": 11.91142,
+   "story": "Det låga stenhuset framför dig är Ankarsmedjan. Här smiddes ankare och kätting till Ostindiska kompaniets skepp, som hade Klippan som uthamn. Ingen vet exakt när huset byggdes, men det finns med på en karta från 1783. Väggarna är murade av gråsten och drygt åttio centimeter tjocka. I ena halvan låg smedjan med sina bälgar, i den andra en tunnbindare som gjorde tunnor. Vänd dig nu mot sydväst. Där ligger Klippans värdshus från 1762. Där väntade skeppsprästen Jacob Wallenberg 1769 innan skeppet Finland lämnade Göteborg, och han skrev om det i sin berömda bok Min son på galejan.",
+   "story_en": "The low stone building in front of you is the Anchor Smithy. Anchors and chains for the East India Company's ships were forged here, since the company used Klippan as its outer harbour. Nobody knows exactly when it was built, but it's on a map from 1783. The walls are rough granite, more than eighty centimetres thick. One half held the forge and its bellows, the other a cooper's workshop making barrels. Now turn to the southwest. That's the Klippan Inn, from 1762. In 1769 the ship's chaplain Jacob Wallenberg waited there before the ship Finland left Gothenburg, and he wrote about it in his famous book, My Son on the Galley.",
+   "src": [
+    "Ankarsmedjan",
+    "Klippans värdshus"
+   ],
+   "kids": {
+    "t": "Tänk dig ljudet här förr: hammare mot städ, gnistor och en het ässja. Vad tror du var svårast att smida, ett ankare eller en lång kätting?",
+    "t_en": "Imagine the noise in here long ago: hammers on the anvil, sparks flying, a roaring forge. What do you think was harder to make, an anchor or a long chain?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Fångarna från Nya Varvet",
+     "t": "På 1880-talet blev smedjan arbetsplats för fångarna på Nya Varvet, där den här promenaden slutar. Fängelset där lades ner 1907. Smedjan brann 1917 och igen på 1930-talet och förföll, tills staden renoverade den i början av 1970-talet.",
+     "src": "Ankarsmedjan",
+     "h_en": "Prisoners from Nya Varvet",
+     "t_en": "In the 1880s the smithy became a workplace for prisoners from Nya Varvet, where this walk ends. The prison there closed in 1907. The smithy burned in 1917 and again in the 1930s, and fell into decay until the city restored it in the early 1970s."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Värdshusvärden Carnegie",
+     "t": "Klippans värdshus arrenderades 1762–1770 av värdshusvärden James Carnegie. Sedan drev han ett kaffehus vid Köpmansgatan intill Tyska kyrkan. År 1856 köpte David Carnegie den yngre värdshuset av staden, och två år senare blev det bostad åt tre familjer.",
+     "src": "Klippans värdshus",
+     "h_en": "Carnegie the innkeeper",
+     "t_en": "From 1762 to 1770 the Klippan Inn was leased by an innkeeper called James Carnegie, who then moved into town and ran a coffee house on Köpmansgatan, next to the German Church. In 1856 David Carnegie the Younger bought the inn from the city, and two years later it was turned into homes for three families."
+    }
+   ]
+  },
+  {
+   "name": "Sjömagasinet",
+   "lat": 57.69159,
+   "lon": 11.90906,
+   "story": "Det långa trähuset vid vattnet är Sjömagasinet. Det byggdes 1775 som lagerhus åt Ostindiska kompaniet, en sjöbod på ungefär sextio meter. Huset vilade på sänkta pråmar och arton stenpelare ute i vattnet. Inne fanns nio bodar och tio par portar. Hit kom skeppen hem med te, porslin och siden. På en karta från 1846 finns två sänkta ostindiefarare utritade i älven, rakt utanför huset. Strax intill, på landsidan, står kompaniets gamla kontor från 1792. I källaren sitter fortfarande krokar i taket, där kött hängde innan det fördes ombord. I dag är Sjömagasinet en restaurang med fisk och skaldjur.",
+   "story_en": "The long timber building by the water is Sjömagasinet, the Sea Warehouse. It went up in 1775 as a store for the East India Company, about sixty metres long, resting on sunken barges and eighteen stone pillars out in the water. Inside were nine storerooms behind ten pairs of doors. This is where the ships unloaded their tea, porcelain and silk. A map from 1846 even marks two sunken East Indiamen in the river, right outside. Just next to it, on the landward side, stands the company's old office from 1792. Down in its cellar, hooks still hang from the ceiling where meat was stored before it went aboard. Today Sjömagasinet is a seafood restaurant.",
+   "src": [
+    "Sjömagasinet",
+    "Ostindiska kompaniets corps-de-logi"
+   ],
+   "kids": {
+    "t": "Huset är ungefär sextio meter långt. Hur många av dina steg tror du att det blir?",
+    "t_en": "The building is about sixty metres long. How many of your steps do you think that would be?"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Huset som delades itu",
+     "t": "När Sjömagasinet skulle bli restaurang 1982–1983 delades huset mitt itu. Båda halvorna flyttades bort från den gamla grunden, ett nytt kök byggdes, och sedan flyttades halvorna tillbaka. Restaurangen öppnade 1984 och hade en stjärna i Guide Michelin 1999–2010.",
+     "src": "Sjömagasinet",
+     "h_en": "The house that was cut in two",
+     "t_en": "When Sjömagasinet was turned into a restaurant in 1982–83, the building was split down the middle. Both halves were moved off the old foundations, a new kitchen was built, and then the halves were moved back. The restaurant opened in 1984 and held a Michelin star from 1999 to 2010."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Lotsar på vinden",
+     "t": "Omkring 1906–1907 flyttade lotsarna hit från kompaniets gamla kontor, och taket mot havet byggdes om till lotsutkik. Huset delades med Hamnstyrelsen och Tullverket, och under många år var det sillmagasin.",
+     "src": "Sjömagasinet",
+     "h_en": "Pilots in the attic",
+     "t_en": "Around 1906–07 the harbour pilots moved in here from the company's old office, and the seaward side of the roof was rebuilt as a lookout. They shared the building with the harbour board and customs, and for many years it was also used to store herring."
+    }
+   ]
+  },
+  {
+   "name": "Sankta Birgittas kapell",
+   "lat": 57.69092,
+   "lon": 11.90975,
+   "story": "Uppe på den lilla klippan står Sankta Birgittas kapell, i rött tegel med detaljer i gult. David Carnegie den yngre lät bygga det 1856 och 1857, åt dem som bodde och arbetade vid hans bruk här nere. Förebilden var ett kapell i hans skotska hemby Balquhidder. Och här kommer en överraskning. Kapellet är inte uppkallat efter den svenska Birgitta, utan efter Brigid av Kildare, ett irländskt och skotskt helgon. Arkitekten Adolf Edelsvärd fick tillgång till de skotska ritningarna. Kapellet invigdes den 1 juni 1857. I dag är det en av de populäraste bröllopskyrkorna i hela stiftet.",
+   "story_en": "Up on the little rock stands St Brigid's Chapel, in red brick with yellow trim. David Carnegie the Younger had it built in 1856–57 for the people who lived and worked at his mills down below. The model was a chapel in his Scottish home village of Balquhidder. And here's a surprise: despite its Swedish name, the chapel isn't named after Sweden's own Saint Birgitta, but after Brigid of Kildare, an Irish and Scottish saint. The architect, Adolf Edelsvärd, worked from the Scottish drawings. The chapel was consecrated on 1 June 1857, and today it's one of the most popular wedding churches in the whole diocese.",
+   "src": [
+    "Sankta Birgittas kapell, Göteborg"
+   ],
+   "kids": {
+    "t": "Det här kapellet är jättepopulärt för bröllop. Om du skulle gifta dig, skulle du vilja göra det här?",
+    "t_en": "This chapel is hugely popular for weddings. If you were getting married, would you want to do it here?"
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Skolan bredvid",
+     "t": "Huset strax intill är Klippans skolhus, också ritat av Edelsvärd och byggt 1856–1858 på Carnegies bekostnad. Nere fanns en skolsal för 50–60 små barn, uppe en för 40–50 elever och ett bibliotek. År 1887 byggdes skolan om till bostad åt bruksdirektören Gustaf Ekman.",
+     "src": "Klippans skolhus",
+     "h_en": "The school next door",
+     "t_en": "The building next door is the Klippan schoolhouse, also designed by Edelsvärd and built in 1856–58 at Carnegie's expense. Downstairs was a classroom for 50–60 little children, upstairs one for 40–50 pupils, plus a library. In 1887 it was converted into a home for the mill director, Gustaf Ekman."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Kuliss i Albert och Herbert",
+     "t": "Kapellet användes som kuliss i tv-serien Albert och Herbert, i avsnittet I nöd och lust från 1979. Långt tidigare hade författaren Viktor Rydberg berömt kyrkan och skrivit att dess yttre förenar osmyckad enkelhet med rena och behagliga former.",
+     "src": "Sankta Birgittas kapell, Göteborg",
+     "h_en": "A backdrop for Albert and Herbert",
+     "t_en": "The chapel appeared in the classic Gothenburg TV comedy Albert and Herbert, in the 1979 episode For Better, For Worse. Much earlier, the writer Viktor Rydberg had praised it, saying its exterior combined unadorned simplicity with clean, pleasing lines."
+    }
+   ]
+  },
+  {
+   "name": "Porterbruket",
+   "lat": 57.69048,
+   "lon": 11.90767,
+   "story": "Den stora byggnaden här var huvudbyggnad i porterbruket och stod klar 1812. Här bryggdes porter, ett mörkt öl på engelskt vis. Bruket grundades av köpmannen Abraham Robert Lorent, som också startade ett sockerbruk. År 1817 förbjöds import av utländsk porter till Sverige, och då fick bryggeriet här i princip ensamrätt. Ändå gick affärerna tungt, och efter Lorents död gick bruken i konkurs. 1836 ropade en ung skotte, bara drygt tjugo år gammal, in alltihop på auktion. Han hette David Carnegie. Bryggeriet levde vidare i mer än hundra år, och Carnegie Porter bryggs fortfarande. Spana efter de svarta tornen på det gamla mälteriet. Där torkades malten.",
+   "story_en": "The big building here was the main house of the porter brewery, finished in 1812. Porter, a dark beer in the English style, was brewed here. The works were founded by the merchant Abraham Robert Lorent, who also started a sugar refinery. In 1817 Sweden banned imports of foreign porter, which gave the brewery here a near monopoly. Even so, business was hard, and after Lorent's death the works went bankrupt. In 1836 a young Scot, barely in his twenties, bought the lot at auction. His name was David Carnegie. The brewery carried on for more than a hundred years, and Carnegie Porter is still brewed today. Look out for the black towers on the old malt house. That's where the malt was dried.",
+   "src": [
+    "D. Carnegie & Co",
+    "David Carnegie den yngre",
+    "Klippans kulturreservat"
+   ],
+   "kids": {
+    "t": "Runt 1850 jobbade omkring 300 personer vid bruken här. Bara en tredjedel bryggde porter. Vad tror du att resten gjorde? Svaret finns i borgen längre fram!",
+    "t_en": "Around 1850 some 300 people worked at the mills here, but only a third of them brewed porter. What do you think the rest were making? The answer is in the castle up ahead!"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Huset som skulle locka en engelsman",
+     "t": "Vid ingången till bryggeriet byggdes två hus på var sin sida. Det ena, Lorentska huset från 1813, gjordes lite flottare för att locka en utländsk, helst engelsk, portermästare hit. Det brann 1956 och revs. Det andra står kvar och kallas ofta felaktigt portvaktsstugan. Där bodde förmän och ensamstående arbetare.",
+     "src": "Klippans kulturreservat",
+     "h_en": "A house to tempt an Englishman",
+     "t_en": "Two houses were built on either side of the brewery entrance. One, the Lorent House from 1813, was made a little smarter to tempt a foreign, preferably English, master brewer to come here. It burned down in 1956 and was demolished. The other still stands, and is often wrongly called the gatekeeper's lodge. Foremen and single workers lived there."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Tre sorters porter",
+     "t": "Från början tillverkades tre sorter: Brown Stout av högre kvalitet, Draft Porter och en ljusare maltdryck som kallades Ale. Under första världskriget ransonerades malten, och motboken 1917 slog hårt mot bryggeriet. Det togs över av Vin- & Spritcentralen 1920 och såldes 1938 till Pripp & Lyckholm.",
+     "src": "D. Carnegie & Co",
+     "h_en": "Three kinds of porter",
+     "t_en": "At first the brewery made three kinds: a premium Brown Stout, a Draft Porter and a lighter malt drink sold as Ale. During the First World War malt was rationed, and the alcohol ration book introduced in 1917 hit the brewery hard. It was taken over by the state wine and spirits company in 1920 and sold to the brewers Pripp & Lyckholm in 1938."
+    }
+   ]
+  },
+  {
+   "name": "Gamla Älvsborg",
+   "lat": 57.68965,
+   "lon": 11.9068,
+   "story": "Byggnaden med torn och gavlar ser ut som en riddarborg. Men det är en sockerfabrik! Toppsockerfabriken stod klar 1901. Arkitekten Hans Hedlund gav den medvetet en borglik form, och den är ungefär lika hög som slottet som en gång stod här. För just här låg Älvsborgs slott, som vaktade älvens mynning från 1300-talet. Danskarna erövrade borgen både 1563 och 1612, och båda gångerna fick Sverige köpa tillbaka den dyrt. Resterna av slottets grundmur finns kvar intill fabriken. Och titta vid huvudentrén. Där sitter en inmurad sten från slottet, daterad 1588. Här tillverkades socker ända till 1957.",
+   "story_en": "The building with towers and gables looks like a knight's castle, but it's actually a sugar factory! The sugar-loaf refinery was finished in 1901, and its architect, Hans Hedlund, deliberately made it look like a fortress. It's roughly as tall as the castle that once stood here. Because this is exactly where Älvsborg Castle stood, guarding the mouth of the river from the 1300s. The Danes captured it in 1563 and again in 1612, and both times Sweden had to pay dearly to get it back. The remains of the castle's foundation walls are still here beside the factory. And look by the main entrance: there's a stone from the castle set into the wall, dated 1588. Sugar was made here right up until 1957.",
+   "src": [
+    "Klippans kulturreservat",
+    "Älvsborg"
+   ],
+   "kids": {
+    "t": "Ser huset ut som ett slott? Folk kallade det faktiskt Stora slottet. Vilket torn skulle du vilja bo i?",
+    "t_en": "Does this look like a castle to you? People actually called it the Big Castle. Which tower would you want to live in?"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Två fyrar i linje",
+     "t": "Toppsockerfabriken fick en fyrlykta riktad mot hamninloppet. Den kopplades ihop med en fyr uppe på Gråberget i Majorna, så att de två lamporna bildade en enslinje som fartygen kunde styra efter in i hamnen. Fyren på berget hette officiellt Carnegieska Bruket övre.",
+     "src": "Gråberget, Göteborg",
+     "h_en": "Two lights in a line",
+     "t_en": "The refinery was given a lantern pointing out towards the harbour entrance. It was paired with a light on top of Gråberget hill in Majorna, so that ships coming in could line the two up and steer by them. The one on the hill was officially called Carnegie Works Upper."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Konstnärer i slottet",
+     "t": "Sockertillverkningen slutade 1957. Sedan staden tagit över och renoverat huset flyttade hundratals konstnärer in i början av 1970-talet, i Konstnärernas Kollektivverkstad. Byggnaden kallas också Stora slottet.",
+     "src": "Klippans kulturreservat",
+     "h_en": "Artists in the castle",
+     "t_en": "Sugar production ended in 1957. The city took the building over and restored it, and in the early 1970s hundreds of artists moved into the Artists' Collective Workshop here. The building is also known as the Big Castle."
+    }
+   ]
+  },
+  {
+   "name": "Röda Sten konsthall",
+   "lat": 57.68917,
+   "lon": 11.90165,
+   "story": "Nu står du under Älvsborgsbron. Den öppnades i november 1966 och hänger mellan två höga pyloner. Det längsta spannet är nästan 418 meter, och under bron är den fria höjden 45 meter, så att stora fartyg kan glida in. Tegelhuset framför dig är ett pannhus från 1940. Här eldade man med flis och kol för att värma industrierna runt omkring, bland annat Carnegieska bruken. På 80- och 90-talen stod huset övergivet och fylldes av svartklubbar, konserter och ravefester. Graffitimålare tog över väggarna. Sedan mitten av 1990-talet är det Röda Sten konsthall, med samtidskonst.",
+   "story_en": "You're now standing beneath the Älvsborg Bridge. It opened in November 1966 and hangs between two tall towers. The main span is almost 418 metres, with 45 metres of clearance underneath so that big ships can slip through. The brick building in front of you is a boiler house from 1940, where wood chips and coal were burned to heat the factories round about, including the Carnegie works. In the 80s and 90s it stood abandoned and filled up with illegal clubs, gigs and raves, and graffiti artists took over the walls. Since the mid-1990s it has been Röda Sten Konsthall, a centre for contemporary art.",
+   "src": [
+    "Röda Sten konsthall",
+    "Älvsborgsbron",
+    "Röda sten"
+   ],
+   "kids": {
+    "t": "Titta på betongdraken bredvid huset. Den får man måla på! Vilken färg skulle du ge den?",
+    "t_en": "Look at the concrete dragon next to the building. You're allowed to paint it! What colour would you make it?"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Bron i siffror",
+     "t": "Älvsborgsbron är en hängbro, drygt 900 meter lång, och pylonerna är omkring 107 meter höga. Bygget började hösten 1963 och utfördes av AB Armerad Betong tillsammans med tyska Krupp. Bron konstruerades av Sven Olof Asplund.",
+     "src": "Älvsborgsbron",
+     "h_en": "The bridge in numbers",
+     "t_en": "The Älvsborg Bridge is a suspension bridge just over 900 metres long, with towers about 107 metres high. Work began in the autumn of 1963, carried out by AB Armerad Betong together with Germany's Krupp. It was designed by the engineer Sven Olof Asplund."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Katedralen",
+     "t": "Graffitin från de vilda åren finns delvis kvar, främst i det största rummet som i dag kallas katedralen. Kajen mellan Röda sten och bron heter Carnegiekajen, efter David Carnegie den yngre.",
+     "src": "Röda sten",
+     "h_en": "The Cathedral",
+     "t_en": "Some of the graffiti from the wild years survives, mostly in the biggest room, now known as the Cathedral. The quay between Röda Sten and the bridge is called Carnegiekajen, after David Carnegie the Younger."
+    }
+   ]
+  },
+  {
+   "name": "Röda stenen",
+   "lat": 57.6886,
+   "lon": 11.89888,
+   "story": "Titta ner mot strandkanten. Där ligger den, den röda stenen som gett hela platsen sitt namn. Det är ett flyttblock av granit, format som ett päron, ungefär tre meter långt och tungt som 20 till 30 ton. Stenen har målats röd regelbundet i många år, och namnet Röda sten är känt sedan 1758. Men varför är den röd? Det finns flera sägner. En säger att en svensk officer dödades här när danskarna gick i land, och att hans blod färgade stenen. En annan att ett skepp räddades undan en storm genom att lägga till vid stenen. Den torraste förklaringen är att den helt enkelt var ett sjömärke. Vilken tror du på?",
+   "story_en": "Look down towards the water's edge. There it is: the red stone that gave this whole place its name. It's a glacial boulder of granite, shaped like a pear, about three metres long and weighing 20 to 30 tonnes. It has been painted red again and again for many years, and the name Röda Sten, the Red Stone, goes back at least to 1758. But why red? There are several legends. One says a Swedish officer was killed here when the Danes came ashore, and his blood stained the stone. Another says a ship was saved from a storm by mooring to it. The plainest explanation is that it was simply a landmark for sailors. Which one do you believe?",
+   "src": [
+    "Röda sten"
+   ],
+   "kids": {
+    "t": "Vilken sägen tror du på: officerens blod, skeppet i stormen eller sjömärket? Hitta på en egen förklaring!",
+    "t_en": "Which story do you believe: the officer's blood, the ship in the storm or the sailors' landmark? Make up your own explanation!"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Ringen i berget",
+     "t": "Enligt en tradition från 1700-talet spändes grova kättingar över älven i krigstid, och stenen målades röd för att visa var spärren låg. I berget ovanför sitter fortfarande en stor järnring. Den lär ha använts under första världskriget, när pansarbåten Sverige förankrades mellan älvstränderna för att provköra maskineriet.",
+     "src": "Röda sten",
+     "h_en": "The ring in the rock",
+     "t_en": "According to an 18th-century tradition, heavy chains were stretched across the river in wartime, and the stone was painted red to show sailors where the barrier was. A huge iron ring is still fixed in the rock above. It's said to have been used during the First World War, when the new armoured ship Sverige was moored between the two banks to test her engines."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Stigen som en donator betalade",
+     "t": "Gångvägen längs vattnet härifrån till Nya Varvet heter Lindbergska strandvägen. Den anlades 1933 för 35 000 kronor och bekostades med pengar från Charles Felix Lindberg. Hans testamente till Göteborg var den största donation staden dittills hade fått.",
+     "src": "Charles Felix Lindberg",
+     "h_en": "A path paid for by a donor",
+     "t_en": "The waterside path from here to Nya Varvet is called Lindbergska strandvägen. It was laid out in 1933 for 35,000 kronor, paid for with money from Charles Felix Lindberg, whose bequest was the biggest gift the city had ever received."
+    }
+   ]
+  },
+  {
+   "name": "Nya Varvet",
+   "lat": 57.68583,
+   "lon": 11.88453,
+   "story": "Välkommen till Nya Varvet, en gammal örlogshamn vid älvens mynning. Den började byggas omkring år 1700, på order av kung Karl XII. Platsen valdes för att den låg nära havet, men också avsides, så att flottans förehavanden inte så snabbt skulle bli kända. Här vid kullen Lilla Billingen står inventariekammaren, ett stenhus i två våningar från 1750-talet. Och här har det hänt dramatiska saker. 1717 försökte den dansk-norske sjöhjälten Tordenskjold ta sig hit, men slogs tillbaka. Två år senare kom han i nattmörkret, övermannade hamnvakten och satte eld på fartyg i hamnen. Här föddes också skeppsbyggaren Fredrik Henrik af Chapman.",
+   "story_en": "Welcome to Nya Varvet, the New Yard, an old naval base at the mouth of the river. Work on it began around 1700, on the orders of King Charles XII. The site was chosen because it was close to the sea, but also tucked away, so that what the navy got up to wouldn't become common knowledge too quickly. Here by the little hill called Lilla Billingen stands the inventory store, a two-storey stone building from the 1750s. This place has seen some drama. In 1717 the Dano-Norwegian naval hero Tordenskjold tried to fight his way in and was beaten back. Two years later he returned under cover of darkness, overpowered the harbour guard and set ships ablaze. And this is where the shipbuilder Fredrik Henrik af Chapman was born.",
+   "src": [
+    "Nya Varvet",
+    "Anfallet mot Nya Varvet (1719)"
+   ],
+   "kids": {
+    "t": "Här låg krigsskepp förr. Tänk dig master, segel och kanoner! Vad skulle du döpa ditt eget skepp till?",
+    "t_en": "Warships used to lie here. Picture the masts, the sails and the cannons! What would you name your own ship?"
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Pojken som blev skeppsbyggare",
+     "t": "Fredrik Henrik af Chapman föddes på Nya Varvet den 9 september 1721. Hans far Thomas Chapman, en tidigare engelsk sjöofficer, var varvschef här 1720–1738. Sonen blev viceamiral och chef för örlogsvarvet i Karlskrona, och han gjorde skeppsbyggnadskonsten till en vetenskap.",
+     "src": "Fredrik Henrik af Chapman",
+     "h_en": "The boy who became a shipbuilder",
+     "t_en": "Fredrik Henrik af Chapman was born at Nya Varvet on 9 September 1721. His father, Thomas Chapman, a former English naval officer, ran the yard here from 1720 to 1738. The son became a vice admiral and head of the naval dockyard in Karlskrona, and he turned shipbuilding into a science."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Skeppsmasken",
+     "t": "På 1750-talet oroade man sig för skeppsmask, som borrar sig in i trä i salt vatten. 1762 sjönk galären Greve Wrangel i hamnen. Eftersom det inte fanns pengar till underhåll sänktes de övriga galärerna med flit 1765, som ett vetenskapligt experiment för att se vad masken och det bräckta vattnet ställde till med.",
+     "src": "Nya Varvet",
+     "h_en": "The shipworm",
+     "t_en": "In the 1750s there was great worry about shipworm, which bores into timber in salt water. In 1762 the galley Greve Wrangel sank in the harbour. With no money for upkeep, the remaining galleys were deliberately sunk in 1765, as a scientific experiment to see what the worm and the brackish water would do to them."
+    }
+   ]
+  },
+  {
+   "name": "Nobis",
+   "lat": 57.68307,
+   "lon": 11.8907,
+   "story": "Vi har kommit fram till sista punkten. Det här trähuset heter Nobis. Det byggdes 1711 som tyghus för sjöartilleriet, ungefär 150 meter norr om här. År 1818 flyttades huset hit och blev värdshus. Sedan 1870 heter det Nobis. Samma år blev Nya Varvet fängelse, och då bodde fångvaktare här. Senare blev huset officersmäss för marinen. Nu har du gått från Göteborgs första hamn, förbi Ostindiska kompaniets magasin, kapellet och sockerborgen, under bron och ut till örlogsbasen vid havet. Tack för att du gick med mig!",
+   "story_en": "We've reached the last point of the walk. This timber building is called Nobis. It was built in 1711 as an armoury for the naval artillery, about 150 metres north of here. In 1818 the whole house was moved to this spot and became an inn. It has been called Nobis since 1870, the same year Nya Varvet became a prison, when prison guards lived here. Later it served as the navy's officers' mess. You've now walked from Gothenburg's first harbour, past the East India Company's warehouse, the chapel and the sugar castle, under the bridge and out to the naval base by the sea. Thanks for walking with me!",
+   "src": [
+    "Nobis, Nya Varvet"
+   ],
+   "kids": {
+    "t": "Det här huset har flyttats 150 meter! Hur tror du att man flyttar ett helt hus?",
+    "t_en": "This house was moved 150 metres! How do you think you move a whole house?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Fängelset vid havet",
+     "t": "År 1870 tog Fångvårdsstyrelsen över Nya Varvet. Kasernlängorna byggdes om till celler, och här fanns centralfängelse för män och tvångsarbetsanstalt. När militären behövde området igen flyttade fängelset 1907 till Härlanda.",
+     "src": "Nya Varvet",
+     "h_en": "The prison by the sea",
+     "t_en": "In 1870 the prison service took over Nya Varvet. The long barrack blocks were rebuilt as cells, and the site became a central prison for men and a forced-labour institution. When the military needed the area again, the prison moved out to Härlanda in 1907."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Den sista flaggan",
+     "t": "Marinen lämnade Nya Varvet under 1980-talet. Området såldes 1985, och den 28 januari 1986 halades den svenska örlogsflaggan för sista gången på salutstationen. I dag finns här bostäder, kontor och en småbåtshamn.",
+     "src": "Nya Varvet",
+     "h_en": "The last flag",
+     "t_en": "The navy left Nya Varvet during the 1980s. The site was sold in 1985, and on 28 January 1986 the Swedish naval ensign was lowered for the last time at the saluting station. Today there are homes, offices and a marina here."
+    }
+   ]
+  }
+ ]
+}

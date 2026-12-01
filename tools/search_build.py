@@ -59,7 +59,7 @@ def clean_tip(what):
 
 def main():
     index = json.load(open(os.path.join(DATA, "index.json"), encoding="utf8"))
-    tours = [e for e in index["tours"]]
+    tours = [e for e in index["tours"] if not e.get("round")]      # rundornas gångdelar söks inte
     ids = [e["id"] for e in tours]; tix = {t: i for i, t in enumerate(ids)}
     cities = sorted({e["city"] for e in tours}); cix = {c: i for i, c in enumerate(cities)}
     places = {}          # (namn i gemener, stad) → [namn, sort, stad, refs]

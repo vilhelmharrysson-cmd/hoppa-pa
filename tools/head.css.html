@@ -112,19 +112,19 @@ body[data-view="home"] #tourView{display:none}
 .walk-step{background:color-mix(in srgb,#2f6b4f 9%,var(--surface));border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:6px}
 .walk-step p{margin:0;font-size:14px}
 .walk-step .ws-head{font-weight:600;color:#2f6b4f;font-size:13px}
-:root[data-theme="dark"] .walk-step .ws-head{color:#8fd1ae}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .walk-step .ws-head{color:#8fd1ae}}
+:root[data-theme="dark"] .walk-step .ws-head,:root[data-theme="dark"] .ws-near{color:#8fd1ae}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .walk-step .ws-head,:root:not([data-theme="light"]) .ws-near{color:#8fd1ae}}
 .ws-pts{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
 .ws-pts li{font-size:12.5px;background:var(--surface);border-radius:999px;padding:3px 9px;box-shadow:var(--shadow)}
 .leg-btn.ws-go{background:var(--surface)}
 .badge.walkb{background:#2f6b4f;color:#fff}
-.ws-near{border:0;background:none;padding:2px 0;text-align:left;color:var(--accent);font:inherit;font-size:13.5px;font-weight:600;cursor:pointer}
+.ws-near{border:0;background:none;padding:2px 0;text-align:left;color:#2f6b4f;font:inherit;font-size:13.5px;font-weight:600;cursor:pointer}
 .round-bar{display:flex;align-items:center;gap:8px;margin:8px 12px 0;padding:8px 10px;border-radius:12px;background:var(--surface);box-shadow:var(--shadow)}
 .round-bar .rb-open{flex:1;min-width:0;display:flex;align-items:center;gap:8px;border:0;background:none;padding:0;text-align:left;color:var(--ink);font:inherit;cursor:pointer}
 .round-bar .rb-open span{display:flex;flex-direction:column;min-width:0}
 .round-bar .rb-open b{font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.round-bar .rb-open small{color:var(--muted);font-size:12px}
-.round-bar .rb-next{border:0;border-radius:999px;background:var(--brand);color:#fff;font:inherit;font-size:13px;font-weight:600;padding:8px 12px;cursor:pointer;max-width:55%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.round-bar .rb-open small{color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.round-bar .rb-next{border:0;border-radius:999px;background:var(--brand);color:#fff;font:inherit;font-size:13px;font-weight:600;padding:8px 12px;cursor:pointer;white-space:nowrap;flex:none}
 .round-bar .rb-x{flex:none}
 .round-steps{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:12px}
 .round-steps li p{margin:4px 0 0;font-size:14px}

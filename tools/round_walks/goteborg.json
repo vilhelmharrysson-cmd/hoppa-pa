@@ -1,0 +1,767 @@
+{
+ "gbg-varv": {
+  "2": {
+   "pts": [
+    {
+     "name": "Eriksbergskranen",
+     "lat": 57.6975,
+     "lon": 11.91,
+     "story": "Nu står du under Eriksbergskranen. Titta upp! Den orange jätten lyfte en gång fartygsdelar över dockan här nedanför. När varvet lagts ner fick platsen ett oväntat nytt liv. Åren 1986 till 1990, medan Ullevi byggdes om, spelade världsstjärnor på det gamla varvsområdet. U2 och David Bowie kom 1987, Michael Jackson 1988, och både Rolling Stones och Madonna 1990. I dag lyser kranen och dockan i skiftande färger när det blir mörkt. Ljussättningen fick ett internationellt pris 2010.",
+     "story_en": "You're now standing beneath the Eriksberg crane. Look up! This orange giant once swung ship sections over the dock below. When the shipyard closed, the site found an unexpected second life. From 1986 to 1990, while the Ullevi stadium was being rebuilt, world stars played on the old yard. U2 and David Bowie came in 1987, Michael Jackson in 1988, and both the Rolling Stones and Madonna in 1990. Today the crane and the dock glow in shifting colours after dark, a lighting scheme that won an international award in 2010.",
+     "src": [
+      "Eriksbergs bockkran",
+      "Eriksberg, Göteborg"
+     ],
+     "kids": {
+      "t": "Kranen är lika hög som ett hus med över tjugo våningar. Tänk dig att lyfta en bit av en båt med den!",
+      "t_en": "The crane is as tall as a building with more than twenty floors. Imagine lifting part of a ship with it!"
+     }
+    }
+   ],
+   "walk": "Gå längs kajen västerut till Eriksbergskranen vid den gamla dockan (ca 8 min) och samma väg tillbaka. Bockkranen från 1969 är drygt 70 meter hög och nästan 110 meter bred, byggnadsminne och en symbol för den svunna varvsepoken.",
+   "walk_en": "Walk west along the quay to the Eriksberg crane by the old dry dock (about 8 min) and back the same way. The 1969 gantry crane is just over 70 metres tall and almost 110 metres wide, a listed monument and a symbol of the lost shipbuilding era."
+  },
+  "4": {
+   "pts": [
+    {
+     "name": "Kuggen",
+     "lat": 57.706786,
+     "lon": 11.938908,
+     "story": "Det runda huset i röda och orange toner heter Kuggen. Det hör till Chalmers och stod klart 2011, ritat av Wingårdh arkitektkontor. Fasaden är klädd med glaserade plattor av bränd lera, och huset sticker ut som en färgklick bland de grå kontoren. Här möts studenter, forskare och företag, och sedan 2016 finns ett av Chalmers bibliotek i huset. Där man förr nitade och svetsade fartyg sitter man nu och funderar ut framtidens teknik.",
+     "story_en": "The round building in shades of red and orange is called Kuggen, the Cog. It belongs to Chalmers University of Technology and was finished in 2011, designed by Wingårdh architects. The facade is clad in glazed panels of fired clay, and the building stands out like a splash of colour among the grey offices. Students, researchers and companies meet here, and since 2016 one of the Chalmers libraries has been inside. Where workers once riveted and welded ships, people now dream up the technology of the future.",
+     "src": [
+      "Kuggen",
+      "Lindholmen Science Park"
+     ],
+     "kids": {
+      "t": "Kuggen är rund, nästan som ett hjul. Hur många olika färger kan du hitta på fasaden?",
+      "t_en": "Kuggen is round, almost like a wheel. How many different colours can you spot on the walls?"
+     }
+    },
+    {
+     "name": "Karlatornet",
+     "lat": 57.7079,
+     "lon": 11.9386,
+     "story": "Titta upp mot det smala tornet strax norrut. Det är Karlatornet, Nordens högsta byggnad. Det är 246 meter högt och har 74 våningar. Tornet reser sig i Karlastaden, en helt ny stadsdel här på Lindholmen, och de första invånarna flyttade in 2023. Jämför med kranen på Eriksberg, som är drygt 70 meter. Tornet är mer än tre gånger så högt. Så har älvstranden gått från varvskranar till bostäder uppe bland molnen.",
+     "story_en": "Look up at the slender tower just to the north. That's Karlatornet, the tallest building in the Nordic countries: 246 metres high, with 74 floors. It rises over Karlastaden, a brand-new neighbourhood here on Lindholmen, and the first residents moved in during 2023. Compare it with the crane at Eriksberg, which is just over 70 metres. The tower is more than three times as tall. That's how this riverside has gone from shipyard cranes to homes up among the clouds.",
+     "src": [
+      "Karlatornet"
+     ],
+     "kids": {
+      "t": "Karlatornet har 74 våningar. Om du gick uppför trapporna, hur lång tid tror du att det skulle ta?",
+      "t_en": "Karlatornet has 74 floors. If you climbed all the stairs, how long do you think it would take?"
+     }
+    }
+   ]
+  },
+  "6": {
+   "pts": [
+    {
+     "name": "Kanalhuset",
+     "lat": 57.7121,
+     "lon": 11.9474,
+     "story": "Glashuset vid vattnet är Kanalhuset. Det byggdes 2002 och 2003, och sedan sommaren 2007 görs radio och tv här. SVT i Göteborg har gjort program som På spåret, Doobidoo och Uppdrag granskning. Sveriges Radio sitter högst upp i huset, och bredvid den stora tv-studion på nedersta våningen ligger en radioteater. Ungefär fyrahundra personer arbetade här när huset öppnade. Nästa gång du ser ett program från Göteborg kan det ha gjorts precis här vid kajen.",
+     "story_en": "The glass building by the water is Kanalhuset, the Canal House. It went up in 2002 and 2003, and since the summer of 2007 it has been home to radio and television. SVT in Gothenburg has made shows like the quiz På spåret, Doobidoo and the investigative programme Uppdrag granskning here. Swedish Radio sits on the top floors, and next to the big TV studio on the ground floor there's a radio theatre. Around four hundred people worked here when it opened. Next time you watch a show from Gothenburg, it may well have been made right here on the quay.",
+     "src": [
+      "Kanalhuset"
+     ],
+     "kids": {
+      "t": "Här görs tv och radio. Vilket program skulle du vilja vara med i?",
+      "t_en": "TV and radio are made here. Which programme would you like to be on?"
+     }
+    },
+    {
+     "name": "Lundbystrand",
+     "lat": 57.7104,
+     "lon": 11.9512,
+     "story": "Nu är du nere vid kajen i Lundbystrand. Här byggde Götaverken fartyg i över hundra år, och allt började med en skotte. Alexander Keiller hade en mekanisk verkstad inne i stan, men den blev för trång. År 1855 köpte han mark här på Hisingen. Då var det mest vass, med bara en smal remsa fast mark mellan Kvillebäcken och Lindholmen. Ur vassen växte ett av landets största varv. Det gamla namnet Lundbyvassen minns fortfarande hur det såg ut.",
+     "story_en": "Now you're down on the quay at Lundbystrand. Götaverken built ships here for more than a century, and it all started with a Scotsman. Alexander Keiller had an engineering works in the city centre, but it grew too cramped. In 1855 he bought land here on Hisingen. Back then it was mostly reeds, with only a narrow strip of firm ground between the Kvillebäcken stream and Lindholmen. Out of those reeds grew one of Sweden's biggest shipyards. The old name, Lundbyvassen, the Lundby reed beds, still remembers what it looked like.",
+     "src": [
+      "Götaverken",
+      "Lundbyvassen"
+     ],
+     "kids": {
+      "t": "Förr växte höga strån av vass här i vattnet. Sedan byggdes jättestora fartyg på samma plats!",
+      "t_en": "Tall reeds once grew in the water here. Later, gigantic ships were built in the very same spot!"
+     }
+    }
+   ]
+  }
+ },
+ "gbg-industri": {
+  "1": {
+   "pts": [
+    {
+     "name": "Kvarnbygatan",
+     "lat": 57.65621,
+     "lon": 12.01947,
+     "story": "Här börjar Kvarnbygatan, som leder upp mot forsen. Nu är du mitt i rundans tema. Längs Mölndalsån har vattnet drivit kvarnar, pappersbruk och textilfabriker i flera hundra år. Papyrus pappersbruk, Krokslätts väverier och Almedahls linnefabrik låg alla vid samma å. Ån var bygdens motor. Den gav kraft åt hjulen och var länge också vägen ner till Göteborg. Följ gatan uppåt och lyssna efter bruset.",
+     "story_en": "This is where Kvarnbygatan, Mill Village Street, begins, leading up towards the falls. You're now right in the heart of this round's theme. Along the Mölndal river, water has powered mills, paper works and textile factories for centuries. The Papyrus paper mill, the Krokslätt weaving mills and the Almedahls linen factory all stood by the same river. The river was the area's engine. It turned the wheels, and for a long time it was also the road down to Gothenburg. Follow the street uphill and listen for the roar.",
+     "src": [
+      "Mölndalsån",
+      "Krokslätts fabriker"
+     ],
+     "kids": {
+      "t": "Förr drev vattnet stora hjul som malde mjöl. Lyssna! Hör du forsen redan?",
+      "t_en": "Long ago, the water turned big wheels that ground flour. Listen! Can you hear the rapids yet?"
+     }
+    },
+    {
+     "name": "Mölndalsfallen",
+     "lat": 57.65712,
+     "lon": 12.0299,
+     "story": "Här forsar Mölndalsån ner genom Kvarnbyn. Vattnet du ser är på väg till Göteborg. Redan 1641 grävde staden en kanal, Fattighusån, som förbinder Mölndalsån med Vallgraven vid Drottningtorget. Den skulle bland annat föra friskt vatten till stadens kanaler. På invigningsdagen åkte riksdrotsen Per Brahe och hans fru båt genom den nya kanalen och vidare uppför ån. Så vattnet som drev Mölndals kvarnar rinner också genom Göteborgs gamla stadskärna.",
+     "story_en": "Here the Mölndal river comes rushing down through the old mill village. The water you see is on its way to Gothenburg. As early as 1641, the city dug a canal, Fattighusån, linking this river with the moat at Drottningtorget, partly to bring fresh water into the city's canals. On opening day, the Lord High Steward Per Brahe and his wife travelled by boat through the new canal and on up the river. So the same water that turned Mölndal's mills also flows through the heart of old Gothenburg.",
+     "src": [
+      "Fattighusån",
+      "Mölndalsån"
+     ],
+     "kids": {
+      "t": "Blunda och lyssna på forsen. Låter den som ett brus, som applåder eller som något annat?",
+      "t_en": "Close your eyes and listen to the rapids. Do they sound like a roar, like applause, or like something else?"
+     }
+    }
+   ],
+   "walk": "Gå Kvarnbygatan uppför till forsen i Mölndals kvarnby (ca 12 min) och samma väg tillbaka. Längs forsen har vattenkraften drivit kvarnar och fabriker i flera hundra år, och i dag är kvarnbyn kulturmiljö med museum och kaféer.",
+   "walk_en": "Walk up Kvarnbygatan to the rapids in Mölndal's old mill village (about 12 min) and back the same way. Water power has driven mills and factories along the falls for centuries, and today the village is a heritage area with a museum and cafés."
+  },
+  "3": {
+   "pts": [
+    {
+     "name": "Krokslätts fabriker",
+     "lat": 57.67038,
+     "lon": 12.00868,
+     "story": "Framför dig ligger Krokslätts fabriker, en hel samling gamla industrihus vid Mölndalsån. År 1877 köpte Claes Johansson ett väveri här. Det gamla väveriet ansågs omodernt och revs, och han och hans söner lät bygga de äldre fabrikshusen mellan 1890 och 1907. Runt 1915 var det en komplett textilindustri. År 1930 gick företaget samman med Mölnlycke väfveri. Sedan 1991 är anläggningen byggnadsminne, och i de gamla fabrikssalarna arbetar i dag ett hundratal företag.",
+     "story_en": "In front of you are the Krokslätt factories, a whole cluster of old industrial buildings by the Mölndal river. In 1877 Claes Johansson bought a weaving mill here. The old mill was considered outdated and was torn down, and between 1890 and 1907 he and his sons put up the older factory buildings you see today. By around 1915 this was a complete textile works. In 1930 the firm merged with the Mölnlycke weaving company. Since 1991 the complex has been a listed building, and around a hundred companies now work in the old factory halls.",
+     "src": [
+      "Krokslätts fabriker",
+      "Krokslätt"
+     ],
+     "kids": {
+      "t": "Här vävdes tyg förr, i långa rader av vävstolar. I dag jobbar folk med helt andra saker i samma hus.",
+      "t_en": "Cloth used to be woven here, on long rows of looms. Today people do completely different jobs in the same buildings."
+     }
+    }
+   ],
+   "walk": "Kliv av och gå fram till Krokslätts fabriker (ca 4 min), gamla textilfabriker där det i dag finns företag, restauranger och bostäder.",
+   "walk_en": "Get off and walk over to the Krokslätt factories (about 4 min), old textile mills that now house businesses, restaurants and homes."
+  },
+  "5": {
+   "pts": [
+    {
+     "name": "Nya Lödöse",
+     "lat": 57.72778,
+     "lon": 12.00639,
+     "story": "Du står där Göteborgs föregångare låg. Här fanns staden Nya Lödöse, från 1473 till 1624. Innan det nya torget byggdes grävde arkeologer här under många år. De hittade gator och husgrunder, stadens södra infart med en stenlagd port, och fynd som keramik, mynt, glas och verktyg. När Göteborg hade grundats 1621 flyttade invånarna så småningom dit. Det är därför stadsdelen heter Gamlestaden. Den gamla staden.",
+     "story_en": "You're standing where Gothenburg's predecessor once was. The town of Nya Lödöse stood here from 1473 to 1624. Before the new square was built, archaeologists dug here for years. They found streets and house foundations, the town's southern entrance with a stone-paved gate, and finds like pottery, coins, glass and tools. Once Gothenburg had been founded in 1621, the townspeople gradually moved there. That's why this district is called Gamlestaden: the Old Town.",
+     "src": [
+      "Nya Lödöse",
+      "Gamlestads torg"
+     ],
+     "kids": {
+      "t": "Under marken här fanns en hel gammal stad! Arkeologerna grävde fram gator och hus.",
+      "t_en": "There was a whole old town under the ground here! Archaeologists dug up its streets and houses."
+     }
+    },
+    {
+     "name": "Gamlestadens fabriker",
+     "lat": 57.72648,
+     "lon": 12.0085,
+     "story": "Nu är du bland Gamlestadens fabriker. Först låg ett sockerbruk här, och 1854 köpte Rosenlunds spinneri marken. Från 1891 hette företaget Gamlestadens Fabriker, och här spanns och vävdes det i stor skala. I dag rymmer de gamla tegelhusen kaféer, restauranger, vintagebutiker, design och kontor. Men det viktigaste som hänt här är kanske en idé, som en ingenjör på fabriken fick för drygt hundra år sedan. Den idén rullar fortfarande runt hela jorden.",
+     "story_en": "Now you're among the Gamlestaden factories. A sugar refinery stood here first, and in 1854 the Rosenlund spinning mill bought the site. From 1891 the company was called Gamlestadens Fabriker, and yarn and cloth were made here on a grand scale. Today the old buildings house cafés, restaurants, vintage shops, design studios and offices. But perhaps the most important thing that happened here was an idea, one that an engineer at the factory had a little over a century ago. That idea is still rolling all around the world.",
+     "src": [
+      "Gamlestadens fabriker",
+      "Gamlestads torg"
+     ],
+     "kids": {
+      "t": "I de här husen spann och vävde man tyg förr. Nu kan man fika och handla här.",
+      "t_en": "People used to spin and weave cloth in these buildings. Now you can have a snack and go shopping here."
+     }
+    },
+    {
+     "name": "SKF",
+     "lat": 57.72862,
+     "lon": 12.01256,
+     "story": "Ingenjören hette Sven Wingquist. Från 1899 skötte han maskinerna på Gamlestadens fabriker, och lagren i maskinerna slets hårt. Han konstruerade ett kullager som kunde ställa in sig självt när axeln böjde sig. Den 16 februari 1907 grundades SKF, först som dotterbolag till textilfabriken. Snart blev det världens ledande tillverkare av kullager. Och ur SKF kom ett annat känt göteborgsföretag: Volvo. Namnet är latin och betyder jag rullar.",
+     "story_en": "The engineer's name was Sven Wingquist. From 1899 he looked after the machines at the Gamlestaden factories, and their bearings took a real beating. He designed a ball bearing that could adjust itself when the shaft flexed. On 16 February 1907 SKF was founded, at first as a subsidiary of the textile company. It soon became the world's leading maker of ball bearings. And out of SKF came another famous Gothenburg company: Volvo. The name is Latin for I roll.",
+     "src": [
+      "SKF",
+      "Gamlestadens fabriker"
+     ],
+     "kids": {
+      "t": "Ett kullager är små stålkulor som gör att hjul snurrar lätt. Det finns i cyklar, bilar och fläktar!",
+      "t_en": "A ball bearing has little steel balls inside that help wheels spin easily. They're in bikes, cars and fans!"
+     }
+    }
+   ],
+   "walk": "Gå över Säveån in bland Gamlestadens fabriker med mat och design och vidare till hållplatsen SKF (ca 15 min). Kullagerföretaget grundades här 1907 och fabriksområdet har varit dess hem i över hundra år.",
+   "walk_en": "Cross the Säveån river into the Gamlestaden factories, with food and design shops, and walk on to the SKF stop (about 15 min). The ball-bearing company was founded here in 1907, and the factory area has been its home for over a hundred years."
+  }
+ },
+ "gbg-fastning": {
+  "1": {
+   "pts": [
+    {
+     "name": "Skansen Lejonet",
+     "lat": 57.714306,
+     "lon": 11.989444,
+     "story": "Här uppe på Gullberget står Skansen Lejonet. Berget har vaktats länge. Redan 1303 lät kung Birger bygga en borg här, Gullbergs hus, vid åns mynning. Dagens skans började byggas 1687 efter Erik Dahlberghs ritningar. I september 1689 kom kung Karl XI på besök. Det berättas att han klev upp på taket och skålade i rhenvin, först för kungahuset och sedan för alla bra soldater och vackra damer. Än i dag avlossas saluter härifrån på nationaldagen och andra högtidsdagar.",
+     "story_en": "Up here on Gullberget hill stands Skansen Lejonet, the Lion Redoubt. This hill has been guarded for a long time. As early as 1303, King Birger had a castle built here, Gullberg House, at the mouth of the river. Today's fort was begun in 1687 to plans by Erik Dahlbergh. In September 1689, King Karl XI came to visit. The story goes that he climbed onto the roof and raised a glass of Rhine wine, first to the royal house and then to all good soldiers and pretty ladies. To this day, gun salutes are fired from here on the National Day and other state occasions.",
+     "src": [
+      "Skansen Lejonet"
+     ],
+     "kids": {
+      "t": "Spana upp mot toppen. Där står ett guldglänsande lejon. Vad tror du att det vaktar?",
+      "t_en": "Look up at the top. A shiny golden lion stands there. What do you think it's guarding?"
+     }
+    }
+   ]
+  },
+  "4": {
+   "pts": [
+    {
+     "name": "Skansen Kronan",
+     "lat": 57.69602,
+     "lon": 11.95533,
+     "story": "Titta upp mot kronan på taket. Den första sattes upp 1697. Den var av trä, klädd med förgylld koppar och så stor att tolv personer fick plats i den. Efter en renovering 1738 blev det en enklare krona av bara trä. Men 1899 fick skansen en ny krona av förgylld koppar, med plats för fjorton personer. Den tillverkades på Keillers mekaniska verkstad, samma verkstad som senare blev Götaverken. Från 1904 och i hundra år var skansen militärmuseum. I dag är den kafé och festlokal.",
+     "story_en": "Look up at the crown on the roof. The first one went up in 1697. It was made of wood, covered in gilded copper, and so big that twelve people could fit inside it. After a renovation in 1738 it became a simpler crown of plain wood. But in 1899 the tower got a new gilded copper crown, with room for fourteen people. It was made at Keiller's engineering works, the same works that later became the Götaverken shipyard. From 1904, and for a hundred years, the fort was a military museum. Today it's a café and party venue.",
+     "src": [
+      "Skansen Kronan"
+     ],
+     "kids": {
+      "t": "Kronan på taket är så stor att fjorton personer skulle få plats i den. Hur många är ni i dag?",
+      "t_en": "The crown on the roof is so big that fourteen people could fit inside it. How many of you are there today?"
+     }
+    }
+   ]
+  },
+  "6": {
+   "pts": [
+    {
+     "name": "Klippans värdshus",
+     "lat": 57.690939,
+     "lon": 11.910478,
+     "story": "Trähuset här är Klippans värdshus, byggt 1762. Hit kom sjömän och resande som väntade på att få gå ombord. En av dem var skeppsprästen Jacob Wallenberg. År 1769 väntade han här på ostindiefararen Finland, och i sin bok Min son på galejan skrev han ett helt kapitel om Klippans behagligheter. Värd var då James Carnegie. Sedan mitten av 1800-talet är huset bostäder, så titta gärna, men stör inte de som bor här.",
+     "story_en": "This timber house is Klippan's old inn, built in 1762. Sailors and travellers waiting to board their ships came here. One of them was the ship's chaplain Jacob Wallenberg. In 1769 he waited here for the East Indiaman Finland, and in his book My Son on the Galley he wrote a whole chapter on the delights of Klippan. The innkeeper back then was James Carnegie. Since the mid-1800s the house has been homes, so do have a look, but don't disturb the people who live here.",
+     "src": [
+      "Klippans värdshus"
+     ],
+     "kids": {
+      "t": "För länge sedan satt sjömän här och väntade på sina skepp. Vart i världen skulle du vilja segla?",
+      "t_en": "Long ago, sailors sat here waiting for their ships. Where in the world would you like to sail?"
+     }
+    },
+    {
+     "name": "Gamla Älvsborg",
+     "lat": 57.68978,
+     "lon": 11.90714,
+     "story": "Här ligger resterna av Gamla Älvsborg. År 1612 erövrade danskarna fästningen, och vid freden i Knäred året därpå fick Sverige lova en enorm lösensumma för att få den tillbaka. Som pant höll danskarna inte bara slottet, utan också Nya Lödöse och det första Göteborg, som då låg på Hisingen. Hela landet fick betala extra skatt i flera år. Den sista delen betalades 1619. Två år senare grundades dagens Göteborg, en bit längre in längs älven.",
+     "story_en": "Here lie the remains of Old Älvsborg. In 1612 the Danes captured the fortress, and at the Peace of Knäred the following year Sweden had to promise a huge ransom to get it back. As security, the Danes held not just the castle but also Nya Lödöse and the first Gothenburg, which then stood on Hisingen island. The whole country paid extra taxes for years. The last instalment was paid in 1619. Two years later, today's Gothenburg was founded a little further up the river.",
+     "src": [
+      "Älvsborg"
+     ],
+     "kids": {
+      "t": "Här stod ett slott en gång. Nu finns bara gamla stenar kvar. Kan du hitta dem?",
+      "t_en": "A castle stood here once. Now only old stones are left. Can you find them?"
+     }
+    }
+   ],
+   "walk": "Gå ner till Klippan och Klippans värdshus (ca 5 min), vidare till resterna av fästningen Gamla Älvsborg och sedan tillbaka längs vattnet till färjeläget (ca 15 min totalt). Gamla Älvsborg löstes ut från danskarna 1619.",
+   "walk_en": "Walk down to Klippan and the old Klippan inn (about 5 min), on to the remains of the Old Älvsborg fortress, then back along the water to the ferry pier (about 15 min in total). Old Älvsborg was bought back from the Danes in 1619."
+  }
+ },
+ "gbg-scen": {
+  "1": {
+   "pts": [
+    {
+     "name": "Mariaplan",
+     "lat": 57.687,
+     "lon": 11.921483,
+     "story": "Slå dig ner på ett kafé och titta dig omkring. Området kring Mariaplan planerades av stadsingenjören Albert Lilienberg. Han gav stadsdelen breda gator kantade av träd, som Kungsladugårdsgatan och Mariagatan, och lät Slottsskogsgatan följa bergets kant. Runt omkring växte Göteborgs största sammanhängande område av landshövdingehus fram. Här blir det stadsliv i liten skala, med butiker och kaféer runt en rondell där fem gator möts.",
+     "story_en": "Grab a seat at a café and take a look around. The area around Mariaplan was laid out by the city engineer Albert Lilienberg. He gave the district broad, tree-lined streets like Kungsladugårdsgatan and Mariagatan, and let Slottsskogsgatan follow the edge of the hill. All around grew up Gothenburg's largest unbroken area of landshövdingehus, the city's typical houses with a stone ground floor and timber above. It's city life on a small scale, with shops and cafés around a roundabout where five streets meet.",
+     "src": [
+      "Mariaplan"
+     ],
+     "kids": {
+      "t": "Räkna gatorna som möts i rondellen. Det blir nästan som en stjärna!",
+      "t_en": "Count the streets that meet at the roundabout. It's almost like a star!"
+     }
+    }
+   ]
+  },
+  "3": {
+   "pts": [
+    {
+     "name": "Ingo – the Champ",
+     "lat": 57.70689,
+     "lon": 11.98564,
+     "story": "Här står Ingo i brons, större än i verkligheten. Ingemar Johansson var göteborgare och blev världsmästare i tungviktsboxning. Hans fruktade högerslag kallades Ingos bingo. Här på Ullevi knockade han amerikanen Eddie Machen 1958. I juni året därpå mötte han Floyd Patterson på Yankee Stadium i New York och vann VM-titeln. Han dog 2009, och två år senare, i september 2011, invigdes statyn. Ställ dig bredvid och jämför storleken.",
+     "story_en": "Here stands Ingo in bronze, larger than life. Ingemar Johansson was a Gothenburg man who became heavyweight boxing champion of the world. His feared right hand was nicknamed Ingo's bingo. Here at Ullevi he knocked out the American Eddie Machen in 1958. The following June he faced Floyd Patterson at Yankee Stadium in New York and won the world title. He died in 2009, and two years later, in September 2011, the statue was unveiled. Stand next to him and compare.",
+     "src": [
+      "Ingo - the Champ",
+      "Ingemar Johansson"
+     ],
+     "kids": {
+      "t": "Statyn är 2,4 meter hög. Är den längre än den längsta vuxna du känner?",
+      "t_en": "The statue is 2.4 metres tall. Is it taller than the tallest grown-up you know?"
+     }
+    },
+    {
+     "name": "Ullevi",
+     "lat": 57.7045,
+     "lon": 11.9855,
+     "story": "Framför dig ligger Ullevi, byggt till fotbolls-VM 1958. Namnet kommer från Ull, spelens och lekens gud i fornnordisk tro. Arkitekterna fick idén till formen från ett fotografi av Helsingfors olympiastadion, halvfull med folk. Publiken satt tätast mitt på långsidorna, så där gjordes läktarna högst. Efter att läktarna gungat under Springsteens konserter 1985 byggdes arenan om. Medan arbetet pågick flyttade de stora konserterna till Eriksbergs gamla varv.",
+     "story_en": "In front of you is Ullevi, built for the 1958 football World Cup. The name comes from Ull, the Norse god of games and play. The architects got the idea for its shape from a photo of Helsinki's Olympic Stadium, half full of people. The crowd sat thickest in the middle of the long sides, so that's where the stands were built highest. After the stands swayed during Bruce Springsteen's concerts in 1985, the arena was rebuilt. While the work went on, the big concerts moved to the old Eriksberg shipyard.",
+     "src": [
+      "Ullevi"
+     ],
+     "kids": {
+      "t": "Två höga torn håller upp taket med tjocka stållinor. Kan du se dem?",
+      "t_en": "Two tall towers hold up the roof with thick steel cables. Can you see them?"
+     }
+    },
+    {
+     "name": "Scandinavium",
+     "lat": 57.6998,
+     "lon": 11.9862,
+     "story": "Här ligger Scandinavium. Arenan byggdes till stadens 350-årsjubileum och invigdes 1971. Före bygget bråkade man om det mesta: pengarna, namnet och till och med färgen. Det blev orange, och så fick det vara i 35 år, tills fasaden målades silvergrå 2006. Här spelar Frölunda sina hemmamatcher i ishockey, och hästhoppning, konserter och mästerskap har avlöst varandra. Men arenans tid börjar rinna ut. Staden har beslutat att en ny arena ska ersätta den.",
+     "story_en": "This is Scandinavium. The arena was built for the city's 350th anniversary and opened in 1971. Before construction, people argued about almost everything: the money, the name and even the colour. It ended up orange, and stayed that way for 35 years, until the facade was painted silver-grey in 2006. Frölunda play their home ice hockey games here, and show jumping, concerts and championships have followed one another. But the arena's time is running out. The city has decided that a new arena will replace it.",
+     "src": [
+      "Scandinavium"
+     ],
+     "kids": {
+      "t": "Här spelar Frölunda ishockey. Kan du härma ljudet när pucken smäller i sargen?",
+      "t_en": "Frölunda play ice hockey here. Can you make the sound of the puck slamming into the boards?"
+     }
+    }
+   ]
+  }
+ },
+ "gbg-forort": {
+  "1": {
+   "pts": [
+    {
+     "name": "Allhelgonakyrkan och Citytorget",
+     "lat": 57.75808,
+     "lon": 12.03749,
+     "story": "Du står vid Citytorget, med Allhelgonakyrkan alldeles intill. Torget och husen runt omkring byggdes 1955 till 1957. Butiker, skola och kyrka låg nära varandra, så att vardagen fick plats inom gångavstånd. Kyrkan invigdes på allhelgonadagen 1956 av biskop Bo Giertz. Kortedala planerades som en modellstadsdel, och gatunamnen har ett eget tema. Många är hämtade ur almanackan, som Aprilgatan, Årstidsgatan och Adventsvägen.",
+     "story_en": "You're at Citytorget, with All Saints Church right next door. The square and the houses around it were built between 1955 and 1957. Shops, school and church were placed close together so that everyday life fitted within walking distance. The church was consecrated on All Saints' Day 1956 by Bishop Bo Giertz. Kortedala was planned as a model neighbourhood, and its street names have their own theme. Many come from the calendar: April Street, Seasons Street and Advent Way.",
+     "src": [
+      "Citytorget",
+      "Allhelgonakyrkan, Göteborg",
+      "Kortedala"
+     ],
+     "kids": {
+      "t": "Gatorna här har namn från almanackan. Vilken gata skulle du vilja bo på, Adventsvägen eller Aprilgatan?",
+      "t_en": "The streets here are named after the calendar. Would you rather live on Advent Way or April Street?"
+     }
+    },
+    {
+     "name": "Kortedala museum",
+     "lat": 57.7581,
+     "lon": 12.035933,
+     "story": "Här, i ett helt vanligt hyreshus, ligger Kortedala museum. Bakom dörren väntar en lägenhet på två rum och kök, ungefär femtio kvadratmeter, bevarad som på 1950-talet. När huset renoverades var man noga med att spara den, och en förening har samlat möbler och prylar från tiden. Miljön är så äkta att filmare har lånat den. Lägenheten syns i långfilmen Monica Z, i Peter Birros serie Upp till kamp och i dramaserien Vår tid är nu.",
+     "story_en": "Here, in an ordinary block of flats, is the Kortedala Museum. Behind the door waits a two-room flat with a kitchen, about fifty square metres, preserved as it was in the 1950s. When the building was renovated, great care was taken to keep it, and a local society has collected furniture and everyday things from the period. It's so authentic that film-makers have borrowed it. The flat appears in the feature film Monica Z, in Peter Birro's series Upp till kamp and in the drama series Vår tid är nu.",
+     "src": [
+      "Kortedala museum"
+     ],
+     "kids": {
+      "t": "Inne i museet ser allt ut som när din mormor eller morfar var liten. Hur tror du att en telefon såg ut då?",
+      "t_en": "Inside the museum, everything looks like it did when your grandparents were little. What do you think a phone looked like back then?"
+     }
+    }
+   ]
+  },
+  "3": {
+   "pts": [
+    {
+     "name": "Rymdtorget",
+     "lat": 57.75639,
+     "lon": 12.06969,
+     "story": "Välkommen till Rymdtorget, byggt 1970. Gatorna runt omkring har namn från rymden, som Tellusgatan och Merkuriusgatan. Av geotekniska skäl gick det inte att bygga ända fram till torget, så de första åren fanns en rullande trottoar som bar folk den sista biten. Den finns inte kvar. Titta i stället på den långa väggmålningen på torghallen. Jan Persson målade den 1995, och den visar scener ur Michail Bulgakovs roman Mästaren och Margarita.",
+     "story_en": "Welcome to Rymdtorget, Space Square, built in 1970. The streets around here are named after space, like Tellusgatan and Merkuriusgatan. The ground made it impossible to build right up to the square, so in the early years a moving walkway carried people the last stretch. It's long gone. Instead, look at the long mural on the market hall. Jan Persson painted it in 1995, and it shows scenes from Mikhail Bulgakov's novel The Master and Margarita.",
+     "src": [
+      "Rymdtorget"
+     ],
+     "kids": {
+      "t": "Här heter gatorna efter planeter och stjärnor. Vilken planet skulle du döpa en gata efter?",
+      "t_en": "The streets here are named after planets and stars. Which planet would you name a street after?"
+     }
+    },
+    {
+     "name": "Kulturhuset Bergsjön",
+     "lat": 57.7566,
+     "lon": 12.0733,
+     "story": "Det nya huset framför dig är Kulturhuset Bergsjön. Beslutet att bygga det togs 2013, och staden frågade först bergsjöborna vad de ville ha i huset. Sweco Architects vann arkitekttävlingen, bygget startade 2020 och huset invigdes i augusti 2022. Här finns bibliotek, ateljéer, musikstudio, kafé och utställningshall. Det är ett ställe där man kan låna en bok, spela in en låt eller bara sitta ner en stund.",
+     "story_en": "The new building in front of you is Kulturhuset Bergsjön, the Bergsjön culture house. The decision to build it was taken in 2013, and the city first asked local residents what they wanted inside. Sweco Architects won the design competition, construction began in 2020 and the house opened in August 2022. It has a library, studios, a music studio, a café and an exhibition hall. It's a place where you can borrow a book, record a song or just sit down for a while.",
+     "src": [
+      "Kulturhuset Bergsjön",
+      "Rymdtorget"
+     ],
+     "kids": {
+      "t": "I kulturhuset finns en musikstudio. Vilken låt skulle du vilja spela in?",
+      "t_en": "There's a music studio in the culture house. What song would you like to record?"
+     }
+    }
+   ],
+   "walk": "Gå till Rymdtorget och vidare till Kulturhuset Bergsjön (ca 8 min). Kulturhuset invigdes 2022 och har bibliotek, musikstudio, ateljéer och utställningshall.",
+   "walk_en": "Walk to Rymdtorget and on to the Bergsjön culture house (about 8 min). It opened in 2022 and has a library, a music studio, art studios and an exhibition hall."
+  },
+  "5": {
+   "pts": [
+    {
+     "name": "Här",
+     "lat": 57.689,
+     "lon": 11.9682,
+     "story": "Mitt i rondellen står en jättelik knappnål, nedstucken i marken. Skulpturen av Ebba Matz heter Här, och den fungerar precis som nålen du sätter på en karta: du är här. Titta på krysset under den. Armarna pekar mot norr, söder, öster och väster. Nålen är gjord av glasfiberarmerad plast och rostfritt stål. Den restes 2006 men invigdes först i maj 2007. Året därpå fick Kumla en likadan, så nålen finns på två ställen samtidigt.",
+     "story_en": "In the middle of the roundabout, a giant pin is stuck into the ground. The sculpture by Ebba Matz is called Här, Here, and it works just like the pin you stick in a map: you are here. Look at the cross underneath. Its arms point north, south, east and west. The pin is made of glass-fibre reinforced plastic and stainless steel. It went up in 2006 but wasn't officially unveiled until May 2007. A year later the town of Kumla got an identical one, so the pin is in two places at once.",
+     "src": [
+      "Här (skulptur)",
+      "Wavrinskys plats"
+     ],
+     "kids": {
+      "t": "Krysset under nålen pekar åt fyra väderstreck. Kan du gissa vilket håll som är norr?",
+      "t_en": "The cross under the pin points in four directions. Can you guess which way is north?"
+     }
+    },
+    {
+     "name": "Guldhedstorget",
+     "lat": 57.68943,
+     "lon": 11.96708,
+     "story": "Nu är du på Guldhedstorget. Det fick sitt namn 1945, när norra Guldheden byggdes som en del av bostadsutställningen Bo Bättre. Utställningens entré låg precis där Reutersgatan möter Guldhedsgatan. Här kunde besökarna se hur moderna, ljusa hem kunde se ut. Torget ramas in av två låga hus, en tidigare restaurangbyggnad och ett lamellhus i tre våningar. Hela miljön är i dag riksintresse för kulturmiljövården.",
+     "story_en": "Now you're on Guldhedstorget. It got its name in 1945, when northern Guldheden was built as part of the housing exhibition Bo Bättre, Live Better. The exhibition entrance was right where Reutersgatan meets Guldhedsgatan. Visitors came to see what modern, light-filled homes could look like. The square is framed by two low buildings, a former restaurant and a three-storey block of flats. The whole area is now protected as a site of national cultural interest.",
+     "src": [
+      "Guldhedstorget"
+     ],
+     "kids": {
+      "t": "För länge sedan kom folk hit för att titta på nya lägenheter, nästan som på en utställning på museum.",
+      "t_en": "Long ago, people came here to look at brand-new flats, almost like visiting an exhibition at a museum."
+     }
+    }
+   ]
+  }
+ },
+ "gbg-natur": {
+  "1": {
+   "pts": [
+    {
+     "name": "Botaniska trädgårdens entré",
+     "lat": 57.68158,
+     "lon": 11.94781,
+     "story": "Välkommen till Botaniska! Trädgården invigdes den 8 juli 1923, under Göteborgs jubileumsutställning, men den räknades som färdig först 1948. Den anlades under ledning av botanikern Carl Skottsberg, som också blev dess förste chef. Trädgårdens symbol är en vitsippa. Här odlas omkring 16 000 olika arter, och med naturreservatet runt omkring är området hela 175 hektar. Ta det lugnt. Det finns mycket att se.",
+     "story_en": "Welcome to the Botanical Garden! It opened on 8 July 1923, during Gothenburg's jubilee exhibition, but wasn't considered finished until 1948. It was laid out under the botanist Carl Skottsberg, who also became its first director. The garden's emblem is a wood anemone. Around 16,000 different species grow here, and together with the surrounding nature reserve the area covers 175 hectares. Take your time. There's a lot to see.",
+     "src": [
+      "Göteborgs botaniska trädgård"
+     ],
+     "kids": {
+      "t": "Trädgårdens symbol är en vitsippa, en liten vit vårblomma. Håll utkik efter blommor i alla färger!",
+      "t_en": "The garden's symbol is a wood anemone, a little white spring flower. Look out for flowers of every colour!"
+     }
+    },
+    {
+     "name": "Växthusen",
+     "lat": 57.68178,
+     "lon": 11.94902,
+     "story": "I trädgårdens växthus odlas ungefär 4 000 arter. Där finns Sveriges största orkidésamling, med omkring 1 500 sorter. Och där finns ett träd med en märklig historia. Toromiro kommer från Påskön, mitt i Stilla havet. I naturen är det utdött, men det har räddats kvar i odling, bland annat tack vare Botaniska trädgården här i Göteborg. Ett helt trädslag har alltså överlevt långt hemifrån, i trygghet bakom glas.",
+     "story_en": "Around 4,000 species grow in the garden's glasshouses. They hold Sweden's largest orchid collection, with some 1,500 kinds. And there's a tree with a remarkable story. The toromiro comes from Easter Island, in the middle of the Pacific. It's extinct in the wild, but it has survived in cultivation, thanks in part to the Botanical Garden here in Gothenburg. A whole species of tree has lived on far from home, safe behind glass.",
+     "src": [
+      "Göteborgs botaniska trädgård"
+     ],
+     "kids": {
+      "t": "Ett av träden här finns inte längre kvar i naturen. Det har räddats i ett växthus!",
+      "t_en": "One of the trees here no longer grows in the wild. It was saved in a greenhouse!"
+     }
+    }
+   ]
+  },
+  "4": {
+   "pts": [
+    {
+     "name": "Långedrags bryggor",
+     "lat": 57.668064,
+     "lon": 11.850492,
+     "story": "Nu är du bland bryggorna i Långedrag. Här har Göteborgs Kungliga Segelsällskap, GKSS, sin hamn. Klubben bildades 1860 och är en av landets äldsta segelklubbar. Härifrån ger sig unga seglare ut i små jollar för att träna, och här startar kappseglingar. Lyssna på vinden i riggarna, när linorna slår mot masterna. Det är seglarhamnens egen musik.",
+     "story_en": "Now you're among the jetties of Långedrag. This is the harbour of the Royal Gothenburg Yacht Club, GKSS. The club was founded in 1860 and is one of the oldest sailing clubs in Sweden. Young sailors head out from here in small dinghies to train, and races start here. Listen to the wind in the rigging, as the lines tap against the masts. It's the marina's very own music.",
+     "src": [
+      "Göteborgs Kungliga Segelsällskap",
+      "Långedrag"
+     ],
+     "kids": {
+      "t": "Lyssna! Hör du hur det klingar när linorna slår mot masterna?",
+      "t_en": "Listen! Can you hear the clinking as the ropes tap against the masts?"
+     }
+    },
+    {
+     "name": "Utsikt mot Vinga",
+     "lat": 57.66755,
+     "lon": 11.84875,
+     "story": "Titta ut mot havet. En klar dag ser du Vinga, Göteborgs västligaste punkt, med sin fyr. Tornet som står där i dag byggdes 1890. På Vinga växte Evert Taube upp. Hans pappa var fyrmästare på ön, och familjen var stor. Havet, skären och sjömännen därute följde med Evert hela livet och blev till visor som hela Sverige kan.",
+     "story_en": "Look out to sea. On a clear day you can see Vinga, Gothenburg's westernmost point, with its lighthouse. The tower standing there today was built in 1890. Evert Taube, one of Sweden's best-loved songwriters, grew up on Vinga. His father was the lighthouse master, and the family was a big one. The sea, the skerries and the sailors out there stayed with Evert all his life and became songs that all of Sweden knows.",
+     "src": [
+      "Vinga fyr",
+      "Evert Taube"
+     ],
+     "kids": {
+      "t": "Ser du fyren långt ute? Där bodde en pojke som blev en känd visdiktare.",
+      "t_en": "Can you see the lighthouse far out? A boy who grew up there became a famous songwriter."
+     }
+    }
+   ]
+  }
+ },
+ "gbg-dag-klassiker": {
+  "1": {
+   "pts": [
+    {
+     "name": "Poseidon",
+     "lat": 57.697167,
+     "lon": 11.979583,
+     "story": "Här står Poseidon, havets gud, sju meter hög. Från början skulle han heta Neptunus. Kring honom finns en seglivad myt. Den säger att stadens fina damer tyckte att han var för vågad, så att Carl Milles fick göra honom mindre där nere. Som hämnd ska Milles ha format fisken i handen så att den ser oanständig ut, sedd från Konserthusets trappa. Det är bara en myt. Men Poseidon har varit med om mycket. År 1981 försökte någon spränga honom. Han stod kvar.",
+     "story_en": "Here stands Poseidon, god of the sea, seven metres tall. He was originally going to be called Neptune. A stubborn myth surrounds him. It says the city's respectable ladies found him too daring, so Carl Milles had to make him smaller down below. In revenge, Milles supposedly shaped the fish in his hand so it looks rather rude when seen from the Concert Hall steps. It's only a myth. But Poseidon has been through a lot. In 1981 someone tried to blow him up. He's still standing.",
+     "src": [
+      "Poseidon med brunnskar"
+     ],
+     "kids": {
+      "t": "Poseidon håller en fisk i ena handen och en snäcka i den andra. Vilken hand håller fisken?",
+      "t_en": "Poseidon holds a fish in one hand and a shell in the other. Which hand has the fish?"
+     }
+    },
+    {
+     "name": "Göteborgs konstmuseum",
+     "lat": 57.696389,
+     "lon": 11.980556,
+     "story": "Bakom Poseidon reser sig Göteborgs konstmuseum med sina höga valv. Huset ritades av Sigfrid Ericson och Arvid Bjerke till jubileumsutställningen 1923. Inne finns Fürstenbergska galleriet, uppkallat efter konstsamlarna Pontus och Göthilda Fürstenberg, med nordisk konst från tiden kring år 1900. Sedan 1996 finns också Hasselblad Center här, med fotografi. Gå gärna uppför trapporna och vänd dig om. Därifrån ser du Avenyn sträcka sig ner mot stan.",
+     "story_en": "Behind Poseidon rises the Gothenburg Museum of Art with its tall arches. It was designed by Sigfrid Ericson and Arvid Bjerke for the 1923 jubilee exhibition. Inside is the Fürstenberg Gallery, named after the collectors Pontus and Göthilda Fürstenberg, with Nordic art from around 1900. Since 1996 the Hasselblad Center for photography has been here too. Climb the steps and turn around. From up there you can see Avenyn stretching down into town.",
+     "src": [
+      "Göteborgs konstmuseum",
+      "Götaplatsen"
+     ],
+     "kids": {
+      "t": "Spring uppför trapporna och vänd dig om. Hur långt bort kan du se?",
+      "t_en": "Run up the steps and turn around. How far can you see?"
+     }
+    },
+    {
+     "name": "Valand",
+     "lat": 57.7006,
+     "lon": 11.9742,
+     "story": "Nu är du vid Valand, där Avenyn korsar Vasagatan. Huset på hörnet heter Valandhuset. Namnet kommer från Valand, eller Völund, den skicklige smeden i nordisk mytologi. Här höll en konstskola till i närmare fyrtio år, och den fick behålla namnet Valand även när den flyttade. Göteborgskoloristerna studerade där. I dag är huset nöjesställe med nattklubb och restauranger. Och Avenyn själv har bara gått ända upp till Götaplatsen sedan 1923.",
+     "story_en": "Now you're at Valand, where Avenyn crosses Vasagatan. The building on the corner is the Valand House. The name comes from Valand, or Völund, the master smith of Norse mythology. An art school was based here for almost forty years, and kept the name Valand even after it moved. The Gothenburg Colourists studied there. Today the building is a nightspot with a club and restaurants. And Avenyn itself has only reached all the way up to Götaplatsen since 1923.",
+     "src": [
+      "Valand",
+      "Kungsportsavenyen"
+     ],
+     "kids": {
+      "t": "Valand är namnet på en smed i gamla sagor. Vad skulle du smida om du var smed?",
+      "t_en": "Valand is the name of a blacksmith in old legends. What would you make if you were a blacksmith?"
+     }
+    }
+   ]
+  },
+  "3": {
+   "pts": [
+    {
+     "name": "Haga Nygata och Café Husaren",
+     "lat": 57.6984,
+     "lon": 11.9575,
+     "story": "Känner du doften av kanel? Här på Haga Nygata ligger Café Husaren, känt för Hagabullen. Den är så stor att den räcker till ett helt sällskap, eller till en riktigt hungrig fikare. Göteborg och kanelbullar hör ihop, och här på Hagas gamla affärsgata ligger kaféerna tätt. När Haga byggdes om på 1980-talet bestämde man särskilt att Haga Nygata även i fortsättningen skulle vara stadsdelens affärsgata. Ta en fika och titta upp på husen medan du tuggar.",
+     "story_en": "Can you smell the cinnamon? Here on Haga Nygata is Café Husaren, famous for the Hagabulle, a cinnamon bun so big it can feed a whole group, or one very hungry fika fan. Gothenburg and cinnamon buns go together, and cafés line this old shopping street. When Haga was rebuilt in the 1980s, it was specifically decided that Haga Nygata should stay the district's shopping street. Have a fika and look up at the houses while you munch.",
+     "src": [
+      "Haga, Göteborg",
+      "Haga Nygata"
+     ],
+     "kids": {
+      "t": "Hagabullen är jättestor. Hur många skulle kunna dela på en?",
+      "t_en": "The Hagabulle bun is enormous. How many people could share one?"
+     }
+    },
+    {
+     "name": "Kvarteret Furiren",
+     "lat": 57.6991,
+     "lon": 11.9553,
+     "story": "Det var nära att allt det här försvann. Haga förföll under 1900-talet, och 1962 kom ett saneringsprogram. Kommunen köpte upp de flesta husen och började riva. Men hagabor, föreningar och antikvarier protesterade, och det förekom husockupationer. I början av 1980-talet kom en kompromiss. Ungefär en femtedel av husen sparades, och de nya fick samma skala. Kvarteret Furiren, här vid gatans västra del, är det enda som fick behålla sin kringbyggda gård.",
+     "story_en": "All of this very nearly disappeared. Haga fell into decay during the 1900s, and in 1962 a clearance programme arrived. The city bought up most of the houses and began demolishing. But residents, local groups and conservationists protested, and some houses were occupied by squatters. In the early 1980s a compromise was reached. About a fifth of the houses were saved, and the new ones were built to the same scale. The Furiren block, here at the western end of the street, is the only one that kept its enclosed courtyard.",
+     "src": [
+      "Haga, Göteborg"
+     ],
+     "kids": {
+      "t": "Förr var många hus här nära att rivas. Människor protesterade och räddade en del av dem. Vilket hus tycker du är finast?",
+      "t_en": "Many houses here were almost torn down. People protested and saved some of them. Which house do you like best?"
+     }
+    }
+   ]
+  }
+ },
+ "gbg-dag-familj": {
+  "1": {
+   "pts": [
+    {
+     "name": "Museibacken",
+     "lat": 57.69044,
+     "lon": 11.95126,
+     "story": "Nu går du in i Slottsskogen och uppför Museibacken. Spana efter berget där det sticker fram. Två slags sten dominerar parken. Göteborgsgnejsen är röd, grov och full av sprickor. Slottsskogsgrönstenen är mörk och har bildats ur smält berg djupt nere i jorden. Stora delar av parken ligger på en ås, och där uppe finns djurhägnen. Men först väntar museet på kullen, med ett av stadens största djur.",
+     "story_en": "Now you're heading into Slottsskogen park and up the hill called Museibacken. Look out for bare rock poking through. Two kinds of stone dominate the park. Gothenburg gneiss is red, coarse and full of cracks. Slottsskogen greenstone is dark and was formed from molten rock deep underground. Much of the park lies on a ridge, and up there you'll find the animal enclosures. But first, the museum on the hill is waiting, with one of the city's biggest animals.",
+     "src": [
+      "Slottsskogen"
+     ],
+     "kids": {
+      "t": "Leta efter röd sten och mörkgrön sten på vägen. Hittar du båda?",
+      "t_en": "Look for red rock and dark green rock along the way. Can you find both?"
+     }
+    },
+    {
+     "name": "Naturhistoriska museet",
+     "lat": 57.6901,
+     "lon": 11.9495,
+     "story": "Här är Naturhistoriska museet. Det grundades redan 1833 och låg först i Ostindiska huset vid Stora Hamnkanalen. År 1923 flyttade det hit upp, till det nya huset på höjden. Samlingarna är enorma, runt tio miljoner exemplar, och de flesta finns i magasinen. År 1916 började Elisabet Petersson arbeta här som preparator. Hon räknas som Sveriges första kvinnliga zoolog. Gå in och hälsa på blåvalen. Den har funnits i huset ända sedan flytten hit.",
+     "story_en": "This is the Natural History Museum. It was founded back in 1833 and first lived in the East India House by the Stora Hamnkanalen canal. In 1923 it moved up here, into the new building on the hill. The collections are enormous, around ten million specimens, most of them kept in storage. In 1916 Elisabet Petersson started work here preparing specimens. She's regarded as Sweden's first female zoologist. Go inside and say hello to the blue whale. It has been in the building ever since the move.",
+     "src": [
+      "Göteborgs naturhistoriska museum"
+     ],
+     "kids": {
+      "t": "Inne i museet finns en riktig blåval, världens största djur. Hur många steg lång tror du att den är?",
+      "t_en": "Inside the museum there's a real blue whale, the biggest animal in the world. How many steps long do you think it is?"
+     }
+    }
+   ]
+  },
+  "4": {
+   "pts": [
+    {
+     "name": "Sjöfartsmuseet Akvariet",
+     "lat": 57.699028,
+     "lon": 11.932083,
+     "story": "Här ligger Sjöfartsmuseet Akvariet, som öppnade 1933. Mellan 2018 och 2022 var det stängt för en stor ombyggnad. När det öppnade igen i december 2022 hade det fått en ny entré och en helt ny akvariebyggnad under marken. Här möter du fiskar och andra djur från Västerhavet, och fartygsmodeller och berättelser om Göteborgs sjöfart. Från havets botten till skeppens däck, under samma tak.",
+     "story_en": "This is the Maritime Museum and Aquarium, which opened in 1933. Between 2018 and 2022 it was closed for a major rebuild. When it reopened in December 2022, it had a new entrance and a brand-new aquarium building underground. Here you'll meet fish and other creatures from the sea off Sweden's west coast, along with ship models and stories of Gothenburg's seafaring past. From the seabed to the ship's deck, all under one roof.",
+     "src": [
+      "Sjöfartsmuseet Akvariet"
+     ],
+     "kids": {
+      "t": "Under marken här finns ett akvarium med djur från havet utanför Göteborg. Vilket djur vill du se först?",
+      "t_en": "Under the ground here is an aquarium with creatures from the sea near Gothenburg. Which animal do you want to see first?"
+     }
+    },
+    {
+     "name": "Sjömanshustrun",
+     "lat": 57.6995,
+     "lon": 11.93247,
+     "story": "Titta upp mot toppen av Sjömanstornet. Där står Sjömanshustrun och spanar ut över älven. Konstnären Ivar Johnsson ville att hon skulle påminna om alla som väntade där hemma. Men hon var också tänkt som en hälsning till sjömännen som lämnade Göteborgs hamn: där hemma tänker vi på er. Inne i tornet går en trappa med 192 trappsteg. Toppen av statyn står 62 meter över havet.",
+     "story_en": "Look up to the top of the Sailors' Tower. There stands the Sailor's Wife, gazing out over the river. The sculptor Ivar Johnsson wanted her to remind us of everyone waiting at home. But she was also meant as a greeting to the sailors leaving Gothenburg's harbour: back home, we're thinking of you. Inside the tower a staircase climbs 192 steps. The top of the statue stands 62 metres above the sea.",
+     "src": [
+      "Kvinna vid havet",
+      "Sjömanstornet"
+     ],
+     "kids": {
+      "t": "Statyn högst upp tittar ut mot havet. Vinka till henne!",
+      "t_en": "The statue at the top is looking out to sea. Give her a wave!"
+     }
+    }
+   ]
+  }
+ },
+ "gbg-dag-hisingen": {
+  "1": {
+   "pts": [
+    {
+     "name": "Kville saluhall",
+     "lat": 57.720998,
+     "lon": 11.944501,
+     "story": "Här är Kville saluhall, invigd i september 2013. Byggnaden ritades av Gustav Appell Arkitektkontor, och 2014 fick den pris som årets bästa byggnad i Göteborg. Den nominerades till och med till EU:s pris för samtida arkitektur. Inne säljs kött, fisk, skaldjur och bröd, och här finns kaféer och många restauranger. Ta gärna något gott med dig på promenaden.",
+     "story_en": "This is Kville market hall, opened in September 2013. It was designed by Gustav Appell's architecture practice, and in 2014 it was named the best new building in Gothenburg. It was even nominated for the EU prize for contemporary architecture. Inside you can buy meat, fish, seafood and bread, and there are cafés and plenty of restaurants. Why not take something tasty with you on the walk.",
+     "src": [
+      "Kville saluhall"
+     ],
+     "kids": {
+      "t": "I saluhallen finns massor av mat. Vad skulle du köpa om du fick välja en sak?",
+      "t_en": "The market hall is full of food. What would you buy if you could choose one thing?"
+     }
+    },
+    {
+     "name": "Susanna på Kvilletorget",
+     "lat": 57.71911,
+     "lon": 11.94786,
+     "story": "Nu är du på Kvilletorget, som fick sitt namn 1922. Här står Susanna, en skulptur av Carl Milles, också kallad Flicka med snäcka. Milles är samme konstnär som gjorde Poseidon på Götaplatsen. Men här på Hisingen är tonen en helt annan. I stället för en jättelik havsgud möter du en flicka med en snäcka. Torget ligger nära Kvillebäckskanalen, i en del av stan som har vuxit mycket de senaste åren.",
+     "story_en": "Now you're on Kvilletorget, a square named in 1922. Here stands Susanna, a sculpture by Carl Milles, also known as Girl with a Shell. Milles is the same artist who made Poseidon on Götaplatsen. But here on Hisingen the mood is completely different. Instead of a giant sea god, you meet a girl with a shell. The square lies near the Kvillebäcken canal, in a part of town that has grown a lot in recent years.",
+     "src": [
+      "Kvilletorget"
+     ],
+     "kids": {
+      "t": "Flickan på statyn har en snäcka. Om du höll en snäcka mot örat, vad skulle du höra?",
+      "t_en": "The girl in the statue has a shell. If you held a shell to your ear, what would you hear?"
+     }
+    }
+   ]
+  },
+  "3": {
+   "pts": [
+    {
+     "name": "Keillers park",
+     "lat": 57.71614,
+     "lon": 11.93015,
+     "story": "Nu går du in i Keillers park. Namnet kommer från en skotsk familj. Alexander Keiller kom till Göteborg 1825 och grundade verkstaden som blev Götaverken. Hans son James Keiller var direktör för Götaverken när han 1906 skänkte marken kring Ramberget till staden. Villkoret var att området skulle få förbli en naturpark. Därför har berget fått behålla sina klippor och sin skog, mitt i en tät stadsdel.",
+     "story_en": "Now you're entering Keillers park. The name comes from a Scottish family. Alexander Keiller came to Gothenburg in 1825 and founded the engineering works that became the Götaverken shipyard. His son James Keiller was head of Götaverken when, in 1906, he gave the land around Ramberget hill to the city. His condition was that it should remain a natural park. That's why the hill has kept its rocks and woods, right in the middle of a busy district.",
+     "src": [
+      "Keillers park",
+      "Götaverken"
+     ],
+     "kids": {
+      "t": "Parken är en present till alla göteborgare. Vem skulle du vilja ge en hel park till?",
+      "t_en": "This park was a present to everyone in Gothenburg. Who would you give a whole park to?"
+     }
+    },
+    {
+     "name": "Ramberget",
+     "lat": 57.715389,
+     "lon": 11.934861,
+     "story": "Du är uppe! Ramberget är 87 meter högt. Härifrån ser du älven, hamnarna, kranarna och staden på andra sidan vattnet. Leta efter Karlatornet vid Lindholmen, Läppstiftet vid Lilla Bommen och Älvsborgsbron långt ut mot havet. Bergets andra, lägre topp har ett dramatiskt namn: Ättestupan. Men oroa dig inte, det är bara ett gammalt namn. Ta en paus och njut av utsikten.",
+     "story_en": "You made it! Ramberget is 87 metres high. From here you can see the river, the harbours, the cranes and the city on the far bank. Look for Karlatornet at Lindholmen, the Lipstick tower at Lilla Bommen and the Älvsborg Bridge far out towards the sea. The hill's second, lower summit has a dramatic name: Ättestupan, the legendary cliff where the old were said to leap to their deaths. Don't worry, it's just an old name. Take a break and enjoy the view.",
+     "src": [
+      "Ramberget",
+      "Keillers park"
+     ],
+     "kids": {
+      "t": "Från toppen ser du båtar på älven. Hur många kan du räkna?",
+      "t_en": "From the top you can see boats on the river. How many can you count?"
+     }
+    }
+   ]
+  }
+ },
+ "gbg-dag-skargard": {
+  "2": {
+   "pts": [
+    {
+     "name": "Lotsvillorna på Husviksvägen",
+     "lat": 57.643,
+     "lon": 11.778,
+     "story": "Du går längs Husviksvägen. Titta på de stora villorna. Många byggdes kring sekelskiftet 1900 av lotsar. Under lång tid var Brännö landets viktigaste lotsplats. Lotsarna tog sig ut till fartygen och guidade dem säkert genom skären in mot Göteborg. Öns högsta punkt, drygt 47 meter, är den gamla lotsutkiken, där någon en gång höll vakt året runt. På kyrkogården kan du läsa lotsarnas titlar på gravstenarna.",
+     "story_en": "You're walking along Husviksvägen. Look at the big villas. Many were built around 1900 by pilots. For a long time Brännö was Sweden's most important pilot station. The pilots went out to the ships and guided them safely through the skerries towards Gothenburg. The island's highest point, just over 47 metres, is the old pilot lookout, once manned all year round. In the churchyard you can still read the pilots' ranks on the gravestones.",
+     "src": [
+      "Brännö"
+     ],
+     "kids": {
+      "t": "En lots är som en guide för båtar. Lotsarna visade vägen förbi alla stenar och skär.",
+      "t_en": "A pilot is like a guide for boats. Pilots showed the way past all the rocks and skerries."
+     }
+    },
+    {
+     "name": "Brännö brygga i Husvik",
+     "lat": 57.63834,
+     "lon": 11.77415,
+     "story": "Här vid Husvik ligger bryggan som hela Sverige sjunger om. År 1941 skrev Lasse Dahlquist valsen De' ä' dans på Brännö brygga. Han tillbringade somrarna på ön ända sedan han var barn, och i släkten fanns lotsar och sjömän. Sommartid dansar man fortfarande på bryggan. På en klippa nära bryggan sitter en bronsrelief av Dahlquist, gjord av Brännökonstnären Bertil Lengstrand och avtäckt 1999. Dahlquist dog på Brännö 1979 och vilar på öns kyrkogård.",
+     "story_en": "Here at Husvik is the jetty all of Sweden sings about. In 1941 Lasse Dahlquist wrote the waltz De' ä' dans på Brännö brygga, There's Dancing on Brännö Jetty. He spent his summers on the island from childhood, and his family included pilots and sailors. People still dance on the jetty in summer. On a rock near the jetty is a bronze relief of Dahlquist by the island artist Bertil Lengstrand, unveiled in 1999. Dahlquist died on Brännö in 1979 and is buried in the island's churchyard.",
+     "src": [
+      "Brännö",
+      "Lasse Dahlquist"
+     ],
+     "kids": {
+      "t": "Kan du ta några danssteg här på bryggan? Sommartid dansar folk här till musik.",
+      "t_en": "Can you do a few dance steps on the jetty? In summer, people dance here to live music."
+     }
+    }
+   ],
+   "walk": "Promenera längs Husviksvägen tvärs över den bilfria ön till Husvik och Brännö brygga (ca 20 min), där bryggdansen hålls sommartid. Gå sedan samma väg tillbaka till Rödsten. Ön har fina klippor att bada från.",
+   "walk_en": "Stroll along Husviksvägen across the car-free island to Husvik and Brännö jetty (about 20 min), where the summer jetty dances are held. Then walk back the same way to Rödsten. The island has lovely rocks to swim from."
+  }
+ }
+}

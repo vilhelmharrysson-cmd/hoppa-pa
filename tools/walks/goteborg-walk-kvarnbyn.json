@@ -1,0 +1,375 @@
+{
+ "id": "goteborg-walk-kvarnbyn",
+ "draft": true,
+ "city": "Göteborg",
+ "title": "Mölndals Kvarnby",
+ "title_en": "Mölndal's Mill Village",
+ "teaser": "Uppför forsen där Mölndal föddes, förbi pappersbruket, den sista kvarnen och den branta Kråkan.",
+ "teaser_en": "Up the falls where Mölndal was born, past the paper mill, the last surviving mill and the steep hill called the Crow.",
+ "pitch": "Följ Mölndalsån där den faller 48 meter genom Mölndals Kvarnby. Du passerar en disponentvilla större än Gunnebo slott och platsen där papper tillverkades i över 350 år. Sedan går du uppför Götaforsliden till den enda bevarade kvarnen, in på en gata med skotskt namn och upp till museet på Kråkans topp. Vid Grevedämmet tar vattnet fart, och vid Gamla torget står du mitt i det gamla Mölndal.",
+ "pitch_en": "Follow the river Mölndalsån as it drops 48 metres through Mölndal's old mill village. You'll pass a mill owner's mansion bigger than Gunnebo House and the site where paper was made for over 350 years. Then climb Götaforsliden to the last surviving mill, turn into a street with a Scottish name and head up to the museum at the top of the Crow. At Grevedämmet the water gathers speed, and at Gamla torget you're standing in the heart of old Mölndal.",
+ "highlights": [
+  "Forsen med 48 meters fallhöjd",
+  "Den enda bevarade kvarnen från 1858",
+  "Villa Korndal och pappersbruket Papyrus",
+  "Mölndals stadsmuseum på Kråkans topp"
+ ],
+ "highlights_en": [
+  "Rapids dropping 48 metres",
+  "The last surviving mill, from 1858",
+  "Villa Korndal and the Papyrus paper mill",
+  "Mölndal City Museum atop the Crow"
+ ],
+ "themes": [
+  "historia",
+  "arkitektur",
+  "natur"
+ ],
+ "tones": [
+  "upplysande",
+  "barnvänlig"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "Efter regn eller på våren, när forsen är som mäktigast",
+ "best_time_en": "After rain or in spring, when the falls are at their most powerful",
+ "start": {
+  "stop": "Mölndals Innerstad",
+  "note": "Spårvagn 4, 12. Buss 25, 755, 757, 759, 764"
+ },
+ "end": {
+  "stop": "Mölndals Innerstad",
+  "note": "Spårvagn 4, 12. Buss 25, 755, 757, 759, 764"
+ },
+ "points": [
+  {
+   "name": "Kvarnbygatans början",
+   "lat": 57.65621,
+   "lon": 12.01947,
+   "story": "Välkommen till Mölndal! Nu går vi uppför Kvarnbygatan, in i Mölndals Kvarnby. Där forsar ån ner mellan gamla fabriker, och där började hela staden. Själva namnet berättar det. Möln kommer av det fornsvenska ordet för kvarn. Mölndal betyder alltså kvarndalen. På vägen ser du en disponentvilla, ett nedlagt pappersbruk, den enda kvarnen som finns kvar och den branta backen Kråkan. Här, på Kvarnbygatan 1, låg förresten biografen Röda Kvarn, från 1930 till 1972. Följ gatan österut, mot forsen.",
+   "story_en": "Welcome to Mölndal! We're about to head up Kvarnbygatan into Mölndal's old mill village, Kvarnbyn. Up there the river comes tumbling down between old factories, and that's where the whole town began. The name gives it away: 'möln' is Old Swedish for mill, so Mölndal simply means Mill Valley. Along the way you'll see a mill owner's mansion, a closed paper mill, the last surviving mill and a steep hill called the Crow. And right here, at Kvarnbygatan 1, stood the Red Mill cinema, from 1930 to 1972. Follow the street east, towards the falls.",
+   "src": [
+    "Mölndals Kvarnby",
+    "Röda Kvarn (biograf, Mölndal)"
+   ],
+   "kids": {
+    "t": "Mölndal betyder kvarndalen. Håll utkik efter kvarnhjul på vägen. Hur många hittar du?",
+    "t_en": "Mölndal means Mill Valley. Keep an eye out for mill wheels along the way. How many can you find?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Namnet genom tiderna",
+     "t": "Namnet har stavats på många sätt. År 1406 skrevs det Mølnadalaa, 1530 Möldall, 1567 Möllendall och 1638 Möllnedaalls. Betydelsen är hela tiden densamma: dalen med kvarnarna.",
+     "src": "Mölndals Kvarnby",
+     "h_en": "A name through the ages",
+     "t_en": "The name has been spelled in many ways. In 1406 it was written Mølnadalaa, in 1530 Möldall, in 1567 Möllendall and in 1638 Möllnedaalls. The meaning never changed: the valley with the mills."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Ett kvarnhjul i vapnet",
+     "t": "Mölndal blev stad 1922. Två år senare fastställdes stadsvapnet: en röd sköld med ett kvarnhjul i silver ovanför en bjälke och en skära under. Kvarnarna fick alltså en plats i vapnet.",
+     "src": "Mölndals stad",
+     "h_en": "A mill wheel on the coat of arms",
+     "t_en": "Mölndal became a town in 1922. Two years later its coat of arms was approved: a red shield with a silver mill wheel above a band and a sickle below. The mills earned their place on it."
+    }
+   ]
+  },
+  {
+   "name": "Villa Korndal",
+   "lat": 57.65605,
+   "lon": 12.0226,
+   "story": "Titta in mellan träden. Där ligger Villa Korndal, en stor ljus villa i en park. Den byggdes 1870 åt David Otto Francke, mannen som gjorde Korndals pappersbruk till Sveriges största. Ritningarna gjordes av bröderna Axel och Hjalmar Kumlien. Villan är faktiskt större än Gunnebo slott. År 1895 tog familjen Wallenberg över bruket, och sedan bodde företagets chefer här. Därför kallas huset också Villa Papyrus. Parken anlades i engelsk stil, med slingrande gångar. Fortsätt nu bort mot det gamla bruksområdet.",
+   "story_en": "Look in between the trees. That's Villa Korndal, a large pale villa set in its own park. It was built in 1870 for David Otto Francke, the man who turned the Korndal paper mill into the biggest in Sweden. The architects were the brothers Axel and Hjalmar Kumlien. The villa is actually bigger than nearby Gunnebo House. In 1895 the Wallenberg family took over the mill, and from then on its managers lived here, which is why the house is also known as Villa Papyrus. The park was laid out in the English style, with winding paths. Now carry on towards the old mill site.",
+   "src": [
+    "Villa Korndal",
+    "Papyrus (företag)"
+   ],
+   "kids": {
+    "t": "Villan är större än ett slott! Tänk om du fick bo här. Vilket rum skulle du välja?",
+    "t_en": "This villa is bigger than a castle! Imagine living here. Which room would you pick?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Bilder som dök upp igen",
+     "t": "När Wallenbergs tog över 1895 lät de fotografen Caroline Gaudard dokumentera villans rum. År 2021 hittades flera av hennes bilder i Papyrus gamla arkiv. De visar hur huset såg ut runt sekelskiftet 1900.",
+     "src": "Villa Korndal",
+     "h_en": "Photos that turned up again",
+     "t_en": "When the Wallenbergs took over in 1895, they had the photographer Caroline Gaudard record the villa's interiors. In 2021 several of her photos were found in the old Papyrus archive, showing what the house looked like around 1900."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Från disponentvilla till kontor",
+     "t": "År 2005 köptes villan och parken av företaget Forever Living Products, som gjorde den till kontor. Hösten 2022 köptes den av Mölndala Fastighets AB, det kommunala bolag som bygger den nya stadsdelen intill.",
+     "src": "Villa Korndal",
+     "h_en": "From manager's mansion to offices",
+     "t_en": "In 2005 the villa and its park were bought by the company Forever Living Products and turned into offices. In autumn 2022 it was bought by Mölndala Fastighets AB, the municipal company building the new district next door."
+    }
+   ]
+  },
+  {
+   "name": "Forsåker",
+   "lat": 57.65618,
+   "lon": 12.026,
+   "story": "Framför dig ligger Forsåker. I över 350 år tillverkades papper här. Det första pappersbruket startade 1653, av bokbindaren Thomas Kuhn. Han valde platsen för åns kraft och för närheten till Göteborg. Länge gjordes papperet för hand, av gamla tygtrasor. Runt 1880 gick bruket över till trämassa och fick omkring 700 anställda. Det var ett av Europas största pappersbruk. Från 1895 hette företaget Papyrus. År 2005 stängde bruket för gott. Nu växer en helt ny stadsdel fram här, med ån och forsen mitt i.",
+   "story_en": "In front of you lies Forsåker. For more than 350 years, paper was made here. The first paper mill was founded in 1653 by a bookbinder called Thomas Kuhn, who chose the spot for the river's power and for being close to Gothenburg. For a long time the paper was made by hand, from old rags. Around 1880 the mill switched to wood pulp and grew to some 700 workers. It was one of the largest paper mills in Europe. From 1895 the company was called Papyrus. In 2005 the mill closed for good. Now a whole new neighbourhood is rising here, with the river and its falls running right through it.",
+   "src": [
+    "Forsåker",
+    "Papyrus (företag)"
+   ],
+   "kids": {
+    "t": "Här gjordes papper i över 350 år. Kanske skrev din mormor eller farfar på papper härifrån?",
+    "t_en": "Paper was made here for over 350 years. Maybe your grandma or grandpa once wrote on paper from here?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "En gård för en kungadotter",
+     "t": "Forsåker var från början en by med fyra gårdar. Den största anlades redan i slutet av 1500-talet och skänktes av Johan III och hertig Karl till Virginia, dotter till kung Erik XIV.",
+     "src": "Forsåker",
+     "h_en": "A farm for a king's daughter",
+     "t_en": "Forsåker started out as a village of four farms. The largest dated back to the late 1500s and was given by King John III and Duke Charles to Virginia, the daughter of King Eric XIV."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Från bruk till stadsdel",
+     "t": "Efter nedläggningen köpte Mölndals stad marken 2009. Det kommunala bolaget Mölndala Fastighets AB leder nu bygget av stadsdelen Forsåker, med bostäder, skolor, butiker och kontor längs ån.",
+     "src": "Forsåker",
+     "h_en": "From mill to neighbourhood",
+     "t_en": "After the closure, the town of Mölndal bought the land in 2009. The municipal company Mölndala Fastighets AB is now leading the construction of the Forsåker district, with homes, schools, shops and offices along the river."
+    }
+   ]
+  },
+  {
+   "name": "Götaforsliden",
+   "lat": 57.6567,
+   "lon": 12.0291,
+   "story": "Nu går du uppför Götaforsliden. Lyssna, nu hörs forsen! Titta på det första tegelhuset till vänster. Det är den enda kvarnbyggnaden som finns kvar i hela Kvarnbyn. Den uppfördes 1858, på en gammal kvarntomt, och är byggnadsminne sedan 1983. Den sista kvarnen här slutade mala på 1940-talet. Gatan har haft många smeknamn: Lia, Södra Liden, Kvarnbacken och Lella-Kråka. Den har också kallats Glada gatan och Tysta gatan, men ingen vet längre varför. Namnet Götaforsliden kommer från bomullsspinneriet Götafors, som låg här.",
+   "story_en": "You're now walking up Götaforsliden. Listen, you can hear the falls! Look at the first brick building on your left. It's the only mill building left in the whole of Kvarnbyn. It went up in 1858 on an old mill site, and has been a listed building since 1983. The last mill here stopped grinding in the 1940s. The street has had lots of nicknames: the Slope, South Slope, Mill Hill and Little Crow. It's also been called Happy Street and Quiet Street, though nobody remembers why any more. The name Götaforsliden comes from the Götafors cotton mill that stood here.",
+   "src": [
+    "Götaforsliden",
+    "Mölndals Kvarnby"
+   ],
+   "kids": {
+    "t": "Gatan har kallats både Glada gatan och Tysta gatan. Vilket namn tycker du passar bäst?",
+    "t_en": "This street has been called both Happy Street and Quiet Street. Which name do you think suits it best?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Ett hus med många liv",
+     "t": "Spinneribolaget byggde ett tegelhus i tre våningar här 1857 men gick i konkurs direkt. Huset blev sedan sulfitfabrik, bomullsspinneri och från 1927 till 1971 trikåfabrik. Efter en brand 1986 byggdes det om till kontor.",
+     "src": "Götaforsliden",
+     "h_en": "A building with many lives",
+     "t_en": "A spinning company put up a three-storey brick building here in 1857, then went bankrupt straight away. It later became a sulphite pulp works, a cotton mill and, from 1927 to 1971, a knitwear factory. After a fire in 1986 it was turned into offices."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Mjölnaregatan blev det inte",
+     "t": "När gatorna fick officiella namn 1926 föreslog namnkommittén Mjölnaregatan. Men disponenten på bomullsspinneriet Götafors ville hellre ha det folkliga Götaforsliden, och så blev det.",
+     "src": "Götaforsliden",
+     "h_en": "Not Miller Street after all",
+     "t_en": "When the streets got official names in 1926, the naming committee suggested Mjölnaregatan, Miller Street. But the manager of the Götafors cotton mill preferred the local name Götaforsliden, and that's what stuck."
+    }
+   ]
+  },
+  {
+   "name": "Royens gata",
+   "lat": 57.65668,
+   "lon": 12.03111,
+   "story": "Du står på Royens gata. Namnet är skotskt! På 1780-talet utvandrade tre bröder Roy från Stirling i Skottland. År 1803 köpte John Roy ett av kvarnfallen här och byggde den vita mangårdsbyggnaden. Hans son Charles byggde sedan den röda tegelbyggnaden på gården. Titta på husen längs sluttningarna. När textilfabrikerna kom på 1800-talet byggde arbetarna många av dem själva. De arrenderade marken av bolagen och lånade ofta pengar av fabriksägarna. Varje hus hade minst ett uthus med dass och vedbod.",
+   "story_en": "You're standing on Royens gata, and the name is Scottish! In the 1780s three brothers called Roy emigrated from Stirling in Scotland. In 1803 John Roy bought one of the mill sites here and built the white manor house. His son Charles later added the red brick building on the property. Look at the houses along the slopes. When the textile mills arrived in the 1800s, the workers built many of them with their own hands. They leased the land from the companies and often borrowed money from the mill owners. Every house had at least one outbuilding, with an outdoor privy and a woodshed.",
+   "src": [
+    "Royens gata",
+    "Mölndals Kvarnby"
+   ],
+   "kids": {
+    "t": "Förr fanns ingen toalett inne i husen. Man gick ut på gården till dasset, även på vintern. Brrr!",
+    "t_en": "In the old days there were no indoor toilets here. You had to go out to the privy in the yard, even in winter. Brrr!"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Folket fick rätt till slut",
+     "t": "År 1926 föreslogs namnet Klippgatan, men det folkliga Royensgatan antogs. Ändå kom Klippgatan att användas. Först 1995, efter en begäran från hembygdsföreningen, fastställdes Royens gata och Royens trappor.",
+     "src": "Royens gata",
+     "h_en": "The locals got their way in the end",
+     "t_en": "In 1926 the name Klippgatan was proposed, but the local name Royensgatan was adopted. Even so, Klippgatan ended up in use. Only in 1995, after a request from the local history society, were Royens gata and Royens trappor made official."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Vatten och ljus",
+     "t": "El till belysning kom till Kvarnbyn på 1910-talet. Ungefär samtidigt drogs en vattenledning från sjön Södra Långevattnet, och vattenposter ställdes ut i området där folk kunde hämta vatten.",
+     "src": "Mölndals Kvarnby",
+     "h_en": "Water and light",
+     "t_en": "Electric lighting reached Kvarnbyn in the 1910s. At about the same time a water main was laid from the lake Södra Långevattnet, and water posts were set up around the area where people could fetch water."
+    }
+   ]
+  },
+  {
+   "name": "Mölndals stadsmuseum",
+   "lat": 57.65765,
+   "lon": 12.03203,
+   "story": "Här högst upp i backen ligger Mölndals stadsmuseum. Huset var förr en industribyggnad och kallades Strumpan. Museet flyttade hit 2002. Det började 1987 som ett skolmuseum i det gamla polishuset längre ner i Kvarnbyn. Inne i museet finns ett öppet magasin, där du får botanisera fritt bland samlingarna. Det finns också en utställning om Lindomemöbler. Den branta backen nedanför museet heter Kråkan, eller Mölndals kråka. Namnet finns belagt redan 1662. Ingen vet säkert varifrån det kommer.",
+   "story_en": "Here at the top of the hill is the Mölndal City Museum. The building used to be a factory, nicknamed the Stocking. The museum moved in in 2002. It started out in 1987 as a school museum in the old police station further down in Kvarnbyn. Inside there's an open store, where you're free to browse through the collections. There's also an exhibition about furniture from nearby Lindome. The steep hill just below the museum is called the Crow, or Mölndal's Crow. The name is recorded as early as 1662, and nobody knows for sure where it comes from.",
+   "src": [
+    "Mölndals stadsmuseum",
+    "Kvarnbygatan"
+   ],
+   "kids": {
+    "t": "Backen heter Kråkan. Kan du härma en kråka? Kra, kra!",
+    "t_en": "This hill is called the Crow. Can you do a crow call? Caw, caw!"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Inbrottet som blev utställning",
+     "t": "Natten mot den 30 augusti 2009 bröt sig tjuvar in och stal hårddiskar och spel från utställningen Datorspel, museets mest besökta någonsin. Spåren städades inte bort. I stället öppnade utställningen Brottsplats - Game Over.",
+     "src": "Mölndals stadsmuseum",
+     "h_en": "The break-in that became an exhibition",
+     "t_en": "On the night of 29 August 2009, thieves broke in and stole hard drives and games from the Video Games exhibition, the most popular show the museum had ever had. The traces weren't cleaned up. Instead the museum opened a new exhibition: Crime Scene - Game Over."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Kråkan rätades ut",
+     "t": "Kråkan var förr krokig och stensatt och asfalterades först 1956, inför cykel-SM. På 1980-talet byggdes backen om. Krönet sprängdes bort och lutningen minskade med en tredjedel. Den nya vägen invigdes i juni 1985.",
+     "src": "Kvarnbygatan",
+     "h_en": "The Crow was straightened",
+     "t_en": "The Crow used to be a winding cobbled hill and was only asphalted in 1956, ahead of the Swedish cycling championships. In the 1980s it was rebuilt: the crest was blasted away and the gradient cut by a third. The new road opened in June 1985."
+    }
+   ]
+  },
+  {
+   "name": "Grevedämmet",
+   "lat": 57.65695,
+   "lon": 12.036,
+   "story": "Nu är du vid Grevedämmet, i övre delen av fallen. Här dämdes ån upp innan vattnet störtade ner genom Kvarnbyn. Namnet syftar på en dammgreve, en uppsyningsman över dammar. Det dyker upp redan på 1690-talet. Ända in på 1890-talet flottades timmer ner hit från skogarna uppströms. Här lastades stockarna på vagnar eller släpades förbi forsen. Det fanns sågkvarnar här redan på 1600-talet. Senare kom textilindustrin, och den första fabriken var Bettysholms spinneri. Lyssna på vattnet. Det är samma kraft som drev alltihop.",
+   "story_en": "You've reached Grevedämmet, near the top of the falls. This is where the river was dammed before the water plunged down through Kvarnbyn. The name refers to a 'dam count', an overseer in charge of the dams, and it appears as early as the 1690s. Right up until the 1890s, timber was floated down here from the forests upstream. The logs were then loaded onto carts or dragged past the rapids. There were water-powered sawmills here as early as the 1600s. Later came the textile industry, and the first factory was the Bettysholm spinning mill. Listen to the water. It's the same power that drove all of it.",
+   "src": [
+    "Grevedämmet",
+    "Mölndalsån"
+   ],
+   "kids": {
+    "t": "En dammgreve var ingen riktig greve. Han var den som höll koll på dammarna. Vill du också bli dammgreve?",
+    "t_en": "A dam count wasn't a real count. He was the man who kept an eye on the dams. Would you like that job?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Skolan vid dämmet",
+     "t": "Grevedämmets skola togs i bruk 1862 och invigdes sommaren därpå av domprosten Peter Wieselgren. Den hade fyra salar med plats för 60 elever i varje. De fattigaste barnen fick middag i skolan varje dag. Skolan lades ner 1972.",
+     "src": "Grevedämmet",
+     "h_en": "The school by the dam",
+     "t_en": "Grevedämmet School opened in 1862 and was inaugurated the following summer by the dean Peter Wieselgren. It had four classrooms with room for 60 pupils each. The poorest children got a hot dinner at school every day. The school closed in 1972."
+    },
+    {
+     "k": "Natur",
+     "h": "Sjön ovanför fallen",
+     "t": "Ovanför Grevedämmet ligger Stensjön. Där strömfåran är öppen vintertid övervintrar hundratals gräsänder och kanadagäss, och sedan 1930-talet ungefär hundra sångsvanar.",
+     "src": "Stensjön, Mölndal",
+     "h_en": "The lake above the falls",
+     "t_en": "Above Grevedämmet lies the lake Stensjön. Where the current keeps the water open in winter, hundreds of mallards and Canada geese spend the cold months, and since the 1930s around a hundred whooper swans as well."
+    }
+   ]
+  },
+  {
+   "name": "Mölndalsfallen",
+   "lat": 57.65712,
+   "lon": 12.0299,
+   "story": "Här är den, forsen som allt handlar om. Från Stensjön och ner genom Kvarnbyn faller Mölndalsån hela 48 meter. Redan på 1300-talet fanns här många kvarnar. På 1600-talet fanns det 41 anläggningar längs fallen: mjölkvarnar, stampar för tyg och pappersbruk. Skatten från sjutton av kvarnfallen räckte för att betala lönerna till alla Göteborgs ämbetsmän. Här fiskade man också lax. Senare drev vattnet spinnerier, pappersbruk, en kritkvarn och ett oljeslageri. Blunda en stund och lyssna på bruset.",
+   "story_en": "Here it is, the waterfall this whole story is about. From the lake Stensjön down through Kvarnbyn, the river Mölndalsån drops a full 48 metres. Back in the 1300s there were already lots of mills here. By the 1600s there were 41 works along the falls: flour mills, cloth fulling mills and paper mills. The tax from just seventeen of the mill sites was enough to pay the wages of every official in Gothenburg. People fished for salmon here too. Later the water drove spinning mills, paper mills, a chalk mill and a linseed oil mill. Close your eyes for a moment and listen to the roar.",
+   "src": [
+    "Mölndalsfallen",
+    "Mölndalsån"
+   ],
+   "kids": {
+    "t": "Vattnet faller 48 meter. Det är ungefär lika högt som ett hus med femton våningar!",
+    "t_en": "The water drops 48 metres. That's about as tall as a fifteen-storey building!"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "56 kvarnstenar",
+     "t": "År 1783 uppgavs Mölndals kvarnar ha 56 kvarnstenar. Ända in på 1940-talet malde några av dem fortfarande mjöl. Kvarnarna hade då malt för bygderna runt omkring i flera hundra år.",
+     "src": "Mölndalsån",
+     "h_en": "56 millstones",
+     "t_en": "In 1783 the Mölndal mills were said to have 56 millstones between them. Some were still grinding flour as late as the 1940s, after centuries of milling for the surrounding countryside."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Pråmar till Göteborg",
+     "t": "Fram till sekelskiftet 1900 var ån den viktigaste transportleden mellan Göteborg och Mölndal. Pråmar med varor och stenkol drogs av ett tiotal män som gick längs åkanten med rep runt axlarna. Pråmtrafiken upphörde på 1950-talet.",
+     "src": "Mölndalsån",
+     "h_en": "Barges to Gothenburg",
+     "t_en": "Until around 1900 the river was the main transport route between Gothenburg and Mölndal. Barges loaded with goods and coal were hauled by teams of about ten men walking along the bank with ropes over their shoulders. The barge traffic ended in the 1950s."
+    }
+   ]
+  },
+  {
+   "name": "Gamla torget",
+   "lat": 57.6571,
+   "lon": 12.0284,
+   "story": "Välkommen till Gamla torget, det gamla Mölndals mitt. Här låg marknadsplatsen och de offentliga byggnaderna. Bron över forsen heter Forsebron, och det namnet har använts sedan början av 1700-talet. Folk satt på broräcket och pratade, och på bron kunde man också handla. Titta nu på huset vid Kvarnbygatan med en stenplatta på fasaden. Det är Götiska förbundets friskola. Den invigdes 1824 och bekostades av boktryckaren Samuel Norberg. Hundra elever började här. Plattan är av kalksten och berättar om hans frikostighet.",
+   "story_en": "Welcome to Gamla torget, the Old Square and the heart of old Mölndal. This is where the market was held and the public buildings stood. The bridge over the rapids is called Forsebron, a name in use since the early 1700s. People sat on the railing to chat, and you could buy and sell on the bridge too. Now look for the building on Kvarnbygatan with a stone plaque on its front. That's the Gothic League's Free School. It opened in 1824, paid for by the printer Samuel Norberg, and a hundred pupils started here. The plaque is limestone, and it celebrates his generosity.",
+   "src": [
+    "Götiska förbundets friskola",
+    "Mölndals Kvarnby"
+   ],
+   "kids": {
+    "t": "Hundra barn gick i den här skolan. Hur många går i din klass?",
+    "t_en": "A hundred children went to this school. How many are in your class?"
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Prinsen kom på besök",
+     "t": "Den 18 september 1860 kom prins Oscar Fredrik, senare kung Oscar II, till Mölndal för att se friskolan. Samtidigt meddelades att skolan skulle bli en högre folkskola, om kommunen öppnade en lägre.",
+     "src": "Götiska förbundets friskola",
+     "h_en": "A royal visit",
+     "t_en": "On 18 September 1860 Prince Oscar Fredrik, later King Oscar II, came to Mölndal to see the free school. At the same time it was announced that it would become a higher elementary school, if the parish opened a lower one."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Bio i stadshuset",
+     "t": "Mölndals första biograf startade 1914 i Folkets hus. Senare flyttade den in i stadshuset vid Gamla torget och bytte 1929 namn till Röda Kvarn. Året därpå flyttade den till Kvarnbygatan 1, där promenaden började.",
+     "src": "Röda Kvarn (biograf, Mölndal)",
+     "h_en": "Cinema in the town hall",
+     "t_en": "Mölndal's first cinema opened in 1914 in the People's Hall. It later moved into the town hall on Gamla torget and in 1929 changed its name to the Red Mill. A year later it moved to Kvarnbygatan 1, where this walk began."
+    }
+   ]
+  },
+  {
+   "name": "Kvarnbygatans början",
+   "lat": 57.65621,
+   "lon": 12.01947,
+   "story": "Nu är vi tillbaka där vi började. Vi har gått från disponentvillan och pappersbruket upp längs forsen, förbi den sista kvarnen, Royens skotska gård och museet på Kråkans topp. Vid Grevedämmet hörde vi var vattnet tar fart, och vid Gamla torget såg vi det gamla Mölndals mitt. Nästan allt du sett finns här tack vare de 48 meterna av fallande vatten. Nästa gång du hör ordet Mölndal vet du vad det betyder. Kvarndalen. Tack för att du gick med mig!",
+   "story_en": "And here we are, back where we started. We've walked from the mill owner's mansion and the paper mill up along the falls, past the last mill, the Roys' Scottish homestead and the museum at the top of the Crow. At Grevedämmet we heard where the water gathers speed, and at Gamla torget we stood in the heart of old Mölndal. Almost everything you've seen is here thanks to those 48 metres of falling water. Next time you hear the name Mölndal, you'll know what it means: Mill Valley. Thanks for walking with me!",
+   "src": [
+    "Mölndals Kvarnby"
+   ],
+   "kids": {
+    "t": "Kommer du ihåg vad Mölndal betyder? Kvarndalen!",
+    "t_en": "Do you remember what Mölndal means? Mill Valley!"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Från by till stad",
+     "t": "Mölndal var länge en del av Fässbergs socken. År 1911 blev det municipalsamhälle och 1922 blev Mölndal stad. Sedan 1971 är det Mölndals kommun.",
+     "src": "Mölndals stad",
+     "h_en": "From village to town",
+     "t_en": "For centuries Mölndal was part of Fässberg parish. It became a semi-urban municipality in 1911 and a town in 1922. Since 1971 it has been Mölndal Municipality."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Riksintresse",
+     "t": "Industrimiljön och bostäderna i Mölndals Kvarnby är av riksintresse för kulturmiljövården. Det betyder att miljön längs forsen är skyddad enligt miljöbalken.",
+     "src": "Mölndals Kvarnby",
+     "h_en": "Of national interest",
+     "t_en": "The industrial landscape and housing of Mölndals Kvarnby are designated a heritage area of national interest, which means the setting along the falls is protected by Swedish environmental law."
+    }
+   ]
+  }
+ ]
+}

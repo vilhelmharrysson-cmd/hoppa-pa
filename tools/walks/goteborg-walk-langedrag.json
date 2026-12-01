@@ -1,0 +1,307 @@
+{
+ "id": "goteborg-walk-langedrag",
+ "draft": true,
+ "city": "Göteborg",
+ "title": "Långedrag och Saltholmen",
+ "title_en": "Långedrag and Saltholmen",
+ "teaser": "Längs havet förbi ett fort i berget, seglarnas hamn och badhusen från 1908, ut till bryggorna mot skärgården.",
+ "teaser_en": "Along the sea past a fort in the rock, the sailors' harbour and the 1908 bathhouses, out to the jetties facing the islands.",
+ "pitch": "Börja vid ett hus som en bagare byggde av cementblock gjutna i bakformar. Gå förbi fortet som kung Oscar II själv sprängde in i berget och ner till Långedrags hamn, där sill en gång saltades. Du ser varvet där lotsarna byggde sina båtar, villorna från badortstiden och Saltholmens varmbadhus och kallbadhus från 1908. Till sist står du på bryggorna där båtarna går ut till skärgården.",
+ "pitch_en": "Start at a house a baker built from cement blocks cast in his baking tins. Walk past the fort King Oscar II himself blasted into the rock, and down to Långedrag harbour, where herring was once salted. You'll see the yard where the harbour pilots built their boats, villas from the seaside-resort era and Saltholmen's warm and cold baths from 1908. Finally you'll stand on the jetties where boats head out to the archipelago.",
+ "highlights": [
+  "Bagarens hus med fyra torn",
+  "Oscar II:s fort i Västerberget",
+  "Seglarnas Långedrag och Ängholmen",
+  "Varmbadhuset och kallbadhuset från 1908"
+ ],
+ "highlights_en": [
+  "The four-towered Baker's House",
+  "The Oscar II Fort inside Västerberget",
+  "Sailing Långedrag and Ängholmen",
+  "The 1908 warm and cold sea baths"
+ ],
+ "themes": [
+  "natur",
+  "skärgård",
+  "historia"
+ ],
+ "tones": [
+  "upplysande",
+  "barnvänlig"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "En solig sommarkväll, gärna i solnedgången",
+ "best_time_en": "A sunny summer evening, ideally at sunset",
+ "start": {
+  "stop": "Långedrag",
+  "note": "Spårvagn 11, 13"
+ },
+ "end": {
+  "stop": "Saltholmen",
+  "note": "Spårvagn 11, 13. Buss 114. Båtar till södra skärgården"
+ },
+ "points": [
+  {
+   "name": "Bagarens hus",
+   "lat": 57.66976,
+   "lon": 11.85661,
+   "story": "Välkommen till Långedrag! Härifrån går vi ner mot havet, förbi ett fort i berget och segelbåtarna i hamnen, och vidare ut till badhusen och bryggorna på Saltholmen. Men titta först på det vita huset med ett torn i varje hörn. Det kallas Bagarens hus. Bagarmästaren Nils August Johansson började bygga det 1912. Han ritade det själv och betalade bygget med sitt bageri. På kvällarna använde han värmen från bakugnarna för att gjuta cementblock i bakformar. Bara de två första våningarna tog tretton år.",
+   "story_en": "Welcome to Långedrag! From here we'll make our way down to the sea, past a fort hidden in the rock and the sailing boats in the harbour, and out to the bathhouses and jetties of Saltholmen. But first, look at the white house with a tower on every corner. It's known as the Baker's House. The master baker Nils August Johansson started building it in 1912. He drew it himself and paid for it with his bakery. In the evenings he used the leftover heat from his ovens to cast cement blocks in baking tins. The first two floors alone took thirteen years.",
+   "src": [
+    "Bagarens hus",
+    "Långedrag"
+   ],
+   "kids": {
+    "t": "Bagaren gjöt byggstenar i sina bakformar. Tänk dig ett hus byggt av cementkakor!",
+    "t_en": "The baker cast his building blocks in cake tins. Imagine a house made of cement cakes!"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Cement i julklapp",
+     "t": "Det sägs att Johansson under många år bara önskade sig cement i julklapp och födelsedagspresent. Han beundrade danska slott, och därför kallas huset ibland också Amalienborg. Han dog i mars 1928, innan huset var färdigt.",
+     "src": "Bagarens hus",
+     "h_en": "Cement for Christmas",
+     "t_en": "It's said that for years Johansson wanted nothing but cement for Christmas and his birthday. He admired Danish palaces, which is why the house is sometimes also called Amalienborg. He died in March 1928, before it was finished."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Från Skåne via Lübeck",
+     "t": "Nils August Johansson föddes i Skåne och gick som ung på gesällvandring i Europa. Han tog sitt mästarbrev i Lübeck, där han också träffade sin fru. I Långedrag drev han Långedrags Wienerångbageri.",
+     "src": "Bagarens hus",
+     "h_en": "From Skåne via Lübeck",
+     "t_en": "Nils August Johansson was born in Skåne in southern Sweden and spent his youth as a travelling journeyman in Europe. He earned his master's certificate in Lübeck, where he also met his wife. In Långedrag he ran a Viennese-style steam bakery."
+    }
+   ]
+  },
+  {
+   "name": "Oscar II:s fort",
+   "lat": 57.67281,
+   "lon": 11.85332,
+   "story": "Här, inne i Västerberget, gömmer sig Oscar II:s fort. Den 24 augusti 1899 sköt kung Oscar II själv det första sprängskottet. Fortet sprängdes in i urberget, med plats för 300 man och flera hundra meter gångar. Det togs i bruk 1907 för att skydda inloppet till Göteborg. De största kanonerna hade en kaliber på 24 centimeter. De höjdes upp över kanten när de sköt och sjönk sedan ner igen för att laddas. När det sköts här fick folket i Långedrag öppna sina fönster, så att rutorna inte skulle gå sönder.",
+   "story_en": "Hidden here inside the hill called Västerberget is the Oscar II Fort. On 24 August 1899 King Oscar II fired the very first blasting charge himself. The fort was blasted into the bedrock, with room for 300 men and hundreds of metres of tunnels. It went into service in 1907 to guard the entrance to Gothenburg. The biggest guns had a 24-centimetre calibre. They rose up over the edge to fire, then sank back down to be reloaded. Whenever they fired, the people of Långedrag had to open their windows so the panes wouldn't shatter.",
+   "src": [
+    "Älvsborgs fästning"
+   ],
+   "kids": {
+    "t": "När kanonerna sköt fick alla öppna fönstren. Annars kunde rutorna spricka! Hur högt tror du det smällde?",
+    "t_en": "When the big guns fired, everyone had to open their windows, or the glass might crack! How loud do you think it was?"
+   },
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "Från försvar till byggnadsminne",
+     "t": "Fortet ansågs stridsdugligt fram till 1955 och togs helt ur bruk på 1970-talet. Sedan 2018 är det statligt byggnadsminne. Statens fastighetsverk förvaltar det och visar det för allmänheten på bestämda tider.",
+     "src": "Älvsborgs fästning",
+     "h_en": "From defence to heritage site",
+     "t_en": "The fort was considered combat-ready until 1955 and was taken completely out of use in the 1970s. Since 2018 it has been a protected state heritage building, managed by the National Property Board and open to visitors at set times."
+    },
+    {
+     "k": "Historia",
+     "h": "Den äldre fästningen ute i fjorden",
+     "t": "Ute i älvmynningen ligger Nya Älvsborg, som började byggas 1653 för att skydda Göteborg mot den danska flottan. Den har varit belägrad men aldrig intagen. Folk kallar den ofta också Älvsborgs fästning.",
+     "src": "Nya Älvsborg",
+     "h_en": "The older fortress out in the fjord",
+     "t_en": "Out in the river mouth lies Nya Älvsborg, a fortress begun in 1653 to protect Gothenburg from the Danish fleet. It has been besieged but never taken. People often call it Älvsborg Fortress too."
+    }
+   ]
+  },
+  {
+   "name": "Långedrags hamn",
+   "lat": 57.66798,
+   "lon": 11.84901,
+   "story": "Nu är du nere vid Långedrags hamn. Namnet finns nedtecknat första gången 1766. Då fanns här ett salteri och ett fiskeläge. Långe syftar troligen på den långa segelleden utanför Västerberget, där vinden ligger på. Drag betyder öppet vatten där det blåser. Under det stora sillfisket i slutet av 1700-talet växte platsen, och en väg byggdes in till Göteborg. I mitten av 1800-talet började ångbåten Delphin ta hit badgäster på dagsutflykter. Snart fanns här kallbadhus, restaurang och sommarvillor. Titta ut över båtarna och känn vinden.",
+   "story_en": "You're now down at Långedrag harbour. The name was first written down in 1766, when there was a fish-salting works and a fishing hamlet here. 'Långe' probably refers to the long sailing channel off Västerberget, and 'drag' means open water where the wind blows hard. During the great herring boom of the late 1700s the place grew, and a road was built into Gothenburg. In the mid-1800s the steamer Delphin began bringing day-trippers out to bathe. Soon there were sea baths, a restaurant and summer villas. Look out over the boats and feel the wind.",
+   "src": [
+    "Långedrag"
+   ],
+   "kids": {
+    "t": "Långedrag betyder ungefär ett ställe där det blåser mycket. Känner du vinden nu?",
+    "t_en": "Långedrag means roughly a place where the wind blows hard. Can you feel it now?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Vägen som räddade vintern",
+     "t": "Vägen till Göteborg blev extra viktig under kalla vintrar. Då kunde fjorden och älven frysa till is, och vägen var enda sättet att ta sig in till staden.",
+     "src": "Långedrag",
+     "h_en": "The road that saved the winter",
+     "t_en": "The road to Gothenburg mattered most in harsh winters, when the fjord and the river could freeze over and the road was the only way into town."
+    },
+    {
+     "k": "Mat och fika",
+     "h": "Restaurang med utsikt",
+     "t": "Redan i en Göteborgsguide från 1930 beskrivs Långedrags restaurang som en av de vackraste runt Göteborg, med utsikt över inloppet till hamnen från verandorna. Vid hamnen ligger i dag Långedrags värdshus.",
+     "src": "https://runeberg.org/goth1930/0043.html",
+     "h_en": "A restaurant with a view",
+     "t_en": "A Gothenburg guide from 1930 already describes the Långedrag restaurant as one of the loveliest around the city, with a view of the harbour entrance from its verandas. Today Långedrag Värdshus sits by the harbour."
+    }
+   ]
+  },
+  {
+   "name": "Ängholmen",
+   "lat": 57.6652,
+   "lon": 11.84535,
+   "story": "Framför dig ligger Ängholmen. Här grundade Lotsverket ett båtvarv i mitten av 1800-talet. Från 1905 ägdes det av lotsarna själva, och de byggde mest små träbåtar, som lotsbåtar och räddningsbåtar. Varvets verkmästare Janne Jacobsson ritade 1913 en båt för ungdomar åt Göteborgs Kungliga Segelsällskap. Den blev förebild för Stjärnbåten. Segelsällskapet grundades 1860 och är i dag en av Sveriges största idrottsföreningar. Håll utkik efter små stadiga segelbåtar. De kan vara Långedragsjullar, uppkallade efter platsen där du står.",
+   "story_en": "In front of you is Ängholmen. The pilot service founded a boatyard here in the mid-1800s, and from 1905 it was owned by the pilots themselves. They built mostly small wooden boats, like pilot boats and lifeboats. In 1913 the yard's foreman, Janne Jacobsson, designed a boat for young sailors at the Royal Gothenburg Yacht Club. It became the model for the Star boat class. The club was founded in 1860 and is now one of the largest sports clubs in Sweden. Keep an eye out for small, sturdy sailing dinghies. They might be Långedrag dinghies, named after the very spot where you're standing.",
+   "src": [
+    "Ängholmens varv",
+    "Göteborgs Kungliga Segelsällskap",
+    "Långedragsjulle"
+   ],
+   "kids": {
+    "t": "Siffran på en Långedragsjulle, som J14, berättar hur stort seglet är i kvadratmeter. Ser du någon siffra på ett segel?",
+    "t_en": "The number on a Långedrag dinghy, like J14, tells you how big the sail is in square metres. Can you spot a number on a sail?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Långedragsjullen",
+     "t": "Långedragsjullen ritades av Hjalmar Olsson på Arendals båtvarv och byggdes av olika varv från 1927 till början av 1970-talet. Den finns i storlekarna J10, J14, J18, J22 och J26. Siffran anger seglets yta i kvadratmeter.",
+     "src": "Långedragsjulle",
+     "h_en": "The Långedrag dinghy",
+     "t_en": "The Långedrag dinghy was designed by Hjalmar Olsson at the Arendal boatyard and built by various yards from 1927 until the early 1970s. It comes in sizes J10, J14, J18, J22 and J26, where the number is the sail area in square metres."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "OS-guld från segelsällskapet",
+     "t": "Göteborgs Kungliga Segelsällskap har omkring 4 200 medlemmar. Vid OS i Melbourne 1956 vann seglarna Folke Bohlin, Bengt Palmquist och Leif Wikström guld för sällskapet.",
+     "src": "Göteborgs Kungliga Segelsällskap",
+     "h_en": "Olympic gold from the yacht club",
+     "t_en": "The Royal Gothenburg Yacht Club has around 4,200 members. At the 1956 Melbourne Olympics, its sailors Folke Bohlin, Bengt Palmquist and Leif Wikström won gold."
+    }
+   ]
+  },
+  {
+   "name": "Saltholmsgatan",
+   "lat": 57.663,
+   "lon": 11.8495,
+   "story": "Nu går du längs Saltholmsgatan. Titta på villorna. De byggdes mellan 1905 och 1935, och stilarna skiftar: jugend, nationalromantik och klassicism. Bakom mycket av det här låg Aktiebolaget Långedrag, som bildades 1903. Bland ägarna fanns bryggarfamiljerna Pripps och Lyckholm. De sålde villatomter, byggde badhus och restaurang och anlade promenadvägar. Planen var att göra Saltholmen till en badort. Saltholmen var förresten en ö. Först när en bank fylldes ut mot fastlandet kunde man gå torrskodd dit, som du snart gör.",
+   "story_en": "You're now walking along Saltholmsgatan. Have a look at the villas. They were built between 1905 and 1935, in a mix of styles: Art Nouveau, National Romantic and Classicism. Behind much of this was the Långedrag Company, founded in 1903. Its owners included the brewing families Pripp and Lyckholm. They sold building plots, put up a bathhouse and a restaurant, and laid out promenades. The plan was to turn Saltholmen into a seaside resort. Saltholmen, by the way, used to be an island. Only when a causeway was built out from the mainland could you walk there with dry feet, as you're about to do.",
+   "src": [
+    "Saltholmen",
+    "Långedragslinjen"
+   ],
+   "kids": {
+    "t": "Saltholmen var en ö förr. Nu kan du gå dit utan att bli blöt om fötterna!",
+    "t_en": "Saltholmen used to be an island. Now you can walk there without getting your feet wet!"
+   },
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "En bana ut till havet",
+     "t": "För att locka folk hit sökte Långedrag AB tillstånd att bygga en elektrisk bana från stadsgränsen vid Kungssten. Den öppnade 1907 och nådde Saltholmen våren 1908. Det var för den som banken ut till ön byggdes.",
+     "src": "Långedragslinjen",
+     "h_en": "A line out to the sea",
+     "t_en": "To bring people out here, the Långedrag Company sought permission to build an electric railway from the city boundary at Kungssten. It opened in 1907 and reached Saltholmen in spring 1908. That's why the causeway out to the island was built."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Snobblådorna",
+     "t": "De första vagnarna ut till Långedrag hade slutna plattformar och plats för 50 personer. De var på sin tid Sveriges längsta i sitt slag och kallades snobblådor i folkmun. Biljetten kostade 20 öre, vilket många tyckte var för dyrt.",
+     "src": "Långedragslinjen",
+     "h_en": "The snob boxes",
+     "t_en": "The first carriages out to Långedrag had enclosed platforms and room for 50 people. They were the longest of their kind in Sweden at the time and were nicknamed 'snob boxes'. A ticket cost 20 öre, which many thought was far too much."
+    }
+   ]
+  },
+  {
+   "name": "Saltholmens varmbadhus",
+   "lat": 57.66012,
+   "lon": 11.84685,
+   "story": "Här står Saltholmens varmbadhus, i jugendstil. Det invigdes 1908 av överste Viktor Balck, tillsammans med det simlandslag som skulle tävla vid OS i London samma år. Här fanns tångbad, finsk bastu, bassänger och bryggor. Huset hade till och med ett eget elverk. Badet stängde 1982, och 1986 hotades huset av rivning. Men det räddades och har sedan varit kontor, festvåning och kafé. Titta åt norr, mot skären. Där ligger Göteborgs kanotförenings tjärade båthus. Föreningen byggde sitt första båthus här 1914.",
+   "story_en": "Here stands the Saltholmen warm baths, built in Art Nouveau style. It was opened in 1908 by Colonel Viktor Balck, together with the Swedish swimming team that was about to compete at the London Olympics that summer. There were seaweed baths, a Finnish sauna, pools and jetties, and the building even had its own power plant. The baths closed in 1982, and in 1986 the building faced demolition. But it was saved, and has since been offices, a party venue and a café. Look north, towards the rocks. That's where the Gothenburg Canoe Club has its tarred boathouses. The club built its first one here in 1914.",
+   "src": [
+    "Saltholmens varmbadhus",
+    "Göteborgs kanotförening"
+   ],
+   "kids": {
+    "t": "Här kunde man bada i varmt vatten med tång i. Tror du det luktade hav?",
+    "t_en": "People used to take warm baths here with seaweed in the water. Do you think it smelled of the sea?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Kanotföreningen",
+     "t": "Göteborgs kanotförening bildades den 7 april 1911 på restaurang Phoenix i Göteborg. Båthusen på Saltholmen ritades av arkitekten Andrew Persson i enkel nationalromantisk stil och är byggnadsminne sedan 2005.",
+     "src": "Göteborgs kanotförening",
+     "h_en": "The canoe club",
+     "t_en": "The Gothenburg Canoe Club was founded on 7 April 1911 at the Phoenix restaurant in Gothenburg. Its boathouses on Saltholmen were designed by the architect Andrew Persson in a simple National Romantic style and have been a listed building since 2005."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Ett eget elverk",
+     "t": "Varmbadhuset hade ett eget elverk som gav 2 x 110 volt likström. Det var Långedrag AB som byggde huset, samtidigt som kallbadhuset och en serveringslokal.",
+     "src": "Saltholmens varmbadhus",
+     "h_en": "Its own power plant",
+     "t_en": "The warm baths had their own power plant, delivering 2 x 110 volts of direct current. The Långedrag Company built the house at the same time as the cold-water baths and a restaurant pavilion."
+    }
+   ]
+  },
+  {
+   "name": "Saltholmens kallbadhus",
+   "lat": 57.66033,
+   "lon": 11.84527,
+   "story": "Nu är du vid kallbadhuset. Det invigdes också 1908, av samma överste Balck och samma simmare. Sedan 1976 drivs det av föreningen Kallbadhusets Vänner Saltholmen, som har omkring 1 700 medlemmar. Här finns tre avdelningar för nakenbad: en för män, en för kvinnor och en gemensam. Kaféet intill byggdes 1915. Och 1923 fick Saltholmen en simstadion, med en 50 meter lång bana och läktare för 970 personer. Vågar du doppa dig?",
+   "story_en": "You're now at the cold-water baths. They too opened in 1908, with the same Colonel Balck and the same swimmers. Since 1976 they've been run by a volunteer society, the Friends of Saltholmen Sea Baths, with around 1,700 members. There are three sections for bathing in the nude: one for men, one for women and one shared. The café next door was built in 1915. And in 1923 Saltholmen got its own swimming stadium, with a 50-metre course and stands for 970 spectators. Dare you take a dip?",
+   "src": [
+    "Saltholmen"
+   ],
+   "kids": {
+    "t": "Simstadion här hade åtta banor. Hur många längder på 50 meter skulle du orka simma?",
+    "t_en": "The swimming stadium here had eight lanes. How many 50-metre lengths do you think you could swim?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "En simstadion på Saltholmen",
+     "t": "Simstadion från 1923 hade en bana på 50 gånger 25 meter med åtta banor, två sviktar och en trampolin. Läktarna rymde 970 åskådare.",
+     "src": "Saltholmen",
+     "h_en": "A swimming stadium on Saltholmen",
+     "t_en": "The 1923 swimming stadium had a 50 by 25 metre pool with eight lanes, two springboards and a diving platform. The stands held 970 spectators."
+    },
+    {
+     "k": "Mat och fika",
+     "h": "Kaféet från 1915",
+     "t": "När badhusen byggdes fick Saltholmen också en serveringslokal. Den ersattes 1915 av kaféet som står här i dag, intill parken och kallbadhuset.",
+     "src": "Saltholmen",
+     "h_en": "The 1915 café",
+     "t_en": "When the bathhouses went up, Saltholmen also got a refreshment pavilion. It was replaced in 1915 by the café that stands here today, next to the park and the cold-water baths."
+    }
+   ]
+  },
+  {
+   "name": "Bryggorna mot skärgården",
+   "lat": 57.66127,
+   "lon": 11.84256,
+   "story": "Här tar vandringen slut, vid bryggorna där båtarna går ut till Göteborgs södra skärgård. Titta ut över vattnet. Där ute ligger södra skärgårdens öar, närmast Asperö och Brännö. Vi började vid bagarens hus och gick förbi fortet i berget, ner till hamnen där sillen en gång saltades. Vi såg varvet på Ängholmen, villorna längs Saltholmsgatan och badhusen från 1908. Härifrån kan du fortsätta ut i skärgården, eller slå dig ner på klipporna och titta på solnedgången. Tack för att du gick med mig!",
+   "story_en": "This is where our walk ends, at the jetties where the boats leave for Gothenburg's southern archipelago. Look out across the water. Out there lie the islands of the southern archipelago, with Asperö and Brännö closest. We started at the baker's house, passed the fort in the rock and went down to the harbour where herring was once salted. We saw the boatyard on Ängholmen, the villas along Saltholmsgatan and the bathhouses from 1908. From here you can carry on out into the archipelago, or settle down on the rocks and watch the sunset. Thanks for walking with me!",
+   "src": [
+    "Saltholmen"
+   ],
+   "kids": {
+    "t": "Kan du se någon ö där ute? Vilken ö skulle du vilja åka till?",
+    "t_en": "Can you see an island out there? Which one would you like to visit?"
+   },
+   "more": [
+    {
+     "k": "Natur",
+     "h": "Över tusen båtplatser",
+     "t": "På Saltholmen finns flera båthamnar med sammanlagt 1 055 båtplatser och 200 platser för vinterförvaring. De drivs av det kommunala bolaget Grefab.",
+     "src": "Saltholmen",
+     "h_en": "Over a thousand berths",
+     "t_en": "Saltholmen has several marinas with a total of 1,055 berths and 200 winter storage places, run by the municipal company Grefab."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Port till skärgården",
+     "t": "Saltholmen är hamn för båtarna till Göteborgs södra skärgård. Godset till öarna har flyttats till Fiskebäcks hamn, eftersom det blev för trångt här.",
+     "src": "Saltholmen",
+     "h_en": "Gateway to the islands",
+     "t_en": "Saltholmen is the harbour for the boats to Gothenburg's southern archipelago. Freight for the islands has been moved to Fiskebäck harbour, because it got too crowded here."
+    }
+   ]
+  }
+ ]
+}

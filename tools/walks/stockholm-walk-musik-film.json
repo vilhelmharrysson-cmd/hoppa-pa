@@ -1,0 +1,309 @@
+{
+ "id": "stockholm-walk-musik-film",
+ "draft": true,
+ "city": "Stockholm",
+ "title": "Musik och film i Stockholm",
+ "title_en": "Music and Film in Stockholm",
+ "teaser": "Från Garbos barndomsgata och Lisbeth Salanders tak till rockscenen på Göta Lejon och en bio som blev opera.",
+ "teaser_en": "From Garbo's childhood street and Lisbeth Salander's rooftop to the rock stage at Göta Lejon and a cinema turned opera house.",
+ "themes": [
+  "musik",
+  "film",
+  "personer"
+ ],
+ "tones": [
+  "personlig",
+  "upplysande"
+ ],
+ "ghost": false,
+ "kids": false,
+ "best_time": "En eftermiddag, gärna med en föreställning efteråt",
+ "best_time_en": "An afternoon, ideally followed by a show",
+ "start": {
+  "stop": "Medborgarplatsen",
+  "note": "Buss 76, 402, tunnelbana 17, 18, 19"
+ },
+ "end": {
+  "stop": "Hornsgatan/Rosenlundsgatan",
+  "note": "Buss 4, 66, 74, 94, 190, 191, 192"
+ },
+ "pitch": "Följ med på en promenad genom Söders musik och film. Du hör klockspelet på Medborgarhuset, kikar in i ölhallen där Lisbeth Salander träffar sina vänner och ser lejonet över Göta Lejon, där Metallica gjorde sin första svenska konsert. Sedan går du till gatan där Greta Garbo växte upp, till torget vid hennes skola och upp till Skandalhuset på Fiskargatan. Promenaden slutar vid en gammal biograf där det i dag sjungs opera.",
+ "pitch_en": "Take a walk through Södermalm's music and film. You'll hear about the carillon on the Citizens' House, peek into the beer hall where Lisbeth Salander meets her friends and see the lion above Göta Lejon, where Metallica played their first Swedish concert. Then you'll visit the street where Greta Garbo grew up, the square by her school and the Scandal House on Fiskargatan. The walk ends at an old cinema where opera is sung today.",
+ "highlights": [
+  "Rockscenen Göta Lejon",
+  "Greta Garbos barndomskvarter",
+  "Lisbeth Salanders hus på Fiskargatan",
+  "En bio som blev operahus"
+ ],
+ "highlights_en": [
+  "The Göta Lejon rock stage",
+  "Greta Garbo's childhood streets",
+  "Lisbeth Salander's building on Fiskargatan",
+  "A cinema turned opera house"
+ ],
+ "points": [
+  {
+   "name": "Medborgarplatsen",
+   "lat": 59.3146,
+   "lon": 18.0718,
+   "story": "Välkommen till Medborgarplatsen, mitt på Söder! Det här är en promenad om musik och film. Vi går förbi en ölhall ur Millennium-böckerna, ett biopalats med ett lejon över entrén och kvarteren där Greta Garbo växte upp. Sedan klättrar vi upp till Lisbeth Salanders hus och slutar vid en bio som blev operahus. Men först, titta på det stora gula huset med de breda trapporna. Det är Medborgarhuset, invigt 1939. Gå gärna runt hörnet till fasaden mot Götgatan. Där sitter ett klockspel med sju klockor. År 1940 skrev tonsättaren Ture Rangström en egen melodi till dem. Sedan 2020 spelar de ett nyare stycke.",
+   "story_en": "Welcome to Medborgarplatsen, right in the middle of Södermalm! This walk is all about music and film. We'll pass a beer hall from the Millennium novels, a picture palace with a lion over its entrance and the streets where Greta Garbo grew up. Then we'll climb to Lisbeth Salander's building and finish at a cinema that turned into an opera house. But first, look at the big yellow building with the wide steps. That's Medborgarhuset, the Citizens' House, opened in 1939. Walk round the corner to the side facing Götgatan and you'll find a carillon of seven bells. In 1940 the composer Ture Rangström wrote a tune just for them. Since 2020 they've rung out a newer piece.",
+   "src": [
+    "Medborgarplatsen",
+    "Medborgarhuset, Stockholm"
+   ],
+   "kids": {
+    "t": "Räkna trappstegen upp till Medborgarhusets dörrar. Hur många blev det?",
+    "t_en": "Count the steps up to the doors of the Citizens' House. How many did you get?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Torget som var en sjö",
+     "t": "Medborgarplatsen fick sitt namn den 17 december 1940. Innan dess hette den Södra Bantorget, efter järnvägen till Södra station. Ännu tidigare låg sjön Fatburen här. Medborgarplatsen är det enda torget i Stockholm som har ordet plats i namnet.",
+     "src": "Medborgarplatsen",
+     "h_en": "The square that was a lake",
+     "t_en": "Medborgarplatsen got its name on 17 December 1940. Before that it was Södra Bantorget, named after the railway to Södra station, and before that the lake Fatburen lay here. It's the only square in Stockholm with the word 'plats' in its name."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Tidskapseln i väggen",
+     "t": "När Medborgarhuset renoverades hittade byggarbetarna en blylåda från den 11 juni 1938. I den låg pergament, silvermynt, frimärken, alla Stockholms dagstidningar från den dagen och ett foto på en kvinna i en båt. Vid återinvigningen 2020 lades en ny tidskapsel ner.",
+     "src": "Medborgarhuset, Stockholm",
+     "h_en": "The time capsule in the wall",
+     "t_en": "During the renovation of Medborgarhuset, builders found a lead box dated 11 June 1938. Inside were a parchment, silver coins, stamps, every Stockholm newspaper from that day and a photo of a woman in a boat. When the building reopened in 2020, a new time capsule was laid down."
+    }
+   ]
+  },
+  {
+   "name": "Kvarnen",
+   "lat": 59.31484,
+   "lon": 18.07421,
+   "story": "Här på Tjärhovsgatan ligger Kvarnen, en ölhall som öppnade 1908. Den ritades av arkitekten Sam Kjellberg, och mycket av den gamla inredningen finns kvar. Fram till 1960 hette stället Grå Kvarn, efter en väderkvarn som stod i närheten på 1600-talet. Titta in genom fönstren. Kvarnen är Hammarbyfansens vardagsrum, och därinne står en guldstaty av fotbollsspelaren Nacka Skoglund. Ölhallen finns också med i flera romaner om Stockholm. I Stieg Larssons Millennium-böcker träffar Lisbeth Salander sina vänner i tjejbandet Evil Fingers just här. Bandet är påhittat. Ölhallen är på riktigt.",
+   "story_en": "Here on Tjärhovsgatan is Kvarnen, a beer hall that opened in 1908. It was designed by the architect Sam Kjellberg, and much of the original interior survives. Until 1960 it was called Grå Kvarn, the Grey Mill, after a windmill that stood nearby in the 1600s. Peek through the windows. Kvarnen is the living room of Hammarby football fans, and inside stands a golden statue of the footballer Nacka Skoglund. The place also turns up in several Stockholm novels. In Stieg Larsson's Millennium books, this is where Lisbeth Salander meets her friends from the girl band Evil Fingers. The band is made up. The beer hall is very real.",
+   "src": [
+    "Kvarnen, Stockholm"
+   ],
+   "kids": {
+    "t": "Stället heter Kvarnen efter en väderkvarn som stod här i närheten för länge sedan. Kan du blåsa som vinden som snurrade kvarnens vingar?",
+    "t_en": "The place is named after a windmill that stood near here long ago. Can you blow like the wind that turned its sails?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Tillståndet från Källaren Hamburg",
+     "t": "Kvarnen öppnade som ett av Stockholms utskänkningsaktiebolags värdshus. Rätten att servera kom från krogen Källaren Hamburg, som lades ner samma år, 1908. Den låg där Göta Lejon står i dag, på Götgatan 55, dit vi går härnäst.",
+     "src": "Kvarnen, Stockholm",
+     "h_en": "A licence from Källaren Hamburg",
+     "t_en": "Kvarnen opened as one of the inns run by Stockholm's licensed liquor company. Its right to serve came from the tavern Källaren Hamburg, which closed that same year, 1908. It stood where Göta Lejon is today, at Götgatan 55, which is where we're heading next."
+    },
+    {
+     "k": "Visste du?",
+     "h": "En bok som började vid ett bord",
+     "t": "Journalisten Gellert Tamas har berättat att han fick idén till sin bok Lasermannen när han satt här på Kvarnen. Den gamla kvarnen som gav stället dess namn låg ungefär där Hotell Malmen står i dag, och den försvann 1863.",
+     "src": "Kvarnen, Stockholm",
+     "h_en": "A book that began at a table",
+     "t_en": "The journalist Gellert Tamas has said he got the idea for his book Lasermannen while sitting here at Kvarnen. The old mill that gave the place its name stood roughly where Hotel Malmen is today. It disappeared in 1863."
+    }
+   ]
+  },
+  {
+   "name": "Göta Lejon",
+   "lat": 59.31386,
+   "lon": 18.07392,
+   "story": "Titta upp över entrén. Där vaktar ett lejon i koppar, gjort av konstnären Einar Forseth. Det här är Göta Lejon. Det öppnade som biograf den 25 januari 1928, med 1 307 platser, och från 1940 var det Stockholms största bio. Längs Götgatan har det legat tio biografer, fast inte alla samtidigt. Från slutet av 1970-talet blev huset en rockscen. Här spelade AC/DC 1978. Metallica gjorde sin första konsert i Sverige här 1984, och R.E.M. sin första svenska spelning 1989. Sedan 1990-talet är Göta Lejon en musikalscen. Den största publiksuccén blev The Sound of Music, med Carola och Tommy Nilsson.",
+   "story_en": "Look up above the entrance. A copper lion stands guard there, made by the artist Einar Forseth. This is Göta Lejon. It opened as a cinema on 25 January 1928 with 1,307 seats, and from 1940 it was the biggest cinema in Stockholm. Götgatan has had ten cinemas over the years, though never all at once. From the late 1970s the building became a rock venue. AC/DC played here in 1978. Metallica gave their first concert in Sweden here in 1984, and R.E.M. played their first Swedish gig here in 1989. Since the 1990s Göta Lejon has been a musical theatre. Its biggest hit was The Sound of Music, starring Carola and Tommy Nilsson.",
+   "src": [
+    "Göta Lejon",
+    "Götgatan"
+   ],
+   "kids": {
+    "t": "Hittar du lejonet över dörren? Vad tror du att det vaktar?",
+    "t_en": "Can you spot the lion above the door? What do you think it's guarding?"
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Muser på läktaren",
+     "t": "Göta Lejon är hjärtat i Götgatspalatset, ett kvarterslångt hus byggt 1926–1928 efter ritningar av Birger Borgström. Salongen har stuckarbeten av Nils Enberg och Carl Elmberg, och läktaren pryds av muser gjorda av skulptören Carl-Oscar Avén.",
+     "src": "Göta Lejon",
+     "h_en": "Muses on the balcony",
+     "t_en": "Göta Lejon is the heart of Götgatspalatset, a block-long building put up in 1926 to 1928 to designs by Birger Borgström. The auditorium has stucco work by Nils Enberg and Carl Elmberg, and the balcony is decorated with muses by the sculptor Carl-Oscar Avén."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Biogatan",
+     "t": "Den första biografen på Götgatan var stumfilmsbiografen Casino, som öppnade 1909. År 1947 fanns sju biografer längs gatan. Av dem visar bara Victoria fortfarande film, en bit längre söderut. Gamla Söderbio har blivit Boulevardteatern.",
+     "src": "Götgatan",
+     "h_en": "The cinema street",
+     "t_en": "The first cinema on Götgatan was the silent-film house Casino, which opened in 1909. By 1947 there were seven cinemas along the street. Of those, only Victoria, a little further south, still shows films. The old Söderbio has become the Boulevard Theatre."
+    }
+   ]
+  },
+  {
+   "name": "Blekingegatan 32",
+   "lat": 59.3103,
+   "lon": 18.0736,
+   "story": "Nu är vi på Blekingegatan. Här, i nummer 32, växte Greta Gustafsson upp. Världen känner henne som Greta Garbo. Familjen bodde i ett rum och kök. Pappa Karl Alfred var renhållningsarbetare, och mamma Anna Lovisa sydde ibland extra som sömmerska. Greta hade två äldre syskon, Sven och Alva. När hon var fjorton år dog pappan i spanska sjukan. Samma år började hon arbeta på en frisersalong på Götgatan, gatan du nyss gick längs. Det gamla huset finns inte kvar. Men titta efter bysten på fasaden. Den påminner om flickan härifrån som blev en av Hollywoods största stjärnor.",
+   "story_en": "Now we're on Blekingegatan. Here, at number 32, Greta Gustafsson grew up. The world knows her as Greta Garbo. The family lived in one room and a kitchen. Her father, Karl Alfred, worked in refuse collection, and her mother, Anna Lovisa, sometimes took in sewing. Greta had two older siblings, Sven and Alva. When she was fourteen, her father died of the Spanish flu. That same year she started work at a hairdresser's on Götgatan, the street you just walked along. The old building is gone. But look for the bust on the facade. It remembers the girl from this street who became one of Hollywood's greatest stars.",
+   "src": [
+    "Greta Garbo",
+    "Blekingegatan"
+   ],
+   "kids": {
+    "t": "Greta Garbo finns på den svenska hundralappen. Har någon en sedel att titta på?",
+    "t_en": "Greta Garbo is on the Swedish 100-kronor note. Does anyone have one you can look at?"
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Från hattdisken till filmduken",
+     "t": "En kund på frisersalongen, Kristian Bergström, erbjöd Greta jobb på varuhuset PUB, som hans pappa ägde. I juli 1920 började hon på hattavdelningen. Samma år fick hon sin första filmroll, i en kort reklamfilm för varuhuset som hade premiär den 12 december 1920.",
+     "src": "Greta Garbo",
+     "h_en": "From hat counter to silver screen",
+     "t_en": "A customer at the salon, Kristian Bergström, offered Greta a job at the PUB department store, which his father owned. In July 1920 she started in the hat department. That year she also got her first film part, in a short advertisement for the store that premiered on 12 December 1920."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Namnet Garbo",
+     "t": "Manusförfattaren Arthur Nordén sägs ha fått Greta Gustafsson att byta namn till Garbo, när hon skulle spela i en film av Mauritz Stiller. Namnbytet godkändes av myndigheterna den 4 december 1923. Ungefär samtidigt studerade hon vid Dramatens elevskola.",
+     "src": "Greta Garbo",
+     "h_en": "The name Garbo",
+     "t_en": "The screenwriter Arthur Nordén is said to have persuaded Greta Gustafsson to change her name to Garbo, ahead of a film with the director Mauritz Stiller. The new name was officially approved on 4 December 1923. Around the same time she was studying at the Royal Dramatic Theatre's acting school."
+    }
+   ]
+  },
+  {
+   "name": "Greta Garbos torg",
+   "lat": 59.31128,
+   "lon": 18.08194,
+   "story": "Välkommen till Greta Garbos torg. Det runda torget är belagt med gatsten och kantas av avenbok. Titta på den stora skolbyggnaden intill. Det är Katarina södra skola från 1888. Här gick Greta i folkskola, och hon gick ut som fjortonåring 1919, med goda betyg. År 1992 beslöt kommunfullmäktige att torget skulle få hennes namn. Leta nu upp statyn av henne. Den är gjord av Thomas Qvarsebo och skänktes till staden 2005, när det var hundra år sedan hon föddes. Garbo blev en av 1920- och 30-talens största filmstjärnor. Hon slutade filma redan vid 36 års ålder och levde sedan ett tillbakadraget liv i New York.",
+   "story_en": "Welcome to Greta Garbo Square. This round little square is paved with cobbles and lined with hornbeams. Look at the big school building next to it. That's Katarina Södra school, built in 1888. Greta went to school here and left at fourteen, in 1919, with good marks. In 1992 the city council decided to name the square after her. Now find her statue. It's by Thomas Qvarsebo and was given to the city in 2005, a hundred years after she was born. Garbo became one of the biggest film stars of the 1920s and 30s. She walked away from films at just 36 and then lived a very private life in New York.",
+   "src": [
+    "Greta Garbos torg",
+    "Katarina södra skola",
+    "Greta Garbo"
+   ],
+   "kids": {
+    "t": "Leta efter elefanten på torget. Den heter Lilla elefanten drömmer. Vad tror du att den drömmer om?",
+    "t_en": "Look for the elephant on the square. It's called Little Elephant Dreaming. What do you think it dreams about?"
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Garbo talar",
+     "t": "Garbos första film med ljud var Anna Christie från 1930. Den marknadsfördes med orden Garbo talar, och Ninotchka från 1939 med Garbo skrattar. Hon nominerades fyra gånger till Oscar för bästa kvinnliga huvudroll och fick en heders-Oscar 1955.",
+     "src": "Greta Garbo",
+     "h_en": "Garbo talks",
+     "t_en": "Garbo's first sound film was Anna Christie in 1930, sold with the line 'Garbo talks'. Ninotchka in 1939 was billed as 'Garbo laughs'. She was nominated four times for the Best Actress Oscar and received an honorary Oscar in 1955."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Skolans andra stjärnor",
+     "t": "Garbo är inte den enda kända eleven från Katarina södra skola. Här gick också fotbollsspelaren Nacka Skoglund, han med guldstatyn på Kvarnen, och jazzmusikern Arne Domnérus. På torget står också skulpturen Lilla elefanten drömmer av Torsten Renqvist.",
+     "src": "Katarina södra skola",
+     "h_en": "The school's other stars",
+     "t_en": "Garbo isn't the only famous former pupil of Katarina Södra school. The footballer Nacka Skoglund, the one with the golden statue at Kvarnen, went here, and so did the jazz musician Arne Domnérus. The square also has a sculpture by Torsten Renqvist, Little Elephant Dreaming."
+    }
+   ]
+  },
+  {
+   "name": "Fiskargatan 9",
+   "lat": 59.31794,
+   "lon": 18.077,
+   "story": "Nu har vi klättrat upp till Fiskargatan. Den ligger 47 och en halv meter över havet, högst av alla gator i Katarina församling. Titta på det stora jugendhuset med det runda hörntornet. Det är Fiskargatan 9, byggt 1907 till 1908. Stockholmarna kallade det Skandalhuset, för det skymde utsikten mot Katarina kyrka. I dag är huset känt av ett annat skäl. I Stieg Larssons Millennium-böcker har Lisbeth Salander sin lägenhet högst upp här. Böckerna har filmats både i Sverige och i USA. I de svenska filmerna spelades Lisbeth av Noomi Rapace och journalisten Mikael Blomkvist av Michael Nyqvist.",
+   "story_en": "We've climbed up to Fiskargatan. At 47 and a half metres above sea level, it's the highest street in the whole parish of Katarina. Look at the big Art Nouveau building with the round corner tower. That's Fiskargatan 9, built in 1907 and 1908. Locals called it the Scandal House, because it blocked the view of Katarina Church. Today it's famous for another reason. In Stieg Larsson's Millennium books, Lisbeth Salander has her apartment right at the top. The novels have been filmed both in Sweden and in the United States. In the Swedish films Lisbeth was played by Noomi Rapace, and the journalist Mikael Blomkvist by Michael Nyqvist.",
+   "src": [
+    "Höga stigen större 17",
+    "Fiskargatan",
+    "Stieg Larsson"
+   ],
+   "kids": {
+    "t": "Titta på hörntornet. Om du bodde i ett torn, vad skulle du vilja se från fönstret?",
+    "t_en": "Look at the corner tower. If you lived in a tower, what would you like to see from the window?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Attentat mot Södermalm",
+     "t": "År 1908 skrev någon under signaturen Celestin i Dagens Nyheter om en stor stenlåda som ställt sig i vägen för kyrkans linjeskönhet. Rubriken var Attentat mot Södermalm. Protesterna från bland andra arkitekterna Ferdinand Boberg och Isak Gustaf Clason gjorde att fler sådana hus aldrig byggdes här.",
+     "src": "Höga stigen större 17",
+     "h_en": "An outrage against Södermalm",
+     "t_en": "In 1908 a writer signing himself Celestin complained in Dagens Nyheter about a great stone box blocking the graceful lines of the church. The headline was 'Outrage against Södermalm'. Protests from figures such as the architects Ferdinand Boberg and Isak Gustaf Clason meant that the plan for more buildings like it was never carried through."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Succén han aldrig såg",
+     "t": "Stieg Larsson dog i november 2004 och fick aldrig se sina böcker i tryck. Den första kom i augusti 2005, och till 2011 hade serien sålts i 60 miljoner exemplar. Michael Nyqvist, som spelade Blomkvist, dog 2017. Han vilar på Katarina kyrkogård, ett stenkast härifrån.",
+     "src": "Stieg Larsson",
+     "h_en": "The success he never saw",
+     "t_en": "Stieg Larsson died in November 2004 and never saw his novels in print. The first came out in August 2005, and by 2011 the series had sold 60 million copies. Michael Nyqvist, who played Blomkvist, died in 2017. He's buried in Katarina churchyard, a stone's throw from here."
+    }
+   ]
+  },
+  {
+   "name": "Götgatsbacken",
+   "lat": 59.3183,
+   "lon": 18.072,
+   "story": "Här är Götgatsbacken, den branta norra delen av Götgatan. Det är en av stadens äldsta vägar söderut, och den nämns redan 1494. I Millennium-böckerna ligger tidningen Millenniums redaktion här i backen. Redaktionen är påhittad, men gatan är verklig. Förr var Götgatan en riktig biogata. Här i backen, på Götgatan 11 till 13, låg Götiska Teatern från 1910 till 1970. På andra sidan, i nummer 14, fanns Record-Teatern. Tänk dig ljusskyltarna och köerna en lördagskväll. Gå nu nedför backen till Hornsgatan och följ den västerut. Vi ska till en gammal bio där man i dag sjunger opera.",
+   "story_en": "This is Götgatsbacken, the steep northern stretch of Götgatan. It's one of the city's oldest roads heading south, first mentioned in 1494. In the Millennium books, the offices of Millennium magazine are right here on the hill. The magazine is fiction, but the street is real. Götgatan used to be a proper cinema street. Here on the hill, at Götgatan 11 to 13, was Götiska Teatern, from 1910 to 1970. Across the street, at number 14, was Record-Teatern. Picture the neon signs and the queues on a Saturday night. Now walk down the hill to Hornsgatan and follow it west. We're heading for an old cinema where today they sing opera.",
+   "src": [
+    "Götgatan"
+   ],
+   "kids": {
+    "t": "Känn hur brant backen är. Är det lättare att gå uppför eller nedför?",
+    "t_en": "Feel how steep the hill is. Is it easier to walk up or down?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Pelarbacken",
+     "t": "På medeltiden hette den här delen av gatan Pelarbacken eller Pelarberget. På 1600-talet kallades Götgatan bland annat Stråkgatan och Grindsgatan, och 1644 fick den namnet Götgatan. Sedan december 2004 är backen gågata vissa tider på dagen.",
+     "src": "Götgatan",
+     "h_en": "Pillar Hill",
+     "t_en": "In the Middle Ages this part of the street was called Pelarbacken or Pelarberget. In the 1600s Götgatan went by names such as Stråkgatan and Grindsgatan, and in 1644 it became Götgatan. Since December 2004 the hill has been pedestrian-only at certain times of day."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Backen som räddades",
+     "t": "På 1960-talet föreslog utredningen Söder 67 att flera gamla kvarter här skulle rivas. År 1970 fanns planer på gågata med höga kontors- och varuhus, ungefär som Sergelgatan. En stark folkopinion fick planerna att falla, och därför står de gamla husen kvar.",
+     "src": "Götgatan",
+     "h_en": "The hill that was saved",
+     "t_en": "In the 1960s a planning study called Söder 67 proposed tearing down several old blocks here. By 1970 there were plans for a pedestrian street lined with tall office blocks and department stores, rather like Sergelgatan in the city centre. Strong public opinion halted the plans, which is why the old buildings are still here."
+    }
+   ]
+  },
+  {
+   "name": "Folkoperan",
+   "lat": 59.31846,
+   "lon": 18.05834,
+   "story": "Nu är vi framme vid Folkoperan på Hornsgatan 72. Huset invigdes 1928 som biograf, med 1 002 platser, och var då en av stadens största. Biografen har hetat både Rio, Garbio och Ricardo. Sedan 1984 är salongen operahus. Folkoperan grundades 1976 av Claes Fellbom, Kerstin Nerbe och Krister Fagerström. Här finns inget orkesterdike mellan scenen och publiken, och man sjunger alltid på svenska, så att alla ska förstå. Tack för att du gick med! Från klockspelet på Medborgarhuset, via Garbos skolgård och Salanders tak, har du följt Söders musik och film hela vägen hit, till en bio som blev opera.",
+   "story_en": "We've arrived at Folkoperan, at Hornsgatan 72. The building opened as a cinema in 1928 with 1,002 seats, one of the biggest in the city at the time. Over the years it was called Rio, Garbio and Ricardo. Since 1984 the auditorium has been an opera house. Folkoperan was founded in 1976 by Claes Fellbom, Kerstin Nerbe and Krister Fagerström. There's no orchestra pit between the stage and the audience, and everything is sung in Swedish so that everyone can follow. Thanks for walking with me! From the bells of the Citizens' House, past Garbo's schoolyard and Salander's rooftop, you've followed Södermalm's music and film all the way here, to a cinema that became an opera.",
+   "src": [
+    "Folkoperan"
+   ],
+   "kids": {
+    "t": "På opera sjunger alla i stället för att prata. Prova att sjunga nästa sak du säger!",
+    "t_en": "At the opera everyone sings instead of talking. Try singing the next thing you say!"
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Bion på saluhallens plats",
+     "t": "Huset ritades av arkitektfirman Höög & Morssing i 1920-talsklassicism. Det byggdes av biografägaren och byggmästaren John A. Bergendahl, på platsen där Maria saluhall låg tidigare. I dag har salongen parkett och balkong med 589 platser.",
+     "src": "Folkoperan",
+     "h_en": "A cinema where the market hall stood",
+     "t_en": "The building was designed by the architects Höög & Morssing in the elegant classicism of the 1920s. It was built by the cinema owner and builder John A. Bergendahl, on the site of the old Maria market hall. Today the auditorium, with stalls and a balcony, seats 589."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Skådespelaren som satte upp Mozart",
+     "t": "Under åren har Folkoperan spelat allt från Carmen och Aida till barnopera. År 1996 regisserade skådespelaren Peter Stormare Mozarts Don Giovanni här, och 1994 sattes Hemsöborna upp, med musik av Georg Riedel. Innan Folkoperan flyttade hit höll den till på Roslagsgatan 14.",
+     "src": "Folkoperan",
+     "h_en": "The actor who staged Mozart",
+     "t_en": "Over the years Folkoperan has staged everything from Carmen and Aida to opera for children. In 1996 the actor Peter Stormare directed Mozart's Don Giovanni here, and in 1994 the company staged Hemsöborna with music by Georg Riedel. Before moving here, Folkoperan was based at Roslagsgatan 14."
+    }
+   ]
+  }
+ ]
+}

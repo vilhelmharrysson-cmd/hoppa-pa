@@ -1,0 +1,309 @@
+{
+ "id": "stockholm-walk-vasastan",
+ "city": "Stockholm",
+ "title": "Vasastan med Astrid och Strindberg",
+ "title_en": "Vasastan with Astrid and Strindberg",
+ "teaser": "En runda från Gustaf Vasa kyrka via Asplunds bibliotek, vattenborgen och observatoriet till Strindberg, Mios bänk och Astrid Lindgrens terrass.",
+ "teaser_en": "A loop from Gustaf Vasa Church via Asplund's library, the water castle and the observatory to Strindberg, Mio's bench and Astrid Lindgren's terrace.",
+ "themes": [
+  "historia",
+  "arkitektur",
+  "personer"
+ ],
+ "tones": [
+  "upplysande",
+  "personlig",
+  "barnvänlig"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "En solig eftermiddag",
+ "best_time_en": "A sunny afternoon",
+ "start": {
+  "stop": "Odenplan",
+  "note": "Tunnelbana 17, 18, 19, pendeltåg, buss 2, 4, 6, 50, 53, 61, 67, 72, 94, 96"
+ },
+ "end": {
+  "stop": "Odenplan",
+  "note": "Tunnelbana 17, 18, 19, pendeltåg, buss 2, 4, 6, 50, 53, 61, 67, 72, 94, 96"
+ },
+ "pitch": "Börja vid kyrkan med den sextio meter höga kupolen och gå en runda genom Vasastans parker. Du ser Asplunds runda bibliotek, en vattenreservoar byggd som en borg och observatoriet där vädret mätts varje dag sedan 1756. I Tegnérlunden väntar en jättelik Strindberg och bänken där Mio, min Mio börjar. Rundan slutar vid Vasaparken, mittemot Astrid Lindgrens hem på Dalagatan 46.",
+ "pitch_en": "Start at the church with the sixty-metre dome and take a loop through the parks of Vasastan. You'll see Asplund's round library, a water reservoir built like a castle and the observatory where the weather has been recorded every day since 1756. In Tegnérlunden a giant Strindberg awaits, along with the bench where Mio, My Son begins. The walk ends at Vasaparken, opposite Astrid Lindgren's home at Dalagatan 46.",
+ "highlights": [
+  "Asplunds runda stadsbibliotek",
+  "Vattenborgen i Vanadislunden",
+  "Strindberg och Mios bänk i Tegnérlunden",
+  "Astrid Lindgrens Dalagatan 46"
+ ],
+ "highlights_en": [
+  "Asplund's round City Library",
+  "The water castle in Vanadislunden",
+  "Strindberg and Mio's bench in Tegnérlunden",
+  "Astrid Lindgren's Dalagatan 46"
+ ],
+ "points": [
+  {
+   "name": "Gustaf Vasa kyrka",
+   "lat": 59.34258,
+   "lon": 18.04825,
+   "story": "Välkommen till Vasastan! Vi ska gå en runda genom parkerna och berättelserna här. Vi passerar ett bibliotek som ser ut som en jättelik bokrulle, ett vattentorn som liknar en borg, och parkbänken där Mio, min Mio börjar. Och vi slutar där Astrid Lindgren bodde. Men först, titta upp på kyrkan framför dig. Det är Gustaf Vasa kyrka, invigd 1906. Arkitekten Agi Lindegren hämtade idéerna från Italiens barockkyrkor. Kupolen är över sextio meter hög, och kyrkan rymmer ungefär tolvhundra personer. Den är en av de största i Stockholm.",
+   "story_en": "Welcome to Vasastan! We're going on a loop through the parks and the stories here. We'll pass a library that looks like a giant roll of paper, a water tower dressed up as a castle, and the park bench where Mio, My Son begins. And we'll finish where Astrid Lindgren lived. But first, look up at the church in front of you. This is Gustaf Vasa Church, consecrated in 1906. The architect, Agi Lindegren, took his ideas from the baroque churches of Italy. The dome rises more than sixty metres, and the church seats about twelve hundred people. It's one of the largest in Stockholm.",
+   "src": [
+    "Gustaf Vasa kyrka",
+    "Odenplan"
+   ],
+   "kids": {
+    "t": "Kyrkan har tre kyrkklockor. Den största väger lika mycket som två bilar! Lyssna om du hör dem ringa.",
+    "t_en": "The church has three bells. The biggest weighs as much as two cars! Listen and see if you can hear them ring."
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Ett altare från Uppsala",
+     "t": "Den stora altaruppsatsen inne i kyrkan är äldre än kyrkan själv. Den gjordes av Burchardt Precht 1725–1731 för Uppsala domkyrka, delvis efter förebild från jesuiternas kyrka Il Gesù i Rom. Kyrkans tomt kallades förr bara ”gropen”, och bygget krävde en rejäl grundläggning.",
+     "src": "Gustaf Vasa kyrka",
+     "h_en": "An altar from Uppsala",
+     "t_en": "The huge altarpiece inside is older than the church itself. Burchardt Precht made it in 1725–1731 for Uppsala Cathedral, partly modelled on the Jesuit church Il Gesù in Rome. The plot the church stands on used to be known simply as \"the pit\", and building here needed serious foundations."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Orgeln och organisten",
+     "t": "Kyrkans stora orgel byggdes 1906–1907 och har byggts ut flera gånger. Den har 76 stämmor och följer helt den franske orgelbyggaren Cavaillé-Colls stil. Otto Olsson, som var organist här i 49 år, påverkade mycket hur den blev. Under kyrkan finns Sveriges största kolumbarium, med plats för 35 000 urnor.",
+     "src": "Gustaf Vasa kyrka",
+     "h_en": "The organ and the organist",
+     "t_en": "The church's great organ was built in 1906–1907 and has been enlarged several times. It has 76 stops and follows the style of the French organ builder Cavaillé-Coll throughout. Otto Olsson, organist here for 49 years, had a big say in how it turned out. Beneath the church lies Sweden's largest columbarium, with room for 35,000 urns."
+    }
+   ]
+  },
+  {
+   "name": "Stockholms stadsbibliotek",
+   "lat": 59.34333,
+   "lon": 18.05472,
+   "story": "Titta på huset på höjden. En stor orange kub, och mitt i den en hög rund cylinder. Det är Stockholms stadsbibliotek, ritat av Gunnar Asplund och invigt i mars 1928. Asplund arbetade med det i tio år. De första skisserna hade en kupol, men han valde till slut den höga rotundan. Inne i den står böckerna längs väggarna, runt hela salen, som i en jättelik bokrulle. Pengarna kom bland annat från Knut och Alice Wallenbergs stiftelse. Huset stängdes 2024 för en stor renovering, så är dörrarna stängda får du njuta av utsidan i stället.",
+   "story_en": "Look at the building up on the rise. A big orange cube, and in the middle of it a tall round cylinder. This is Stockholm City Library, designed by Gunnar Asplund and opened in March 1928. Asplund spent ten years on it. His first sketches had a dome, but in the end he chose the tall rotunda. Inside, the books line the walls all the way round the hall, like a giant scroll. Much of the money came from the Knut and Alice Wallenberg Foundation. The building closed in 2024 for a major renovation, so if the doors are shut, enjoy the outside instead.",
+   "src": [
+    "Stockholms stadsbibliotek",
+    "Observatorielunden"
+   ],
+   "kids": {
+    "t": "Rotundan är 24 meter hög. Hur många vuxna skulle behöva stå på varandras axlar för att nå taket?",
+    "t_en": "The rotunda is 24 metres high. How many grown-ups would have to stand on each other's shoulders to reach the top?"
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Swedish grace",
+     "t": "Biblioteket blev ett av de främsta exemplen på svensk tjugotalsklassicism, som utomlands kallades Swedish grace. En förebild var en rund tullbyggnad i Paris från 1700-talet. Men längorna mot Sveavägen pekar redan framåt mot funktionalismen, som Asplund gick över till helt två år senare.",
+     "src": "Stockholms stadsbibliotek",
+     "h_en": "Swedish grace",
+     "t_en": "The library became one of the finest examples of Swedish 1920s classicism, known abroad as Swedish Grace. One model was a round eighteenth-century toll house in Paris. But the low wings along Sveavägen already point towards functionalism, which Asplund fully embraced just two years later."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Väderkvarnen som brann",
+     "t": "Här på åsen stod förr många väderkvarnar. En av dem, Spelbomskan, hade stått på Observatoriekullens norra sluttning sedan 1600-talet. Den malde säd till malt och mjöl och brann ner 1868. Nära kvarnens plats invigdes sedan stadsbiblioteket.",
+     "src": "Spelbomskan",
+     "h_en": "The windmill that burned",
+     "t_en": "This ridge used to bristle with windmills. One of them, Spelbomskan, had stood on the northern slope of Observatory Hill since the 1600s. It ground grain into malt and flour, and burned down in 1868. The library later opened close to where the mill had been."
+    }
+   ]
+  },
+  {
+   "name": "Vanadislunden",
+   "lat": 59.34861,
+   "lon": 18.055,
+   "story": "Nu har du klättrat upp i Vanadislunden, en av Stockholms största parker. Den har fått sitt namn efter gudinnan Vanadis, ett annat namn på Freja. Förr var det här en fattig utkant av staden, med öknamnet Sibirien. Titta på den röda byggnaden med fyra torn. Den ser ut som en borg, men det är en vattenreservoar. Den byggdes 1913 till 1918 efter ritningar av Gustaf Améen. Inne i den finns en bassäng med 8 100 kubikmeter vatten. Den står på pelare inne i en ännu äldre reservoar från 1879. Här uppe är du 43 meter över havet.",
+   "story_en": "You've now climbed up into Vanadislunden, one of Stockholm's largest parks. It's named after the goddess Vanadis, another name for Freya. This used to be a poor fringe of the city, nicknamed Siberia. Look at the red building with four towers. It looks like a castle, but it's a water reservoir. It was built between 1913 and 1918 to designs by Gustaf Améen. Inside is a tank holding 8,100 cubic metres of water. It stands on pillars inside an even older reservoir from 1879. Up here you're 43 metres above sea level.",
+   "src": [
+    "Vanadislunden",
+    "Vanadislundens vattenreservoar"
+   ],
+   "kids": {
+    "t": "Borgen är full av vatten! Gå runt den och räkna tornen. Stämmer det att de är fyra?",
+    "t_en": "The castle is full of water! Walk around it and count the towers. Are there really four?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Syndafloden från Vanadis",
+     "t": "Den 4 april 1954 brast en ventil i botten av reservoaren. Åtta miljoner liter vatten forsade ut mot kvarteren kring Roslagstull. Källare fylldes med vatten och ett barnhem fick evakueras. Den gamla reservoarens tjocka murar bromsade flödet, så skadorna blev ändå måttliga.",
+     "src": "Vanadislundens vattenreservoar",
+     "h_en": "The Vanadis flood",
+     "t_en": "On 4 April 1954 a valve at the bottom of the reservoir burst. Eight million litres of water poured out towards the streets around Roslagstull. Cellars flooded and a children's home had to be evacuated. The thick walls of the old reservoir slowed the flow, so the damage stayed fairly limited."
+    },
+    {
+     "k": "Natur",
+     "h": "Badet i stenbrottet",
+     "t": "I parken ligger Vanadisbadet, ett utomhusbad som öppnade 1938. Det ritades av Paul Hedqvist i stram funktionalistisk stil, och bassängen lades i ett gammalt stenbrott i skydd mot vinden. Det var Stockholms första eluppvärmda utomhusbad. Efter en renovering öppnade det igen 2014.",
+     "src": "Vanadisbadet",
+     "h_en": "The pool in the quarry",
+     "t_en": "In the park is Vanadisbadet, an open-air pool that opened in 1938. Paul Hedqvist designed it in a crisp functionalist style, and the pool was set into an old quarry, sheltered from the wind. It was Stockholm's first electrically heated outdoor pool. After a renovation it reopened in 2014."
+    }
+   ]
+  },
+  {
+   "name": "Observatoriekullen",
+   "lat": 59.34167,
+   "lon": 18.05472,
+   "story": "Högst upp på kullen ligger Stockholms gamla observatorium. Kungliga Vetenskapsakademien lät bygga det mellan 1747 och 1753, och arkitekten hette Carl Hårleman. Här arbetade Pehr Wilhelm Wargentin. Han började 1756 att mäta temperaturen här, varje dag. Och mätningarna har fortsatt sedan dess. Det gör platsen till en av få i världen där vädret har observerats utan avbrott i över 250 år. Den 6 juni 1761 följde astronomerna här när planeten Venus gled förbi solen. Titta österut. Härifrån har du en av Vasastans bästa utsikter.",
+   "story_en": "At the top of the hill stands Stockholm's old observatory. The Royal Swedish Academy of Sciences had it built between 1747 and 1753, and the architect was Carl Hårleman. This is where Pehr Wilhelm Wargentin worked. In 1756 he began measuring the temperature here every single day. And the measurements have carried on ever since. That makes this one of very few places in the world where the weather has been recorded without a break for more than 250 years. On 6 June 1761 the astronomers here watched the planet Venus glide across the Sun. Look east. From here you get one of the best views in Vasastan.",
+   "src": [
+    "Stockholms gamla observatorium",
+    "Observatorielunden"
+   ],
+   "kids": {
+    "t": "Här har man kollat vädret varje dag i över 250 år. Hur är vädret just nu? Är det varmt eller kallt?",
+    "t_en": "People have checked the weather here every day for more than 250 years. What's the weather like right now? Warm or cold?"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Stockholms egen nollmeridian",
+     "t": "Observatoriet var länge Sveriges egen nollmeridian, till exempel på Generalstabens kartor. Här bestämdes också Stockholms lokaltid. År 1900 gick Sverige över till att räkna tiden från Greenwich, och då ändrades den svenska tiden med 14 sekunder.",
+     "src": "Stockholms gamla observatorium",
+     "h_en": "Stockholm's own prime meridian",
+     "t_en": "For a long time the observatory served as Sweden's own prime meridian, for example on the army's General Staff maps. Stockholm's local time was set here, too. In 1900 Sweden switched to reckoning time from Greenwich, and Swedish time shifted by 14 seconds."
+    },
+    {
+     "k": "Konst",
+     "h": "Kentauren på kullen",
+     "t": "På kullens nordöstra hörn står bronsskulpturen Kentauren från 1936, ett av Sigrid Fridmans mest kända verk. Nedanför, vid Sveavägen, ligger en stor damm från 1930-talet och en konstgjord bäck som Gunnar Asplund ritade. På vintern har dammen använts för skridskoåkning.",
+     "src": "Observatorielunden",
+     "h_en": "The centaur on the hill",
+     "t_en": "On the north-east corner of the hill stands the bronze sculpture The Centaur from 1936, one of Sigrid Fridman's best-known works. Below, by Sveavägen, is a large pond from the 1930s and an artificial stream designed by Gunnar Asplund. In winter the pond has been used for skating."
+    }
+   ]
+  },
+  {
+   "name": "Tegnérlunden",
+   "lat": 59.33805,
+   "lon": 18.0548,
+   "story": "Välkommen till Tegnérlunden. Titta på den stora bronsstatyn. Det är August Strindberg, naken och väldig, som en titan fastkedjad vid en klippa. Carl Eldh gjorde den i Rodins anda, och modellen var klar 1916. Men det dröjde ända till 1942 innan bronsen kom på plats här. Strindberg bodde sina sista år alldeles i närheten, i Blå tornet på Drottninggatan. Gå sedan till parkens nordvästra hörn. Där sitter en liten Astrid Lindgren i brons och kramar ett barn. Det var här, på en bänk, som pojken i Mio, min Mio satt en mörk höstkväll.",
+   "story_en": "Welcome to Tegnérlunden. Look at the big bronze statue. It's August Strindberg, naked and enormous, like a titan chained to a rock. Carl Eldh made it in the spirit of Rodin, and the model was finished in 1916. But it took until 1942 for the bronze to be put up here. Strindberg spent his last years just round the corner, in the Blue Tower on Drottninggatan. Then head to the north-west corner of the park. There's a small bronze Astrid Lindgren hugging a child. It was here, on a bench, that the boy in Mio, My Son sat one dark autumn evening.",
+   "src": [
+    "Tegnérlunden",
+    "Carl Eldh"
+   ],
+   "kids": {
+    "t": "Leta upp den lilla Astrid-statyn. Kan du hitta några figurer från hennes böcker på den?",
+    "t_en": "Find the little Astrid statue. Can you spot any characters from her books on it?"
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Pojken på bänken",
+     "t": "Astrid Lindgren berättade att hon fick idén till Mio, min Mio när hon gick genom Tegnérlunden. Hon såg en ensam pojke på en bänk, en mörk höstkväll. Hon såg honom försvinna in i porten på Upplandsgatan 13B, och där fick Bo Vilhelm Olsson bo i boken. Pojken själv såg hon aldrig igen.",
+     "src": "Mio, min Mio",
+     "h_en": "The boy on the bench",
+     "t_en": "Astrid Lindgren said she got the idea for Mio, My Son while walking through Tegnérlunden. One dark autumn evening she saw a lonely boy on a bench. She watched him disappear through the door of Upplandsgatan 13B, and that's where Bo Vilhelm Olsson lives in the book. She never saw the real boy again."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Kvarnberget och skalden",
+     "t": "Fram till slutet av 1800-talet var det här ett kvarnberg med två barnhuskvarnar, från 1693 och 1724. Parken fick sitt namn 1885 efter skalden Esaias Tegnér, som aldrig haft något med platsen att göra. Först hette den Tegnérslunden, med s. Bokstaven försvann 1932.",
+     "src": "Tegnérlunden",
+     "h_en": "The mill hill and the poet",
+     "t_en": "Until the late 1800s this was a mill hill with two windmills owned by the city orphanage, built in 1693 and 1724. The park was named in 1885 after the poet Esaias Tegnér, who never had anything to do with the place. At first it was called Tegnérslunden, with an s. The letter was dropped in 1932."
+    }
+   ]
+  },
+  {
+   "name": "Sabbatsbergs kyrka",
+   "lat": 59.33806,
+   "lon": 18.04222,
+   "story": "Här ligger en liten gul träkyrka, gömd mitt i stan. Det är Sabbatsbergs kyrka, Stockholms äldsta bevarade träkyrka. Men den byggdes inte som kyrka. Huset stod klart 1717 som malmgård åt Valentin Sabbath, en krögare som drev ett värdshus här. Det är han som gett namn åt hela Sabbatsberg. När stadens fattigvård köpte gården 1751 blev det fattighus, och 1761 byggdes huset om till kyrka. Det var bara ytterväggarna som fick stå kvar. Runt omkring växte sedan ett helt litet samhälle fram, med hälsobrunn, ålderdomshem och sjukhus.",
+   "story_en": "Here's a little yellow wooden church, tucked away in the middle of the city. This is Sabbatsberg Church, the oldest surviving wooden church in Stockholm. But it wasn't built as a church. The house was finished in 1717 as a country house for Valentin Sabbath, an innkeeper who ran a tavern here. He's the one the whole Sabbatsberg area is named after. When the city's poor relief board bought the estate in 1751 it became a poorhouse, and in 1761 the house was turned into a church. Only the outer walls were kept. Around it grew a whole little community, with a health spring, an old people's home and a hospital.",
+   "src": [
+    "Sabbatsbergs kyrka",
+    "Sabbatsberg"
+   ],
+   "kids": {
+    "t": "Kyrkan var först ett hus där en krögare bodde. Hur tror du att det såg ut inne när det var värdshus?",
+    "t_en": "The church started out as an innkeeper's house. What do you think it looked like inside when it was a tavern?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Hälsobrunnen",
+     "t": "Från 1734 fanns en hälsobrunn här, och gästerna bodde först i Sabbaths gamla värdshus. Brunnen fortsatte även när fattigvården tog över. Kvartersnamn som Grötlunken, Hälsobrunnen, Medevi brunn och Porla brunn påminner om den tiden. Runt år 1900 bodde omkring tusen gamla människor här.",
+     "src": "Sabbatsberg",
+     "h_en": "The health spring",
+     "t_en": "From 1734 there was a health spring here, and the guests first stayed in Sabbath's old inn. The spa carried on even after the poorhouse took over. Block names like Grötlunken, Hälsobrunnen, Medevi brunn and Porla brunn recall that time. Around 1900 about a thousand elderly people lived here."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Sjukhuset",
+     "t": "Sabbatsbergs sjukhus öppnade i januari 1879 med 340 vårdplatser i paviljonger. År 1900 blev det första sjukhuset i Stockholm med röntgen. Hit fördes Olof Palme efter skotten på Sveavägen 1986, och här dödförklarades han. Akutmottagningen lades ner 1993–1994.",
+     "src": "Sabbatsbergs sjukhus",
+     "h_en": "The hospital",
+     "t_en": "Sabbatsberg Hospital opened in January 1879 with 340 beds in separate pavilions. In 1900 it became the first hospital in Stockholm with an X-ray machine. Olof Palme was brought here after he was shot on Sveavägen in 1986, and this is where he was pronounced dead. The emergency department closed in 1993–1994."
+    }
+   ]
+  },
+  {
+   "name": "Vasaparken",
+   "lat": 59.3405,
+   "lon": 18.0425,
+   "story": "Nu är du i Vasaparken. Här låg Bergius malmgård på 1700-talet, och sedan Bergianska trädgården fram till 1885. Parken anlades från 1898, och de flesta lövträden är från den tiden. På 1950-talet hölls berömda politiska dueller här, mellan statsministern Tage Erlander och oppositionsledaren Bertil Ohlin. Titta efter de orangeröda kullarna. Det är lekplatsen från 2006, som blivit parkens kännetecken. Och på vintern spolas en skridskobana. Ser du det lilla huset med glaserat tegeltak? Det var en toalett från 1910. Nu är det ett café.",
+   "story_en": "You're now in Vasaparken. In the 1700s this was the Bergius country estate, and after that the Bergius Botanic Garden, until 1885. The park was laid out from 1898, and most of the leafy trees date from then. In the 1950s this was the scene of famous political duels between Prime Minister Tage Erlander and opposition leader Bertil Ohlin. Look for the orange-red mounds. That's the playground from 2006, which has become the park's trademark. And in winter there's a skating rink. Can you see the little building with the glazed tile roof? It was a public toilet in 1910. Now it's a café.",
+   "src": [
+    "Vasaparken, Stockholm"
+   ],
+   "kids": {
+    "t": "Spring upp på en av de orangeröda kullarna. Hur långt kan du se härifrån?",
+    "t_en": "Run up one of the orange-red mounds. How far can you see from the top?"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Potatis och OS",
+     "t": "Under första världskriget odlade man potatis i Vasaparken, som i många andra parker i Stockholm. Och vid OS i Stockholm 1912 användes parken som träningsplats. Den stora spegeldammen från 1911 gjordes om till plaskdamm 1931.",
+     "src": "Vasaparken, Stockholm",
+     "h_en": "Potatoes and the Olympics",
+     "t_en": "During the First World War potatoes were grown in Vasaparken, as in many Stockholm parks. During the 1912 Stockholm Olympics the park was used for training. The big reflecting pool from 1911 was turned into a paddling pool in 1931."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "En prisad park",
+     "t": "Parken rustades upp från 2004, med terrasser mot Odengatan och Dalagatan, konstgräsplan och den nya lekplatsen. Vasaparken fick Sienapriset 2007 för bästa landskapsarkitektur. Mot Torsgatan finns terrassträdgårdar av grov granit från 1947, ritade av Erik Glemme.",
+     "src": "Vasaparken, Stockholm",
+     "h_en": "An award-winning park",
+     "t_en": "The park was renovated from 2004, with terraces facing Odengatan and Dalagatan, an artificial pitch and the new playground. In 2007 Vasaparken won the Siena Prize for best landscape architecture. Towards Torsgatan are terraced gardens of rough granite from 1947, designed by Erik Glemme."
+    }
+   ]
+  },
+  {
+   "name": "Astrid Lindgrens terrass",
+   "lat": 59.34067,
+   "lon": 18.04617,
+   "story": "Nu står du på Astrid Lindgrens terrass. Vänd dig mot Dalagatan. I huset mittemot, på nummer 46, bodde Astrid Lindgren från 1941 ända till sin död i januari 2002. I sextio år tittade hon ut över Vasaparken. Kvarteren här inspirerade Karlsson på taket, Nils Karlsson Pyssling och Mio, min Mio. Lägenheten är nästan orörd, och den kan besökas med guide om man bokar i förväg. Vår runda är slut. Du har gått från kyrkan vid Odenplan, upp till observatoriet och vattenborgen, förbi Strindberg och Mios bänk, och hit. Tack för att du gick med mig genom Vasastan!",
+   "story_en": "You're now standing on Astrid Lindgren's Terrace. Turn towards Dalagatan. In the building opposite, number 46, Astrid Lindgren lived from 1941 until her death in January 2002. For sixty years she looked out over Vasaparken. These streets inspired Karlsson-on-the-Roof, Simon Small and Mio, My Son. The flat is almost untouched, and you can visit it on a guided tour if you book ahead. Our walk is over. You've gone from the church at Odenplan up to the observatory and the water castle, past Strindberg and Mio's bench, and on to here. Thank you for walking with me through Vasastan!",
+   "src": [
+    "Astrid Lindgrens terrass",
+    "Dalagatan"
+   ],
+   "kids": {
+    "t": "Titta upp mot taken på husen runt parken. Kanske bor Karlsson på något av dem? Han bor ju i Vasastan!",
+    "t_en": "Look up at the rooftops around the park. Maybe Karlsson lives on one of them? He lives in Vasastan, after all!"
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Inte storslaget, men värdigt",
+     "t": "Efter Astrid Lindgrens död ville många döpa om Dalagatan eller hela Vasaparken efter henne. Familjen ville inte att gatan skulle byta namn. I stället blev parkens östra del Astrid Lindgrens terrass, invigd 2006. Namnberedningen skrev att den hedrar henne enkelt, precis som hon själv var: inte storslaget, men värdigt.",
+     "src": "Astrid Lindgrens terrass",
+     "h_en": "Not grand, but dignified",
+     "t_en": "After Astrid Lindgren died, many wanted to rename Dalagatan or the whole of Vasaparken after her. Her family didn't want the street renamed. Instead the eastern part of the park became Astrid Lindgren's Terrace, opened in 2006. The naming committee wrote that it honours her simply, just as she was herself: not grand, but dignified."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Gustav Vasas gator",
+     "t": "Dalagatan hänger ihop med kyrkan vid Odenplan. Tre parallella gator är uppkallade efter Gustav Vasas landskap: Upplandsgatan efter Uppland, där han föddes, Västmannagatan efter Västmanland och riksdagen i Västerås, och Dalagatan efter Dalarna, där hans befrielsekrig började. När Astrid Lindgren dog fylldes trottoaren utanför porten av blommor.",
+     "src": "Dalagatan",
+     "h_en": "Gustav Vasa's streets",
+     "t_en": "Dalagatan links back to the church at Odenplan. Three parallel streets are named after Gustav Vasa's provinces: Upplandsgatan after Uppland, where he was born, Västmannagatan after Västmanland and the parliament at Västerås, and Dalagatan after Dalarna, where his war of liberation began. When Astrid Lindgren died, the pavement outside her door filled with flowers."
+    }
+   ]
+  }
+ ]
+}

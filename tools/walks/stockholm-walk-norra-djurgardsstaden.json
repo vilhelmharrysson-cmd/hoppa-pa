@@ -1,141 +1,341 @@
 {
-  "id": "stockholm-walk-norra-djurgardsstaden",
-  "draft": true,
-  "city": "Stockholm",
-  "title": "Hjorthagen och Norra Djurgårdsstaden",
-  "title_en": "Hjorthagen and Norra Djurgårdsstaden",
-  "teaser": "Från kungens hjorthägn till gasverk och ny stadsdel: röda gasklockor, funkishus, en 1600-talsstuga och betande kor vid Husarviken.",
-  "teaser_en": "From the king's deer park to gasworks and a brand-new district: red gas holders, functionalist housing, a 1680s cottage and grazing cattle by Husarviken.",
-  "themes": ["historia", "arkitektur", "natur"],
-  "tones": ["upplysande", "barnvänlig"],
-  "ghost": false,
-  "kids": true,
-  "best_time": "En klar dag, gärna på sommaren när korna betar på Fisksjöäng",
-  "best_time_en": "A clear day, ideally in summer when the cattle are grazing on Fisksjöäng",
-  "start": {"stop": "Ropsten", "note": "Tunnelbana 13, Lidingöbanan 21, båt 80, buss 6, 75, 76 och Lidingöbussar"},
-  "end": {"stop": "Ropsten", "note": "Tunnelbana 13, Lidingöbanan 21, båt 80, buss 6, 75, 76 och Lidingöbussar"},
-  "pitch": "Hjorthagen var kungens jaktmark med inhägnade hjortar. Sedan kom kolet, gasen och elen, och stadsdelen blev Stockholms första industriförort. Nu byggs här en av Europas största nya stadsdelar. Du går förbi ett kraftverk som värms av havsvatten, en jugendkyrka med en hjort i koret och funkishus byggda av gasverksarbetare, fram till Ferdinand Bobergs röda gasklockor. Sist väntar Karl XI:s lilla fiskarstuga, en äng med highlandkor och en blank bro över Husarviken.",
-  "pitch_en": "Hjorthagen was once the king's hunting ground, with deer kept behind fences. Then came coal, gas and electricity, and it became Stockholm's first industrial suburb. Today one of Europe's largest new urban districts is rising here. You'll pass a power station that draws heat from the sea, an art nouveau church with a stag above the altar and functionalist blocks built by gasworks staff, on your way to Ferdinand Boberg's red-brick gas holders. Last come Karl XI's tiny fishing cottage, a meadow with Highland cattle and a gleaming bridge over Husarviken.",
-  "highlights": [
-    "Ferdinand Bobergs röda gasklockor",
-    "Funkisområdet Abessinien",
-    "Karl XI:s fiskarstuga från 1680-talet",
-    "Highlandkor på Fisksjöäng"
-  ],
-  "highlights_en": [
-    "Ferdinand Boberg's red-brick gas holders",
-    "The functionalist Abessinien estate",
-    "Karl XI's fishing cottage from the 1680s",
-    "Highland cattle on Fisksjöäng"
-  ],
-  "points": [
+ "id": "stockholm-walk-norra-djurgardsstaden",
+ "city": "Stockholm",
+ "title": "Hjorthagen och Norra Djurgårdsstaden",
+ "title_en": "Hjorthagen and Norra Djurgårdsstaden",
+ "teaser": "Från kungens hjorthägn till gasverk och ny stadsdel: röda gasklockor, funkishus, en 1600-talsstuga och betande kor vid Husarviken.",
+ "teaser_en": "From the king's deer park to gasworks and a brand-new district: red gas holders, functionalist housing, a 1680s cottage and grazing cattle by Husarviken.",
+ "themes": [
+  "historia",
+  "arkitektur",
+  "natur"
+ ],
+ "tones": [
+  "upplysande",
+  "barnvänlig"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "En klar dag, gärna på sommaren när korna betar på Fisksjöäng",
+ "best_time_en": "A clear day, ideally in summer when the cattle are grazing on Fisksjöäng",
+ "start": {
+  "stop": "Ropsten",
+  "note": "Tunnelbana 13, Lidingöbanan 21, båt 80, buss 6, 75, 76 och Lidingöbussar"
+ },
+ "end": {
+  "stop": "Ropsten",
+  "note": "Tunnelbana 13, Lidingöbanan 21, båt 80, buss 6, 75, 76 och Lidingöbussar"
+ },
+ "pitch": "Hjorthagen var kungens jaktmark med inhägnade hjortar. Sedan kom kolet, gasen och elen, och stadsdelen blev Stockholms första industriförort. Nu byggs här en av Europas största nya stadsdelar. Du går förbi ett kraftverk som värms av havsvatten, en jugendkyrka med en hjort i koret och funkishus byggda av gasverksarbetare, fram till Ferdinand Bobergs röda gasklockor. Sist väntar Karl XI:s lilla fiskarstuga, en äng med highlandkor och en blank bro över Husarviken.",
+ "pitch_en": "Hjorthagen was once the king's hunting ground, with deer kept behind fences. Then came coal, gas and electricity, and it became Stockholm's first industrial suburb. Today one of Europe's largest new urban districts is rising here. You'll pass a power station that draws heat from the sea, an art nouveau church with a stag above the altar and functionalist blocks built by gasworks staff, on your way to Ferdinand Boberg's red-brick gas holders. Last come Karl XI's tiny fishing cottage, a meadow with Highland cattle and a gleaming bridge over Husarviken.",
+ "highlights": [
+  "Ferdinand Bobergs röda gasklockor",
+  "Funkisområdet Abessinien",
+  "Karl XI:s fiskarstuga från 1680-talet",
+  "Highlandkor på Fisksjöäng"
+ ],
+ "highlights_en": [
+  "Ferdinand Boberg's red-brick gas holders",
+  "The functionalist Abessinien estate",
+  "Karl XI's fishing cottage from the 1680s",
+  "Highland cattle on Fisksjöäng"
+ ],
+ "points": [
+  {
+   "name": "Ropsten",
+   "lat": 59.3583,
+   "lon": 18.1035,
+   "story": "Välkommen till Ropsten och Hjorthagen! Vi ska gå en runda genom kungens gamla jaktmark, förbi kraftverk och gasverk, till en helt ny stadsdel och ut i naturen vid Husarviken. Börja med att titta ut över vattnet. Det är Lilla Värtan, och på andra sidan ligger Lidingö. Förr fick man ro över. Namnet Ropsten kommer troligen från udden där man ropade på färjan, och en holme utanför som kallades Roparstenen. 1884 kom en flytande bro av timmer. I hårt väder slingrade den sig som en orm. I dag går två broar här: en för bilar och den nya Lilla Lidingöbron för dig som går eller cyklar.",
+   "story_en": "Welcome to Ropsten and Hjorthagen! We'll walk through the king's old hunting ground, past a power station and a gasworks, to a brand-new district and out into nature by Husarviken. Start by looking out over the water. That's Lilla Värtan, with Lidingö on the far side. People used to row across. The name Ropsten probably comes from the headland where you shouted for the ferry, and a rocky islet offshore known as the Calling Stone. In 1884 a floating bridge made of logs arrived. In rough weather it writhed like a snake. Today there are two bridges here: one for cars, and the new Lilla Lidingöbron for walkers and cyclists.",
+   "src": [
+    "Ropsten",
+    "Lidingöbroarna"
+   ],
+   "kids": {
+    "t": "Förr ropade man på färjan härifrån. Hur högt tror du att du måste ropa för att höras ända till Lidingö, nästan en kilometer bort?",
+    "t_en": "People used to shout for the ferry from here. How loud do you think you'd have to shout to be heard all the way to Lidingö, almost a kilometre away?"
+   },
+   "more": [
     {
-      "name": "Ropsten",
-      "lat": 59.3583, "lon": 18.1035,
-      "story": "Välkommen till Ropsten och Hjorthagen! Vi ska gå en runda genom kungens gamla jaktmark, förbi kraftverk och gasverk, till en helt ny stadsdel och ut i naturen vid Husarviken. Börja med att titta ut över vattnet. Det är Lilla Värtan, och på andra sidan ligger Lidingö. Förr fick man ro över. Namnet Ropsten kommer troligen från udden där man ropade på färjan, och en holme utanför som kallades Roparstenen. 1884 kom en flytande bro av timmer. I hårt väder slingrade den sig som en orm. I dag går två broar här: en för bilar och den nya Lilla Lidingöbron för dig som går eller cyklar.",
-      "story_en": "Welcome to Ropsten and Hjorthagen! We'll walk through the king's old hunting ground, past a power station and a gasworks, to a brand-new district and out into nature by Husarviken. Start by looking out over the water. That's Lilla Värtan, with Lidingö on the far side. People used to row across. The name Ropsten probably comes from the headland where you shouted for the ferry, and a rocky islet offshore known as the Calling Stone. In 1884 a floating bridge made of logs arrived. In rough weather it writhed like a snake. Today there are two bridges here: one for cars, and the new Lilla Lidingöbron for walkers and cyclists.",
-      "src": ["Ropsten", "Lidingöbroarna"],
-      "kids": {"t": "Förr ropade man på färjan härifrån. Hur högt tror du att du måste ropa för att höras ända till Lidingö, nästan en kilometer bort?", "t_en": "People used to shout for the ferry from here. How loud do you think you'd have to shout to be heard all the way to Lidingö, almost a kilometre away?"},
-      "more": [
-        {"k": "Förr och nu", "h": "Gamla bron är borta", "t": "Gamla Lidingöbron invigdes 1925 och hade en klaff som kunde öppnas för båtar. Knappt hundra år senare var den utsliten. Lilla Lidingöbron öppnade för gående och cyklister i oktober 2022, och därefter revs den gamla bron. Den nya bron är drygt 750 meter lång.", "src": "Lilla Lidingöbron", "h_en": "The old bridge is gone", "t_en": "The Old Lidingö Bridge opened in 1925 and had a lifting section for boats. Almost a hundred years later it was worn out. Lilla Lidingöbron opened to walkers and cyclists in October 2022, after which the old bridge was demolished. The new one is just over 750 metres long."},
-        {"k": "Historia", "h": "Kruthuset som exploderade", "t": "I början av 1700-talet byggdes ett kruthus längst ut på udden, med en kort bro över till Roparstenen. 1786 exploderade kruthuset, och något nytt byggdes aldrig. Sprängsten har sedan tippats i vattnet i omgångar, så udden är i dag mycket större än förr.", "src": "Ropsten", "h_en": "The powder house that blew up", "t_en": "In the early 1700s a gunpowder store was built at the tip of the headland, with a short bridge out to the Calling Stone. In 1786 it exploded and was never rebuilt. Blasted rock has since been dumped in the water in several rounds, so the headland is much bigger today than it used to be."}
-      ]
+     "k": "Förr och nu",
+     "h": "Gamla bron är borta",
+     "t": "Gamla Lidingöbron invigdes 1925 och hade en klaff som kunde öppnas för båtar. Knappt hundra år senare var den utsliten. Lilla Lidingöbron öppnade för gående och cyklister i oktober 2022, och därefter revs den gamla bron. Den nya bron är drygt 750 meter lång.",
+     "src": "Lilla Lidingöbron",
+     "h_en": "The old bridge is gone",
+     "t_en": "The Old Lidingö Bridge opened in 1925 and had a lifting section for boats. Almost a hundred years later it was worn out. Lilla Lidingöbron opened to walkers and cyclists in October 2022, after which the old bridge was demolished. The new one is just over 750 metres long."
     },
     {
-      "name": "Värtaverket",
-      "lat": 59.354, "lon": 18.104,
-      "story": "Gå söderut längs Lidingövägen. Till vänster ser du Värtaverket, ett stort kraftvärmeverk. Det invigdes 1903 för att ge Stockholm elektricitet, och många av husen ritades av arkitekten Ferdinand Boberg. Länge eldades här kol och koks. I dag går mycket av anläggningen på flis, grenar och kvistar från skogen. Vid vattnet nära Ropsten finns jättelika värmepumpar som hämtar värme ur havsvattnet till stans fjärrvärme. När de var färdigbyggda 1986 var de världens största i sitt slag. Längre söderut ligger Värtahamnen, där färjorna till Finland och Baltikum lägger till.",
-      "story_en": "Walk south along Lidingövägen. On your left is Värtaverket, a large combined heat and power plant. It opened in 1903 to give Stockholm electricity, and many of its buildings were designed by the architect Ferdinand Boberg. For a long time it burned coal and coke. Today much of the plant runs on wood chips, branches and twigs from the forest. Down by the water near Ropsten are giant heat pumps that pull warmth out of the seawater for the city's district heating. When they were completed in 1986 they were the largest of their kind in the world. Further south lies Värtahamnen, where the ferries to Finland and the Baltic states dock.",
-      "src": ["Värtaverket", "Värtahamnen"],
-      "kids": {"t": "Värmepumparna här hämtar värme ur kallt havsvatten. Konstigt, va? Känn på din egen hand. Är den varmare eller kallare än luften?", "t_en": "The heat pumps here get warmth out of cold seawater. Strange, isn't it? Feel your own hand. Is it warmer or colder than the air?"},
-      "more": [
-        {"k": "Förr och nu", "h": "Kärnkraft i berget?", "t": "1968 ansökte Stockholms elverk om att få bygga ett kärnkraftvärmeverk inne i berget vid Ropsten. Spillvärmen skulle värma stan. Men när utredningen var klar 1974 hade det politiska läget ändrats, och planerna blev aldrig av.", "src": "Värtaverket", "h_en": "Nuclear power in the rock?", "t_en": "In 1968 the city's electricity board applied to build a nuclear heat and power plant inside the bedrock at Ropsten, with the waste heat warming the city. But by the time the inquiry reported in 1974 the political mood had changed, and the plans were dropped."},
-        {"k": "Historia", "h": "En hamn för kol", "t": "Värtahamnen byggdes 1879–1886 för kol och annat skrymmande gods, och i början var den kolhamn åt gasverket. Mellan 2013 och 2016 byggdes en ny pir längre ut i vattnet, så att mark kunde frigöras för bostäder. I dag går här färjor till Finland, Åland, Estland och Lettland.", "src": "Värtahamnen", "h_en": "A harbour for coal", "t_en": "Värtahamnen was built in 1879–1886 for coal and other bulky cargo, and at first it served as the gasworks' coal harbour. Between 2013 and 2016 a new pier was built further out into the water, freeing up land for housing. Today ferries sail from here to Finland, Åland, Estonia and Latvia."}
-      ]
-    },
-    {
-      "name": "Hjorthagens kyrka",
-      "lat": 59.355, "lon": 18.10333,
-      "story": "Gå upp för backen till den röda tegelkyrkan. Det här är Hjorthagens kyrka, invigd 1909. Arkitekten Carl Bergsten blandade svensk tegelkonst med influenser från Wien. Församlingen tyckte först att teglet var för likt husen runt omkring, men Bergsten stod på sig. Om kyrkan är öppen, titta längst fram. Där sitter en stor hjort med ett kors mellan hornen. Den påminner om namnet. Här var en gång kungens hjorthage. Johan III släppte ut hjortar på Djurgården 1579, och 1803 stängdes 183 hjortar in just här. När staden köpte marken 1889 flyttades de till ett nytt hägn utanför Mariefred.",
-      "story_en": "Head up the hill to the red-brick church. This is Hjorthagen Church, consecrated in 1909. The architect Carl Bergsten mixed Swedish brickwork with influences from Vienna. The parish first thought the brick looked too much like the surrounding buildings, but Bergsten stood his ground. If the church is open, look right at the front. There's a large stag with a cross between its antlers. It's a reminder of the name: this was once the king's deer park. Johan III released deer on Djurgården in 1579, and in 1803 a herd of 183 was fenced in right here. When the city bought the land in 1889 they were moved to a new park near Mariefred.",
-      "src": ["Hjorthagens kyrka", "Hjorthagen"],
-      "kids": {"t": "Hjorthagen betyder ungefär hjortarnas hage. Gatorna här har jaktnamn, som Dianavägen efter jaktens gudinna. Kan du hitta en skylt med ett jaktnamn?", "t_en": "Hjorthagen means roughly 'the deer paddock'. The streets here have hunting names, like Dianavägen after the goddess of the hunt. Can you spot a street sign with a hunting name?"},
-      "more": [
-        {"k": "Arkitektur", "h": "Ljust kyrkorum", "t": "Kyrkan är byggd av rött tegel med mönstermurade partier på en sockel av granit. Inne är kyrkorummet påfallande ljust, med stora parabelformade bågar i taket. Hjorten i koret, med kors och strålsol mellan hornen, modellerades av skulptören Tore Strindberg.", "src": "Hjorthagens kyrka", "h_en": "A bright interior", "t_en": "The church is built of red brick with patterned sections on a granite base. Inside it's strikingly bright, with large parabolic arches holding up the roof. The stag in the chancel, with a cross and a radiant sun between its antlers, was modelled by the sculptor Tore Strindberg."},
-        {"k": "Historia", "h": "Det röda Hjorthagen", "t": "Hjorthagen blev 1903 den första industriförorten inom Stockholms gränser. Här bodde arbetarna från gasverket och elverket. Stadsdelen präglades av arbetarrörelsen och har kallats det röda Hjorthagen. Mellan 1900 och 1910 tredubblades befolkningen.", "src": "Hjorthagen", "h_en": "Red Hjorthagen", "t_en": "In 1903 Hjorthagen became the first industrial suburb within Stockholm's city limits. Workers from the gasworks and the power station lived here, the labour movement left a strong mark, and the area became known as Red Hjorthagen. Between 1900 and 1910 its population tripled."}
-      ]
-    },
-    {
-      "name": "Abessinien",
-      "lat": 59.35333, "lon": 18.09444,
-      "story": "Nu är du i Abessinien. Titta på de vita, smala husen med platta tak. De byggdes 1934 till 1937 och är några av Stockholms första smalhus. Varje huslänga är bara sju och en halv meter bred. Alla lägenheter får sol både från norr och söder. Det var arbetare vid gasverket och elverket som bildade föreningar och lät bygga husen. Varför Abessinien? Byggplatsen var en enda lervälling, och samtidigt pågick ett krig i Abessinien, dagens Etiopien. Titta på gatuskyltarna. Untravägen, Porjusvägen och Krångedevägen är uppkallade efter kraftverk.",
-      "story_en": "You're now in Abessinien. Look at the white, narrow buildings with flat roofs. They went up in 1934 to 1937 and are among Stockholm's first slimline blocks. Each block is just seven and a half metres wide, so every flat gets sunlight from both north and south. Workers at the gasworks and power station formed housing co-operatives and had them built. Why Abessinien, the old name for Abyssinia? The building site was a sea of mud, and at the time a war was raging in Abyssinia, today's Ethiopia. Look at the street signs. Untravägen, Porjusvägen and Krångedevägen are all named after power stations.",
-      "src": ["Abessinien, Hjorthagen"],
-      "kids": {"t": "Husen är byggda så smala att solen kan lysa in från båda sidor. På vilken sida av huset står solen just nu?", "t_en": "The buildings are so narrow that the sun can shine in from both sides. Which side of the building is the sun on right now?"},
-      "more": [
-        {"k": "Arkitektur", "h": "Inspiration från Tyskland", "t": "Husen ritades av Hakon Ahlberg och byggdes av storbyggmästaren Olle Engkvist. De 600 bostadsrätterna var inspirerade av Walter Gropius och andra tyska arkitekter. Huslängorna ligger i öst-västlig riktning för bästa solljus. Det var första gången man provade storskaligt seriebyggande av bostäder.", "src": "Abessinien, Hjorthagen", "h_en": "Inspired by Germany", "t_en": "The buildings were designed by Hakon Ahlberg and built by the master builder Olle Engkvist. The 600 co-operative flats drew on Walter Gropius and other German architects, and the blocks run east to west for the best sunlight. It was the first time large-scale serial housebuilding was tried here."},
-        {"k": "Förr och nu", "h": "Affärsgatan som tystnade", "t": "Porjusvägen var förr en livlig affärsgata med en stor Konsum, Pressbyrå, post, tobaksaffär, fiskbutik och frisör. Sedan 1960-talet har butikerna försvunnit en efter en. Lägenheterna byggdes för familjer, men i dag bor mest ensamstående i dem.", "src": "Abessinien, Hjorthagen", "h_en": "The shopping street that fell quiet", "t_en": "Porjusvägen was once a busy shopping street with a big co-op store, a newsagent, a post office, a tobacconist, a fishmonger and a barber. Since the 1960s the shops have disappeared one by one. The flats were built for families, but today they're mostly home to people living alone."}
-      ]
-    },
-    {
-      "name": "Gasklockorna",
-      "lat": 59.3572, "lon": 18.0912,
-      "story": "Titta upp på de två runda tegelborgarna. Det är gasklockor, och inuti förvarades gas. Värtagasverket invigdes 1893 av kung Oscar II. Gasen gjordes av kol, och den lyste upp gator och värmde spisar i hela Stockholm. Arkitekten Ferdinand Boberg ritade husen i rött tegel med runda fönsterbågar och mönster under takkanten. Den första klockan stod klar 1893. Den andra kom 1900 och ansågs då vara världens största. Fyra klockor i Bobergs stil var planerade, men bara två byggdes. Den 18 januari 2011 stängdes gasverket för gott.",
-      "story_en": "Look up at the two round brick fortresses. They're gas holders, which used to store gas. The Värtan gasworks was opened by King Oscar II in 1893. The gas was made from coal, and it lit streets and fuelled stoves all over Stockholm. The architect Ferdinand Boberg designed the buildings in red brick with rounded window arches and patterns under the eaves. The first holder was finished in 1893. The second followed in 1900 and was then thought to be the largest in the world. Four holders in Boberg's style were planned, but only two were ever built. On 18 January 2011 the gasworks shut down for good.",
-      "src": ["Värtagasverket", "Bobergsskolan"],
-      "kids": {"t": "Gasklockorna ser nästan ut som slott. Om du fick bo i en, vad skulle du ha i mitten av det stora runda rummet?", "t_en": "The gas holders look almost like castles. If you lived in one, what would you put in the middle of that big round room?"},
-      "more": [
-        {"k": "Arkitektur", "h": "Tegel från Enköping", "t": "Det röda teglet kom från Haga tegelbruk utanför Enköping. Under takkanten löper mönsterband i brunt och gult tegel. Klocka 1 rymde 36 000 kubikmeter gas och klocka 2 hela 65 000. Inuti fanns teleskopklockor som steg och sjönk med gasmängden.", "src": "Värtagasverket", "h_en": "Bricks from Enköping", "t_en": "The red bricks came from the Haga brickworks near Enköping, and bands of brown and yellow brick run beneath the eaves. Holder number 1 held 36,000 cubic metres of gas and number 2 a full 65,000. Inside were telescopic bells that rose and fell with the amount of gas."},
-        {"k": "Förr och nu", "h": "Från gasverk till skola", "t": "En jättelik gasklocka i stål från 1932 revs vintern 2017–2018. Intill tegelklockorna öppnade Bobergsskolan 2019, döpt efter arkitekten. Den nya skolan är ihopbyggd med ett gammalt verkstadshus från 1915 och har plats för omkring 800 elever.", "src": "Bobergsskolan", "h_en": "From gasworks to school", "t_en": "A gigantic steel gas holder from 1932 was demolished in the winter of 2017–2018. Next to the brick holders, Bobergsskolan opened in 2019, named after the architect. The new school is joined onto an old workshop building from 1915 and has room for around 800 pupils."}
-      ]
-    },
-    {
-      "name": "Karl XI:s fiskarstuga",
-      "lat": 59.35947, "lon": 18.08408,
-      "story": "Nu har du kommit in i Kungliga nationalstadsparken. Titta på den lilla gula stugan med gräs på taket. Det är Karl XI:s fiskarstuga. Den byggdes på 1680-talet och är den äldsta byggnaden som finns kvar på hela Djurgården. Kungen gillade att jaga och fiska, och här låg vattnet nära på den tiden. Sedan dess har landet höjt sig nästan två meter, så i dag står stugan långt uppe på land. Titta på den stora eken. Den har vuxit in i väggen och taket. Den är över 330 år gammal, ungefär lika gammal som stugan.",
-      "story_en": "You've now entered the Royal National City Park. Look at the little yellow cottage with grass on its roof. It's Karl XI's fishing cottage, built in the 1680s, and the oldest building still standing anywhere on Djurgården. The king loved hunting and fishing, and back then the water came right up close. Since then the land has risen almost two metres, so today the cottage sits well up on dry ground. Look at the big oak. It has grown into the wall and the eaves. It's more than 330 years old, about as old as the cottage itself.",
-      "src": ["Karl XI:s fiskarstuga", "Kungliga nationalstadsparken"],
-      "kids": {"t": "Eken har vuxit ihop med huset. Hur många barn behövs för att nå runt stammen om ni håller varandra i händerna?", "t_en": "The oak has grown right into the house. How many children would it take to reach around the trunk holding hands?"},
-      "more": [
-        {"k": "Film, musik och kända personer", "h": "Bellman och geologen", "t": "Fiskartorpet blev senare ett värdshus, och Bellman sjunger om det i epistel 71: Ä'ke det gudomligt, Fiskartorpet! 1835 använde den skotske geologen Charles Lyell eken här och den närbelägna Lyells ek som märken när han studerade hur landet höjer sig.", "src": "Karl XI:s fiskarstuga", "h_en": "Bellman and the geologist", "t_en": "Fiskartorpet later became an inn, and the poet Bellman sings about it in his Epistle 71: isn't it divine, Fiskartorpet! In 1835 the Scottish geologist Charles Lyell used the oak here and the nearby Lyell's Oak as markers while studying how the land was rising."},
-        {"k": "Natur", "h": "Världens första nationalstadspark", "t": "Kungliga nationalstadsparken bildades efter ett riksdagsbeslut 1994. Den är 27 kvadratkilometer stor och var troligen världens första nationalstadspark. Här finns norra Europas största bestånd av grova ekar, och ekarna i parken får inte sågas ner.", "src": "Kungliga nationalstadsparken", "h_en": "The world's first national city park", "t_en": "The Royal National City Park was created after a parliamentary decision in 1994. It covers 27 square kilometres and was probably the world's first national city park. It has northern Europe's largest stand of ancient oaks, and the oaks in the park may not be felled."}
-      ]
-    },
-    {
-      "name": "Fisksjöäng",
-      "lat": 59.3604, "lon": 18.088,
-      "story": "Titta ut över ängen. Kanske ser du lurviga kor med långa horn. Det är highlandkor, och de betar här så att landskapet hålls öppet. Men det har inte alltid sett ut så här. På 1600-talet var en stor del av ängen fortfarande vatten. Från 1950-talet låg här ett rörigt småindustriområde med bilverkstäder och skrot, som mest över femtio företag. Det var en av Stockholms sista kåkstäder. Allt revs, och 2003 var det sista borta. Nu är Fisksjöäng en äng igen. Titta efter den gamla ladan vid vattnet. Där förvarades en gång vinterfoder åt kungens hjortar.",
-      "story_en": "Look out across the meadow. You might spot shaggy cattle with long horns. They're Highland cattle, grazing here to keep the landscape open. But it hasn't always looked like this. In the 1600s much of the meadow was still underwater. From the 1950s it was a messy jumble of small workshops, car repairers and scrap dealers, more than fifty businesses at its peak. It was one of Stockholm's last shanty towns. Everything was cleared, and by 2003 the last of it was gone. Now Fisksjöäng is a meadow once more. Look for the old barn by the water. It once stored winter fodder for the king's deer.",
-      "src": ["Fisksjöäng", "Husarviken"],
-      "kids": {"t": "Ser du några kor? Highlandkor har lång, lurvig päls som skyddar mot kyla och regn. Hur många kan du räkna?", "t_en": "Can you see any cattle? Highland cattle have long, shaggy coats that keep out the cold and rain. How many can you count?"},
-      "more": [
-        {"k": "Natur", "h": "Kor i samarbete", "t": "Djurgårdsförvaltningen låter ett femtontal highlandkor beta på Fisksjöäng så att ängen inte växer igen. Det görs i samarbete med Världsnaturfonden WWF. Fisksjöäng har ingått i nationalstadsparken sedan den bildades.", "src": "Fisksjöäng", "h_en": "Cattle on the job", "t_en": "The Royal Djurgården Administration lets around fifteen Highland cattle graze on Fisksjöäng to stop the meadow from becoming overgrown, in partnership with WWF. Fisksjöäng has been part of the national city park since it was created."},
-        {"k": "Historia", "h": "Ladan som flyttades", "t": "Fisksjöängsladan är den enda byggnaden vid Husarvikens norra strand. Den hörde till Ropstens jägareboställe och flyttades troligen hit i mitten av 1800-talet. Varje stock är märkt. I dag hyr ett kajakföretag ladan.", "src": "Husarviken", "h_en": "The barn that moved", "t_en": "Fisksjöängsladan is the only building on the north shore of Husarviken. It once belonged to the gamekeeper's lodge at Ropsten and was probably moved here in the mid-1800s, with every log numbered. Today it's rented out for kayak hire."}
-      ]
-    },
-    {
-      "name": "Husarviksbron",
-      "lat": 59.36103, "lon": 18.09642,
-      "story": "Nu står du på Husarviksbron. Den blanka bron av rostfritt stål öppnade 2018. Den knyter ihop den nya stadsdelen med naturen på andra sidan. Bron kan fällas upp så att segelbåtarna kommer förbi. Vattnet under dig heter Husarviken. Nej, det har inget med husarer att göra. Namnet kommer från en by som hette Husarne redan på 1200-talet, och man ska betona första stavelsen: Husarviken. Förr var viken mycket större. När gasverket byggdes fylldes den delvis igen, och botten är fortfarande förorenad av kvicksilver och arsenik.",
-      "story_en": "You're now standing on Husarviksbron. This gleaming stainless-steel bridge opened in 2018, linking the new district with the nature on the other side. It can be raised to let sailing boats through. The water below is Husarviken. And no, it has nothing to do with hussars. The name comes from a village called Husarne, recorded back in the 1200s, and the stress goes on the first syllable. The bay used to be much bigger. When the gasworks was built it was partly filled in, and the bottom is still polluted with mercury and arsenic.",
-      "src": ["Husarviksbron", "Husarviken"],
-      "kids": {"t": "Titta på bron. Ser du hur sidorna lutar utåt? De fångar ljuset från vattnet. Kan du se vattnet glittra i stålet?", "t_en": "Look at the bridge. See how the sides lean outwards? They catch the light off the water. Can you see the water shimmering in the steel?"},
-      "more": [
-        {"k": "Arkitektur", "h": "Stål från Degerfors", "t": "Bron ritades av arkitektkontoret &Rundquist. Delarna tillverkades i Degerfors, och hela bron, som väger 35 ton, lyftes på plats i mars 2018. Den är 20 meter lång och har tre meters segelfri höjd, så de flesta båtar kommer förbi utan att den behöver öppnas.", "src": "Husarviksbron", "h_en": "Steel from Degerfors", "t_en": "The bridge was designed by the architects &Rundquist. Its parts were made in Degerfors, and the whole 35-tonne bridge was lifted into place in March 2018. It's 20 metres long with three metres of clearance, so most boats can pass without it having to open."},
-        {"k": "Historia", "h": "En bro som kom tillbaka", "t": "Redan på 1600- och 1700-talen fanns en bro över den yttre delen av Husarviken. Här gick landsvägen mellan Ropsten och Lilla Skuggan. På 1830-talet försvann bron, och i nästan 200 år slutade vägen tvärt vid vikens södra sida.", "src": "Husarviksbron", "h_en": "A bridge that came back", "t_en": "As early as the 1600s and 1700s there was a bridge across the outer part of Husarviken, carrying the country road between Ropsten and Lilla Skuggan. The bridge vanished in the 1830s, and for almost 200 years the road simply stopped at the bay's southern shore."}
-      ]
-    },
-    {
-      "name": "Husarvikens södra strand",
-      "lat": 59.3597, "lon": 18.0975,
-      "story": "Fortsätt över bron och titta på husen längs stranden. Här låg förut gasverkets kolgård och industrier. Marken var så förorenad att den måste saneras innan någon kunde bo här. Nu växer Norra Djurgårdsstaden fram, en av Europas största nya stadsdelar. Planen är 12 000 nya bostäder och 35 000 arbetsplatser, hela vägen härifrån och ner till Loudden. Stadsdelen ska vara ett föredöme för klimatsmart byggande. Nu är vår runda slut. Du har gått från kungens hjortar, via kol och gas, till en helt ny stad. Ropsten ligger bara några hundra meter österut.",
-      "story_en": "Carry on across the bridge and look at the buildings along the shore. This used to be the gasworks' coal yard and industrial land. The ground was so contaminated it had to be cleaned up before anyone could live here. Now Norra Djurgårdsstaden is taking shape, one of the largest new urban districts in Europe. The plan is 12,000 new homes and 35,000 jobs, all the way from here down to Loudden. It's meant to be a showcase for climate-smart building. That's the end of our walk. You've gone from the king's deer, through coal and gas, to a brand-new city. Ropsten is just a few hundred metres to the east.",
-      "src": ["Norra Djurgårdsstaden", "Husarviken"],
-      "kids": {"t": "Här bodde förr hjortar, sedan kom ett gasverk och nu bor människor här. Vad tror du finns här om hundra år?", "t_en": "First deer lived here, then came a gasworks, and now people live here. What do you think will be here in a hundred years?"},
-      "more": [
-        {"k": "Visste du?", "h": "Ett klimatprogram från USA", "t": "Norra Djurgårdsstaden är ett av 17 projekt i världen i Climate Positive Development Program, ett klimatprogram som Bill Clinton lanserade 2009. Området blev en testplats för hållbara energisystem med lokal produktion av el och värme.", "src": "Norra Djurgårdsstaden", "h_en": "A climate programme from the US", "t_en": "Norra Djurgårdsstaden is one of 17 projects worldwide in the Climate Positive Development Program, launched by Bill Clinton in 2009. The district became a test bed for sustainable energy systems that produce electricity and heat locally."},
-        {"k": "Arkitektur", "h": "Nominerade hus", "t": "Nästan alla byggnader som finns kvar från gasverket är blåmärkta av Stadsmuseet, alltså av mycket högt kulturhistoriskt värde. Flera nya hus har nominerats till Årets Stockholmsbyggnad, bland dem Zenhusen, Kvarteret Muddus, Bobergsskolan och Husarviksbron.", "src": "Norra Djurgårdsstaden", "h_en": "Award-nominated buildings", "t_en": "Almost all the surviving gasworks buildings are listed by the City Museum as being of exceptional heritage value. Several of the new buildings have been shortlisted for Stockholm Building of the Year, among them Zenhusen, Kvarteret Muddus, Bobergsskolan and Husarviksbron."}
-      ]
+     "k": "Historia",
+     "h": "Kruthuset som exploderade",
+     "t": "I början av 1700-talet byggdes ett kruthus längst ut på udden, med en kort bro över till Roparstenen. 1786 exploderade kruthuset, och något nytt byggdes aldrig. Sprängsten har sedan tippats i vattnet i omgångar, så udden är i dag mycket större än förr.",
+     "src": "Ropsten",
+     "h_en": "The powder house that blew up",
+     "t_en": "In the early 1700s a gunpowder store was built at the tip of the headland, with a short bridge out to the Calling Stone. In 1786 it exploded and was never rebuilt. Blasted rock has since been dumped in the water in several rounds, so the headland is much bigger today than it used to be."
     }
-  ]
+   ]
+  },
+  {
+   "name": "Värtaverket",
+   "lat": 59.354,
+   "lon": 18.104,
+   "story": "Gå söderut längs Lidingövägen. Till vänster ser du Värtaverket, ett stort kraftvärmeverk. Det invigdes 1903 för att ge Stockholm elektricitet, och många av husen ritades av arkitekten Ferdinand Boberg. Länge eldades här kol och koks. I dag går mycket av anläggningen på flis, grenar och kvistar från skogen. Vid vattnet nära Ropsten finns jättelika värmepumpar som hämtar värme ur havsvattnet till stans fjärrvärme. När de var färdigbyggda 1986 var de världens största i sitt slag. Längre söderut ligger Värtahamnen, där färjorna till Finland och Baltikum lägger till.",
+   "story_en": "Walk south along Lidingövägen. On your left is Värtaverket, a large combined heat and power plant. It opened in 1903 to give Stockholm electricity, and many of its buildings were designed by the architect Ferdinand Boberg. For a long time it burned coal and coke. Today much of the plant runs on wood chips, branches and twigs from the forest. Down by the water near Ropsten are giant heat pumps that pull warmth out of the seawater for the city's district heating. When they were completed in 1986 they were the largest of their kind in the world. Further south lies Värtahamnen, where the ferries to Finland and the Baltic states dock.",
+   "src": [
+    "Värtaverket",
+    "Värtahamnen"
+   ],
+   "kids": {
+    "t": "Värmepumparna här hämtar värme ur kallt havsvatten. Konstigt, va? Känn på din egen hand. Är den varmare eller kallare än luften?",
+    "t_en": "The heat pumps here get warmth out of cold seawater. Strange, isn't it? Feel your own hand. Is it warmer or colder than the air?"
+   },
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "Kärnkraft i berget?",
+     "t": "1968 ansökte Stockholms elverk om att få bygga ett kärnkraftvärmeverk inne i berget vid Ropsten. Spillvärmen skulle värma stan. Men när utredningen var klar 1974 hade det politiska läget ändrats, och planerna blev aldrig av.",
+     "src": "Värtaverket",
+     "h_en": "Nuclear power in the rock?",
+     "t_en": "In 1968 the city's electricity board applied to build a nuclear heat and power plant inside the bedrock at Ropsten, with the waste heat warming the city. But by the time the inquiry reported in 1974 the political mood had changed, and the plans were dropped."
+    },
+    {
+     "k": "Historia",
+     "h": "En hamn för kol",
+     "t": "Värtahamnen byggdes 1879–1886 för kol och annat skrymmande gods, och i början var den kolhamn åt gasverket. Mellan 2013 och 2016 byggdes en ny pir längre ut i vattnet, så att mark kunde frigöras för bostäder. I dag går här färjor till Finland, Åland, Estland och Lettland.",
+     "src": "Värtahamnen",
+     "h_en": "A harbour for coal",
+     "t_en": "Värtahamnen was built in 1879–1886 for coal and other bulky cargo, and at first it served as the gasworks' coal harbour. Between 2013 and 2016 a new pier was built further out into the water, freeing up land for housing. Today ferries sail from here to Finland, Åland, Estonia and Latvia."
+    }
+   ]
+  },
+  {
+   "name": "Hjorthagens kyrka",
+   "lat": 59.355,
+   "lon": 18.10333,
+   "story": "Gå upp för backen till den röda tegelkyrkan. Det här är Hjorthagens kyrka, invigd 1909. Arkitekten Carl Bergsten blandade svensk tegelkonst med influenser från Wien. Församlingen tyckte först att teglet var för likt husen runt omkring, men Bergsten stod på sig. Om kyrkan är öppen, titta längst fram. Där sitter en stor hjort med ett kors mellan hornen. Den påminner om namnet. Här var en gång kungens hjorthage. Johan III släppte ut hjortar på Djurgården 1579, och 1803 stängdes 183 hjortar in just här. När staden köpte marken 1889 flyttades de till ett nytt hägn utanför Mariefred.",
+   "story_en": "Head up the hill to the red-brick church. This is Hjorthagen Church, consecrated in 1909. The architect Carl Bergsten mixed Swedish brickwork with influences from Vienna. The parish first thought the brick looked too much like the surrounding buildings, but Bergsten stood his ground. If the church is open, look right at the front. There's a large stag with a cross between its antlers. It's a reminder of the name: this was once the king's deer park. Johan III released deer on Djurgården in 1579, and in 1803 a herd of 183 was fenced in right here. When the city bought the land in 1889 they were moved to a new park near Mariefred.",
+   "src": [
+    "Hjorthagens kyrka",
+    "Hjorthagen"
+   ],
+   "kids": {
+    "t": "Hjorthagen betyder ungefär hjortarnas hage. Gatorna här har jaktnamn, som Dianavägen efter jaktens gudinna. Kan du hitta en skylt med ett jaktnamn?",
+    "t_en": "Hjorthagen means roughly 'the deer paddock'. The streets here have hunting names, like Dianavägen after the goddess of the hunt. Can you spot a street sign with a hunting name?"
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Ljust kyrkorum",
+     "t": "Kyrkan är byggd av rött tegel med mönstermurade partier på en sockel av granit. Inne är kyrkorummet påfallande ljust, med stora parabelformade bågar i taket. Hjorten i koret, med kors och strålsol mellan hornen, modellerades av skulptören Tore Strindberg.",
+     "src": "Hjorthagens kyrka",
+     "h_en": "A bright interior",
+     "t_en": "The church is built of red brick with patterned sections on a granite base. Inside it's strikingly bright, with large parabolic arches holding up the roof. The stag in the chancel, with a cross and a radiant sun between its antlers, was modelled by the sculptor Tore Strindberg."
+    },
+    {
+     "k": "Historia",
+     "h": "Det röda Hjorthagen",
+     "t": "Hjorthagen blev 1903 den första industriförorten inom Stockholms gränser. Här bodde arbetarna från gasverket och elverket. Stadsdelen präglades av arbetarrörelsen och har kallats det röda Hjorthagen. Mellan 1900 och 1910 tredubblades befolkningen.",
+     "src": "Hjorthagen",
+     "h_en": "Red Hjorthagen",
+     "t_en": "In 1903 Hjorthagen became the first industrial suburb within Stockholm's city limits. Workers from the gasworks and the power station lived here, the labour movement left a strong mark, and the area became known as Red Hjorthagen. Between 1900 and 1910 its population tripled."
+    }
+   ]
+  },
+  {
+   "name": "Abessinien",
+   "lat": 59.35333,
+   "lon": 18.09444,
+   "story": "Nu är du i Abessinien. Titta på de vita, smala husen med platta tak. De byggdes 1934 till 1937 och är några av Stockholms första smalhus. Varje huslänga är bara sju och en halv meter bred. Alla lägenheter får sol både från norr och söder. Det var arbetare vid gasverket och elverket som bildade föreningar och lät bygga husen. Varför Abessinien? Byggplatsen var en enda lervälling, och samtidigt pågick ett krig i Abessinien, dagens Etiopien. Titta på gatuskyltarna. Untravägen, Porjusvägen och Krångedevägen är uppkallade efter kraftverk.",
+   "story_en": "You're now in Abessinien. Look at the white, narrow buildings with flat roofs. They went up in 1934 to 1937 and are among Stockholm's first slimline blocks. Each block is just seven and a half metres wide, so every flat gets sunlight from both north and south. Workers at the gasworks and power station formed housing co-operatives and had them built. Why Abessinien, the old name for Abyssinia? The building site was a sea of mud, and at the time a war was raging in Abyssinia, today's Ethiopia. Look at the street signs. Untravägen, Porjusvägen and Krångedevägen are all named after power stations.",
+   "src": [
+    "Abessinien, Hjorthagen"
+   ],
+   "kids": {
+    "t": "Husen är byggda så smala att solen kan lysa in från båda sidor. På vilken sida av huset står solen just nu?",
+    "t_en": "The buildings are so narrow that the sun can shine in from both sides. Which side of the building is the sun on right now?"
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Inspiration från Tyskland",
+     "t": "Husen ritades av Hakon Ahlberg och byggdes av storbyggmästaren Olle Engkvist. De 600 bostadsrätterna var inspirerade av Walter Gropius och andra tyska arkitekter. Huslängorna ligger i öst-västlig riktning för bästa solljus. Det var första gången man provade storskaligt seriebyggande av bostäder.",
+     "src": "Abessinien, Hjorthagen",
+     "h_en": "Inspired by Germany",
+     "t_en": "The buildings were designed by Hakon Ahlberg and built by the master builder Olle Engkvist. The 600 co-operative flats drew on Walter Gropius and other German architects, and the blocks run east to west for the best sunlight. It was the first time large-scale serial housebuilding was tried here."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Affärsgatan som tystnade",
+     "t": "Porjusvägen var förr en livlig affärsgata med en stor Konsum, Pressbyrå, post, tobaksaffär, fiskbutik och frisör. Sedan 1960-talet har butikerna försvunnit en efter en. Lägenheterna byggdes för familjer, men i dag bor mest ensamstående i dem.",
+     "src": "Abessinien, Hjorthagen",
+     "h_en": "The shopping street that fell quiet",
+     "t_en": "Porjusvägen was once a busy shopping street with a big co-op store, a newsagent, a post office, a tobacconist, a fishmonger and a barber. Since the 1960s the shops have disappeared one by one. The flats were built for families, but today they're mostly home to people living alone."
+    }
+   ]
+  },
+  {
+   "name": "Gasklockorna",
+   "lat": 59.3572,
+   "lon": 18.0912,
+   "story": "Titta upp på de två runda tegelborgarna. Det är gasklockor, och inuti förvarades gas. Värtagasverket invigdes 1893 av kung Oscar II. Gasen gjordes av kol, och den lyste upp gator och värmde spisar i hela Stockholm. Arkitekten Ferdinand Boberg ritade husen i rött tegel med runda fönsterbågar och mönster under takkanten. Den första klockan stod klar 1893. Den andra kom 1900 och ansågs då vara världens största. Fyra klockor i Bobergs stil var planerade, men bara två byggdes. Den 18 januari 2011 stängdes gasverket för gott.",
+   "story_en": "Look up at the two round brick fortresses. They're gas holders, which used to store gas. The Värtan gasworks was opened by King Oscar II in 1893. The gas was made from coal, and it lit streets and fuelled stoves all over Stockholm. The architect Ferdinand Boberg designed the buildings in red brick with rounded window arches and patterns under the eaves. The first holder was finished in 1893. The second followed in 1900 and was then thought to be the largest in the world. Four holders in Boberg's style were planned, but only two were ever built. On 18 January 2011 the gasworks shut down for good.",
+   "src": [
+    "Värtagasverket",
+    "Bobergsskolan"
+   ],
+   "kids": {
+    "t": "Gasklockorna ser nästan ut som slott. Om du fick bo i en, vad skulle du ha i mitten av det stora runda rummet?",
+    "t_en": "The gas holders look almost like castles. If you lived in one, what would you put in the middle of that big round room?"
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Tegel från Enköping",
+     "t": "Det röda teglet kom från Haga tegelbruk utanför Enköping. Under takkanten löper mönsterband i brunt och gult tegel. Klocka 1 rymde 36 000 kubikmeter gas och klocka 2 hela 65 000. Inuti fanns teleskopklockor som steg och sjönk med gasmängden.",
+     "src": "Värtagasverket",
+     "h_en": "Bricks from Enköping",
+     "t_en": "The red bricks came from the Haga brickworks near Enköping, and bands of brown and yellow brick run beneath the eaves. Holder number 1 held 36,000 cubic metres of gas and number 2 a full 65,000. Inside were telescopic bells that rose and fell with the amount of gas."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Från gasverk till skola",
+     "t": "En jättelik gasklocka i stål från 1932 revs vintern 2017–2018. Intill tegelklockorna öppnade Bobergsskolan 2019, döpt efter arkitekten. Den nya skolan är ihopbyggd med ett gammalt verkstadshus från 1915 och har plats för omkring 800 elever.",
+     "src": "Bobergsskolan",
+     "h_en": "From gasworks to school",
+     "t_en": "A gigantic steel gas holder from 1932 was demolished in the winter of 2017–2018. Next to the brick holders, Bobergsskolan opened in 2019, named after the architect. The new school is joined onto an old workshop building from 1915 and has room for around 800 pupils."
+    }
+   ]
+  },
+  {
+   "name": "Karl XI:s fiskarstuga",
+   "lat": 59.35947,
+   "lon": 18.08408,
+   "story": "Nu har du kommit in i Kungliga nationalstadsparken. Titta på den lilla gula stugan med gräs på taket. Det är Karl XI:s fiskarstuga. Den byggdes på 1680-talet och är den äldsta byggnaden som finns kvar på hela Djurgården. Kungen gillade att jaga och fiska, och här låg vattnet nära på den tiden. Sedan dess har landet höjt sig nästan två meter, så i dag står stugan långt uppe på land. Titta på den stora eken. Den har vuxit in i väggen och taket. Den är över 330 år gammal, ungefär lika gammal som stugan.",
+   "story_en": "You've now entered the Royal National City Park. Look at the little yellow cottage with grass on its roof. It's Karl XI's fishing cottage, built in the 1680s, and the oldest building still standing anywhere on Djurgården. The king loved hunting and fishing, and back then the water came right up close. Since then the land has risen almost two metres, so today the cottage sits well up on dry ground. Look at the big oak. It has grown into the wall and the eaves. It's more than 330 years old, about as old as the cottage itself.",
+   "src": [
+    "Karl XI:s fiskarstuga",
+    "Kungliga nationalstadsparken"
+   ],
+   "kids": {
+    "t": "Eken har vuxit ihop med huset. Hur många barn behövs för att nå runt stammen om ni håller varandra i händerna?",
+    "t_en": "The oak has grown right into the house. How many children would it take to reach around the trunk holding hands?"
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Bellman och geologen",
+     "t": "Fiskartorpet blev senare ett värdshus, och Bellman sjunger om det i epistel 71: Ä'ke det gudomligt, Fiskartorpet! 1835 använde den skotske geologen Charles Lyell eken här och den närbelägna Lyells ek som märken när han studerade hur landet höjer sig.",
+     "src": "Karl XI:s fiskarstuga",
+     "h_en": "Bellman and the geologist",
+     "t_en": "Fiskartorpet later became an inn, and the poet Bellman sings about it in his Epistle 71: isn't it divine, Fiskartorpet! In 1835 the Scottish geologist Charles Lyell used the oak here and the nearby Lyell's Oak as markers while studying how the land was rising."
+    },
+    {
+     "k": "Natur",
+     "h": "Världens första nationalstadspark",
+     "t": "Kungliga nationalstadsparken bildades efter ett riksdagsbeslut 1994. Den är 27 kvadratkilometer stor och var troligen världens första nationalstadspark. Här finns norra Europas största bestånd av grova ekar, och ekarna i parken får inte sågas ner.",
+     "src": "Kungliga nationalstadsparken",
+     "h_en": "The world's first national city park",
+     "t_en": "The Royal National City Park was created after a parliamentary decision in 1994. It covers 27 square kilometres and was probably the world's first national city park. It has northern Europe's largest stand of ancient oaks, and the oaks in the park may not be felled."
+    }
+   ]
+  },
+  {
+   "name": "Fisksjöäng",
+   "lat": 59.3604,
+   "lon": 18.088,
+   "story": "Titta ut över ängen. Kanske ser du lurviga kor med långa horn. Det är highlandkor, och de betar här så att landskapet hålls öppet. Men det har inte alltid sett ut så här. På 1600-talet var en stor del av ängen fortfarande vatten. Från 1950-talet låg här ett rörigt småindustriområde med bilverkstäder och skrot, som mest över femtio företag. Det var en av Stockholms sista kåkstäder. Allt revs, och 2003 var det sista borta. Nu är Fisksjöäng en äng igen. Titta efter den gamla ladan vid vattnet. Där förvarades en gång vinterfoder åt kungens hjortar.",
+   "story_en": "Look out across the meadow. You might spot shaggy cattle with long horns. They're Highland cattle, grazing here to keep the landscape open. But it hasn't always looked like this. In the 1600s much of the meadow was still underwater. From the 1950s it was a messy jumble of small workshops, car repairers and scrap dealers, more than fifty businesses at its peak. It was one of Stockholm's last shanty towns. Everything was cleared, and by 2003 the last of it was gone. Now Fisksjöäng is a meadow once more. Look for the old barn by the water. It once stored winter fodder for the king's deer.",
+   "src": [
+    "Fisksjöäng",
+    "Husarviken"
+   ],
+   "kids": {
+    "t": "Ser du några kor? Highlandkor har lång, lurvig päls som skyddar mot kyla och regn. Hur många kan du räkna?",
+    "t_en": "Can you see any cattle? Highland cattle have long, shaggy coats that keep out the cold and rain. How many can you count?"
+   },
+   "more": [
+    {
+     "k": "Natur",
+     "h": "Kor i samarbete",
+     "t": "Djurgårdsförvaltningen låter ett femtontal highlandkor beta på Fisksjöäng så att ängen inte växer igen. Det görs i samarbete med Världsnaturfonden WWF. Fisksjöäng har ingått i nationalstadsparken sedan den bildades.",
+     "src": "Fisksjöäng",
+     "h_en": "Cattle on the job",
+     "t_en": "The Royal Djurgården Administration lets around fifteen Highland cattle graze on Fisksjöäng to stop the meadow from becoming overgrown, in partnership with WWF. Fisksjöäng has been part of the national city park since it was created."
+    },
+    {
+     "k": "Historia",
+     "h": "Ladan som flyttades",
+     "t": "Fisksjöängsladan är den enda byggnaden vid Husarvikens norra strand. Den hörde till Ropstens jägareboställe och flyttades troligen hit i mitten av 1800-talet. Varje stock är märkt. I dag hyr ett kajakföretag ladan.",
+     "src": "Husarviken",
+     "h_en": "The barn that moved",
+     "t_en": "Fisksjöängsladan is the only building on the north shore of Husarviken. It once belonged to the gamekeeper's lodge at Ropsten and was probably moved here in the mid-1800s, with every log numbered. Today it's rented out for kayak hire."
+    }
+   ]
+  },
+  {
+   "name": "Husarviksbron",
+   "lat": 59.36103,
+   "lon": 18.09642,
+   "story": "Nu står du på Husarviksbron. Den blanka bron av rostfritt stål öppnade 2018. Den knyter ihop den nya stadsdelen med naturen på andra sidan. Bron kan fällas upp så att segelbåtarna kommer förbi. Vattnet under dig heter Husarviken. Nej, det har inget med husarer att göra. Namnet kommer från en by som hette Husarne redan på 1200-talet, och man ska betona första stavelsen: Husarviken. Förr var viken mycket större. När gasverket byggdes fylldes den delvis igen, och botten är fortfarande förorenad av kvicksilver och arsenik.",
+   "story_en": "You're now standing on Husarviksbron. This gleaming stainless-steel bridge opened in 2018, linking the new district with the nature on the other side. It can be raised to let sailing boats through. The water below is Husarviken. And no, it has nothing to do with hussars. The name comes from a village called Husarne, recorded back in the 1200s, and the stress goes on the first syllable. The bay used to be much bigger. When the gasworks was built it was partly filled in, and the bottom is still polluted with mercury and arsenic.",
+   "src": [
+    "Husarviksbron",
+    "Husarviken"
+   ],
+   "kids": {
+    "t": "Titta på bron. Ser du hur sidorna lutar utåt? De fångar ljuset från vattnet. Kan du se vattnet glittra i stålet?",
+    "t_en": "Look at the bridge. See how the sides lean outwards? They catch the light off the water. Can you see the water shimmering in the steel?"
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Stål från Degerfors",
+     "t": "Bron ritades av arkitektkontoret &Rundquist. Delarna tillverkades i Degerfors, och hela bron, som väger 35 ton, lyftes på plats i mars 2018. Den är 20 meter lång och har tre meters segelfri höjd, så de flesta båtar kommer förbi utan att den behöver öppnas.",
+     "src": "Husarviksbron",
+     "h_en": "Steel from Degerfors",
+     "t_en": "The bridge was designed by the architects &Rundquist. Its parts were made in Degerfors, and the whole 35-tonne bridge was lifted into place in March 2018. It's 20 metres long with three metres of clearance, so most boats can pass without it having to open."
+    },
+    {
+     "k": "Historia",
+     "h": "En bro som kom tillbaka",
+     "t": "Redan på 1600- och 1700-talen fanns en bro över den yttre delen av Husarviken. Här gick landsvägen mellan Ropsten och Lilla Skuggan. På 1830-talet försvann bron, och i nästan 200 år slutade vägen tvärt vid vikens södra sida.",
+     "src": "Husarviksbron",
+     "h_en": "A bridge that came back",
+     "t_en": "As early as the 1600s and 1700s there was a bridge across the outer part of Husarviken, carrying the country road between Ropsten and Lilla Skuggan. The bridge vanished in the 1830s, and for almost 200 years the road simply stopped at the bay's southern shore."
+    }
+   ]
+  },
+  {
+   "name": "Husarvikens södra strand",
+   "lat": 59.3597,
+   "lon": 18.0975,
+   "story": "Fortsätt över bron och titta på husen längs stranden. Här låg förut gasverkets kolgård och industrier. Marken var så förorenad att den måste saneras innan någon kunde bo här. Nu växer Norra Djurgårdsstaden fram, en av Europas största nya stadsdelar. Planen är 12 000 nya bostäder och 35 000 arbetsplatser, hela vägen härifrån och ner till Loudden. Stadsdelen ska vara ett föredöme för klimatsmart byggande. Nu är vår runda slut. Du har gått från kungens hjortar, via kol och gas, till en helt ny stad. Ropsten ligger bara några hundra meter österut.",
+   "story_en": "Carry on across the bridge and look at the buildings along the shore. This used to be the gasworks' coal yard and industrial land. The ground was so contaminated it had to be cleaned up before anyone could live here. Now Norra Djurgårdsstaden is taking shape, one of the largest new urban districts in Europe. The plan is 12,000 new homes and 35,000 jobs, all the way from here down to Loudden. It's meant to be a showcase for climate-smart building. That's the end of our walk. You've gone from the king's deer, through coal and gas, to a brand-new city. Ropsten is just a few hundred metres to the east.",
+   "src": [
+    "Norra Djurgårdsstaden",
+    "Husarviken"
+   ],
+   "kids": {
+    "t": "Här bodde förr hjortar, sedan kom ett gasverk och nu bor människor här. Vad tror du finns här om hundra år?",
+    "t_en": "First deer lived here, then came a gasworks, and now people live here. What do you think will be here in a hundred years?"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Ett klimatprogram från USA",
+     "t": "Norra Djurgårdsstaden är ett av 17 projekt i världen i Climate Positive Development Program, ett klimatprogram som Bill Clinton lanserade 2009. Området blev en testplats för hållbara energisystem med lokal produktion av el och värme.",
+     "src": "Norra Djurgårdsstaden",
+     "h_en": "A climate programme from the US",
+     "t_en": "Norra Djurgårdsstaden is one of 17 projects worldwide in the Climate Positive Development Program, launched by Bill Clinton in 2009. The district became a test bed for sustainable energy systems that produce electricity and heat locally."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Nominerade hus",
+     "t": "Nästan alla byggnader som finns kvar från gasverket är blåmärkta av Stadsmuseet, alltså av mycket högt kulturhistoriskt värde. Flera nya hus har nominerats till Årets Stockholmsbyggnad, bland dem Zenhusen, Kvarteret Muddus, Bobergsskolan och Husarviksbron.",
+     "src": "Norra Djurgårdsstaden",
+     "h_en": "Award-nominated buildings",
+     "t_en": "Almost all the surviving gasworks buildings are listed by the City Museum as being of exceptional heritage value. Several of the new buildings have been shortlisted for Stockholm Building of the Year, among them Zenhusen, Kvarteret Muddus, Bobergsskolan and Husarviksbron."
+    }
+   ]
+  }
+ ]
 }

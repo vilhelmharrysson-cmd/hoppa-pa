@@ -1,0 +1,341 @@
+{
+ "id": "stockholm-walk-hammarby-sjostad",
+ "city": "Stockholm",
+ "title": "Hammarby sjöstad",
+ "title_en": "Hammarby Sjöstad",
+ "teaser": "Från Hammarbyslussen längs sjön, förbi lampfabriken, vattenkonsten och Sickla kanal, genom gamla Lugnet upp till pennhusen på Danviksklippan.",
+ "teaser_en": "From the Hammarby lock along the lake, past the light bulb factory, the water art and Sickla Canal, through old Lugnet up to the pencil houses on Danviksklippan.",
+ "themes": [
+  "arkitektur",
+  "historia",
+  "natur"
+ ],
+ "tones": [
+  "upplysande",
+  "barnvänlig"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "En ljus sommarkväll",
+ "best_time_en": "A light summer evening",
+ "end": {
+  "stop": "Danviksklippan",
+  "note": "Buss 55"
+ },
+ "pitch": "Följ södra stranden av Hammarby sjö, från slussen där Mälaren möter havet. Du ser ett värmeverk som värmer hem med avloppsvatten, en funktionalistisk lampfabrik med ett glasrum på taket och en vattentrappa av röd sten. Längs Sickla kanal och genom gamla skjulområdet Lugnet går du till pennhusen på Danviksklippan, de första bostäderna i området.",
+ "pitch_en": "Follow the south shore of Hammarby Lake, starting at the lock where Lake Mälaren meets the sea. You'll see a heating plant that warms homes with sewage water, a functionalist light bulb factory with a glass room on its roof and a staircase of water over red stone. Along Sickla Canal and through the old shack district of Lugnet you reach the pencil houses on Danviksklippan, the area's very first homes.",
+ "highlights": [
+  "Lumafabrikens glasrum",
+  "Vattentrappan och Fält",
+  "Sickla kanal med två slussar",
+  "Pennhusen på Danviksklippan"
+ ],
+ "highlights_en": [
+  "The Luma factory's glass room",
+  "The Water Staircase and Field",
+  "Sickla Canal and its two locks",
+  "The pencil houses on Danviksklippan"
+ ],
+ "points": [
+  {
+   "name": "Hammarbyslussen",
+   "lat": 59.30316,
+   "lon": 18.07879,
+   "story": "Välkommen till Hammarby sjöstad! Vi ska gå längs södra sidan av Hammarby sjö. Vi passerar en lampfabrik, en vattentrappa, en kanal med slussar och ett gammalt skjulområde, och vi slutar uppe på en klippa med hus som ser ut som blyertspennor. Vi börjar vid slussen. Titta ner i den. Den öppnade 1930 och är 115 meter lång. Här möts Mälaren och Östersjön. På ena sidan ligger Årstaviken, som hör till Mälaren. På andra sidan ligger Hammarby sjö, som numera ligger i samma nivå som havet. Bron som går över slussen är Skansbron, en klaffbro från 1925.",
+   "story_en": "Welcome to Hammarby Sjöstad! We're going to walk along the south side of Hammarby Lake. We'll pass a light bulb factory, a water staircase, a canal with locks and an old shanty district, and we'll finish up on a cliff with houses that look like pencils. We start at the lock. Look down into it. It opened in 1930 and is 115 metres long. This is where Lake Mälaren meets the Baltic. On one side is Årstaviken, part of Mälaren. On the other is Hammarby Lake, which now sits at sea level. The bridge across the lock is Skansbron, a bascule bridge from 1925.",
+   "src": [
+    "Hammarbyslussen",
+    "Skansbron"
+   ],
+   "kids": {
+    "t": "Om en båt kommer: titta hur slussen fylls eller töms på vatten, så att båten åker upp eller ner som i en hiss!",
+    "t_en": "If a boat comes along, watch the lock fill or empty, so the boat goes up or down like a lift!"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Sjön som tömdes",
+     "t": "När Hammarbyleden byggdes på 1920-talet sänkte man sjön. Våren 1922 hade större delen av Hammarby sjö tömts på vatten. När vattnet släpptes in igen 1925 låg sjön i nivå med Saltsjön, nästan fem meter lägre än förut. Det var Gustav Vasa som en gång dämt upp sjön vid Skanstull och höjt den.",
+     "src": "Hammarbyleden",
+     "h_en": "The lake that was drained",
+     "t_en": "When the Hammarby Canal route was built in the 1920s, the lake was lowered. By spring 1922 most of Hammarby Lake had been emptied of water. When the water was let back in, in 1925, the lake lay level with the sea, almost five metres lower than before. It was Gustav Vasa who had once dammed it at Skanstull and raised it."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Bron som öppnades för ofta",
+     "t": "Skansbron fick namn efter en skans, en befästning från 1640-talet. När bron öppnades för båtar blev det trafikkaos, så snart byggdes en högbro intill. Den invigdes 1949 och fick namnet Skanstullsbron. År 1984 kom ännu en högbro, Johanneshovsbron. Nu korsar tre broar slussen.",
+     "src": "Skansbron",
+     "h_en": "The bridge that opened too often",
+     "t_en": "Skansbron is named after a sconce, a fort from the 1640s. Every time the bridge opened for boats the traffic ground to a halt, so a high bridge was soon built next to it. It opened in 1949 and took the name Skanstullsbron. In 1984 yet another high bridge, Johanneshovsbron, was added. Now three bridges cross the lock."
+    }
+   ]
+  },
+  {
+   "name": "Hammarbyverket",
+   "lat": 59.30278,
+   "lon": 18.08556,
+   "story": "Här ligger Hammarbyverket. Det ser ut som ett vanligt värmeverk, men det värmer hem med avloppsvatten. Vattnet kommer renat från Henriksdals reningsverk, en bit österut. Stora värmepumpar tar vara på värmen i vattnet och skickar ut den som fjärrvärme till södra Stockholm. Det kalla vatten som blir över används till fjärrkyla. Verket invigdes 1986 och räknas som en av världens största anläggningar av det slaget. Det är samma värme som i dag håller lägenheterna i Sjöstaden varma. Titta längs kajen. Här lägger fortfarande fartyg till.",
+   "story_en": "This is Hammarbyverket. It looks like an ordinary heating plant, but it heats homes with sewage water. The water arrives already treated from the Henriksdal wastewater plant a little further east. Huge heat pumps extract the warmth from it and send it out as district heating to southern Stockholm. The cold water that's left over is used for district cooling. The plant opened in 1986 and counts as one of the largest of its kind in the world. It's the same heat that keeps the flats in Sjöstaden warm today. Look along the quay. Ships still tie up here.",
+   "src": [
+    "Hammarbyverket",
+    "Fredriksdal, Stockholm"
+   ],
+   "kids": {
+    "t": "Här blir smutsigt vatten till värme i elementen. Känn på ett element när du kommer hem. Kanske kommer värmen härifrån!",
+    "t_en": "Here dirty water turns into warm radiators. Feel a radiator when you get home. Maybe the heat comes from here!"
+   },
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "Bilar från Amerika",
+     "t": "Strax väster om här, i Fredriksdal, öppnade General Motors en fabrik 1928. Bildelar kom med fartyg från USA och sattes ihop till bilar, mest Chevrolet, men också Pontiac, Oldsmobile, Vauxhall och senare Opel. När fabriken invigdes var den Stockholms största industribyggnad i ett plan.",
+     "src": "Fredriksdal, Stockholm",
+     "h_en": "Cars from America",
+     "t_en": "Just west of here, in Fredriksdal, General Motors opened a factory in 1928. Car parts arrived by ship from the USA and were assembled into cars, mostly Chevrolets, but also Pontiacs, Oldsmobiles, Vauxhalls and later Opels. When it opened, it was the largest single-storey industrial building in Stockholm."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Från olja till värmepumpar",
+     "t": "Verket planerades först som ett oljeeldat reservverk under arbetsnamnet Mårtensdalsverket. Men 1983 beslutade politikerna att det skulle få värmepumpar i stället. I dag finns sju värmepumpar med en effekt på 225 megawatt. Till sist driver vattnets fallhöjd också en liten elturbin.",
+     "src": "Hammarbyverket",
+     "h_en": "From oil to heat pumps",
+     "t_en": "The plant was first planned as an oil-fired backup plant, working name Mårtensdalsverket. But in 1983 the politicians decided it should get heat pumps instead. Today there are seven heat pumps with a total output of 225 megawatts. Finally, the drop in the water's height even drives a small electricity turbine."
+    }
+   ]
+  },
+  {
+   "name": "Lumafabriken",
+   "lat": 59.30588,
+   "lon": 18.09437,
+   "story": "Titta på det vita huset vid kajen, med långa band av fönster. Det är Lumafabriken, byggd 1929 till 1930 av Kooperativa Förbundet. Här tillverkades glödlampor, Lumalampan. Huset räknas som en av Sveriges första fabriker i funktionalistisk stil. Titta högst upp. Där sitter ett rum helt i glas. Där provades lamporna, och på nätterna lyste det över hamnen och stora delar av Söder. Det blev fabrikens bästa reklam. Redan första året såldes tre miljoner lampor. Lamptillverkningen flyttade på 1970-talet, och i dag finns här bibliotek, bostäder och kontor.",
+   "story_en": "Look at the white building by the quay, with long bands of windows. This is the Luma factory, built in 1929–1930 by the Swedish Cooperative Union. It made light bulbs, the Luma lamp. The building counts as one of Sweden's first factories in the functionalist style. Look right at the top. There's a room made entirely of glass. That's where the bulbs were tested, and at night it glowed across the harbour and much of Söder. It was the factory's best advert. Three million bulbs were sold in the very first year. Production moved away in the 1970s, and today the building holds a library, homes and offices.",
+   "src": [
+    "Lumafabriken",
+    "Luma, Stockholm"
+   ],
+   "kids": {
+    "t": "Hitta glasrummet högst upp på fabriken. Där lyste lamporna på nätterna. Hur tror du det såg ut från andra sidan sjön?",
+    "t_en": "Find the glass room at the very top of the factory. The bulbs used to shine there at night. What do you think it looked like from across the lake?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Herrgården som försvann",
+     "t": "Ungefär här låg Hammarby gård, som nämns i skrift redan 1330. Från 1551 ägdes den av Danvikens hospital. Gården har gett namn åt både sjön och hela området. Staden köpte den 1917, och det sista huset, mangårdsbyggnaden, revs 1945 för att ge plats åt industrierna.",
+     "src": "Hammarby gård",
+     "h_en": "The manor that vanished",
+     "t_en": "Roughly here stood Hammarby Manor, first mentioned in writing in 1330. From 1551 it belonged to the Danviken hospital. The manor gave its name to both the lake and the whole area. The city bought it in 1917, and the last building, the main house, was pulled down in 1945 to make way for industry."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Kranen på kajen",
+     "t": "På kajen står Lumakranen, en stor portalkran som har bevarats. År 1950 fanns som mest 148 hamnkranar i Stockholm. I Lumafabriken gjordes inte bara lampor. Från 1931 tillverkades kassaregister av märket Hugin här, och 1959 började man också sätta ihop tv-apparater.",
+     "src": "Luma, Stockholm",
+     "h_en": "The crane on the quay",
+     "t_en": "On the quay stands the Luma crane, a large portal crane that has been preserved. At the peak, in 1950, Stockholm had 148 harbour cranes. The Luma factory made more than bulbs. From 1931 it built Hugin cash registers, and in 1959 it started assembling television sets too."
+    }
+   ]
+  },
+  {
+   "name": "Vattentrappan",
+   "lat": 59.30544,
+   "lon": 18.099,
+   "story": "Lyssna. Hör du vattnet porla? Det här är Vattentrappan, ett konstverk från 2002 av konstnären Dag Birkeland. Vattnet kommer ända från Sickla sluss, mest i en ledning under marken. Här sista biten rinner det nerför trappsteg av röd sten från Älvdalen, ner i Hammarby sjö. Stegen har särskilda öppningar som får vattnet att gunga fram och tillbaka, som i en fjällbäck. På kvällen lyser ljus underifrån. Vänd dig om och titta inåt land. Det långa gröna stråket heter Sjöstadsparterren. Det fick Kasper Salin-priset, ett av Sveriges finaste arkitekturpris.",
+   "story_en": "Listen. Can you hear the water babbling? This is the Water Staircase, an artwork from 2002 by the artist Dag Birkeland. The water comes all the way from Sickla lock, mostly through a pipe underground. On this final stretch it tumbles down steps of red stone from Älvdalen into Hammarby Lake. The steps have special openings that make the water rock back and forth, like a mountain stream. In the evening it's lit from below. Turn round and look inland. The long green strip is called Sjöstadsparterren. It won the Kasper Salin Prize, one of Sweden's top architecture awards.",
+   "src": [
+    "Vattentrappan",
+    "Hammarby sjöstad"
+   ],
+   "kids": {
+    "t": "Släpp ett litet löv i vattnet högst upp. Hur lång tid tar det innan det når sjön?",
+    "t_en": "Drop a small leaf into the water at the top. How long does it take to reach the lake?"
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Innerstad vid vattnet",
+     "t": "När staden planerade Sjöstaden på 1990-talet tog man innerstadens kvarter som förebild, med gatubredder och hushöjder som i Lindhagenplanens Stockholm. Planerna fick fart när Stockholm sökte sommar-OS 2004, och OS-byn skulle ha legat här. Spelen gick till Aten, men stadsdelen byggdes ändå.",
+     "src": "Hammarby sjöstad",
+     "h_en": "Inner city by the water",
+     "t_en": "When the city planned Sjöstaden in the 1990s, it modelled the blocks on the inner city, with street widths and building heights like those of nineteenth-century Stockholm. The plans gathered pace when Stockholm bid for the 2004 Summer Olympics, and the athletes' village would have been here. The Games went to Athens, but the district was built anyway."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Kasper Salin-priset",
+     "t": "Kasper Salin-priset delas ut av Sveriges Arkitekter och räknas som en av de finaste utmärkelserna inom svensk arkitektur. År 2005 gick det till Sickla kaj och Sickla kanal med Sjöstadsparterren. Namnet kommer från Kasper Salin, som var Stockholms stadsarkitekt i början av 1900-talet.",
+     "src": "Kasper Salin-priset",
+     "h_en": "The Kasper Salin Prize",
+     "t_en": "The Kasper Salin Prize is awarded by the Swedish Association of Architects and counts as one of the highest honours in Swedish architecture. In 2005 it went to Sickla Quay and Sickla Canal with Sjöstadsparterren. It's named after Kasper Salin, Stockholm's city architect in the early 1900s."
+    }
+   ]
+  },
+  {
+   "name": "Sjöstadsparterren",
+   "lat": 59.30333,
+   "lon": 18.10333,
+   "story": "Titta på rutorna i marken. Det är Fält, en vattenkonst från 2003 av Thomas Nordström. Sexton gröna betongrutor, och i varje sitter ett blankt halvklot av sten. En dator styr vattnet. Ibland porlar det stilla, ibland sprutar det som en gejser. Runt omkring dig ligger en stadsdel som byggdes för att vara ett föredöme för miljön. Det beslutade politikerna redan 1996. Här kommer värmen från avloppsvatten, flera hus har solceller på taken, och soporna sugs bort i rör under marken. Gasen till spisarna i 600 lägenheter kommer från reningsverket.",
+   "story_en": "Look at the squares in the ground. This is Field, a water artwork from 2003 by Thomas Nordström. Sixteen green concrete squares, and in each one a polished stone dome. A computer controls the water. Sometimes it bubbles gently, sometimes it shoots up like a geyser. All around you is a district that was built to be an environmental showcase. The politicians decided that as early as 1996. Here the heating comes from sewage water, several buildings have solar panels on the roof, and the rubbish is sucked away through pipes underground. The gas for the cookers in 600 flats comes from the wastewater plant.",
+   "src": [
+    "Fält (fontän)",
+    "Hammarby sjöstad"
+   ],
+   "kids": {
+    "t": "På sommaren kan man leka i Fält. Gissa vilket klot som sprutar härnäst!",
+    "t_en": "In summer you can play in Field. Guess which dome will spout next!"
+   },
+   "more": [
+    {
+     "k": "Natur",
+     "h": "Hammarbymodellen",
+     "t": "Sjöstaden planerades som ett kretslopp, ofta kallat Hammarbymodellen. Avfall, energi, vatten och avlopp skulle hänga ihop, så att det ena blev resurs för det andra. Målet var att halvera miljöpåverkan jämfört med andra nya bostadsområden. Man höll också nere antalet parkeringsplatser och satsade på bilpool.",
+     "src": "Hammarby sjöstad",
+     "h_en": "The Hammarby model",
+     "t_en": "Sjöstaden was planned as a closed loop, often called the Hammarby model. Waste, energy, water and sewage were meant to work together, so that one became a resource for another. The goal was to halve the environmental impact compared with other new housing areas. Parking was also kept scarce, with a car pool instead."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Kritiken",
+     "t": "Alla är inte imponerade. Forskaren Josefin Wangel har sagt i Dagens Nyheter att energianvändningen i Hammarby sjöstad är alldeles för hög, och att det ligger farligt nära greenwashing att kalla området hållbart. Men i sjön har fåglarna fått flytande bon vid en vassö, och fler fåglar häckar nu här.",
+     "src": "Hammarby sjöstad",
+     "h_en": "The critics",
+     "t_en": "Not everyone is impressed. The researcher Josefin Wangel told Dagens Nyheter that energy use in Hammarby Sjöstad is far too high, and that calling it sustainable comes dangerously close to greenwashing. Still, out on the lake the birds have been given floating nesting rafts by a reed island, and more of them now breed here."
+    }
+   ]
+  },
+  {
+   "name": "Sickla kanal",
+   "lat": 59.30306,
+   "lon": 18.1075,
+   "story": "Här är Sickla kanal. Titta på de två sidorna. På norra sidan går en strandpromenad med trädäck och vass. På södra sidan är det en stram kaj av betong och sten, med båtplatser. Kanalen öppnade 1931. När Hammarby sjö sänktes hamnade den nästan fem meter lägre än Sicklasjön, och då behövdes en sluss. Titta österut. Där ligger Sickla sluss. Förr gick ångslupar den här vägen, från Söder ut till Nackanäs värdshus, där spriten flödade. När värdshuset förlorade sina spriträttigheter 1913 tog båttrafiken slut. I dag är det fritidsbåtar som syns här.",
+   "story_en": "This is Sickla Canal. Look at its two sides. On the north side runs a waterside promenade with wooden decking and reeds. On the south side is a sharp quay of concrete and stone, with moorings for boats. The canal opened in 1931. When Hammarby Lake was lowered, it ended up almost five metres below Lake Sicklasjön, so a lock was needed. Look east. That's Sickla lock. In the old days little steamboats came this way, from Söder out to the Nackanäs inn, where the drink flowed freely. When the inn lost its licence in 1913, the boats stopped running. Today you'll only see pleasure boats here.",
+   "src": [
+    "Sickla kanal",
+    "Sickla sluss"
+   ],
+   "kids": {
+    "t": "Räkna broarna du ser över kanalen. De stora heter Sicklauddsbron, Allébron och Sickla kanalbro.",
+    "t_en": "Count the bridges you can see over the canal. The big ones are called Sicklauddsbron, Allébron and Sickla kanalbro."
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Två slussar i stället för en",
+     "t": "Mellan 1999 och 2003 byggdes två låga vägbroar strax öster om den gamla slussen, när motorleden Södra länken drogs fram. Då fick man bygga en sluss till, uppströms broarna, för att båtarna skulle få plats under. Därför har Sickla kanal i dag två slussar som båtarna passerar efter varandra. Slussarna är bara 15 meter långa.",
+     "src": "Sickla sluss",
+     "h_en": "Two locks instead of one",
+     "t_en": "Between 1999 and 2003 two low road bridges were built just east of the old lock, as part of the Södra länken motorway. So a second lock had to be added upstream of the bridges to let boats fit underneath. That's why Sickla Canal now has two locks that boats pass through one after the other. Each is just 15 metres long."
+    },
+    {
+     "k": "Natur",
+     "h": "Två olika stränder",
+     "t": "Kanalen är ungefär 500 meter lång väster om slussen, och lika lång öster om den. Här i väster är stränderna byggda, med kaj och trädäck. Öster om slussen har kanalen naturstränder. Sedan 1994 går M/S Ran ibland den gamla vägen från Hammarby sjö till Nacka.",
+     "src": "Sickla kanal",
+     "h_en": "Two kinds of shore",
+     "t_en": "The canal runs for about 500 metres west of the lock, and the same distance east of it. Here in the west the banks are built up, with quays and decking. East of the lock the canal has natural shores. Since 1994 the boat M/S Ran has now and then followed the old route from Hammarby Lake to Nacka."
+    }
+   ]
+  },
+  {
+   "name": "Lugnet",
+   "lat": 59.3068,
+   "lon": 18.108,
+   "story": "Här, där du står nu, låg Lugnet. Det var ett av Stockholms sista skjulområden, nästan som en kåkstad. Marken var gammal sjöbotten som blev torr när sjön sänktes. Staden gjorde det till ett provisoriskt område för småindustri, och alla kontrakt var ettåriga. Så ingen ville investera. Husen var ofta skjul av korrugerad plåt. Här fanns bilverkstäder och lackerare, och på slutet rader av bilvrak och husvagnar. Under 1990-talet blev Lugnet ett ökänt tillhåll. Rivningen började 1996, och de sista skjulen försvann 2002. Att sanera den förorenade marken kostade 130 miljoner kronor.",
+   "story_en": "Here, right where you're standing, was Lugnet. It was one of Stockholm's last shack districts, almost a shanty town. The ground was old lakebed that dried out when the lake was lowered. The city made it a temporary zone for small industry, and every lease ran for just one year. So nobody wanted to invest. The buildings were often sheds of corrugated iron. There were car repair shops and paint shops, and in the end rows of wrecked cars and caravans. In the 1990s Lugnet became a notorious hangout. Demolition began in 1996, and the last sheds disappeared in 2002. Cleaning up the polluted ground cost 130 million kronor.",
+   "src": [
+    "Lugnets industriområde",
+    "Södra Hammarbyhamnen"
+   ],
+   "kids": {
+    "t": "Här stod förr plåtskjul och rader av bilvrak. Nu bor det barn här. Vad skulle du vilja bygga här om du fick bestämma?",
+    "t_en": "There used to be tin sheds and rows of wrecked cars here. Now children live here. What would you build here if you got to decide?"
+   },
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "Från skjul till bomässa",
+     "t": "Bostadsbygget började på Sickla udde 1998, och de första flyttade in hösten 2000. I augusti och september 2002 var Stockholm värd för bomässan Bostad 02. Då kunde besökare titta på 27 visningslägenheter i Luma, på Sickla kaj och här på Sickla udde.",
+     "src": "Södra Hammarbyhamnen",
+     "h_en": "From sheds to a housing expo",
+     "t_en": "House building started on Sickla udde in 1998, and the first residents moved in in autumn 2000. In August and September 2002 Stockholm hosted the housing fair Bostad 02, where visitors could tour 27 show flats in Luma, on Sickla Quay and here on Sickla udde."
+    },
+    {
+     "k": "Historia",
+     "h": "Planer som aldrig blev av",
+     "t": "Genom åren fanns många planer för Lugnet, bland annat ett kafferosteri för Kooperativa Förbundet. Ingen av dem blev av. Marken var svår att bygga på, eftersom den var gammal sjöbotten. På 1950- och 60-talen växte området och tog över den gamla Sickla park.",
+     "src": "Lugnets industriområde",
+     "h_en": "Plans that never happened",
+     "t_en": "Over the years there were many plans for Lugnet, including a coffee roastery for the Cooperative Union. None of them happened. The ground was hard to build on, since it was old lakebed. In the 1950s and 60s the area grew and swallowed the old Sickla park."
+    }
+   ]
+  },
+  {
+   "name": "Henriksdalshamnen",
+   "lat": 59.30918,
+   "lon": 18.10409,
+   "story": "Nu är du i Henriksdalshamnen, en av de sista delarna av Sjöstaden som byggdes. Även här är marken gammal sjöbotten. Från 1920-talet låg ett varv här, och senare en brädgård. Titta upp mot berget i öster. Inne i Henriksdalsberget är ett av Europas största reningsverk insprängt, med ungefär 18 kilometer tunnlar. Det invigdes 1941. Den höga skorstenen är över 80 meter. Uppe på berget ligger husen i Henriksdalsringen. Eftersom de ligger rakt ovanpå reningsverket har de fått öknamnet Dasslocket. Här i närheten finns också Anders Franzéns park.",
+   "story_en": "You're now in Henriksdalshamnen, one of the last parts of Sjöstaden to be built. Here too the ground is old lakebed. From the 1920s there was a shipyard here, and later a timber yard. Look up at the hill to the east. Blasted into Henriksdalsberget is one of Europe's largest wastewater plants, with about 18 kilometres of tunnels. It opened in 1941. The tall chimney is more than 80 metres high. On top of the hill are the Henriksdalsringen apartment blocks. Since they sit right on top of the sewage works, they've earned the nickname 'the Toilet Lid'. Close by is Anders Franzén's Park, too.",
+   "src": [
+    "Henriksdalshamnen",
+    "Henriksdals reningsverk"
+   ],
+   "kids": {
+    "t": "Inne i berget finns långa tunnlar där vattnet blir rent. Kan du se skorstenen som sticker upp?",
+    "t_en": "Inside the hill are long tunnels where the water gets cleaned. Can you see the chimney sticking up?"
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Mannen som hittade Vasa",
+     "t": "Parken här invigdes 2014 och heter Anders Franzéns park, efter amatörarkeologen som hittade regalskeppet Vasa. Torget har fått namn efter Jan Inghe-Hagström, planarkitekten som ledde arbetet med den första planen för Hammarby sjöstad 1991.",
+     "src": "Henriksdalshamnen",
+     "h_en": "The man who found the Vasa",
+     "t_en": "The park here opened in 2014 and is named after Anders Franzén, the amateur archaeologist who found the royal warship Vasa. The square is named after Jan Inghe-Hagström, the city planner who led the work on the first plan for Hammarby Sjöstad in 1991."
+    },
+    {
+     "k": "Historia",
+     "h": "En fornborg på berget",
+     "t": "Uppe på Henriksdalsberget finns rester av en fornborg, troligen från 400- eller 500-talet. Den kan ha varit en del av försvaret av farleden in till Mälaren. Det mesta förstördes av stenbrytning och bygget av reningsverket, men en bit mur på ungefär 70 meter finns kvar. Här ligger också innerstadens högsta punkt, 57 meter över havet.",
+     "src": "Henriksdalsberget",
+     "h_en": "A hillfort on the hill",
+     "t_en": "On top of Henriksdalsberget are the remains of an ancient hillfort, probably from the 400s or 500s. It may have helped guard the waterway into Lake Mälaren. Most of it was destroyed by quarrying and by building the wastewater plant, but a stretch of wall about 70 metres long survives. This is also the highest point in Stockholm's inner city, 57 metres above sea level."
+    }
+   ]
+  },
+  {
+   "name": "Danviksklippan",
+   "lat": 59.31252,
+   "lon": 18.10383,
+   "story": "Titta upp på klippan. Där står nio höga punkthus med spetsiga tak. De har liknats vid blyertspennor. Husen byggdes 1940 till 1945 och ritades av Sven Backström och Leif Reinius. Under många år var de de enda bostäderna i hela stadsdelen. Vägen slingrar sig upp i en spiral, och husen blir högre ju högre upp du kommer. Mellan dem ligger en gemensam park, ett tidigt exempel på idén om hus i park. Vår promenad slutar här. Du har gått från slussen, förbi lampfabriken och vattenkonsten, längs kanalen och genom gamla Lugnet. Tack för att du gick med mig genom Hammarby sjöstad!",
+   "story_en": "Look up at the cliff. Nine tall tower blocks with pointed roofs stand on top. They've been compared to pencils. They were built between 1940 and 1945, designed by Sven Backström and Leif Reinius. For many years they were the only homes in the whole district. The road winds up in a spiral, and the buildings get taller the higher you go. Between them lies a shared park, an early example of the 'houses in a park' ideal. Our walk ends here. You've come from the lock, past the light bulb factory and the water art, along the canal and through old Lugnet. Thank you for walking with me through Hammarby Sjöstad!",
+   "src": [
+    "Danviksklippan"
+   ],
+   "kids": {
+    "t": "Räkna husen uppe på klippan. Ser de ut som blyertspennor tycker du?",
+    "t_en": "Count the buildings up on the cliff. Do you think they look like pencils?"
+   },
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "Kvarnen på klippan",
+     "t": "På 1770-talet lät färgaren Carl Gustaf Hoving bygga en väderkvarn av holländsk typ här uppe. Den hette Klippan och malde färg till hans färgeri. Kvarnen revs 1903. Här fanns också en friluftsteater, Klippans teater. Rester av både kvarnen och teatern finns kvar.",
+     "src": "Danviksklippan",
+     "h_en": "The mill on the cliff",
+     "t_en": "In the 1770s the dyer Carl Gustaf Hoving had a Dutch-style windmill built up here. It was called Klippan and ground pigments for his dye works. The mill was demolished in 1903. There was also an open-air theatre here, Klippans teater. Traces of both the mill and the theatre survive."
+    },
+    {
+     "k": "Natur",
+     "h": "Klippan som sprängdes",
+     "t": "Den västra delen av klippan sprängdes bort när Hammarbyleden byggdes. Där kvarnen en gång stod ligger nu Hammarby sjö. Den branta, sprängda bergväggen är i dag populär bland klättrare. Området hörde till Nacka fram till 1930 och hette Norra Hammarby ända till 1948.",
+     "src": "Danviksklippan",
+     "h_en": "The cliff that was blasted",
+     "t_en": "The western part of the cliff was blasted away when the Hammarby canal route was built. Where the mill once stood is now Hammarby Lake. The steep blasted rock face is popular with climbers today. The area belonged to Nacka until 1930 and was called Norra Hammarby right up until 1948."
+    }
+   ]
+  }
+ ],
+ "start": {
+  "name": "Hammarbyslussen",
+  "note": "Tunnelbana till Skanstull, sedan 5 minuters promenad"
+ }
+}

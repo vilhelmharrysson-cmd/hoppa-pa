@@ -1,0 +1,1015 @@
+{
+ "sthlm-industri": {
+  "1": {
+   "pts": [
+    {
+     "name": "Finnboda varv",
+     "lat": 59.31559,
+     "lon": 18.1245,
+     "story": "Titta ut över kajen. Där bostadshusen står i dag byggdes en gång stora fartyg. Varvet kom till på 1870-talet, när båtarna från Bergsunds varv vid Hornstull hade blivit för stora för slussen ut till Saltsjön. Första nybygget var tankfartyget Talmud 1882, och det sista, Nordic Link, sjösattes i juni 1981. Däremellan blev det 75 fartyg. Här tillverkades också brospannen till nya Lidingöbron. När varvet gick i konkurs 1991 såldes den stora flytdockan ända till Mexiko.",
+     "story_en": "Look out over the quay. Where the apartment blocks stand today, big ships were once built. The yard came about in the 1870s, when the ships from Bergsund's yard at Hornstull had grown too big for the lock out to the Baltic side. The first new build was the tanker Talmud in 1882, and the last, Nordic Link, was launched in June 1981. In between came 75 ships. The yard also made the bridge spans for the new Lidingö Bridge. When it went bankrupt in 1991, its huge floating dock was sold all the way to Mexico.",
+     "src": [
+      "Finnboda Varv",
+      "Finnboda"
+     ],
+     "kids": {
+      "t": "Här byggdes riktigt stora fartyg förr. Kan du se någon båt ute på vattnet just nu?",
+      "t_en": "Really big ships were built here once. Can you spot a boat out on the water right now?"
+     }
+    }
+   ]
+  },
+  "3": {
+   "pts": [
+    {
+     "name": "Dieselverkstaden",
+     "lat": 59.30553,
+     "lon": 18.12096,
+     "story": "Det stora tegelhuset framför dig är Dieselverkstaden. Titta på formen. Hallen från 1908 till 1909 är byggd som en basilika, med ett högt mittskepp och lägre sidoskepp, och taket når upp till femton meter. Men här var det motorer som stod i centrum. Ett svenskt bolag hade köpt Rudolf Diesels patent och byggt sin första verkstad här 1898. Ett eget spår ledde rakt in i fabriken, så motorerna kunde lastas direkt. Den sista motorn som byggdes här, 1951, skickades till Slite på Gotland.",
+     "story_en": "The big brick building in front of you is Dieselverkstaden, the Diesel Workshop. Look at its shape. The hall from 1908 to 1909 is built like a basilica, with a tall nave and lower aisles, and the roof rises to fifteen metres. But here engines were the centre of worship. A Swedish company had bought Rudolf Diesel's patent and built its first workshop here in 1898. A private rail spur ran straight into the factory, so engines could be loaded on the spot. The last engine built here, in 1951, was shipped to Slite on Gotland.",
+     "src": [
+      "Dieselverkstaden",
+      "Atlas Copco"
+     ],
+     "kids": {
+      "t": "Huset ser nästan ut som en kyrka, men här byggdes jättestora motorer. I dag finns bibliotek och klätterhall här inne.",
+      "t_en": "The building looks almost like a church, but giant engines were built here. Today there's a library and a climbing gym inside."
+     }
+    },
+    {
+     "name": "Provgruvan under Sickla",
+     "lat": 59.30472,
+     "lon": 18.12111,
+     "story": "Stanna en stund och tänk på vad som finns under dina fötter. Djupt under butikerna i Sickla ligger en riktig gruva. Den sprängdes ut 1938 för att testa bergborrar, och i dag har den ungefär tre kilometer tunnlar i två plan, 20 och 40 meter ner. Berget är Stockholmsgranit, så hårt att det passar perfekt för att pröva borrar och gruvmaskiner. Sedan 2018 är det företaget Epiroc som äger den. Gruvan har också blivit filmkuliss, bland annat för Joe Hill och flera Beckfilmer.",
+     "story_en": "Pause for a moment and think about what lies beneath your feet. Deep below the shops of Sickla is a real mine. It was blasted out in 1938 to test rock drills, and today it has about three kilometres of tunnels on two levels, 20 and 40 metres down. The rock is Stockholm granite, hard enough to be perfect for trying out drills and mining machines. Since 2018 it has belonged to the company Epiroc. The mine has also been used as a film set, for Joe Hill and several Beck films among others.",
+     "src": [
+      "Atlas Copcos provgruva",
+      "Sickla Köpkvarter"
+     ],
+     "kids": {
+      "t": "Under alla affärer här finns en hemlig gruva med långa tunnlar. Där provar man maskiner som borrar i berget.",
+      "t_en": "Under all the shops here is a secret mine with long tunnels. That's where they test machines that drill into rock."
+     }
+    }
+   ]
+  },
+  "6": {
+   "pts": [
+    {
+     "name": "Lumaparken",
+     "lat": 59.30471,
+     "lon": 18.09639,
+     "story": "Du står i Lumaparken, mitt i Hammarby sjöstad. För hundra år sedan var det här hamn och industri, med kranar, upplag och fabriker längs vattnet. Namnet Luma kommer från glödlampsfabriken som Kooperativa förbundet byggde här 1929 till 1930. Kooperationen ville utmana de stora lamptillverkarna i Europa, som höll uppe priserna, och Lumalampan blev ett billigare alternativ för vanligt folk. I dag bor här tusentals människor. Gå nu ner mot vattnet, så ser du fabriken.",
+     "story_en": "You're standing in Lumaparken, in the middle of Hammarby Sjöstad. A hundred years ago this was harbour and industry, with cranes, storage yards and factories along the water. The name Luma comes from the light bulb factory that the Swedish Cooperative Union built here in 1929 to 1930. The cooperative movement wanted to challenge Europe's big lamp makers, who kept prices high, and the Luma bulb became a cheaper option for ordinary people. Thousands of people live here now. Head down towards the water and you'll see the factory.",
+     "src": [
+      "Luma, Stockholm",
+      "Lumafabriken"
+     ],
+     "kids": {
+      "t": "Här tillverkades förr glödlampor. Hur många lampor kan du se omkring dig just nu?",
+      "t_en": "Light bulbs were made here long ago. How many lamps can you see around you right now?"
+     }
+    },
+    {
+     "name": "Lumakranen och fabriken",
+     "lat": 59.30594,
+     "lon": 18.0932,
+     "story": "Här vid vattnet står Lumakranen, en portalkran som fått stå kvar från tiden då Hammarby sjö var en livlig hamn. Bakom den ligger Lumafabriken. Den ritades av Artur von Schmalensee och Eskil Sundahl på Kooperativa förbundets arkitektkontor och räknas som en av Sveriges första fabriker i funktionalistisk stil. Fabriken lades ner 1977. I början av 2000-talet renoverades husen, och i dag finns här bibliotek, kontor och restaurang. Byggnaderna är k-märkta, så de långa fönsterbanden får stå kvar.",
+     "story_en": "Here by the water stands the Luma crane, a gantry crane kept from the days when Hammarby sjö was a busy harbour. Behind it is the Luma factory. It was designed by Artur von Schmalensee and Eskil Sundahl at the Cooperative Union's architecture office and is counted among Sweden's first functionalist factories. The factory closed in 1977. In the early 2000s the buildings were renovated, and today they hold a library, offices and a restaurant. They are listed, so the long bands of windows are here to stay.",
+     "src": [
+      "Lumafabriken",
+      "Luma, Stockholm"
+     ],
+     "kids": {
+      "t": "Kranen lyfte förr tunga lådor från båtarna. Hur hög tror du att den är?",
+      "t_en": "The crane once lifted heavy cargo off the ships. How tall do you think it is?"
+     }
+    }
+   ]
+  }
+ },
+ "sthlm-arkitektur": {
+  "0": {
+   "walk": "Starta vid Odenplan och gå förbi Gustaf Vasa kyrka längs Odengatan till Stadsbiblioteket vid Sveavägen (ca 8 min). Asplunds bibliotek med sin runda rotunda är stängt för renovering sedan 2024, men huset kan du se utifrån. Gå sedan tillbaka till Odenplan.",
+   "walk_en": "Start at Odenplan and walk past Gustaf Vasa Church along Odengatan to the City Library on Sveavägen (about 8 min). Asplund's library with its round rotunda has been closed for renovation since 2024, but you can see the building from outside. Then walk back to Odenplan.",
+   "pts": [
+    {
+     "name": "Gustaf Vasa kyrka",
+     "lat": 59.34258,
+     "lon": 18.04825,
+     "story": "Titta på den stora kyrkan med kupolen. Det är Gustaf Vasa kyrka från 1906. Platsen har en grönare historia. Strax söder om kyrkan anlade Peter Jonas Bergius en botanisk trädgård 1759, Bergielund. Långt senare, 1885, flyttades den norrut till Frescati och blev Bergianska trädgården. Torget har också varit filmkuliss. I Bo Widerbergs Mannen på taket från 1976 störtar en helikopter rakt ner på Odenplan. Och en kuriositet: Odenplan har inga egna gatuadresser alls.",
+     "story_en": "Look at the big church with the dome. That's Gustaf Vasa Church, from 1906. The spot has a greener past. Just south of the church, Peter Jonas Bergius laid out a botanical garden in 1759, called Bergielund. Much later, in 1885, it moved north to Frescati and became the Bergius Botanic Garden. The square has been a film set too. In Bo Widerberg's The Man on the Roof from 1976, a helicopter crashes right down onto Odenplan. And a curiosity: Odenplan has no street addresses of its own at all.",
+     "src": [
+      "Gustaf Vasa kyrka",
+      "Odenplan",
+      "Bergianska trädgården"
+     ],
+     "kids": {
+      "t": "Titta upp på den stora kupolen. Den är över sextio meter hög!",
+      "t_en": "Look up at the big dome. It's more than sixty metres high!"
+     }
+    },
+    {
+     "name": "Stadsbiblioteket",
+     "lat": 59.34333,
+     "lon": 18.05472,
+     "story": "Här ligger Stadsbiblioteket, Gunnar Asplunds berömda hus från 1928. Dörrarna är stängda just nu. Sedan 2024 renoveras biblioteket, så att det ska klara dagens krav på säkerhet och tillgänglighet. Samtidigt byts installationer som snart är hundra år gamla, medan Asplunds egna detaljer sparas. Gå gärna runt huset. Asplund ritade inte bara biblioteket, han planerade också parken intill. När renoveringen är klar ska omkring 400 000 böcker åter stå runt den runda salen.",
+     "story_en": "Here is the City Library, Gunnar Asplund's famous building from 1928. The doors are closed for now. Since 2024 the library has been under renovation, to meet today's standards for safety and accessibility. At the same time, systems that are almost a hundred years old are being replaced, while Asplund's own details are kept. Do walk around the building. Asplund didn't just design the library, he also planned the park next to it. When the work is done, around 400,000 books will once again line the round hall.",
+     "src": [
+      "Stockholms stadsbibliotek",
+      "Gunnar Asplund"
+     ],
+     "kids": {
+      "t": "Biblioteket har en jättestor rund sal full av böcker. Just nu lagas huset, men snart får alla gå in igen.",
+      "t_en": "The library has a huge round room full of books. The building is being repaired right now, but soon everyone can go in again."
+     }
+    }
+   ]
+  },
+  "3": {
+   "walk": "Gå in på Borgargården och ner till Stadshusträdgården vid Riddarfjärden (2 min). Stadshuset invigdes 1923 och här hålls Nobelbanketten i Blå hallen. Tornet är stängt för renovering och väntas öppna igen 2029, men från trädgården ser du ut över Riddarfjärden och Gamla stan.",
+   "walk_en": "Walk into the Civic Court and down to the City Hall garden by Riddarfjärden (2 min). City Hall was inaugurated in 1923, and the Nobel banquet is held here in the Blue Hall. The tower is closed for renovation and is expected to reopen in 2029, but from the garden you look out over Riddarfjärden and the Old Town.",
+   "pts": [
+    {
+     "name": "Borgargården",
+     "lat": 59.32753,
+     "lon": 18.0552,
+     "story": "Du står på Borgargården, Stadshusets stora gård. Ragnar Östberg tänkte sig den som ett torg under bar himmel, och genom valvbågarna mot vattnet glimmar Riddarfjärden. Inomhus väntar Gyllene salen, där väggarna är täckta av drygt 18 miljoner små bitar av glas och guld. Konstnären Einar Forseth skapade mosaiken, och på kortväggen tronar Mälardrottningen, Stockholm i mänsklig form. Här hålls varje år festen efter Nobelbanketten. Salarna kan du bara se på en guidad visning.",
+     "story_en": "You're standing in the Civic Court, City Hall's great courtyard. Ragnar Östberg imagined it as an open-air square, and through the arches towards the water you catch the glitter of Riddarfjärden. Indoors is the Golden Hall, its walls covered with more than 18 million tiny pieces of glass and gold. The artist Einar Forseth created the mosaic, and on the end wall sits the Queen of Lake Mälaren, Stockholm in human form. Every year the ball after the Nobel banquet is held here. You can only see the halls on a guided tour.",
+     "src": [
+      "Stockholms stadshus",
+      "Gyllene salen",
+      "Einar Forseth"
+     ],
+     "kids": {
+      "t": "Inne i huset finns en sal som glittrar av guld. Den är gjord av miljontals små bitar, som ett jättepussel.",
+      "t_en": "Inside is a hall that sparkles with gold. It's made of millions of tiny pieces, like a giant puzzle."
+     }
+    },
+    {
+     "name": "Stadshustornet",
+     "lat": 59.32745,
+     "lon": 18.05566,
+     "story": "Titta upp mot tornet. Det är 106 meter högt, och 365 trappsteg leder ända upp till de tre kronorna. Just nu får du inte gå upp. Tornet är stängt för en stor renovering, och enligt Stadshuset väntas det öppna igen 2029. Men utsikten härifrån trädgården är gratis. Rakt ut över vattnet ligger Riddarholmen med sin gamla kyrka, och bakom den Gamla stan. Längre bort till höger reser sig Söders branta höjder.",
+     "story_en": "Look up at the tower. It's 106 metres high, and 365 steps lead all the way up to the three crowns. You can't climb it right now. The tower is closed for a major renovation, and City Hall expects it to reopen in 2029. But the view from the garden here is free. Straight out across the water is Riddarholmen with its old church, and behind it the Old Town. Further off to the right rise the steep heights of Södermalm.",
+     "src": [
+      "Stockholms stadshus"
+     ],
+     "kids": {
+      "t": "Tornet har 365 trappsteg, ett för varje dag på året! Hur många steg tar du till vattnet?",
+      "t_en": "The tower has 365 steps, one for every day of the year! How many steps does it take you to reach the water?"
+     }
+    }
+   ]
+  },
+  "6": {
+   "walk": "Gå till Bofills båge och Fatbursparken (2 min), där Fatburssjön låg innan den fylldes igen. Den halvcirkelformade byggnaden ritades av den spanske arkitekten Ricardo Bofill och stod klar 1992. Gå sedan västerut förbi Södra station till hållplatsen för buss 4 (ca 8 min).",
+   "walk_en": "Walk to Bofill's Arch and Fatbursparken (2 min), where the lake Fatburssjön lay before it was filled in. The semicircular building was designed by the Spanish architect Ricardo Bofill and completed in 1992. Then walk west past Södra station to the stop for bus 4 (about 8 min).",
+   "pts": [
+    {
+     "name": "Bofills båge",
+     "lat": 59.31421,
+     "lon": 18.06835,
+     "story": "Titta på den väldiga halvcirkeln av hus. Det är Bofills båge, ritad av den spanske arkitekten Ricardo Bofill och hans kontor Taller de Arquitectura. Bygget började 1989 och stod klart 1992. Här finns omkring 300 lägenheter, och fasaden leker med klassiska former, fast i en enklare och stramare nordisk tappning. Få hus i Stockholm har väckt så mycket debatt. Vissa tycker att det är storslaget, andra att det ser ut som en kuliss. Vad tycker du?",
+     "story_en": "Look at the huge semicircle of buildings. This is Bofill's Arch, designed by the Spanish architect Ricardo Bofill and his practice Taller de Arquitectura. Construction began in 1989 and was finished in 1992. There are about 300 apartments here, and the facade plays with classical forms, though in a simpler, more austere Nordic version. Few buildings in Stockholm have stirred so much debate. Some find it magnificent, others think it looks like a stage set. What do you think?",
+     "src": [
+      "Bofills båge",
+      "Ricardo Bofill"
+     ],
+     "kids": {
+      "t": "Huset är böjt som en jättestor halvmåne. Kan du se var bågen börjar och slutar?",
+      "t_en": "The building curves like a giant half moon. Can you see where the curve begins and ends?"
+     }
+    },
+    {
+     "name": "Fatbursparken",
+     "lat": 59.31456,
+     "lon": 18.0683,
+     "story": "Du står i Fatbursparken, som anlades mellan 1991 och 1998. Här låg förr Fatburssjön, en grund sjö mitt på Söder. Under 1800-talet fylldes den igen, och på marken växte en stor bangård fram. År 1979 köpte Stockholms stad området av Statens Järnvägar för att bygga bostäder. Det blev en stadsdel med ett eget litet trick. Här byggdes för första gången i Sverige bostadshus ovanpå en vanlig järnväg, och husen vilar på gummikuddar för att det ska vara tyst.",
+     "story_en": "You're in Fatbursparken, laid out between 1991 and 1998. A shallow lake, Fatburssjön, once lay here in the middle of Södermalm. During the 1800s it was filled in, and a large rail yard grew up on the land. In 1979 the City of Stockholm bought the area from the state railways to build homes. The result has a clever trick. This was the first place in Sweden where apartment blocks were built on top of an ordinary railway, and the buildings rest on rubber cushions to keep things quiet.",
+     "src": [
+      "Fatbursparken",
+      "Södra stationsområdet",
+      "Stockholms södra station"
+     ],
+     "kids": {
+      "t": "Här fanns en sjö för länge sedan. Nu är det en park där du kan springa och leka.",
+      "t_en": "There was a lake here long ago. Now it's a park where you can run and play."
+     }
+    },
+    {
+     "name": "Södra station",
+     "lat": 59.31369,
+     "lon": 18.06245,
+     "story": "Här ligger Södra station. Den öppnade 1860 som Stockholms allra första järnvägsstation, då som slutstation för Västra stambanan. I nio år var den huvudstadens viktigaste station, tills Centralstationen invigdes 1871. År 1926 fick den ett nytt stationshus, ritat av Folke Zetterwall, som vilade på höga betongpelare över spåren och hade ett litet kafé på en terrass. I dag stannar pendeltågen här under marken. Fortsätt västerut längs gatan.",
+     "story_en": "Here is Södra station. It opened in 1860 as Stockholm's very first railway station, the terminus of the Western Main Line. For nine years it was the capital's most important station, until the Central Station opened in 1871. In 1926 it got a new station building, designed by Folke Zetterwall, which stood on tall concrete pillars above the tracks and had a little café on a terrace. Today the commuter trains call here, underground. Carry on west along the street.",
+     "src": [
+      "Stockholms södra station"
+     ],
+     "kids": {
+      "t": "Det här var Stockholms allra första tågstation. Tänk dig ångande lok här för länge sedan!",
+      "t_en": "This was Stockholm's very first train station. Imagine steaming locomotives here long ago!"
+     }
+    }
+   ]
+  },
+  "10": {
+   "walk": "Kliv av och gå en kort runda bland stjärnhusen och Terrasshuset i Gröndal (ca 8 min). Här byggdes Sveriges första stjärnhus, ritade av Sven Backström och Leif Reinius, och husen har blivit internationellt kända.",
+   "walk_en": "Get off and take a short loop among the star-shaped houses and the Terrace House in Gröndal (about 8 min). Sweden's first star houses were built here, designed by Sven Backström and Leif Reinius, and they have become internationally known.",
+   "pts": [
+    {
+     "name": "Stjärnhusen",
+     "lat": 59.31688,
+     "lon": 18.01009,
+     "story": "Titta på husen med tre flyglar som strålar ut från ett trapphus i mitten. Det är stjärnhusen. Flyglarna vinklas så att lägenheterna får ljus från flera håll och en egen utsikt, samtidigt som husen kan stå tätt utan att kännas trånga. De första byggdes 1944 till 1946 av byggmästaren Olle Engkvist, och fler kom 1958 till 1962. Området är av riksintresse för kulturmiljövården. Gå gärna in mellan husen och se hur gårdarna bildar små, skyddade rum.",
+     "story_en": "Look at the buildings with three wings radiating from a stairwell in the middle. These are the star houses. The wings are angled so that each flat gets light from several directions and a view of its own, while the houses can stand close together without feeling cramped. The first were built in 1944 to 1946 by the master builder Olle Engkvist, and more followed in 1958 to 1962. The area is of national interest for cultural heritage. Wander in between the houses and see how the yards form small, sheltered rooms.",
+     "src": [
+      "Stjärnhusen, Gröndal",
+      "Gröndal"
+     ],
+     "kids": {
+      "t": "Ser du att husen ser ut som stjärnor med tre uddar? Försök hitta mitten av en stjärna.",
+      "t_en": "Can you see that the houses look like stars with three points? Try to find the middle of one star."
+     }
+    },
+    {
+     "name": "Terrasshuset",
+     "lat": 59.31556,
+     "lon": 18.00833,
+     "story": "Här på Gröndalsvägen 48 till 56 ligger Terrasshuset. Det byggdes 1949 till 1951, också av Olle Engkvist och arkitekterna Sven Backström och Leif Reinius, och var det första terrasshuset i Sverige. Huset följer sluttningen i avsatser, som terrasser. Stadsmuseet har blåmärkt det, vilket betyder att det anses ha synnerligen höga kulturhistoriska värden. Samma arkitekter ritade några år senare stora delar av Vällingby centrum, en annan milstolpe i svensk stadsbyggnad.",
+     "story_en": "Here at Gröndalsvägen 48 to 56 stands the Terrace House. It was built in 1949 to 1951, again by Olle Engkvist with the architects Sven Backström and Leif Reinius, and was the first terraced building in Sweden. It follows the slope in steps, like terraces. The City Museum has given it its highest rating, meaning it is considered of exceptional cultural and historical value. A few years later the same architects designed much of Vällingby centre, another milestone in Swedish town planning.",
+     "src": [
+      "Terrasshuset, Gröndal",
+      "Sven Backström"
+     ],
+     "kids": {
+      "t": "Huset går i trappsteg nerför backen. Hur många steg kan du räkna?",
+      "t_en": "The building steps down the hill like a staircase. How many steps can you count?"
+     }
+    }
+   ]
+  }
+ },
+ "sthlm-musik-film": {
+  "1": {
+   "pts": [
+    {
+     "name": "Kafé 44",
+     "lat": 59.31594,
+     "lon": 18.08282,
+     "story": "Här på Tjärhovsgatan 46 ligger Kafé 44, i folkmun fyrtiofyran. Kaféet drivs helt ideellt och har en egen boklåda. Sedan 1990 är det också en scen, och på den lilla ytan har bland andra Kent, The Hives, Thåström och Latin Kings spelat. Punkbandet Charta 77 brukar ha sin julspelning här den 22 december. Den som startade konserterna, Tompa Eken, bakade bullar till varje spelning ända tills han gick i pension 2018. Lyssna, kanske hör du någon som provspelar.",
+     "story_en": "Here at Tjärhovsgatan 46 is Kafé 44, known locally as the Forty-Four. The café is run entirely by volunteers and has its own bookshop. Since 1990 it has also been a stage, and on its small floor Kent, The Hives, Thåström and Latin Kings, among others, have played. The punk band Charta 77 usually play their Christmas gig here on 22 December. The man who started the concerts, Tompa Eken, baked buns for every single gig until he retired in 2018. Listen, maybe someone is doing a soundcheck.",
+     "src": [
+      "Kafé 44"
+     ],
+     "kids": {
+      "t": "Här spelar band ofta konserter. Vilken låt skulle du vilja höra?",
+      "t_en": "Bands often play concerts here. Which song would you like to hear?"
+     }
+    },
+    {
+     "name": "Cornelisparken",
+     "lat": 59.3175,
+     "lon": 18.08206,
+     "story": "Här är Cornelisparken, tillägnad Cornelis Vreeswijk. Han föddes i Nederländerna 1937 och kom till Sverige som tolvåring. Med sin mörka röst och sina visor om kärlek, utanförskap och Stockholm blev han en av landets mest älskade trubadurer. Parken invigdes den 21 juni 2000, efter ett beslut i kommunfullmäktige. Titta efter bronsstatyn. Den gjordes av skulptören Bitte Jonason Åkerlund och har stått här sedan 2007. Strax intill ligger Glasbruksklippan.",
+     "story_en": "This is Cornelisparken, dedicated to Cornelis Vreeswijk. He was born in the Netherlands in 1937 and came to Sweden at the age of twelve. With his dark voice and his songs about love, outsiders and Stockholm, he became one of the country's best-loved troubadours. The park was opened on 21 June 2000, after a decision by the city council. Look for the bronze statue. It was made by the sculptor Bitte Jonason Åkerlund and has stood here since 2007. Glasbruksklippan is just next to it.",
+     "src": [
+      "Cornelisparken",
+      "Cornelis Vreeswijk"
+     ],
+     "kids": {
+      "t": "Statyn föreställer en man som sjöng visor. Kan du hitta honom i parken?",
+      "t_en": "The statue shows a man who sang songs. Can you find him in the park?"
+     }
+    }
+   ]
+  },
+  "3": {
+   "pts": [
+    {
+     "name": "Tors fiske",
+     "lat": 59.3182,
+     "lon": 18.06288,
+     "story": "Gå fram till fontänen mitt på torget. Det är Tors fiske, gjord av Anders Wissler och rest 1903. Titta noga. Tor har just fått Midgårdsormen på kroken och lyfter hammaren Mjölner för att slå till. På sidorna sprutar två urtidsödlor vatten. I parkens södra ände står två statyer till, Tjusningen och Snöklockan, kopior efter Per Hasselberg. Snöklockan var den första skulpturen i Stockholm som restes bara för att vara vacker, inte för att hedra en person.",
+     "story_en": "Walk up to the fountain in the middle of the square. It's Thor's Fishing, by Anders Wissler, put up in 1903. Look closely. Thor has just hooked the Midgard Serpent and raises his hammer Mjölnir to strike. On the sides, two prehistoric lizards spout water. At the south end of the park are two more statues, Enchantment and The Snowdrop, copies after Per Hasselberg. The Snowdrop was the first sculpture in Stockholm put up purely to be beautiful, not to honour a person.",
+     "src": [
+      "Tors fiske",
+      "Mariatorget"
+     ],
+     "kids": {
+      "t": "Tor har fångat en jättestor orm på sitt fiskespö. Kan du se ormen i fontänen?",
+      "t_en": "Thor has caught a giant serpent on his fishing line. Can you spot the serpent in the fountain?"
+     }
+    },
+    {
+     "name": "Hotel Rival",
+     "lat": 59.31823,
+     "lon": 18.06377,
+     "story": "Huset vid torgets östra sida är Rival. Biografen invigdes 1937 med en prolog av revykungen Karl Gerhard och hade då 1 218 platser. Sedan 2003 är huset hotell, ägt av Abbas Benny Andersson, och salongen används fortfarande. Den 4 juli 2008 hade filmen Mamma Mia! Sverigepremiär här. Huset gömmer också en spionhistoria. Från hösten 1944 sorterade och mikrofilmade finländsk underrättelsepersonal hemligt material i källarbaren. Operationen kallades Stella Polaris.",
+     "story_en": "The building on the east side of the square is the Rival. The cinema opened in 1937 with a prologue by the revue king Karl Gerhard and had 1,218 seats at the time. Since 2003 the building has been a hotel, owned by ABBA's Benny Andersson, and the auditorium is still in use. On 4 July 2008 the film Mamma Mia! had its Swedish premiere here. The house also hides a spy story. From autumn 1944, Finnish intelligence staff sorted and microfilmed secret material in the basement bar. The operation was called Stella Polaris.",
+     "src": [
+      "Hotel Rival"
+     ],
+     "kids": {
+      "t": "I det här huset finns en biograf. Vilken film skulle du vilja se?",
+      "t_en": "There's a cinema in this building. What film would you like to see?"
+     }
+    }
+   ]
+  },
+  "5": {
+   "pts": [
+    {
+     "name": "Bysis",
+     "lat": 59.31823,
+     "lon": 18.05461,
+     "story": "Det gamla huset här kallas Bysis. När det inte längre var häkte för skuldsatta fick det många nya liv. Det har varit epidemisjukhus, desinfektionsanstalt, tryckeri och lokal för hemslöjd. Från slutet av 1960-talet höll Stockholms schackförbund till här, och 1970 flyttade Måleriyrkets museum in. Själva bysättningen avskaffades helt 1879. Från torget intill leder en trappa upp till den lilla parken Bysistäppan, en grön plätt ovanför Hornsgatan.",
+     "story_en": "The old building here is called Bysis. Once it stopped being a jail for debtors, it had many new lives. It has been an epidemic hospital, a disinfection station, a printing works and a crafts workshop. From the late 1960s the Stockholm Chess Federation was based here, and in 1970 a museum of the painting trade moved in. Imprisonment for debt was abolished altogether in 1879. From the square next door, steps lead up to the little park Bysistäppan, a green patch above Hornsgatan.",
+     "src": [
+      "Stockholms Bysättningshäkte",
+      "Bysistorget"
+     ],
+     "kids": {
+      "t": "Här fick folk som inte kunde betala sina skulder sitta inlåsta förr. Nu är det ett museum.",
+      "t_en": "Long ago, people who couldn't pay their debts were locked up here. Now it's a museum."
+     }
+    },
+    {
+     "name": "Ingridstudion",
+     "lat": 59.31841,
+     "lon": 18.05597,
+     "story": "På Bysistorget låg från 1933 biografen Rixi. Den stängde i maj 1971, och samma år blev salongen musikstudio. På 1970-talet var den en riktig dansbandsfabrik, där Vikingarna spelade in Kramgoa låtar. I december 1975 lade trummisen Roger Palm ett hi-hat-pålägg till Abbas Dancing Queen här. Sedan 2011 heter studion Ingrid, efter Ingrid Bergman och lokalens tid som biograf. När Stadsmuseet dokumenterade den 2019 stod de röda biostolarna i sammet fortfarande kvar.",
+     "story_en": "From 1933 the cinema Rixi stood on Bysistorget. It closed in May 1971, and that same year the auditorium became a recording studio. In the 1970s it was a real dance-band factory, where Vikingarna recorded their Kramgoa låtar albums. In December 1975 the drummer Roger Palm added a hi-hat overdub to ABBA's Dancing Queen here. Since 2011 the studio has been called Ingrid, after Ingrid Bergman and the room's past as a cinema. When the City Museum documented it in 2019, the red velvet cinema seats were still there.",
+     "src": [
+      "Ingridstudion",
+      "Rixi (biograf)"
+     ],
+     "kids": {
+      "t": "Här inne spelades en bit av Dancing Queen in. Kan du nynna på den?",
+      "t_en": "Part of Dancing Queen was recorded in here. Can you hum it?"
+     }
+    }
+   ]
+  },
+  "8": {
+   "pts": [
+    {
+     "name": "Soundtrade Studios",
+     "lat": 59.36469,
+     "lon": 18.00842,
+     "story": "Här på Råsundavägen 45 ligger Soundtrade Studios. Huset var först biografen Savoy, med 363 platser. När den stängde i mitten av 1960-talet blev salongen replokal åt popgruppen Hep Stars. Biografens gamla dricksvattenfontän står fortfarande kvar i entrén. Abba spelade in Take a Chance on Me här, och den 21 juni 1977 filmades gruppen i studion när de framförde Thank You for the Music till Abba – the Movie. Enligt tidskriften Studio sjöng Joey Tempest in Europes The Final Countdown här.",
+     "story_en": "Here at Råsundavägen 45 is Soundtrade Studios. The building started out as the Savoy cinema, with 363 seats. When it closed in the mid-1960s, the auditorium became the rehearsal room of the pop group Hep Stars. The cinema's old drinking fountain still stands in the entrance. ABBA recorded Take a Chance on Me here, and on 21 June 1977 the group was filmed in the studio performing Thank You for the Music for ABBA: The Movie. According to the magazine Studio, Joey Tempest sang Europe's The Final Countdown here.",
+     "src": [
+      "Soundtrade Studios"
+     ],
+     "kids": {
+      "t": "Abba spelade in låtar här inne. Vilken Abba-låt kan du?",
+      "t_en": "ABBA recorded songs in here. Which ABBA song do you know?"
+     }
+    }
+   ]
+  },
+  "10": {
+   "pts": [
+    {
+     "name": "Filmstadens port",
+     "lat": 59.36671,
+     "lon": 17.98265,
+     "story": "Här vid infarten till Filmstaden står smidesportalen, i original och ett välkänt motiv från gamla SF-filmer. Filmstaden byggdes 1919 till 1920 på mark där det tidigare legat en strutsfarm. På den tiden var strutsplymer högsta mode i damernas hattar. Platsen valdes för lugnets skull, långt från stadens larm, och studion blev till ytan en av Europas största. I den lilla portvaktsstugan finns i dag ett kafé i 1920-talsstil. Gå in genom porten och se dig om.",
+     "story_en": "Here at the entrance to Filmstaden stands the wrought-iron gateway, the original, and a familiar sight from old SF films. Filmstaden was built in 1919 to 1920 on land that had been an ostrich farm. Back then, ostrich plumes were the height of fashion in ladies' hats. The site was chosen for its calm, far from the noise of the city, and by area the studio became one of the largest in Europe. The little gatekeeper's lodge now holds a café in 1920s style. Walk in through the gate and look around.",
+     "src": [
+      "Filmstaden, Råsunda"
+     ],
+     "kids": {
+      "t": "Här fanns förr en farm med strutsar! Sedan byggde man filmstudior i stället.",
+      "t_en": "There used to be an ostrich farm here! Then they built film studios instead."
+     }
+    },
+    {
+     "name": "Gamla Filmstaden",
+     "lat": 59.36799,
+     "lon": 17.98126,
+     "story": "Nu är du inne bland de gamla ateljéerna. Första filmen spelades in redan sommaren 1920, innan allt var färdigt: Victor Sjöströms Körkarlen. Här gjordes också 1929 den första svenska ljudfilmen, Säg det i toner. Ingmar Bergman spelade in stora delar av Det sjunde inseglet här på bara 35 dagar. När häxbålet skulle filmas tittade många barn på från höghusen intill. Man försökte hålla husen utanför bild, men i ett par scener syns ändå reflexer från fönstren.",
+     "story_en": "Now you're among the old studio buildings. The first film was shot as early as summer 1920, before everything was finished: Victor Sjöström's The Phantom Carriage. In 1929 the first Swedish sound film, Säg det i toner, was also made here. Ingmar Bergman shot much of The Seventh Seal here in just 35 days. When the witch-burning scene was filmed, lots of children watched from the tall buildings nearby. The crew tried to keep the buildings out of shot, but in a couple of scenes you can still see reflections from their windows.",
+     "src": [
+      "Filmstaden, Råsunda",
+      "Det sjunde inseglet"
+     ],
+     "kids": {
+      "t": "Här gjordes massor av filmer. Om du fick göra en film, vad skulle den handla om?",
+      "t_en": "Lots of films were made here. If you could make a film, what would it be about?"
+     }
+    }
+   ]
+  }
+ },
+ "sthlm-natur-vatten": {
+  "1": {
+   "pts": [
+    {
+     "name": "Blockhusudden",
+     "lat": 59.3211,
+     "lon": 18.1522,
+     "story": "Välkommen till Blockhusudden, Djurgårdens östligaste udde. På medeltiden var det här en ö, helt omfluten av vatten. Sundet gick ungefär där Thielska galleriets parkering ligger i dag, men landhöjningen efter istiden gjorde holmen till en udde. Titta ut i farleden. Den lilla fyren där ute har en plats i uppfinnaren Gustaf Daléns historia. Den fick hans solventil 1912, som tände lågan när det mörknade och släckte den i gryningen. I dag lyser fyren med el.",
+     "story_en": "Welcome to Blockhusudden, the easternmost point of Djurgården. In the Middle Ages this was an island, surrounded by water. The channel ran roughly where the Thiel Gallery's car park is today, but the land rising after the Ice Age turned the islet into a headland. Look out at the shipping lane. The little lighthouse out there has a place in the story of the inventor Gustaf Dalén. In 1912 it got his sun valve, which lit the flame when darkness fell and put it out at dawn. Today the light runs on electricity.",
+     "src": [
+      "Blockhusudden",
+      "Blockhusudden (fyr)",
+      "Gustaf Dalén"
+     ],
+     "kids": {
+      "t": "Ser du den lilla fyren i vattnet? Den visar båtarna vägen när det är mörkt.",
+      "t_en": "Can you see the little lighthouse in the water? It shows the boats the way when it's dark."
+     }
+    },
+    {
+     "name": "Thielska galleriet",
+     "lat": 59.3223,
+     "lon": 18.14863,
+     "story": "Det vita huset med de förgyllda kloten är Villa Eolskulle, i dag Thielska galleriet. Bankiren Ernest Thiel ville först bygga nära prins Eugens Waldemarsudde, men efter kunglig protest fick han en tomt här längre ut. Namnet kommer från Aeolus, vindarnas gud. I tornrummet ligger en kopia av filosofen Nietzsches dödsmask, för Thiel beundrade honom. När Thiels pengar tog slut köpte staten samlingen 1924, och köpet betalades inte med skattepengar, utan med ett särskilt lotteri.",
+     "story_en": "The white house with the gilded spheres is Villa Eolskulle, now the Thiel Gallery. The banker Ernest Thiel first wanted to build near Prince Eugen's Waldemarsudde, but after a royal protest he got a plot further out, here. The name comes from Aeolus, god of the winds. In the tower room lies a copy of the philosopher Nietzsche's death mask, because Thiel admired him. When Thiel's money ran out, the state bought the collection in 1924, and it wasn't paid for with taxes but with a special lottery.",
+     "src": [
+      "Thielska galleriet",
+      "Villa Eolskulle",
+      "Ernest Thiel"
+     ],
+     "kids": {
+      "t": "Huset är uppkallat efter vindarnas gud. Känner du hur det blåser här uppe?",
+      "t_en": "The house is named after the god of the winds. Can you feel the wind up here?"
+     }
+    },
+    {
+     "name": "Gravitational Ripples",
+     "lat": 59.32344,
+     "lon": 18.1468,
+     "story": "Gå lugnt in bland de låga, gräsklädda vallarna. Det här är Sveriges minnesplats för offren i tsunamikatastrofen vid Indiska oceanen på annandag jul 2004, då 543 svenskar omkom. Minnesmärket heter Gravitational Ripples och är gjort av den danska konstnären Lea Porsager. Vallarna bildar en spiral inspirerad av gravitationsvågor, krusningar i rymden som Albert Einstein förutsade 1916. Det invigdes den 5 juni 2018. Ta gärna en stund i stillhet här.",
+     "story_en": "Walk quietly in among the low, grassy mounds. This is Sweden's memorial to the victims of the Indian Ocean tsunami on Boxing Day 2004, in which 543 Swedes died. The memorial is called Gravitational Ripples and was made by the Danish artist Lea Porsager. The mounds form a spiral inspired by gravitational waves, ripples in space that Albert Einstein predicted in 1916. It was inaugurated on 5 June 2018. Take a quiet moment here if you like.",
+     "src": [
+      "Minnesmärke över tsunamikatastrofen 2004"
+     ],
+     "kids": {
+      "t": "Det här är en lugn plats där man minns människor. Gå sakta och prata tyst.",
+      "t_en": "This is a calm place for remembering people. Walk slowly and talk quietly."
+     }
+    }
+   ]
+  },
+  "3": {
+   "pts": [
+    {
+     "name": "Liljevalchs konsthall",
+     "lat": 59.32552,
+     "lon": 18.09608,
+     "story": "Det ljusröda huset är Liljevalchs konsthall. I tävlingsförslaget skulle fasaderna faktiskt vara ljusgröna, men det blev rött med vita detaljer. Sedan 1921 hålls här varje vår Vårsalongen. Vem som helst får skicka in sina verk, och en jury väljer ut vad som ska hänga, så här har många okända konstnärer fått visa sig för första gången. År 2021 fick konsthallen en stor tillbyggnad, Liljevalchs plus. Huset räknas till den moderna arkitekturens genombrott i Sverige.",
+     "story_en": "The pale red building is Liljevalchs art gallery. In the competition entry the facades were actually meant to be pale green, but it ended up red with white details. Every spring since 1921 the Spring Salon has been held here. Anyone can submit their work, and a jury chooses what gets hung, so many unknown artists have shown their work here for the first time. In 2021 the gallery got a large extension, Liljevalchs+. The building is counted among the breakthroughs of modern architecture in Sweden.",
+     "src": [
+      "Liljevalchs konsthall"
+     ],
+     "kids": {
+      "t": "Här får vem som helst skicka in sin konst. Vad skulle du vilja måla?",
+      "t_en": "Anyone can send in their art here. What would you like to paint?"
+     }
+    },
+    {
+     "name": "Allmänna gränd",
+     "lat": 59.32404,
+     "lon": 18.09455,
+     "story": "Här vid bryggan i slutet av Allmänna gränd går Djurgårdsfärjan över vattnet. Men långt innan ångbåtarna kom var det ofta kvinnor som rodde stockholmarna över. De kallades roddarmadammer och var organiserade i roddarlag. På 1750-talet fick de konkurrens av dalkullor från Dalarna, som rodde så kallade kullbåtar, och de gamla roddarlagen klagade över nykomlingarna. Till slut tog ångbåtarna över. Titta ut över vattnet och tänk dig årorna som plaskar.",
+     "story_en": "Here at the pier at the end of Allmänna gränd, the Djurgården ferry crosses the water. But long before the steamboats came, it was often women who rowed Stockholmers across. They were called rowing madams and were organised in rowing guilds. In the 1750s they got competition from women from Dalarna, who rowed so-called kulla boats, and the old guilds complained about the newcomers. In the end the steamboats took over. Look out over the water and imagine the splash of the oars.",
+     "src": [
+      "Allmänna gränd",
+      "Roddarmadam",
+      "Djurgårdsfärjan"
+     ],
+     "kids": {
+      "t": "Förr rodde kvinnor folk över vattnet här. Hur många årtag tror du att det tog?",
+      "t_en": "Long ago, women rowed people across the water here. How many strokes do you think it took?"
+     }
+    }
+   ]
+  },
+  "6": {
+   "walk": "Gå till Hellasgården och Källtorpssjön (3 min). Här startar Källtorpssjön runt, en fem kilometer lång led markerad med gula prickar. Vill du ta en kortare runda följer du leden längs stranden till Stengärdet och går tillbaka samma väg (ca 25 min).",
+   "walk_en": "Walk to Hellasgården and the lake Källtorpssjön (3 min). This is the start of the Källtorpssjön loop, a five-kilometre trail marked with yellow dots. For a shorter outing, follow the trail along the shore to Stengärdet and come back the same way (about 25 min).",
+   "pts": [
+    {
+     "name": "Hellasgården",
+     "lat": 59.2898,
+     "lon": 18.1608,
+     "story": "Välkommen till Hellasgården, mitt i Nackareservatet. Namnet kommer från idrottsföreningen Hellas, som prästen Ernst Klefbeck startade 1899. Här vid sjön spelades både fotboll och vattenpolo. Det stora huset, Storstugan, byggdes av klubbens egna medlemmar och invigdes 1945. Marken är gammal. Stensättningar och gravar från järnåldern visar att det har funnits en by här för länge sedan, och skyltar i området berättar om boplatserna.",
+     "story_en": "Welcome to Hellasgården, in the middle of the Nacka nature reserve. The name comes from the sports club Hellas, which the clergyman Ernst Klefbeck founded in 1899. Football and even water polo were played here by the lake. The big building, Storstugan, was built by the club's own members and opened in 1945. The ground is ancient. Stone settings and Iron Age graves show that a village stood here long ago, and signs around the area tell you about the settlements.",
+     "src": [
+      "Hellasgården",
+      "Nackareservatet"
+     ],
+     "kids": {
+      "t": "Det stora huset byggdes av klubbens medlemmar själva. Tänk att bygga ett helt hus med sina vänner!",
+      "t_en": "The big house was built by the club members themselves. Imagine building a whole house with your friends!"
+     }
+    },
+    {
+     "name": "Bastun vid Källtorpssjön",
+     "lat": 59.29049,
+     "lon": 18.16009,
+     "story": "Nu är du nere vid Källtorpssjön. Sjön är 7,6 meter som djupast och ligger drygt 23 meter över havet. Här vid stranden ligger bastun, och från bryggan tar folk ett dopp året runt. På vintern hålls en isvak öppen, och när isen bär plogas ofta ett skridskospår upp på sjön. Här börjar också Källtorpssjön runt, den gula leden på fem kilometer. På Källtorpsberget längs leden får du utsikt ända bort mot Globen och Hammarbybacken.",
+     "story_en": "Now you're down by the lake, Källtorpssjön. It's 7.6 metres at its deepest and lies just over 23 metres above sea level. The sauna is here on the shore, and people take a dip from the jetty all year round. In winter a hole in the ice is kept open, and when the ice is thick enough a skating track is often ploughed on the lake. This is also where the yellow trail around the lake begins, five kilometres long. From Källtorpsberget along the way you can see all the way to the Globe arena and Hammarbybacken.",
+     "src": [
+      "Källtorpssjön",
+      "Källtorpssjön runt",
+      "Hellasgården"
+     ],
+     "kids": {
+      "t": "Här badar folk även på vintern, i ett hål i isen! Skulle du våga?",
+      "t_en": "People swim here even in winter, through a hole in the ice! Would you dare?"
+     }
+    },
+    {
+     "name": "Stengärdet",
+     "lat": 59.29336,
+     "lon": 18.15573,
+     "story": "Här, vid sjöns nordvästra strand, ligger Stengärdet. Det är gammal odlingsmark, inhägnad av en lång stenmur som i dag är fornminne. Enligt en sägen byggdes muren av ryska krigsfångar på 1700-talet, men ingen vet säkert när den kom till. På 1700-talet kom regler om att gärdesgårdar av trä skulle bytas mot stenmurar, för att spara skogen. Muren höll djuren borta från åkrarna. I dag spelas det fotbollsgolf på ängen. Gå tillbaka samma väg längs stranden.",
+     "story_en": "Here on the lake's north-west shore lies Stengärdet. It's old farmland, enclosed by a long stone wall that is now a protected ancient monument. Legend has it that the wall was built by Russian prisoners of war in the 1700s, but no one knows for sure when it went up. In the 1700s rules came in saying wooden fences should be replaced by stone walls, to save the forest. The wall kept the animals off the fields. Today people play foot golf on the meadow. Walk back the same way along the shore.",
+     "src": [
+      "Stengärdet, Nacka"
+     ],
+     "kids": {
+      "t": "Muren är byggd av stenar som någon har burit hit. Hitta den största stenen du kan se!",
+      "t_en": "The wall is made of stones someone carried here. Find the biggest stone you can see!"
+     }
+    }
+   ]
+  }
+ },
+ "sthlm-kungligt": {
+  "1": {
+   "pts": [
+    {
+     "name": "Tessinska palatset",
+     "lat": 59.32563,
+     "lon": 18.07298,
+     "story": "Du står på Slottsbacken, nedanför Kungliga slottet. Titta på palatset mittemot slottets södra fasad. Det är Tessinska palatset. Arkitekten Nicodemus Tessin den yngre ritade det nya slottet efter branden 1697, och samtidigt byggde han sitt eget hem här, kring år 1700, med utsikt rakt mot sitt stora verk. Bakom fasaden döljer sig en liten barockträdgård. I dag är palatset bostad för landshövdingen i Stockholms län. Gå nu uppför backen mot slottet.",
+     "story_en": "You're on Slottsbacken, below the Royal Palace. Look at the palace opposite the castle's south front. That's the Tessin Palace. The architect Nicodemus Tessin the Younger designed the new Royal Palace after the fire of 1697, and at the same time built his own home here, around 1700, looking straight at his great work. Behind the facade hides a small baroque garden. Today the palace is the residence of the governor of Stockholm County. Now walk up the hill towards the Royal Palace.",
+     "src": [
+      "Tessinska palatset",
+      "Slottsbacken"
+     ],
+     "kids": {
+      "t": "Arkitekten byggde sitt eget hus mitt emot slottet han ritade. Vilket hus skulle du vilja bo i?",
+      "t_en": "The architect built his own house right opposite the palace he designed. Which one would you like to live in?"
+     }
+    },
+    {
+     "name": "Yttre borggården",
+     "lat": 59.32655,
+     "lon": 18.0706,
+     "story": "Nu står du vid Yttre borggården, den halvrunda gården på slottets västra sida. Här står Högvakten på post, och här sker vaktavlösningen, ofta vid lunchtid med musik och marsch. Slottet är kungens officiella residens och arbetsplats, men sedan 1981 bor kungaparet på Drottningholm. Under slottet, i källarvalven, ligger Skattkammaren med riksregalierna: kronor, spiror och riksäpplet. Vänd dig om mot Storkyrkan och gå sedan vidare mot Stortorget.",
+     "story_en": "Now you're at the Outer Courtyard, the semicircular court on the palace's west side. This is where the Royal Guard stands sentry, and where the changing of the guard takes place, often around lunchtime with music and marching. The palace is the king's official residence and workplace, but since 1981 the royal couple have lived at Drottningholm. Beneath the palace, in the vaulted cellars, is the Treasury with the regalia: crowns, sceptres and the orb. Turn towards Storkyrkan, then walk on to Stortorget.",
+     "src": [
+      "Stockholms slott",
+      "Högvakt",
+      "Drottningholms slott"
+     ],
+     "kids": {
+      "t": "Här står vakter och vaktar slottet. Kan du stå lika stilla som en vakt i tio sekunder?",
+      "t_en": "Guards stand here watching over the palace. Can you stand as still as a guard for ten seconds?"
+     }
+    },
+    {
+     "name": "Börshuset",
+     "lat": 59.32534,
+     "lon": 18.07067,
+     "story": "Det långa huset på Stortorgets norra sida är Börshuset. Stockholms borgare lät bygga det 1773 till 1778 för stadens börs, efter ritningar av Erik Palmstedt. Här inne sammanträder i dag Svenska Akademien, de arton ledamöter som varje höst utser Nobelpristagaren i litteratur. När priset tillkännages öppnar ständiga sekreteraren dörrarna i Börssalen och läser upp namnet för väntande journalister. Gå sedan genom gränderna västerut mot Riddarhustorget.",
+     "story_en": "The long building on the north side of Stortorget is the Stock Exchange Building. Stockholm's burghers had it built in 1773 to 1778 for the city's exchange, to designs by Erik Palmstedt. Today the Swedish Academy meets here, the eighteen members who each autumn choose the winner of the Nobel Prize in Literature. When the prize is announced, the permanent secretary opens the doors of the Exchange Hall and reads out the name to waiting journalists. Then make your way west through the alleys to Riddarhustorget.",
+     "src": [
+      "Börshuset",
+      "Svenska Akademien",
+      "Stortorget, Stockholm"
+     ],
+     "kids": {
+      "t": "Härifrån berättar man varje år vem som får Nobelpriset i litteratur. Vilken är din favoritbok?",
+      "t_en": "Every year, this is where they announce who wins the Nobel Prize in Literature. What's your favourite book?"
+     }
+    }
+   ]
+  },
+  "2": {
+   "pts": [
+    {
+     "name": "Riddarhuset",
+     "lat": 59.32593,
+     "lon": 18.06572,
+     "story": "Framför dig ligger Riddarhuset, adelns palats från 1600-talet. Titta på statyn på torget. Det är Gustav Vasa. Riddarhuset skänkte en bit av sin tomt så att torget kunde bli större och få plats för kungen. Inne i palatset, i Riddarsalen, hänger över tvåtusen vapensköldar av koppar, för de adliga ätterna. Genom historien har drygt 3 000 ätter adlats i Sverige, men bara omkring 650 lever kvar i dag. Huset ägs fortfarande av Sveriges ridderskap och adel.",
+     "story_en": "In front of you is the House of Nobility, the nobles' palace from the 1600s. Look at the statue on the square. It's Gustav Vasa. The House of Nobility gave away part of its plot so the square could be enlarged to make room for the king. Inside the palace, in the Knights' Hall, hang more than two thousand copper coats of arms of the noble families. Over the centuries just over 3,000 families have been ennobled in Sweden, but only around 650 survive today. The building still belongs to the Swedish nobility.",
+     "src": [
+      "Riddarhuspalatset",
+      "Riddarhustorget",
+      "Riddarhuset"
+     ],
+     "kids": {
+      "t": "Inne i huset hänger tusentals sköldar med djur och mönster. Vilket djur skulle du ha på din sköld?",
+      "t_en": "Inside hang thousands of shields with animals and patterns. Which animal would you put on your shield?"
+     }
+    },
+    {
+     "name": "Riddarholmskyrkan",
+     "lat": 59.32468,
+     "lon": 18.06458,
+     "story": "Det här är Riddarholmskyrkan, kungarnas gravkyrka. På väggarna där inne hänger sedan 1748 vapensköldar för riddare av Serafimerorden, landets finaste orden. När en serafimerriddare begravs bärs hans vapensköld hit från slottet, och då ringer kyrkans stora klocka i en hel timme, från tolv till ett. Det kallas serafimerringningen, och det är ett av få tillfällen då klockan hörs. Den höga gjutjärnsspiran är just nu föremål för en stor restaurering.",
+     "story_en": "This is Riddarholmen Church, the burial church of Sweden's kings. Since 1748 the coats of arms of the Knights of the Order of the Seraphim, the country's highest order, have hung on its walls. When a Seraphim knight is buried, his shield is carried here from the palace, and the church's great bell tolls for a whole hour, from noon to one. It's called the Seraphim toll, and it's one of the few times the bell is heard. The tall cast-iron spire is currently undergoing a major restoration.",
+     "src": [
+      "Riddarholmskyrkan",
+      "Serafimerorden"
+     ],
+     "kids": {
+      "t": "Här vilar många gamla kungar och drottningar. Kyrkans klocka ringer bara vid speciella tillfällen.",
+      "t_en": "Many old kings and queens rest here. The church bell only rings on special occasions."
+     }
+    },
+    {
+     "name": "Birger jarls torn",
+     "lat": 59.32588,
+     "lon": 18.06163,
+     "story": "Det runda tornet vid vattnet heter Birger jarls torn. På 1700-talet spreds en myt om att det byggts på Birger jarls tid på 1200-talet, och att det alltså skulle vara Stockholms äldsta byggnad. Det låter bra, men det stämmer inte. När man undersökte teglet 1917 visade det sig att tornet troligen murats av tegel från Sankta Klara kloster, som revs 1527. Tornet är alltså flera hundra år yngre än sagan säger. Gå nu tillbaka över bron till Riddarhustorget.",
+     "story_en": "The round tower by the water is called Birger Jarl's Tower. In the 1700s a myth spread that it was built in Birger Jarl's day, in the 1200s, which would make it Stockholm's oldest building. It sounds good, but it isn't true. When the bricks were examined in 1917, it turned out the tower was probably built with bricks from the convent of St Clare, demolished in 1527. So the tower is centuries younger than the story says. Now walk back over the bridge to Riddarhustorget.",
+     "src": [
+      "Birger jarls torn"
+     ],
+     "kids": {
+      "t": "Folk trodde länge att tornet var jättegammalt, men det var lite av en saga. Hur gammal skulle du ha gissat?",
+      "t_en": "For a long time people thought the tower was ancient, but that was a bit of a fairy tale. How old would you have guessed?"
+     }
+    }
+   ]
+  },
+  "5": {
+   "walk": "Gå till Koppartälten (5 min), Gustav III:s vaktbyggnader som ser ut som stora tält. Haga parkmuseum i mittentältet är stängt tills vidare. Fortsätt gärna några minuter till grunden av Stora Haga slott, som kungen aldrig hann bygga färdigt, och gå sedan tillbaka.",
+   "walk_en": "Walk to the Copper Tents (5 min), Gustav III's guard buildings that look like huge tents. The Haga Park Museum in the middle tent is closed until further notice. Carry on a few minutes to the foundations of Stora Haga palace, which the king never got to finish, then walk back.",
+   "pts": [
+    {
+     "name": "Koppartälten",
+     "lat": 59.36462,
+     "lon": 18.0305,
+     "story": "Här står Koppartälten, tre byggnader med fasader som ser ut som väldiga tält, klädda i målad koppar. De ritades av Louis Jean Desprez och byggdes 1787 till 1790 som stall och bostäder åt Gustav III:s livgarde. Kungen älskade teater, och här fick till och med vakterna en kuliss. I mittentältet ligger Haga parkmuseum, med en stor trämodell av slottet som aldrig blev av, men museet är stängt tills vidare. Framför dig breder pelousen ut sig ner mot Brunnsviken.",
+     "story_en": "Here are the Copper Tents, three buildings whose facades look like enormous tents, clad in painted copper. They were designed by Louis Jean Desprez and built in 1787 to 1790 as stables and quarters for Gustav III's guard. The king loved theatre, and here even the guards got a stage set. The middle tent holds the Haga Park Museum, with a big wooden model of the palace that never was, but the museum is closed until further notice. In front of you the great lawn slopes down to Brunnsviken.",
+     "src": [
+      "Koppartälten",
+      "Haga parkmuseum",
+      "Louis Jean Desprez"
+     ],
+     "kids": {
+      "t": "Husen ser ut som stora tält, men de är byggda av trä och koppar. Ser de ut som en cirkus?",
+      "t_en": "The buildings look like big tents, but they're made of copper and wood. Do they look like a circus to you?"
+     }
+    },
+    {
+     "name": "Haga slottsgrund",
+     "lat": 59.36451,
+     "lon": 18.03581,
+     "story": "Här ligger grunden till Stora Haga slott. Gustav III planerade ett väldigt lustslott vid Brunnsviken, och inte mindre än sex arkitekter var inblandade i ritningarna. Bygget kom igång, men i mars 1792 sköts kungen på en maskeradbal på Operan, och han dog två veckor senare. Sedan stannade allt. Det som finns kvar i dag är källarmurarna, som du kan gå runt. Försök föreställa dig det jättelika slott som skulle ha rest sig här, med sin kupol mot himlen.",
+     "story_en": "These are the foundations of Stora Haga palace. Gustav III planned an enormous pleasure palace by Brunnsviken, and no fewer than six architects were involved in the designs. Building began, but in March 1792 the king was shot at a masked ball at the Opera, and he died two weeks later. After that, everything stopped. What remains today are the cellar walls, which you can walk around. Try to imagine the huge palace that would have risen here, its dome reaching for the sky.",
+     "src": [
+      "Haga slottsgrund",
+      "Gustav III"
+     ],
+     "kids": {
+      "t": "Här skulle ett jättestort slott ha byggts, men bara grunden blev klar. Kan du se var väggarna skulle stå?",
+      "t_en": "A giant palace was meant to be built here, but only the foundations were finished. Can you see where the walls would have gone?"
+     }
+    }
+   ]
+  },
+  "7": {
+   "walk": "Gå till Finnstugorna (5 min) och vidare genom skogen till Stallgrunden. Stora Finnstugan fanns redan när kungen köpte Haga, och Stallgrunden är resterna av Gustav III:s Stora stall, som aldrig blev färdigt. Hela rundan tillbaka hit tar ungefär 20 minuter.",
+   "walk_en": "Walk to the Finn Cottages (5 min) and on through the woods to the Stable Foundations. The Great Finn Cottage was already here when the king bought Haga, and the Stable Foundations are what remains of Gustav III's Great Stable, which was never finished. The whole loop back here takes about 20 minutes.",
+   "pts": [
+    {
+     "name": "Finnstugorna",
+     "lat": 59.35773,
+     "lon": 18.03463,
+     "story": "Här ligger Finnstugorna, två hus som ser ut att komma ur en gammal saga. Den större stugan är timrad, och verandorna och snickarglädjen tillkom på 1800-talet. Titta på de utsirade detaljerna kring fönster och tak. Den mindre stugan var från början två enkla gårdsflyglar. Den västra står kvar och byggdes om på 1810-talet. På 1920- och 1930-talen fanns ett välbesökt kafé här, där stockholmarna fikade i parken. Turkiska kiosken, ett av Hagas lusthus, ligger inte långt härifrån.",
+     "story_en": "Here are the Finn Cottages, two houses that look as if they've stepped out of an old fairy tale. The larger one is built of logs, and its verandas and fretwork were added in the 1800s. Look at the carved details around the windows and roof. The smaller cottage was originally two simple farm wings. The western one survives and was rebuilt in the 1810s. In the 1920s and 1930s there was a popular café here, where Stockholmers had coffee in the park. The Turkish Pavilion, one of Haga's follies, is not far from here.",
+     "src": [
+      "Finnstugorna",
+      "Hagaparken"
+     ],
+     "kids": {
+      "t": "Husen har fina snickerier som spetsar runt fönstren. Hitta det finaste mönstret!",
+      "t_en": "The houses have pretty lace-like woodwork around the windows. Find the nicest pattern!"
+     }
+    },
+    {
+     "name": "Stallgrunden",
+     "lat": 59.36196,
+     "lon": 18.03149,
+     "story": "I skogen här ligger Stallgrunden, resterna av ett stall som skulle ha blivit ett palats för hästar. Arkitekten Louis Jean Desprez ritade i sitt första utkast ett stall som var 105 meter långt, med 108 spiltor. Inuti skulle det se ut som ett palats, med skulpturer och en väldig mitthall. Arbetet med grunden började 1789. Men när Gustav III dog 1792 avstannade också det här bygget. Kvar finns bara de gamla stenarna, ett eko av kungens storslagna drömmar.",
+     "story_en": "In the woods here lie the Stable Foundations, the remains of a stable meant to be a palace for horses. In his first draft the architect Louis Jean Desprez drew a stable 105 metres long, with 108 stalls. Inside it was to look like a palace, with sculptures and a vast central hall. Work on the foundations began in 1789. But when Gustav III died in 1792, this project stopped too. All that remains are the old stones, an echo of the king's grand dreams.",
+     "src": [
+      "Stallgrunden",
+      "Louis Jean Desprez"
+     ],
+     "kids": {
+      "t": "Här skulle hästarna ha fått bo i ett palats! Hur många hästar tror du fick plats?",
+      "t_en": "The horses were going to live in a palace here! How many horses do you think would have fitted?"
+     }
+    }
+   ]
+  }
+ },
+ "sthlm-nya-stadsdelar": {
+  "1": {
+   "pts": [
+    {
+     "name": "Vällingby torg",
+     "lat": 59.363,
+     "lon": 17.8718,
+     "story": "Välkommen till Vällingby centrum, invigt 1954. Titta ner på marken. Stenläggningen med sina stora ringar har blivit Vällingbys kännetecken. Stadsdelen byggdes som en ABC-stad, där arbete, bostad och centrum skulle ligga nära varandra, och den blev en internationell förebild. Arkitekter och stadsplanerare från många länder kom hit för att se hur framtidens förort kunde se ut. Mycket av det du ser runt torget ritades av arkitektkontoret Backström och Reinius.",
+     "story_en": "Welcome to Vällingby centre, opened in 1954. Look down at the ground. The paving with its big circles has become Vällingby's trademark. The district was built as an ABC town, where work, home and centre would all be close together, and it became an international model. Architects and planners from many countries came here to see what the suburb of the future could look like. Much of what you see around the square was designed by the architects Backström and Reinius.",
+     "src": [
+      "Vällingby Centrum",
+      "Vällingby"
+     ],
+     "kids": {
+      "t": "Titta på ringarna i stenläggningen. Kan du gå runt en hel ring utan att kliva utanför?",
+      "t_en": "Look at the circles in the paving. Can you walk around a whole circle without stepping outside it?"
+     }
+    },
+    {
+     "name": "Fontänen",
+     "lat": 59.36255,
+     "lon": 17.87145,
+     "story": "Här är biografen Fontänen. Titta upp på neonskylten i guld och vitt. Den har lyst sedan 1956 och fick utmärkelsen Lysande skylt 2016. Juryn gillade skrivstilen, där flera små bokstäver dras upp lika högt som det stora F:et. SF lanserade Fontänen som premiärbiograf, med samma premiärer som i innerstaden. Salongen hade från början 502 platser och fåtöljer i apelsinfärgat tyg. Vid en ombyggnad 2005 till 2006 sprängdes fyra nya salonger ner under torget.",
+     "story_en": "Here is the Fontänen cinema. Look up at the gold and white neon sign. It has been lit since 1956 and won the Shining Sign award in 2016. The jury loved the lettering, where several small letters stretch up as tall as the capital F. SF launched Fontänen as a premiere cinema, showing the same openings as the inner city. The auditorium originally had 502 seats in orange fabric. During a rebuild in 2005 to 2006, four new screens were blasted out beneath the square.",
+     "src": [
+      "Filmstaden Vällingby"
+     ],
+     "kids": {
+      "t": "Skylten lyser i guld och vitt. Kan du se vilken bokstav som är störst?",
+      "t_en": "The sign glows gold and white. Can you see which letter is the biggest?"
+     }
+    },
+    {
+     "name": "Trappan",
+     "lat": 59.36271,
+     "lon": 17.87114,
+     "story": "Det här är Medborgarhuset Trappan, invigt 1956. Huset är byggt i avsatser mellan det övre och det nedre torget, och därav namnet. Gå gärna trapporna genom huset. Här skulle invånarna i den nya förorten mötas för föreningsliv och kultur. Sedan renoveringen 2016 har Kulturhuset Stadsteatern en egen scen här, och i huset finns också bibliotek, musik, föreläsningar och servering. Trappan är k-märkt, som en viktig del av 1950-talets dröm om den moderna förorten.",
+     "story_en": "This is the Trappan community centre, opened in 1956. The building steps down between the upper and the lower square, hence the name, which means the staircase. Do take the stairs through the building. This is where the residents of the new suburb were meant to meet for clubs and culture. Since its renovation in 2016, the City Theatre has had its own stage here, and the building also offers a library, music, talks and a café. Trappan is a listed building, a key part of the 1950s dream of the modern suburb.",
+     "src": [
+      "Medborgarhuset Trappan"
+     ],
+     "kids": {
+      "t": "Huset heter Trappan för att det går som en trappa. Räkna trappstegen när du går ner!",
+      "t_en": "The building is called the Staircase because it's built like one. Count the steps as you walk down!"
+     }
+    }
+   ]
+  },
+  "3": {
+   "walk": "Gå till museilägenheten på Kämpingebacken 13 (2 min), med interiören bevarad från 1969 då Tensta byggdes. Lägenheten kan besökas vid Stadsmuseets bokade visningar. Tensta konsthall ligger ett par minuter bort.",
+   "walk_en": "Walk to the museum apartment at Kämpingebacken 13 (2 min), its interior preserved from 1969 when Tensta was built. The apartment can be visited on the City Museum's booked tours. Tensta konsthall is a couple of minutes away.",
+   "pts": [
+    {
+     "name": "Kämpingebacken 13",
+     "lat": 59.39388,
+     "lon": 17.90833,
+     "story": "Här på Kämpingebacken 13 finns en tidskapsel. I januari 1969 flyttade familjen Artursson och deras tre barn hit från Jönköping, lockade av jobb och låga hyror. Huset var fortfarande inklätt i presenningar, och man fick gå i lervälling till porten. Deras trea är i dag Stadsmuseets museilägenhet, inredd som när de flyttade in. Köket har kylskåp men ingen frys, och det finns ett extra toalettrum med bidé. Trapphusen dekorerades för hand med stänkmålning i grönt, blått och svart.",
+     "story_en": "Here at Kämpingebacken 13 is a time capsule. In January 1969 the Artursson family and their three children moved here from Jönköping, drawn by jobs and low rents. The building was still wrapped in tarpaulins, and they had to wade through mud to get to the door. Their three-room flat is now the City Museum's museum apartment, furnished as it was when they moved in. The kitchen has a fridge but no freezer, and there's an extra toilet with a bidet. The stairwells were hand-decorated with spatter painting in green, blue and black.",
+     "src": [
+      "Kämpingebacken 13",
+      "Tensta"
+     ],
+     "kids": {
+      "t": "I lägenheten ser allt ut som 1969. Vad tror du var annorlunda i ett kök då?",
+      "t_en": "In the flat everything looks like 1969. What do you think was different in a kitchen back then?"
+     }
+    },
+    {
+     "name": "Tensta konsthall",
+     "lat": 59.3937,
+     "lon": 17.9033,
+     "story": "I Tensta centrum ligger Tensta konsthall, en konsthall för samtida konst mitt i förorten. Centrumet invigdes lagom till julhandeln 1969. Bakom allt låg ett stort löfte. Inför valet 1962 utlovades bostäder för 160 000 människor på Järvafältet inom åtta år, den så kallade Järvabomben. Namnet Tensta är betydligt äldre. Byn nämns första gången 1538, och namnet tros komma av tena, ett slags fiskeredskap, och sta, ett inhägnat område.",
+     "story_en": "In Tensta centre is Tensta konsthall, a gallery for contemporary art in the heart of the suburb. The centre opened just in time for the Christmas shopping of 1969. Behind it all lay a big promise. Before the 1962 election, homes for 160,000 people on the Järva fields within eight years were pledged, the so-called Järva bomb. The name Tensta is far older. The village is first mentioned in 1538, and the name is thought to come from tena, a kind of fishing gear, and sta, an enclosed place.",
+     "src": [
+      "Tensta konsthall",
+      "Tensta",
+      "Tensta centrum"
+     ],
+     "kids": {
+      "t": "I konsthallen visas konst av konstnärer från hela världen. Vad skulle du vilja visa i en konsthall?",
+      "t_en": "The gallery shows art by artists from all over the world. What would you like to show in a gallery?"
+     }
+    }
+   ]
+  }
+ },
+ "sthlm-dag-djurgarden-barn": {
+  "1": {
+   "pts": [
+    {
+     "name": "Skansens huvudentré",
+     "lat": 59.32437,
+     "lon": 18.10128,
+     "story": "Här är Skansens huvudentré. Innanför grindarna bor nordiska djur som björnar, vargar, lodjur, järvar och sälar, och i de gamla gårdarna visar folk i gammaldags kläder hur man levde förr. Djur har funnits här nästan från början. År 1901 flyttade brunbjörnen Maja och isbjörnen Prinsen in. En bit bort, vid Hazeliusporten, går Skansens bergbana. Den byggdes till den stora utställningen 1897 och drar fortfarande sina vagnar knappt 200 meter uppför berget.",
+     "story_en": "This is Skansen's main entrance. Inside the gates live Nordic animals such as bears, wolves, lynx, wolverines and seals, and in the old farmsteads people in period clothes show how life used to be. There have been animals here almost from the start. In 1901 the brown bear Maja and the polar bear Prinsen moved in. A little further off, by the Hazelius Gate, runs Skansen's funicular. It was built for the great exhibition of 1897 and still pulls its cars just under 200 metres up the hill.",
+     "src": [
+      "Skansen",
+      "Skansens bergbana",
+      "Hazeliusporten"
+     ],
+     "kids": {
+      "t": "Vilket djur vill du helst se på Skansen? Björnen, vargen eller kanske sälarna?",
+      "t_en": "Which animal would you most like to see at Skansen? The bears, the wolves or maybe the seals?"
+     }
+    }
+   ]
+  },
+  "3": {
+   "pts": [
+    {
+     "name": "Gröna Lund",
+     "lat": 59.3243,
+     "lon": 18.095,
+     "story": "Lyssna! Är det säsong hör du skriken och skratten från Gröna Lund, Sveriges äldsta nöjespark, som öppnade 1883. Här finns ett trettiotal åkattraktioner, och sju av dem är berg- och dalbanor. Den lilla gatan Lilla Allmänna gränd delar parken i två delar, det gamla och det nya området. Parken håller öppet från slutet av april till slutet av september, och sedan 2017 också under halloween, med pumpor, spindelnät och extra spökhus. Varje år blir det dessutom över sextio konserter.",
+     "story_en": "Listen! In season you'll hear the screams and laughter from Gröna Lund, Sweden's oldest amusement park, opened in 1883. There are about thirty rides here, and seven of them are roller coasters. A little lane, Lilla Allmänna gränd, splits the park into two parts, the old area and the new one. The park is open from late April to late September, and since 2017 also at Halloween, with pumpkins, cobwebs and extra haunted houses. On top of that, there are more than sixty concerts every year.",
+     "src": [
+      "Gröna Lund"
+     ],
+     "kids": {
+      "t": "Gröna Lund har sju berg- och dalbanor! Vilken åkattraktion skulle du våga åka?",
+      "t_en": "Gröna Lund has seven roller coasters! Which ride would you be brave enough to try?"
+     }
+    },
+    {
+     "name": "Djurgårdsfärjan",
+     "lat": 59.32404,
+     "lon": 18.09455,
+     "story": "Här nere vid vattnet lägger Djurgårdsfärjan till. Titta på båtarnas namn. De heter Djurgården, följt av en siffra, och så har det varit länge. Redan 1893 byggdes Djurgården 7, som blev förebild för hur en riktig djurgårdsfärja skulle se ut. Färjan går över till Skeppsholmen och Slussen och har gjort Djurgården lätt att nå för alla stockholmare. Ta plats på däck när ni åker, så får ni en av stadens finaste vyer mot Gamla stan och slottet.",
+     "story_en": "Down here by the water is where the Djurgården ferry docks. Look at the boats' names. They're called Djurgården, followed by a number, and it's been that way for a long time. As early as 1893, Djurgården 7 was built and set the pattern for what a proper Djurgården ferry should look like. The ferry crosses to Skeppsholmen and Slussen and has made Djurgården easy to reach for every Stockholmer. Sit on deck when you go, and you'll get one of the city's finest views of the Old Town and the palace.",
+     "src": [
+      "Djurgårdsfärjan",
+      "Allmänna gränd"
+     ],
+     "kids": {
+      "t": "Båtarna heter Djurgården och har en siffra. Vilken siffra har båten ni åker med?",
+      "t_en": "The boats are called Djurgården and have a number. What number is the boat you're taking?"
+     }
+    }
+   ]
+  }
+ },
+ "sthlm-dag-drottningholm": {
+  "2": {
+   "pts": [
+    {
+     "name": "Kavaljershuset",
+     "lat": 59.32433,
+     "lon": 17.88897,
+     "story": "Du står vid början av Långa raden. Huset närmast är Kavaljershuset, där hovets kavaljerer bodde. Huset fick snart fler uppgifter. På Drottningholm fanns ett postkontor från 1778 ända till år 2000, och under den längsta tiden låg det just här. På 1900-talet rymde huset också telegrafstation och telefonväxel. I dag finns tio hyreslägenheter här inne. Långa raden ägs av staten och har varit byggnadsminne sedan 1935.",
+     "story_en": "You're at the start of Långa raden, the Long Row. The nearest building is the Cavaliers' House, where the gentlemen of the court lived. It soon took on other jobs. Drottningholm had a post office from 1778 right up to 2000, and for most of that time it was here. In the 1900s the building also housed a telegraph station and a telephone exchange. Today it holds ten rental flats. The Long Row belongs to the state and has been a listed building since 1935.",
+     "src": [
+      "Kavaljershuset, Drottningholm",
+      "Långa raden, Drottningholm"
+     ],
+     "kids": {
+      "t": "Här fanns ett postkontor i över tvåhundra år. Har du någon gång skickat ett brev?",
+      "t_en": "There was a post office here for more than two hundred years. Have you ever sent a letter?"
+     }
+    },
+    {
+     "name": "Apotekshuset",
+     "lat": 59.32444,
+     "lon": 17.88831,
+     "story": "Nästa hus är Apotekshuset, byggt på 1790-talet för slottsapoteket. Dess ursprungliga inredning är den äldsta bevarade apoteksinredningen i Sverige, och den kan du faktiskt se, fast inte här. Den står i Apoteket Kronan på Skansen. Kanske hade Gustav III själv ett finger med i ritningarna, kungen var mycket intresserad av arkitektur. Titta längs raden. De höga husen byggdes som en skärm mellan den nya landsvägen och den enklare bebyggelsen bakom.",
+     "story_en": "The next building is the Pharmacy House, built in the 1790s for the palace pharmacy. Its original fittings are the oldest surviving pharmacy interior in Sweden, and you can actually see them, just not here. They're in the Kronan pharmacy at Skansen. Gustav III himself may have had a hand in the design, as the king was very interested in architecture. Look along the row. The tall buildings were put up as a screen between the new country road and the plainer houses behind.",
+     "src": [
+      "Apotekshuset, Drottningholm",
+      "Långa raden, Drottningholm"
+     ],
+     "kids": {
+      "t": "Här fanns slottets apotek, där man gjorde medicin. Vad tror du att de blandade i burkarna?",
+      "t_en": "This was the palace pharmacy, where medicine was made. What do you think they mixed in the jars?"
+     }
+    },
+    {
+     "name": "Långa raden",
+     "lat": 59.32444,
+     "lon": 17.8875,
+     "story": "Här mitt på Långa raden kan du tänka dig en stad som aldrig blev av. År 1782 gav Gustav III Drottningholmsmalmen stadsprivilegier, för att locka hit hantverkare och handlare. Året efter ritades en plan med raka gator i rutnät, men den blev aldrig färdig. Bara Långa raden och några gator bakom följer rutnätet i dag. Fram till 1891 gick vägen precis framför husen. Sedan flyttades den tio meter söderut, men den gamla sträckningen med alléträd finns kvar.",
+     "story_en": "Here in the middle of the Long Row, picture a town that never happened. In 1782 Gustav III granted Drottningholmsmalmen town privileges, to attract craftsmen and traders. The following year a grid plan of straight streets was drawn up, but it was never completed. Only the Long Row and a few streets behind it follow the grid today. Until 1891 the road ran right in front of the houses. Then it was moved ten metres south, but the old line with its avenue of trees is still there.",
+     "src": [
+      "Långa raden, Drottningholm",
+      "Drottningholms slott"
+     ],
+     "kids": {
+      "t": "Kungen ville bygga en hel stad här, men det blev bara en lång rad hus. Hur många hus kan du räkna?",
+      "t_en": "The king wanted to build a whole town here, but it ended up as one long row of houses. How many houses can you count?"
+     }
+    }
+   ]
+  }
+ },
+ "sthlm-dag-lidingo": {
+  "2": {
+   "pts": [
+    {
+     "name": "AGA:s optiktorn",
+     "lat": 59.34717,
+     "lon": 18.15559,
+     "story": "Titta upp på det gula tornet. Det är AGA:s optiktorn från 1943. Från tornets balkonger provade man sikten mot mätpunkter i omgivningen, till exempel en sikttavla på Ekbacken i Larsberg, ungefär 400 meter bort. Bakom tornet ligger berget, och inne i det fanns en hel fabrik. En avdelning kallades finbageriet, eftersom de anställda bar vita rockar och mössor. Där gjordes känsliga optiska instrument i extremt ren miljö. Bergrummet tömdes 1987, och tornet renoverades 2022.",
+     "story_en": "Look up at the yellow tower. It's AGA's optical tower from 1943. From its balconies, engineers tested visibility towards points in the surroundings, such as a sight board on Ekbacken in Larsberg, about 400 metres away. Behind the tower is the hill, and inside it was an entire factory. One department was nicknamed the fine bakery, because the staff wore white coats and caps. Delicate optical instruments were made there in extremely clean conditions. The cavern was emptied in 1987, and the tower was renovated in 2022.",
+     "src": [
+      "AGA:s optiktorn",
+      "Dalénum"
+     ],
+     "kids": {
+      "t": "Inne i berget bakom tornet fanns en hemlig fabrik! Där jobbade folk i vita rockar, som bagare.",
+      "t_en": "Inside the hill behind the tower was a secret factory! People worked there in white coats, like bakers."
+     }
+    }
+   ]
+  }
+ },
+ "sthlm-dag-malarstrand": {
+  "1": {
+   "walk": "Gå till Jakobs stege (4 min), 187 granitsteg ner mot Mälaren, och längs stranden förbi Fridhemsbryggan till Bellmanskällan (5 min), som enligt tradition är källan i Fredmans epistel nr 82. Gå sedan uppför Bellmanskällevägen tillbaka (3 min).",
+   "walk_en": "Walk to Jakob's Ladder (4 min), 187 granite steps down to Lake Mälaren, then along the shore past Fridhemsbryggan to Bellman's Spring (5 min), traditionally the spring of Fredman's Epistle no. 82. Then walk back up Bellmanskällevägen (3 min).",
+   "pts": [
+    {
+     "name": "Jakobs stege",
+     "lat": 59.30158,
+     "lon": 17.95116,
+     "story": "Här börjar Jakobs stege, en lång stentrappa ner mot Mälaren. Trappan fick sitt namn 1924. Mälarhöjden är mycket kuperat, och den högsta punkten, Backvindeln, ligger nästan 72 meter över havet. Därför behövdes trappan, som genväg för alla som skulle ner till vattnet och bryggan. Gå försiktigt, särskilt när det är halt. Räkna stegen om du vill, och lyssna på hur ljuden från gatorna byts mot vind och vatten ju längre ner du kommer.",
+     "story_en": "Here begins Jakob's Ladder, a long stone staircase down to Lake Mälaren. The steps got their name in 1924. Mälarhöjden is very hilly, and its highest point, Backvindeln, is almost 72 metres above sea level. That's why the staircase was needed, as a shortcut for everyone heading down to the water and the jetty. Take care, especially when it's slippery. Count the steps if you like, and listen as the sounds of the streets give way to wind and water the further down you go.",
+     "src": [
+      "Jakobs stege (gata)",
+      "Mälarhöjden"
+     ],
+     "kids": {
+      "t": "Trappan har 187 steg. Räkna dem högt när du går ner!",
+      "t_en": "The staircase has 187 steps. Count them out loud as you go down!"
+     }
+    },
+    {
+     "name": "Fridhemsbryggan",
+     "lat": 59.30341,
+     "lon": 17.95047,
+     "story": "Nu är du nere vid Mälaren, vid Fridhemsbryggan. Här växte ett sommarnöjesområde fram på 1870-talet, och ångbåtarna lade till vid bryggor längs stranden. Den första hette Bedalunds brygga, efter ett av de första husen. Bryggan har bytts ut många gånger. Den sista träbryggan ersattes 1985 av en brygga i betong, som lyftes på plats av pontonkranen Lodbrok. Under sommarhalvåret lägger båtar fortfarande till här. Följ sedan stranden österut.",
+     "story_en": "Now you're down by Lake Mälaren, at Fridhemsbryggan. A summer-villa area grew up here in the 1870s, and steamboats called at jetties along the shore. The first was called Bedalund's jetty, after one of the earliest houses. The jetty has been replaced many times. The last wooden one gave way in 1985 to a concrete jetty, lifted into place by the floating crane Lodbrok. In the summer season, boats still call here. Then follow the shore eastwards.",
+     "src": [
+      "Fridhemsbryggan"
+     ],
+     "kids": {
+      "t": "Från bryggan kan du se ut över Mälaren. Ser du några båtar eller fåglar på vattnet?",
+      "t_en": "From the jetty you can look out over Lake Mälaren. Can you see any boats or birds on the water?"
+     }
+    },
+    {
+     "name": "Bellmanskällan",
+     "lat": 59.30346,
+     "lon": 17.95576,
+     "story": "Här porlar Bellmanskällan. Det lilla brunnshuset byggdes 1928 i kalksten från Öland, ritat av Albin Brag. Titta på kupolen av koppar. Högst upp sitter en liten lyra, och på framsidan en bronsmedaljong av Bellman, gjuten efter ett porträtt av Sergel. Förr rastade vägfarande här, och i början av 1900-talet fanns en servering. För att källan inte skulle förfalla samlade villaägarna i Mälarhöjden in 2 000 kronor, och 1914 byggdes den om.",
+     "story_en": "Here bubbles Bellman's Spring. The little well house was built in 1928 of limestone from Öland, designed by Albin Brag. Look at the copper dome. On top sits a small lyre, and on the front a bronze medallion of Bellman, cast after a portrait by Sergel. Travellers used to rest here, and in the early 1900s there was a refreshment stand. To keep the spring from falling into ruin, the villa owners of Mälarhöjden raised 2,000 kronor, and in 1914 it was rebuilt.",
+     "src": [
+      "Bellmanskällan"
+     ],
+     "kids": {
+      "t": "Vattnet i källan går att dricka. Ser du lyran högst upp på taket?",
+      "t_en": "The water in the spring is drinkable. Can you see the lyre on top of the roof?"
+     }
+    }
+   ]
+  },
+  "4": {
+   "pts": [
+    {
+     "name": "Skinnarviksparken",
+     "lat": 59.31981,
+     "lon": 18.04721,
+     "story": "Du går nu in i Skinnarviksparken. Namnet bestämdes redan 1915, men parken anlades först på 1930-talet. Då hade man nya idéer. I stället för rabatter och raka gångar skulle naturen på platsen sparas så mycket som möjligt, med berghällar, träd och vilda buskar. Det är därför det känns som att gå i skärgården mitt i stan. Följ stigarna uppåt mot toppen, och ta det lugnt i branterna.",
+     "story_en": "You're now entering Skinnarviksparken. The name was decided as early as 1915, but the park wasn't laid out until the 1930s. By then there were new ideas. Instead of flowerbeds and straight paths, the natural landscape was to be kept as much as possible, with bare rock, trees and wild bushes. That's why it feels like walking in the archipelago in the middle of the city. Follow the paths up towards the top, and take it easy on the steep bits.",
+     "src": [
+      "Skinnarviksparken"
+     ],
+     "kids": {
+      "t": "Här får naturen vara som den är. Hitta en fin sten att klättra upp på!",
+      "t_en": "Here nature is left as it is. Find a nice rock to climb up on!"
+     }
+    },
+    {
+     "name": "Skinnarviksberget",
+     "lat": 59.31993,
+     "lon": 18.05078,
+     "story": "Nu står du på toppen av Skinnarviksberget. Klipporna under dina fötter är urgammalt berg, slipat av inlandsisen. Titta ut mot norr. Rakt fram, på andra sidan Riddarfjärden, ligger Kungsholmen och Norr Mälarstrand. Till höger reser sig Stadshusets torn med sina tre kronor, och bakom det Gamla stan. Till vänster spänner Västerbron sin båge över vattnet mot Långholmen. Sommarkvällar fylls berget av folk med filtar och picknickkorgar som väntar på solnedgången.",
+     "story_en": "Now you're at the top of Skinnarviksberget. The rock under your feet is ancient bedrock, polished by the Ice Age glacier. Look north. Straight ahead, across Riddarfjärden, are Kungsholmen and Norr Mälarstrand. To the right rises the City Hall tower with its three crowns, and beyond it the Old Town. To the left, Västerbron arches across the water towards Långholmen. On summer evenings the hill fills with people with blankets and picnic baskets, waiting for the sunset.",
+     "src": [
+      "Skinnarviksberget",
+      "Skinnarviksparken"
+     ],
+     "kids": {
+      "t": "Du står på den högsta naturliga punkten i innerstaden. Kan du se tornet med tre kronor?",
+      "t_en": "You're standing on the highest natural point in the inner city. Can you see the tower with three crowns?"
+     }
+    }
+   ]
+  }
+ }
+}

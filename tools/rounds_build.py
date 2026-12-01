@@ -113,7 +113,8 @@ def main():
             ex = extra.get(str(k), {})
             for f in ("walk", "walk_en"):
                 if ex.get(f): s[f] = ex[f]
-            a = ends[k][0]
+            # man börjar gå där förra åkningen slutade (samma namn kan vara flera lägen, t.ex. Södra station)
+            a = ends[k - 1][1] if k and steps[k - 1].get("tour") and ends[k - 1][1] else ends[k][0]
             nxt = steps[k + 1] if k + 1 < len(steps) else None
             b = (ends[k + 1][0] if nxt else None) or a
             end_name = (nxt.get("from") or nxt.get("at")) if nxt else s.get("at")

@@ -1,0 +1,341 @@
+{
+ "id": "stockholm-walk-soder-malarstrand",
+ "draft": true,
+ "city": "Stockholm",
+ "title": "Söder Mälarstrand och Långholmen",
+ "title_en": "Söder Mälarstrand and Långholmen",
+ "teaser": "Längs kajen med båtarna, över Pålsundet till fängelseön Långholmen och tillbaka över Västerbron till stans högsta naturliga utsiktsberg.",
+ "teaser_en": "Along the quay and its boats, across Pålsundet to the old prison island of Långholmen, and back over Västerbron to the city's highest natural lookout.",
+ "themes": [
+  "historia",
+  "arkitektur",
+  "natur",
+  "personer"
+ ],
+ "tones": [
+  "upplysande",
+  "mystisk"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "En sommarkväll när solen går ner över Riddarfjärden",
+ "best_time_en": "A summer evening as the sun sets over Riddarfjärden",
+ "start": {
+  "stop": "Münchenbryggeriet",
+  "note": "Tunnelbana till Mariatorget, sedan 5 minuters promenad ner mot vattnet"
+ },
+ "end": {
+  "stop": "Münchenbryggeriet",
+  "note": "Tunnelbana till Mariatorget, sedan 5 minuters promenad ner mot vattnet"
+ },
+ "pitch": "Börja vid ett slottslikt bryggeri som nästan revs, och följ vattnet västerut förbi husbåtar och gamla skutor. Du ser gården där Alfred Nobels bror dog i en explosion, går över ett sund där stan en gång tog tull med en järnkedja och kliver in på Långholmen, ön som var Stockholms fängelse i 250 år. Sedan upp på Västerbron, och sist till toppen av Skinnarviksberget med hela stan under fötterna.",
+ "pitch_en": "Start at a castle-like brewery that was almost torn down and follow the water west past houseboats and old vessels. You'll see the house where Alfred Nobel's brother died in an explosion, cross a strait where the city once collected tolls with an iron chain, and step onto Långholmen, the island that was Stockholm's prison for 250 years. Then up onto Västerbron, and finally to the top of Skinnarviksberget with the whole city at your feet.",
+ "highlights": [
+  "Münchenbryggeriet som räddades av en folkstorm",
+  "Heleneborg och Nobels explosion",
+  "Fängelseön Långholmen",
+  "Utsikten från Västerbron och Skinnarviksberget"
+ ],
+ "highlights_en": [
+  "Münchenbryggeriet, saved by a public outcry",
+  "Heleneborg and the Nobel explosion",
+  "Långholmen, the prison island",
+  "The views from Västerbron and Skinnarviksberget"
+ ],
+ "points": [
+  {
+   "name": "Münchenbryggeriet",
+   "lat": 59.32056,
+   "lon": 18.05306,
+   "story": "Välkommen till Söder Mälarstrand! Den här rundan följer vattnet västerut, över ett smalt sund till Långholmen, gamla fängelseön. Sedan tar vi Västerbron tillbaka och slutar högt uppe på ett berg med utsikt över hela stan. Men först: titta på den långa tegelfasaden här. Det ser ut som ett slott, men det är ett bryggeri. Här bryggdes öl från 1857 ända till 1971. Påsknatten 1893 brann allt ner. Bara ett år senare stod ett nytt bryggeri här, det du ser i dag. Runt år 1900 var det Sveriges största.",
+   "story_en": "Welcome to Söder Mälarstrand! This walk follows the water west, over a narrow strait to Långholmen, the old prison island. Then we take Västerbron back and finish high up on a hill with a view over the whole city. But first, take a look at the long brick front here. It looks like a castle, but it's a brewery. Beer was brewed here from 1857 right up to 1971. On Easter night 1893 the whole place burned down. Just a year later a new brewery stood here, the one you see today. Around 1900 it was the biggest in Sweden.",
+   "src": [
+    "Münchenbryggeriet"
+   ],
+   "kids": {
+    "t": "Fasaden mot vattnet byggdes av ungefär 1,2 miljoner tegelstenar. Försök räkna tegelstenarna i en enda rad. Hur långt kommer du?",
+    "t_en": "The front facing the water was built with about 1.2 million bricks. Try counting the bricks in just one row. How far do you get?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Bryggerikullorna",
+     "t": "Många av säsongsarbetarna var kvinnor från Dalarna, så kallade bryggerikullor. De diskade, fyllde, korkade och etiketterade flaskor. En full back med hundra flaskor vägde 90 kilo och skulle lyftas av två kvinnor. Isen till ölet togs direkt från Riddarfjärden.",
+     "src": "Münchenbryggeriet",
+     "h_en": "The brewery girls",
+     "t_en": "Many of the seasonal workers were women from Dalarna, known as bryggerikullor. They washed, filled, corked and labelled bottles. A full crate of a hundred bottles weighed 90 kilos and had to be lifted by two women. The ice for cooling the beer was cut straight from Riddarfjärden."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Elva dagar från rivning",
+     "t": "På 1970-talet bestämde Stockholms politiker att bryggeriet skulle rivas för att ge plats åt bostäder. Över 20 000 personer protesterade, bland dem Astrid Lindgren och Evert Taube. Valet 1976 räddade huset, bara elva dagar innan rivningen skulle ha börjat. I dag är det mäss- och konferenscenter.",
+     "src": "Münchenbryggeriet",
+     "h_en": "Eleven days from demolition",
+     "t_en": "In the 1970s the city's politicians decided the brewery should be torn down to make way for flats. More than 20,000 people protested, Astrid Lindgren and Evert Taube among them. The 1976 election saved the building, just eleven days before demolition was due to start. Today it's a conference and exhibition venue."
+    }
+   ]
+  },
+  {
+   "name": "Kajen vid Söder Mälarstrand",
+   "lat": 59.32085,
+   "lon": 18.0445,
+   "story": "Gå nu västerut längs kajen. Titta åt höger, ut mot vattnet. Här ligger båtar av alla slag: husbåtar, gamla skutor och fartyg som blivit hotell och restauranger. Det här var länge en arbetande hamn. Redan på 1600-talet lossades tackjärn från Bergslagen här. Senare låg här mest gamla båtar som inte längre kunde gå till sjöss, och kajen förföll så illa att en del av den fick stängas på grund av rasrisk. Den nya strandpromenaden blev klar 1997. Titta rakt över vattnet. Där ligger Kungsholmen och Norr Mälarstrand.",
+   "story_en": "Now walk west along the quay. Look to your right, out over the water. Boats of every kind are moored here: houseboats, old wooden vessels and ships turned into hotels and restaurants. For a long time this was a working harbour. As early as the 1600s, pig iron from the mining district of Bergslagen was unloaded here. Later the quay was mostly home to old boats that could no longer go to sea, and it fell into such disrepair that part of it had to be closed off in case it collapsed. The new waterfront promenade was finished in 1997. Look straight across the water. That's Kungsholmen and Norr Mälarstrand.",
+   "src": [
+    "Söder Mälarstrand"
+   ],
+   "kids": {
+    "t": "Hitta en båt som någon bor i. Hur ser du att det är ett hem? Leta efter blomkrukor, cyklar eller gardiner!",
+    "t_en": "Find a boat that someone lives on. How can you tell it's a home? Look for flowerpots, bikes or curtains!"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Ett skolfartyg vid kajen",
+     "t": "Vid Söder Mälarstrand ligger M/S Polfors, ett lastfartyg byggt i Danmark 1967. Stockholms stad köpte henne 1978 för att utbilda sjöfolk. Lärare och elever byggde om lastrummet till klassrum och verkstad. I dag ägs hon av Sjömansskolan på Långholmen.",
+     "src": "M/S Polfors",
+     "h_en": "A school ship at the quay",
+     "t_en": "Moored along Söder Mälarstrand is M/S Polfors, a cargo ship built in Denmark in 1967. The city bought her in 1978 to train seafarers, and teachers and students turned her cargo hold into classrooms and a workshop. Today she belongs to the maritime school on Långholmen."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Gatan som aldrig blev pampig",
+     "t": "På en karta från 1880-talet ritades Söder Mälarstrand som en bred paradgata, nästan som Norr Mälarstrand på andra sidan. Riktigt så blev det aldrig. Söder om gatan reser sig en brant bergvägg, så här finns ganska få hus.",
+     "src": "Söder Mälarstrand",
+     "h_en": "The street that never got grand",
+     "t_en": "A map from the 1880s showed Söder Mälarstrand as a broad boulevard, almost like Norr Mälarstrand across the water. It never quite happened. A steep cliff rises on the south side of the street, so there are surprisingly few buildings here."
+    }
+   ]
+  },
+  {
+   "name": "Heleneborg",
+   "lat": 59.31944,
+   "lon": 18.03417,
+   "story": "Titta åt vänster. Det ljusa huset inklämt mellan de höga bostadshusen heter Heleneborg. Det är en gammal malmgård, ett slags lantställe utanför den gamla staden. På 1860-talet hyrde uppfinnaren Immanuel Nobel lokaler här. Hans son Alfred gjorde experiment med nitroglycerin. Den 3 september 1864 small det. Hela fabriken flög i luften, och flera människor dog, bland dem Alfreds lillebror Emil. Länge daterade stockholmarna saker till före eller efter den nobelska smällen. Efteråt fick Alfred fortsätta sina försök på en pråm ute på Mälaren.",
+   "story_en": "Look to your left. The pale house squeezed in between the tall apartment blocks is Heleneborg. It's an old country house from the days when this was outside the city. In the 1860s the inventor Immanuel Nobel rented space here, and his son Alfred experimented with nitroglycerine. On 3 September 1864 it went off. The whole factory was blown sky-high and several people died, among them Alfred's younger brother Emil. For years Stockholmers dated things as before or after the Nobel bang. Afterwards Alfred had to carry on his experiments on a barge out on Lake Mälaren.",
+   "src": [
+    "Heleneborg"
+   ],
+   "kids": {
+    "t": "Gården fick sitt namn efter en kvinna som hette Helena. Och konstigt nog hette minst tre av ägarnas fruar Helena! Vad skulle ditt hus heta om det fick ditt namn?",
+    "t_en": "The house was named after a woman called Helena. Oddly enough, at least three of the owners' wives were called Helena! What would your house be called if it were named after you?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "En miljon kritpipor om året",
+     "t": "På 1700-talet låg ett pipbruk här. Man gjorde kritpipor av vit lera från Holland. De gick lätt sönder, så tillverkningen var enorm: som mest en miljon pipor om året. Senare har kritpipor från bruket hittats vid utgrävningar nära Slussen.",
+     "src": "Heleneborg",
+     "h_en": "A million clay pipes a year",
+     "t_en": "In the 1700s there was a pipe works here, making clay tobacco pipes from white Dutch clay. They broke easily, so production was huge: up to a million pipes a year. Pipes from the works have since turned up in archaeological digs near Slussen."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Mannen som jagade guld",
+     "t": "Det var Adolph Christiernin som döpte gården till Heleneborg, efter sin fru Helena. Han var besatt av att hitta guld i en gruva i Bergslagen och slösade bort hela sitt arv. Till slut fick han lämna gården och sattes i bysättningshäkte, ett fängelse för den som inte kunde betala sina skulder.",
+     "src": "Heleneborg",
+     "h_en": "The man who chased gold",
+     "t_en": "It was Adolph Christiernin who named the house Heleneborg, after his wife Helena. He was obsessed with finding gold in a mine in Bergslagen and squandered his entire fortune. In the end he lost the house and was put in a debtors' prison."
+    }
+   ]
+  },
+  {
+   "name": "Pålsundet",
+   "lat": 59.32028,
+   "lon": 18.03417,
+   "story": "Nu står du vid Pålsundsbron. Vattnet under dig är Pålsundet, ett smalt sund på ungefär 600 meter mellan Södermalm och Långholmen. Namnet kommer från pålar. På 1600-talet var det här en sjötull för båtarna till och från Mälaren, och sundet pålades igen så att ingen skulle smita förbi. Så sent som på 1830-talet spärrades det med en järnkedja som kunde hissas upp och ner. I dag är pålarna till för fritidsbåtar som ligger här på sommaren. Gå över bron. Huset till vänster på andra sidan kallas Fördärvet.",
+   "story_en": "You're now at Pålsundsbron. The water below is Pålsundet, a narrow strait of about 600 metres between Södermalm and Långholmen. The name comes from 'pålar', meaning wooden piles. In the 1600s this was a toll point for boats heading to and from Lake Mälaren, and the strait was blocked with piles so nobody could slip past without paying. As late as the 1830s it was closed off with an iron chain that could be raised and lowered. Today the posts are used for mooring leisure boats in summer. Cross the bridge. The house on your left on the other side is known as Fördärvet, 'the Ruin'.",
+   "src": [
+    "Pålsundet",
+    "Pålsundsbron",
+    "Fördärvet, Långholmen"
+   ],
+   "kids": {
+    "t": "Förr fick båtarna betala för att komma igenom här. Om du var tullare, vad skulle du ta betalt i?",
+    "t_en": "Long ago, boats had to pay to get through here. If you were the toll keeper, what would you charge?"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Krogen som hette Fördärvet",
+     "t": "Det enkla tvåvåningshuset vid brofästet började byggas 1743 som bostad åt varvsmästaren, men blev aldrig färdigt som det var tänkt. I stället blev det smedja. I mitten av 1800-talet låg en krog här, och det var den som gav huset dess namn. Här kunde man fördärva sin ekonomi.",
+     "src": "Fördärvet, Långholmen",
+     "h_en": "The tavern called Ruin",
+     "t_en": "The plain two-storey house by the bridge was begun in 1743 as a home for the shipyard master, but was never finished as planned and became a forge instead. In the mid-1800s it housed a tavern, which gave the building its name: this was where you could ruin your finances."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Bågar från en annan bro",
+     "t": "Pålsundsbron är en bågbro av stål från 1947. Bågarna som bär upp den hade först använts när man gjöt Kungsbron i city 1942. Den första bron här var av trä, från 1907, med en mitt som kunde vevas upp för hand.",
+     "src": "Pålsundsbron",
+     "h_en": "Arches borrowed from another bridge",
+     "t_en": "Pålsundsbron is a steel arch bridge from 1947. The arches that carry it had first been used when Kungsbron in the city centre was cast in 1942. The first bridge here was made of wood, from 1907, with a middle section that could be cranked open by hand."
+    }
+   ]
+  },
+  {
+   "name": "Mälarvarvet",
+   "lat": 59.32056,
+   "lon": 18.0375,
+   "story": "Välkommen till Långholmen! Sväng åt höger och gå mot de gamla varvsbyggnaderna. Det här är Mälarvarvet, även kallat Långholmsvarvet. Här har man byggt och lagat båtar sedan 1685. Det gör varvet till den äldsta verksamheten som finns kvar på hela ön. På 1820-talet köptes varvet av fabrikören Salomon Ludvig Lamm, som bodde i Heleneborg, mitt emot på andra sidan sundet. Han lät bygga en bädd där man kunde dra upp hela fartyg på land och laga dem, troligen den första i sitt slag i Sverige.",
+   "story_en": "Welcome to Långholmen! Turn right and head towards the old shipyard buildings. This is Mälarvarvet, also called the Långholmen yard. Boats have been built and repaired here since 1685, which makes the yard the oldest business still running on the island. In the 1820s it was bought by the manufacturer Salomon Ludvig Lamm, who lived at Heleneborg, just across the strait. He built a slipway where whole ships could be hauled up onto land for repairs, probably the first of its kind in Sweden.",
+   "src": [
+    "Mälarvarvet",
+    "Långholmen"
+   ],
+   "kids": {
+    "t": "Varvet är över 340 år gammalt. Titta efter båtar som står uppställda på land. Varför tror du att de måste tas upp ur vattnet ibland?",
+    "t_en": "The shipyard is more than 340 years old. Look for boats propped up on land. Why do you think they need to come out of the water now and then?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Fångar i arbete",
+     "t": "På 1700-talet arrenderades varvet av handelsmannen Öhrn. Han använde fångar från ön som arbetskraft, både män och kvinnor. Öhrn tog också på sig att sköta Stockholms renhållning, och då fick fångarna göra det jobbet också.",
+     "src": "Mälarvarvet",
+     "h_en": "Prisoners at work",
+     "t_en": "In the 1700s the yard was leased by a merchant called Öhrn, who used the island's prisoners, both men and women, as his workforce. Öhrn also took on the job of cleaning Stockholm's streets, and the prisoners were put to work on that too."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Djurgårdsbrons balkar",
+     "t": "Ett udda uppdrag fick varvet 1977. Då tillverkade man de förstärkningsbalkar som behövdes när Djurgårdsbron skulle renoveras. Strax bredvid varvet ligger i dag Sjömansskolan, en gymnasieskola för blivande sjöfolk.",
+     "src": "Mälarvarvet",
+     "h_en": "Beams for Djurgårdsbron",
+     "t_en": "In 1977 the yard took on an unusual job: making the reinforcing beams needed to renovate Djurgårdsbron. Right next to the yard today is the maritime upper secondary school, which trains future seafarers."
+    }
+   ]
+  },
+  {
+   "name": "Långholmens fängelse",
+   "lat": 59.32083,
+   "lon": 18.02611,
+   "story": "Nu står du vid de gula fängelsebyggnaderna. I 250 år var Långholmen Stockholms fängelseö. Det började 1724 med spinnhuset, ett fängelse för kvinnor. Många hade inte gjort något värre än att sakna arbete och bostad. De väcktes klockan fyra på morgonen och spann ull till sent på kvällen. Senare kom ett stort centralfängelse för män, med plats för 500 fångar. På fängelsegården avrättades rånmördaren Alfred Ander 1910, med giljotin. Det var första och enda gången giljotinen användes i Sverige. 1975 flyttade de sista fångarna ut. I dag kan du sova i en gammal cell, för här finns hotell och vandrarhem.",
+   "story_en": "You're now by the yellow prison buildings. For 250 years Långholmen was Stockholm's prison island. It began in 1724 with the spinning house, a prison for women. Many had done nothing worse than lack a job and a home. They were woken at four in the morning and spun wool until late at night. Later came a large central prison for men, with room for 500 inmates. In the prison yard the robber and murderer Alfred Ander was executed in 1910, by guillotine. It was the first and only time the guillotine was used in Sweden. The last prisoners moved out in 1975. Today you can sleep in an old cell, because the buildings now house a hotel and a hostel.",
+   "src": [
+    "Långholmens centralfängelse",
+    "Långholmens spinnhus"
+   ],
+   "kids": {
+    "t": "Förr satt fångar här, i dag sover turister i de gamla cellerna. Skulle du våga sova en natt i ett fängelse?",
+    "t_en": "Prisoners were once locked up here, and today tourists sleep in the old cells. Would you dare spend a night in a prison?"
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Kända fångar",
+     "t": "Många kända namn har suttit på Långholmen. Hjalmar Branting avtjänade ett straff här 1899, konstnären Isaac Grünewald satt en månad 1926 och journalisten Barbro Alving en månad 1955, för att hon vägrat delta i en civilförsvarsövning. Även Jan Guillou satt här efter IB-affären.",
+     "src": "Långholmens centralfängelse",
+     "h_en": "Famous inmates",
+     "t_en": "Plenty of well-known names have done time on Långholmen. Hjalmar Branting, later prime minister, served a sentence here in 1899, the painter Isaac Grünewald spent a month here in 1926, and the journalist Barbro Alving a month in 1955 for refusing to take part in a civil defence exercise. The writer Jan Guillou was held here too after the IB affair."
+    },
+    {
+     "k": "Historia",
+     "h": "Spinnhuset som skådespel",
+     "t": "På 1700-talet släpptes allmänheten in för att titta på fångarna, som ett slags förlängt straff. Spinnhusets söndagsgudstjänster var populära utflyktsmål. Bland besökarna fanns den brittiske fängelsereformatorn John Howard, som kom hit 1781.",
+     "src": "Långholmens spinnhus",
+     "h_en": "The spinning house as a spectacle",
+     "t_en": "In the 1700s the public was let in to look at the prisoners, as a kind of extended punishment. Sunday services in the spinning house's chapel were a popular outing. Among the visitors was the British prison reformer John Howard, who came here in 1781."
+    }
+   ]
+  },
+  {
+   "name": "JAS-minnet",
+   "lat": 59.32167,
+   "lon": 18.03111,
+   "story": "Gå österut mot Västerbron. Strax under bron står en skulptur i blankt stål, en pappersflygplan med nosen i marken. Den minns en dramatisk dag. Den 8 augusti 1993 flög ett JAS 39 Gripen uppvisning över Riddarfjärden under Vattenfestivalen. Tusentals människor tittade på. Plötsligt tappade piloten kontrollen. Han sköt ut sig med raketstolen och landade oskadd i fallskärm. Planet slog ner här på Långholmen och brann upp. En person på marken fick brännskador. Efter det blev det inga fler flyguppvisningar på Vattenfestivalen.",
+   "story_en": "Head east towards Västerbron. Just beneath the bridge stands a shiny steel sculpture: a paper plane with its nose stuck in the ground. It marks a dramatic day. On 8 August 1993 a JAS 39 Gripen fighter jet was giving a display over Riddarfjärden during the Stockholm Water Festival, watched by thousands. Suddenly the pilot lost control. He ejected and landed unhurt under his parachute. The plane crashed right here on Långholmen and burned out. One person on the ground suffered burns. After that there were no more air shows at the Water Festival.",
+   "src": [
+    "JAS-minnet",
+    "Långholmen"
+   ],
+   "kids": {
+    "t": "Konstverket ser ut som ett pappersflygplan. Har du vikt ett sådant? Hur långt brukar ditt flyga?",
+    "t_en": "The sculpture looks like a paper plane. Have you ever folded one? How far does yours usually fly?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Papperssvalan",
+     "t": "Skulpturen gjordes av konstnären Thomas Qvarsebo och restes 1994. Den är av rostfritt stål och föreställer en papperssvala. På sockeln står: Här störtade JAS 39-Gripen under en flyguppvisning den 8 augusti 1993.",
+     "src": "JAS-minnet",
+     "h_en": "The paper dart",
+     "t_en": "The sculpture was made by the artist Thomas Qvarsebo and put up in 1994. It's made of stainless steel and shows a folded paper plane. The plinth reads: Here the JAS 39 Gripen crashed during an air display on 8 August 1993."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Trädet som mindes",
+     "t": "Bredvid olycksplatsen stod i många år ett träd som bar spår av branden och hettan från kraschen. Det togs ner först 2011. Planet var ett av de allra första Gripen som levererats till flygvapnet.",
+     "src": "JAS-minnet",
+     "h_en": "The tree that remembered",
+     "t_en": "For many years a tree next to the crash site still bore the scars of the fire and heat. It wasn't taken down until 2011. The plane was one of the very first Gripens delivered to the Swedish Air Force."
+    }
+   ]
+  },
+  {
+   "name": "Västerbron",
+   "lat": 59.3233,
+   "lon": 18.0295,
+   "story": "Ta trappan upp till Västerbron och gå en bit ut på bron. Titta åt höger. Där har du Riddarfjärden, Stadshuset, Gamla stan och Söders höjder. Västerbron öppnade 1935 och är fortfarande den största bågbron i stål i Sverige. Det var tyska arkitekter och ingenjörer som vann tävlingen om bron. Den segelfria höjden är 26 meter. Varje år springer Stockholm maraton över bron, och backen upp är en utmaning för löparna. Tittar du ner mot stranden ser du klippbadet på Långholmens norra sida. Där badade damer och herrar på var sitt ställe ända tills vattnet blev för smutsigt på 1930-talet.",
+   "story_en": "Take the steps up to Västerbron and walk a little way out onto the bridge. Look to your right. There's Riddarfjärden, the City Hall, the Old Town and the heights of Södermalm. Västerbron opened in 1935 and is still the largest steel arch bridge in Sweden. German architects and engineers won the design competition, and ships up to 26 metres tall can pass beneath it. Every year the Stockholm Marathon runs across it, and the climb up is a real test for the runners. If you look down at the shore you'll see the rocky bathing spot on Långholmen's north side. Men and women swam in separate places here, until the water became too dirty in the 1930s.",
+   "src": [
+    "Västerbron",
+    "Långholmens klippbad"
+   ],
+   "kids": {
+    "t": "Känn efter om bron gungar lite när det kommer en tung lastbil. Och räkna: hur många broar kan du se härifrån?",
+    "t_en": "Feel whether the bridge sways a little when a heavy lorry goes by. And count: how many bridges can you see from here?"
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "En spårvagn ensam och tom",
+     "t": "Västerbron finns i många låtar. Mest känd är kanske Sakta vi gå genom stan från 1961, med text av Beppe Wolgers, som Monica Zetterlund sjöng: På Västerbron, i den himmelska ron, en spårvagn går ensam och tom. Senare har bland andra Ulf Lundell, Petter och Thomas Stenström sjungit om bron.",
+     "src": "Västerbron",
+     "h_en": "A tram alone and empty",
+     "t_en": "Västerbron turns up in lots of songs. The best known is probably Sakta vi gå genom stan from 1961, with lyrics by Beppe Wolgers, sung by Monica Zetterlund, about a tram rolling across the bridge alone and empty in the heavenly calm. Since then Ulf Lundell, Petter and Thomas Stenström, among others, have sung about it too."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Nakenbad och baddräktstvång",
+     "t": "Sommaren 1916 skrev en tidning om unga män som badat nakna på Långholmen och skrämt damer på utflykt. Polisen förbjöd då allt bad. Året efter öppnade två badplatser, ett dambad och ett herrbad, och baddräkt blev obligatoriskt. Klippbadet öppnade igen först 1975.",
+     "src": "Långholmens klippbad",
+     "h_en": "Skinny-dipping and swimsuit rules",
+     "t_en": "In the summer of 1916 a newspaper reported on young men who had swum naked on Långholmen and upset ladies out for a stroll. The police banned all bathing. The year after, two bathing places opened, one for women and one for men, and swimsuits became compulsory. The rocky beach only reopened in 1975."
+    }
+   ]
+  },
+  {
+   "name": "Skinnarviksberget",
+   "lat": 59.31986,
+   "lon": 18.05039,
+   "story": "Nu har du klättrat upp på Skinnarviksberget. Du står 53 meter över havet, på den högsta naturliga punkten innanför tullarna. Titta ut över vattnet. Där ser du Västerbron som du nyss gick på, Långholmen, Kungsholmen och Stadshusets torn. Namnet kommer från skinnare, alltså garvare, som arbetade nere vid stranden på 1600-talet. Deras hantverk luktade illa och krävde mycket vatten. Nu är vår runda slut. Bryggeriet där vi började ligger alldeles nedanför berget. Sätt dig gärna en stund och titta på solnedgången.",
+   "story_en": "You've climbed to the top of Skinnarviksberget. You're 53 metres above sea level, at the highest natural point in the inner city. Look out over the water. There's Västerbron, which you've just crossed, then Långholmen, Kungsholmen and the tower of the City Hall. The name comes from 'skinnare', tanners who worked down by the shore in the 1600s. Their trade stank and needed lots of water. That's the end of our walk. The brewery where we started is right at the foot of the hill. Why not sit for a while and watch the sunset?",
+   "src": [
+    "Skinnarviksberget"
+   ],
+   "kids": {
+    "t": "Du står på den högsta naturliga platsen i hela innerstan. Ropa tyst ditt namn ut över stan. Vad ser du som är allra längst bort?",
+    "t_en": "You're standing on the highest natural spot in the whole inner city. Whisper your name out over the city. What's the furthest thing you can see?"
+   },
+   "more": [
+    {
+     "k": "Natur",
+     "h": "Picknickberget",
+     "t": "Skinnarviksberget är en del av Skinnarviksparken och ett av stans mest älskade picknickställen, särskilt sommarkvällar. Härifrån ser du Riddarfjärden, Norr Mälarstrand, Gamla stan, Stadshuset och många kyrkor, bland dem Högalidskyrkan. På toppen står en radiomast.",
+     "src": "Skinnarviksberget",
+     "h_en": "The picnic hill",
+     "t_en": "Skinnarviksberget is part of Skinnarviksparken and one of the city's best-loved picnic spots, especially on summer evenings. From here you can see Riddarfjärden, Norr Mälarstrand, the Old Town, the City Hall and many churches, including Högalidskyrkan. A radio mast stands on the summit."
+    },
+    {
+     "k": "Historia",
+     "h": "Ett namn från 1600-talet",
+     "t": "Namnet Skinnarviksberget finns belagt redan 1636. Viken nedanför, där Münchenbryggeriet ligger i dag, hette Skinnarviken. En bouppteckning från 1658 nämner en Jöran Marckusson-Skinnare vid Skinnarviksgatan, som i dag heter Ludvigsbergsgatan.",
+     "src": "Skinnarviksberget",
+     "h_en": "A name from the 1600s",
+     "t_en": "The name Skinnarviksberget is recorded as early as 1636. The cove below, where Münchenbryggeriet stands today, was called Skinnarviken. A probate inventory from 1658 mentions one Jöran Marckusson-Skinnare on Skinnarviksgatan, the street now known as Ludvigsbergsgatan."
+    }
+   ]
+  }
+ ]
+}

@@ -98,7 +98,7 @@ def build(w, cache):
         route = foot_route(ll)
         if route: cache["routes"][rkey] = route
         else: route = [[round(a, 6), round(b, 6)] for a, b in ll]; print("  raka linjer för", w["id"])
-    titles = sorted({t for p in pts for t in p.get("src", []) if not t.startswith("http")})
+    titles = sorted({t for p in pts + w.get("looks", []) for t in p.get("src", []) if not t.startswith("http")})
     images_for(titles, cache["images"])
     km = length_m(route) / 1000
     talk = sum(len(p.get("story", "")) for p in pts) / 14 / 60            # minuter uppläsning
@@ -118,6 +118,16 @@ def build(w, cache):
         more = p.get("more") or more_cards(w["city"], p["name"])       # egna Läs mer-kort, annars hållplatsens
         if more: st["more"] = more
         stops.append(st)
+    # titta ut längs vägen: korta saker att spana efter mellan punkterna (samma funktion som på bussen)
+    looks = []
+    for k, L in enumerate(w.get("looks", [])):
+        x = {"id": L.get("id") or f"{w['id']}-{k}", "lat": L["lat"], "lon": L["lon"], "r": L.get("r", 60),
+             "text": L["text"].strip(), "dur": round(len(L["text"]) / 14, 1)}
+        if L.get("text_en"): x["text_en"] = L["text_en"].strip()
+        if L.get("title"): x["title"] = L["title"]
+        imgs = [im for t_ in L.get("src", []) for im in cache["images"].get(t_, [])]
+        if imgs: x["images"] = imgs[:1]
+        looks.append(x)
     color = GHOST_COLOR if w.get("ghost") else COLOR
     # start och mål: en hållplats om promenaden börjar vid en, annars första och sista punkten
     start = w.get("start", {}).get("stop") or w.get("start", {}).get("name") or pts[0]["name"]
@@ -130,7 +140,7 @@ def build(w, cache):
          "themes": w.get("themes", []), "tones": w.get("tones", []), "ghost": bool(w.get("ghost")), "kidsOk": bool(w.get("kids")),
          "best_time": w.get("best_time", ""), "best_time_en": w.get("best_time_en", ""),
          "vehicle": "promenad", "vehicleLong": "promenad", "operator": "", "tab": "Promenader", "guide": None,
-         "speedKmh": SPEED_KMH, "dwellSec": 25, "route": route, "stops": stops, "looks": [],
+         "speedKmh": SPEED_KMH, "dwellSec": 25, "route": route, "stops": stops, "looks": looks,
          "from": start, "to": end, "startNote": w.get("start", {}).get("note", ""), "endNote": w.get("end", {}).get("note", ""),
          "startLines": stop_lines(w["city"], w.get("start", {}).get("stop", "")), "endLines": stop_lines(w["city"], w.get("end", {}).get("stop", "")),
          "km": round(km, 1), "minutes": minutes, "variant": "", "color": color,

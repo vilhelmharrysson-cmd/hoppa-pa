@@ -1198,7 +1198,7 @@
   // texterna är skrivna för den som sitter framlänges – baklänges byts vänster och höger
   const flipSides=t=>t.replace(/vänster|höger|left|right/g,w=>({"vänster":"höger","höger":"vänster","left":"right","right":"left"})[w]);
   function showLook(text,L,k){
-    if(text && seat()==="bak") text=flipSides(text);
+    if(text && seat()==="bak" && T.mode!=="walk") text=flipSides(text);
     $("lookout").hidden=true; $("lookoutText").textContent=text||"";
     if(text && L && k!=null){ S.cur={kind:"look",i:k,t:Date.now(),text}; histAdd("look",k,lookTitle(L)||tr("Titta ut"),text); S.shownKey=""; render(); capStart(k,"look"); }
     if(text && L) arrowShow(L);

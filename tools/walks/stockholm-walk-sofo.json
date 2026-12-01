@@ -1,0 +1,488 @@
+{
+ "id": "stockholm-walk-sofo",
+ "city": "Stockholm",
+ "title": "Fjällgatan och SoFo",
+ "title_en": "Fjällgatan and SoFo",
+ "teaser": "Från Katarinahissen längs Söders norra branter och bödelns gata, via SoFo och Nytorget upp till stugorna i Vita bergen.",
+ "teaser_en": "From the Katarina Lift along Söder's northern cliffs and the executioner's street, through SoFo and Nytorget up to the cottages of Vita bergen.",
+ "themes": [
+  "historia",
+  "arkitektur",
+  "personer"
+ ],
+ "tones": [
+  "upplysande",
+  "personlig"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "En klar eftermiddag",
+ "best_time_en": "A clear afternoon",
+ "start": {
+  "stop": "Slussen",
+  "note": "Buss 2, 3, 53, 55, 57, 76, 93, 96, 190–195 och Nackabussar, båt 82"
+ },
+ "end": {
+  "stop": "Sofiaskolan",
+  "note": "Buss 2, 66, 93"
+ },
+ "pitch": "Börja högt över Slussen vid Katarinahissen och följ Söders norra branter: Mosebacke torg, där Strindberg såg staden i fågelperspektiv, Katarina kyrka vars torn rasat två gånger, och bödelns gata med trähus från 1729. Från Fjällgatan ser du hela inloppet. Sedan går du genom SoFo och Nytorget upp till de räddade stugorna i Vita bergen.",
+ "pitch_en": "Start high above Slussen at the Katarina Lift and follow Söder's northern cliffs: Mosebacke torg, where Strindberg looked down on the city, Katarina Church, whose tower has fallen twice, and the executioner's street lined with wooden houses from 1729. From Fjällgatan the whole harbour opens up. Then wander through SoFo and Nytorget up to the rescued cottages of Vita bergen.",
+ "highlights": [
+  "Utsikten från Fjällgatan",
+  "Bödelns gata med trähus från 1729",
+  "Katarina kyrka som brunnit två gånger",
+  "Nytorget och stugorna i Vita bergen"
+ ],
+ "highlights_en": [
+  "The view from Fjällgatan",
+  "The executioner's street, wooden houses from 1729",
+  "Katarina Church, burned down twice",
+  "Nytorget and the Vita bergen cottages"
+ ],
+ "points": [
+  {
+   "name": "Katarinahissen",
+   "lat": 59.31989,
+   "lon": 18.07319,
+   "story": "Välkommen till östra Söder! Vi börjar högt uppe, på gångbron vid Katarinahissen. Titta ut. Under dig ligger Slussen, framför dig Gamla stan och Saltsjön. Den här promenaden går längs Söders norra branter, förbi trähus och en kyrka som brunnit två gånger, och slutar uppe i Vita bergen. Hissen är 38 meter hög. Den första hissen här öppnade redan 1883 och drevs av en ångmaskin. Den kallades helt enkelt Elevatorn. Under gångbron hänger restaurangen Gondolen. Nu går vi bort mot Mosebacke torg.",
+   "story_en": "Welcome to eastern Södermalm! We start high up, on the footbridge by the Katarina Lift. Look out. Below you is Slussen, ahead of you the Old Town and the open water of Saltsjön. This walk follows the northern cliffs of Söder, past old wooden houses and a church that has burned down twice, and ends up in the park of Vita bergen. The lift is 38 metres tall. The first one here opened back in 1883 and ran on a steam engine. People simply called it the Elevator. Slung beneath the footbridge is the restaurant Gondolen. Now let's head over to Mosebacke torg.",
+   "src": [
+    "Katarinahissen"
+   ],
+   "kids": {
+    "t": "Hissen är 38 meter hög. Titta rakt ner. Gissa hur många giraffer som skulle behöva stå på varandra för att nå hit upp!",
+    "t_en": "The lift is 38 metres tall. Look straight down. How many giraffes would have to stand on top of each other to reach up here?"
+   },
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "Fem öre upp, tre ner",
+     "t": "När den första hissen invigdes den 19 mars 1883 åkte omkring 1 500 personer med den varje dag under den första månaden. Det kostade fem öre att åka upp och tre öre att åka ner. Ångmaskinen byttes 1915 mot en elmotor.",
+     "src": "Katarinahissen",
+     "h_en": "Five öre up, three down",
+     "t_en": "When the first lift opened on 19 March 1883, around 1,500 people rode it every day during its first month. It cost five öre to go up and three to come down. The steam engine was swapped for an electric motor in 1915."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Sveriges första rörliga ljusskylt",
+     "t": "Redan på 1890-talet satt det reklamskyltar på gamla hissens torn. År 1909 kom Stomatolskylten upp på hissens övre del. Den var Sveriges första rörliga ljusskylt. Sedan 1933 sitter den på ett hus vid Klevgränd, alldeles intill.",
+     "src": "Katarinahissen",
+     "h_en": "Sweden's first moving neon sign",
+     "t_en": "As early as the 1890s the old lift tower was covered in painted adverts. In 1909 the Stomatol toothpaste sign went up on top. It was Sweden's first moving illuminated sign. Since 1933 it has sat on a building on Klevgränd, just nearby."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Funkis i stål",
+     "t": "Den andra hissen stod klar 1936, som en del av KF-huset. Den var en funktionalistisk fackverkskonstruktion i stål, ritad av Eskil Sundahl och Olof Thunström. Hissen hade två kabiner, och en anställd följde med upp och ner och sålde biljetter.",
+     "src": "Katarinahissen",
+     "h_en": "Functionalism in steel",
+     "t_en": "The second lift was finished in 1936 as part of the KF building. It was a functionalist steel lattice tower designed by Eskil Sundahl and Olof Thunström. It had two cars, and an attendant rode up and down with passengers and sold the tickets."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Stängd i tretton år",
+     "t": "Hösten 2010 stängdes hissen, som då var mycket sliten. Under ombyggnaden av Slussen ersattes den av en helt ny hiss med en enda stor kabin, som öppnade den 18 oktober 2023. Schaktet gjordes också djupare och fick en ny station nere vid kajplanet.",
+     "src": "Katarinahissen",
+     "h_en": "Closed for thirteen years",
+     "t_en": "In autumn 2010 the worn-out lift was shut down. During the rebuilding of Slussen it was replaced by a brand-new lift with one big car, which opened on 18 October 2023. The shaft was also deepened and given a new stop down at quay level."
+    }
+   ]
+  },
+  {
+   "name": "Mosebacke torg",
+   "lat": 59.31796,
+   "lon": 18.07457,
+   "story": "Här är Mosebacke torg. Lyssna på namnet. På 1600-talet stod en väderkvarn här uppe, Mosis kvarn. Den har troligen fått sitt namn efter Moses Israelsson, svärson till kvarnens ägare. Mosebacke har varit ett nöjesställe sedan 1700-talet. På 1800-talet drev C.A. Wallman krog här, med konserter, karuseller och kägelbanor. Han byggde Södra Teatern. Den nuvarande teatern invigdes 1859. Gå fram till portalen vid teatern. Den leder ut till Mosebacke terrass. Därifrån beskrev Strindberg Stockholm i fågelperspektiv, i början av Röda rummet.",
+   "story_en": "This is Mosebacke torg. Listen to the name. In the 1600s a windmill stood up here, Moses' mill, probably named after Moses Israelsson, the son-in-law of its owner. Mosebacke has been a place for a good time since the 1700s. In the 1800s C.A. Wallman ran an inn here with concerts, merry-go-rounds and skittle alleys. He built the Södra Teatern. The theatre you see today opened in 1859. Walk over to the archway by the theatre. It leads out to the Mosebacke terrace, where Strindberg opened his novel The Red Room with a bird's-eye view of Stockholm.",
+   "src": [
+    "Mosebacke torg"
+   ],
+   "kids": {
+    "t": "Hitta fontänen med de två systrarna i vit marmor. Titta sedan på järnstaketet runt gräset. Ser du kvinnan under trädet som kommer igen och igen?",
+    "t_en": "Find the fountain with the two sisters in white marble. Then look at the iron railing around the lawn. Can you spot the woman under a tree, repeated again and again?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Ett torg ur askan",
+     "t": "Torget och kvarteret runt det skapades efter en stor brand 1857, då många hus här brann ner till grunden. Delar av den brunna marken fick bli torg. Teatern hade Wallman då hunnit bygga en gång, och efter branden fick han bygga upp den igen.",
+     "src": "Mosebacke torg",
+     "h_en": "A square from the ashes",
+     "t_en": "The square and the block around it were created after a great fire in 1857 that burned many houses here to the ground. Part of the burnt-out land became the square. Wallman had already built his theatre once, and after the fire he had to build it again."
+    },
+    {
+     "k": "Natur",
+     "h": "Stockholms vackraste torg",
+     "t": "Parkens första planteringar gjordes 1852–1853, vilket gör den till en av Stockholms tidigaste allmänna planteringar. Den fick sitt nuvarande utseende 1941. Fontänskulpturen Systrarna av Nils Sjögren restes 1945, och år 2006 utsågs platsen till Stockholms vackraste torg.",
+     "src": "Mosebacke torg",
+     "h_en": "Stockholm's prettiest square",
+     "t_en": "The first planting here was done in 1852 and 1853, making it one of Stockholm's earliest public gardens. It got its present look in 1941. Nils Sjögren's fountain The Sisters went up in 1945, and in 2006 the square was voted the most beautiful in Stockholm."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Bobergs vattentorn",
+     "t": "Bredvid Mosebacke terrass reser sig ett 32 meter högt torn i tegel. Det är Mosebacke vattentorn, ritat 1896 av Ferdinand Boberg i nationalromantisk stil. Det syns långt ut över Saltsjön.",
+     "src": "Mosebacke torg",
+     "h_en": "Boberg's water tower",
+     "t_en": "Next to the Mosebacke terrace rises a 32-metre brick tower. It's the Mosebacke water tower, designed in 1896 by Ferdinand Boberg in the National Romantic style, and it can be seen far out across the water."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Skyddsrummet under gräset",
+     "t": "I parkens sydvestra hörn finns en dold nergång till Katarinabergets skyddsrum. Allt man ser är ett ventilationsrör på gräsmattan, ett luftgaller och skyddsrumsskylten på muren mot Svartensgatan.",
+     "src": "Mosebacke torg",
+     "h_en": "The shelter under the lawn",
+     "t_en": "In the park's south-west corner there's a hidden way down to the Katarinaberget air-raid shelter. All you can see is a ventilation pipe on the lawn, an air grille and the shelter sign on the wall facing Svartensgatan."
+    }
+   ]
+  },
+  {
+   "name": "Katarina kyrka",
+   "lat": 59.31705,
+   "lon": 18.07806,
+   "story": "Titta upp på den gula kyrkan med det stora tornet. Det är Katarina kyrka, uppkallad efter Katarina, mor till kung Karl X Gustav. Den byggdes mellan 1656 och 1695, och den var Sveriges första centralkyrka, med tornet mitt på korset. Kyrkan står på Katarinaberget, där offren för Stockholms blodbad brändes. En sägen säger att tornet ska rasa två gånger. Och det har det gjort. Först i branden 1723. Sedan en natt i maj 1990, när ett elfel satte eld på kyrkan och tornet störtade genom valvet. Det du ser i dag är återuppbyggt med 1600-talets teknik.",
+   "story_en": "Look up at the yellow church with the great tower. This is Katarina Church, named after Katarina, mother of King Charles X Gustav. It was built between 1656 and 1695, and it was Sweden's first centrally planned church, with the tower right over the middle of the cross. It stands on Katarinaberget, where the victims of the Stockholm Bloodbath were burned. Legend said the tower would fall twice. And it has. First in the fire of 1723. Then one night in May 1990, when an electrical fault set the church alight and the tower crashed through the vault. What you see today was rebuilt using 17th-century methods.",
+   "src": [
+    "Katarina kyrka"
+   ],
+   "kids": {
+    "t": "Leta upp trappan med det fina järnräcket på kyrkans södra sida. Kan du hitta kungens namnbokstäver och ett årtal?",
+    "t_en": "Find the double staircase with the fancy iron railing on the south side of the church. Can you spot the king's initials and a year?"
+   },
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "52 000 handsmidda spikar",
+     "t": "Efter branden 1990 bildades Stiftelsen Rädda Katarina för att samla in pengar. Slottsarkitekten Ove Hidemark ledde återuppbyggnaden. Bland annat gick det åt 52 000 handsmidda spikar, 120 000 tegel och 1 600 rutor munblåst glas. Kyrkan återinvigdes 1995.",
+     "src": "Katarina kyrka",
+     "h_en": "52,000 hand-forged nails",
+     "t_en": "After the 1990 fire a foundation called Save Katarina was set up to raise money. Palace architect Ove Hidemark led the rebuilding, which used 52,000 hand-forged nails, 120,000 bricks and 1,600 panes of mouth-blown glass. The church was consecrated again in 1995."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Karl XII:s trappa",
+     "t": "Dubbeltrappan som leder från kyrkogården till kyrkans södra ingång byggdes 1712–1715. Räcket smiddes av Benjamin Roth, och ovanför årtalet syns Karl XII:s monogram. Därför kallas den Karl XII:s trappa.",
+     "src": "Katarina kyrka",
+     "h_en": "Charles XII's staircase",
+     "t_en": "The double staircase from the churchyard up to the south door was built between 1712 and 1715. The railing was forged by Benjamin Roth, and above the date you can see the monogram of Charles XII. That's why it's called Charles XII's staircase."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Vreeswijk och Fogelström",
+     "t": "På Katarina kyrkogård vilar många kända namn, bland dem Cornelis Vreeswijk, Anna Lindh, Gösta Ekman, Mikael Nyqvist och författaren Per Anders Fogelström. Bellman skildrade kyrkogården i Fredmans epistel ”Aldrig en iris på dessa bleka fält”.",
+     "src": "Katarina kyrka",
+     "h_en": "Vreeswijk and Fogelström",
+     "t_en": "Many well-known Swedes rest in Katarina churchyard, among them the troubadour Cornelis Vreeswijk, the foreign minister Anna Lindh, the actors Gösta Ekman and Mikael Nyqvist, and the writer Per Anders Fogelström. Bellman wrote about the churchyard in one of his Fredman's Epistles."
+    },
+    {
+     "k": "Visste du?",
+     "h": "En kopia i Polen",
+     "t": "År 1709 byggdes en kopia av Katarina kyrka i Jelenia Góra i Polen. Den har kvar den tornform som kyrkan här hade före branden 1723, så där kan man se hur Katarina kyrka en gång såg ut.",
+     "src": "Katarina kyrka",
+     "h_en": "A copy in Poland",
+     "t_en": "In 1709 a copy of Katarina Church was built in Jelenia Góra in Poland. It still has the tower shape this church had before the fire of 1723, so over there you can see how Katarina once looked."
+    }
+   ]
+  },
+  {
+   "name": "Mäster Mikaels gata",
+   "lat": 59.31745,
+   "lon": 18.0812,
+   "story": "Välkommen till Mäster Mikaels gata. Titta på de låga trähusen i glada färger. De stod klara 1729, efter Katarinabranden 1723 som brände ner allt här omkring. Efter branden var det förbjudet att bygga i trä. Men husen byggdes i trä ändå. Panelen målades och knutarna doldes, så att husen skulle likna stenhus. Och namnet? Mäster var en vanlig titel för bödeln. Mäster Mikael var Mikael Reissuer, Stockholms bödel 1635–1650. Han arbetade vid galgen på Stigberget alldeles intill, och bodde själv här i kvarteret. År 1650 dömdes han själv för mord och avrättades.",
+   "story_en": "Welcome to Mäster Mikaels gata, Master Mikael's Street. Look at the low wooden houses in cheerful colours. They were finished in 1729, after the Katarina fire of 1723 burned down everything around here. After the fire, building in wood was banned. But these were built of wood anyway. The boards were painted and the corner joints hidden, so the houses would look like stone. And the name? Master was the usual title for the executioner. Master Mikael was Mikael Reissuer, Stockholm's executioner from 1635 to 1650. He worked at the gallows on Stigberget nearby, and lived right here in the block. In 1650 he was himself convicted of murder and executed.",
+   "src": [
+    "Mäster Mikaels gata"
+   ],
+   "kids": {
+    "t": "Titta på hörnen på trähusen. Knutarna är målade i en annan färg. Hur många olika husfärger kan du hitta på gatan?",
+    "t_en": "Look at the corners of the wooden houses. They're painted in a different colour. How many house colours can you find along the street?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Sexton personer i en gård",
+     "t": "Hörnhuset vid Glasgränd, nummer 6, ägdes 1730 av skepparen Johan Holmberg. Han hyrde ut övervåningen och två hus på bakgården till sex familjer, sammanlagt sexton personer. Innergården var då nästan dubbelt så stor som i dag.",
+     "src": "Mäster Mikaels gata",
+     "h_en": "Sixteen people in one yard",
+     "t_en": "The corner house by Glasgränd, number 6, belonged in 1730 to the skipper Johan Holmberg. He let the upper floor and two buildings in the back yard to six families, sixteen people in all. The courtyard was then almost twice as big as it is today."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Från fint till förslummat",
+     "t": "Nummer 10, närmast Cornelisparken, var på 1730-talet ett fint borgarhus med en takmålning som delvis finns kvar. Amiralitetskaptenen Nils Åhman bodde här. Kring år 1900 hörde huset till de mest trångbodda och förslummade i hela Katarina församling.",
+     "src": "Mäster Mikaels gata",
+     "h_en": "From smart to slum",
+     "t_en": "Number 10, closest to Cornelisparken, was a fine townhouse in the 1730s, with a painted ceiling that partly survives. The naval captain Nils Åhman lived here. By around 1900 it was one of the most overcrowded, run-down houses in the whole Katarina parish."
+    },
+    {
+     "k": "Visste du?",
+     "h": "En gata som delades",
+     "t": "Gatan var en gång en del av Fjällgatan. När Renstiernas gata sprängdes ner i ett djupt dike i början av 1900-talet delades den. Den östra delen fick behålla namnet Fjällgatan, och den västra döptes 1939 om efter bödeln.",
+     "src": "Mäster Mikaels gata",
+     "h_en": "A street cut in two",
+     "t_en": "This street was once part of Fjällgatan. When Renstiernas gata was blasted down into a deep cutting in the early 1900s, it was split in two. The eastern part kept the name Fjällgatan, and in 1939 the western part was renamed after the executioner."
+    }
+   ]
+  },
+  {
+   "name": "Fjällgatan",
+   "lat": 59.31734,
+   "lon": 18.08786,
+   "story": "Nu står vi på Fjällgatan, 27,8 meter över Saltsjön. Titta ut över Stockholms inlopp och stadens mest centrala delar. Det här är en av stadens finaste vyer. Men platsen har en mörk historia. Gatan hette en gång Gallgebergets gatan. Här på Stigberget stod Södermalms galge, och här avrättades folk under större delen av 1500- och 1600-talet. Gå längs gatan och titta på husen. Många är från 1700-talet, låga och i trä. Författaren Per Anders Fogelström bodde högst upp i nummer 30 i över trettio år. Terrassen här bär i dag hans namn.",
+   "story_en": "Now we're on Fjällgatan, 27.8 metres above the water. Look out over the sea approach to Stockholm and the heart of the city. This is one of the finest views in town. But the place has a dark past. The street was once called Gallows Hill Street. Up here on Stigberget stood Södermalm's gallows, and people were executed here for most of the 1500s and 1600s. Walk along the street and look at the houses. Many are from the 1700s, low and built of wood. The writer Per Anders Fogelström lived in the attic of number 30 for more than thirty years. This terrace now bears his name.",
+   "src": [
+    "Fjällgatan, Stockholm",
+    "Stigberget, Stockholm"
+   ],
+   "kids": {
+    "t": "Räkna båtarna du ser på vattnet härifrån. Vilken är störst och vilken är minst?",
+    "t_en": "Count the boats you can see on the water from here. Which is the biggest, and which is the smallest?"
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Stadens berättare",
+     "t": "Per Anders Fogelström bodde i vindsvåningen på Fjällgatan 30 från 1964 till sin död 1998. Utsikten över inloppet gav honom inspiration till många av hans Stockholmsromaner. Platsen nedanför nummer 34–36 hette tidigare Erstabranten och döptes om efter honom i april 1999.",
+     "src": "Fjällgatan, Stockholm",
+     "h_en": "The city's storyteller",
+     "t_en": "Per Anders Fogelström lived in the attic flat at Fjällgatan 30 from 1964 until his death in 1998. The view over the harbour inspired many of his Stockholm novels. The spot below numbers 34 to 36 used to be called Erstabranten and was renamed after him in April 1999."
+    },
+    {
+     "k": "Historia",
+     "h": "Anna Lindhagens kamp",
+     "t": "Redan 1913 föreslog politikern Anna Lindhagen att området söder om Fjällgatan skulle bli kulturreservat. Beslutet kom först 1956. I nummer 34 skapade hon museet Stigbergets borgarrum, som visar hur en borgarfamilj bodde vid 1800-talets mitt. Hon bodde själv i två av rummen sina sista år.",
+     "src": "Fjällgatan, Stockholm",
+     "h_en": "Anna Lindhagen's fight",
+     "t_en": "As early as 1913 the politician Anna Lindhagen proposed protecting the area south of Fjällgatan. The decision only came in 1956. At number 34 she created a small museum showing how a middle-class family lived in the mid-1800s. She lived in two of its rooms herself in her final years."
+    },
+    {
+     "k": "Mat och fika",
+     "h": "Kaféet i våghuset",
+     "t": "Fjällgatans kaffestuga ligger i ett gammalt våghus från 1872. Här vägdes spannmål, som sedan rullades ner på en transportbana till ett jättelikt magasin vid Stadsgården. Sedan 1912 har huset serverat dryck, och samma familj har drivit kaféet sedan 1968.",
+     "src": "Fjällgatan, Stockholm",
+     "h_en": "The café in the weighing house",
+     "t_en": "The Fjällgatan café sits in an old weighing house from 1872. Grain was weighed here and then sent down a rolling track to an enormous warehouse on the quay below. The house has served drinks since 1912, and the same family has run the café since 1968."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Europas minsta teater",
+     "t": "I trähuset på Fjällgatan 16, från 1720-talet, finns Teater Dur & Moll, Europas minsta teater. Och på 1950-talet bodde keramikern Wilhelm Kåge i Schinkels malmgård, nummer 25–29, uppförd 1738.",
+     "src": "Fjällgatan, Stockholm",
+     "h_en": "Europe's smallest theatre",
+     "t_en": "In the wooden house at Fjällgatan 16, from the 1720s, is Teater Dur & Moll, Europe's smallest theatre. And in the 1950s the ceramicist Wilhelm Kåge lived in Schinkel's manor house at numbers 25 to 29, built in 1738."
+    }
+   ]
+  },
+  {
+   "name": "Stigbergsgatan och Blockmakarens hus",
+   "lat": 59.31688,
+   "lon": 18.0841,
+   "story": "Vi har tagit Sista styverns trappor från Fjällgatan, och nu går vi på Stigbergsgatan. Stanna vid nummer 21. Det lilla trähuset heter Blockmakarens hus. Det byggdes i början av 1700-talet, och folk bodde här ända till 1975. I början av 1900-talet bodde en blockmakare här med sin fru och fyra barn. Han gjorde block, alltså trissor till fartyg, åt flottan. Huset är museum i dag och ser ut som omkring 1920. Det finns ingen el och inget rinnande vatten. Toaletten är ett dass på gården. Så här bodde många på Söder.",
+   "story_en": "We've come up the Sista Styverns steps from Fjällgatan, and now we're on Stigbergsgatan. Stop at number 21. This little wooden house is called the Blockmaker's House. It was built in the early 1700s, and people lived here right up until 1975. In the early 1900s a blockmaker lived here with his wife and four children. He made blocks, the pulleys used on ships, for the navy. Today the house is a museum, kept as it looked around 1920. There's no electricity and no running water. The toilet is an outhouse in the yard. This is how many people lived on Söder.",
+   "src": [
+    "Blockmakarens hus",
+    "Fjällgatan, Stockholm"
+   ],
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "Rummet som också var verkstad",
+     "t": "Övervåningens stora rum var också blockmakarens verkstad, med arbetsbänk och en svarv för att tillverka trissor. Rummen är möblerade som 1916–1923, då blockmakaren Gustaf Andersson bodde här med sin fru.",
+     "src": "Blockmakarens hus",
+     "h_en": "A room that was also a workshop",
+     "t_en": "The big room upstairs was also the blockmaker's workshop, with a workbench and a lathe for turning pulleys. The rooms are furnished as they were between 1916 and 1923, when the blockmaker Gustaf Andersson lived here with his wife."
+    },
+    {
+     "k": "Historia",
+     "h": "Änkan med fem barn",
+     "t": "I bottenvåningen hyrde änkan Emilia Gustafsson ett rum med sina fem barn. Hon arbetade som städerska, tvätterska och tidningsbud. Rummet var både vardagsrum och sovrum, och en symaskin var en av de viktigaste sakerna hon ägde.",
+     "src": "Blockmakarens hus",
+     "h_en": "The widow with five children",
+     "t_en": "Downstairs, the widow Emilia Gustafsson rented a room with her five children. She worked as a cleaner, a washerwoman and a newspaper carrier. The room was both living room and bedroom, and a sewing machine was one of her most important possessions."
+    },
+    {
+     "k": "Historia",
+     "h": "Galgberget och Tandpetaren",
+     "t": "Stigbergets äldsta namn, Galgebærgith, finns belagt redan 1545. Här stod stadens galgbacke tills den flyttades söder om Skanstull på sena 1600-talet. År 1827 restes ett utsiktstorn på berget, som folk skämtsamt kallade Tandpetaren på Söder.",
+     "src": "Stigberget, Stockholm",
+     "h_en": "Gallows Hill and the Toothpick",
+     "t_en": "Stigberget's oldest name, Galgebærgith or Gallows Hill, is recorded as early as 1545. The city's gallows stood here until it was moved south of Skanstull in the late 1600s. In 1827 a lookout tower was put up on the hill, and locals jokingly called it the Toothpick of Söder."
+    }
+   ]
+  },
+  {
+   "name": "SoFo",
+   "lat": 59.315,
+   "lon": 18.0841,
+   "story": "Nu har vi korsat Folkungagatan. Härifrån och söderut börjar det som kallas SoFo, Söder om Folkungagatan. Namnet följer samma mönster som SoHo på Manhattan, South of Houston Street. Det myntades i slutet av 1990-talet av tre personer som saknade ett namn på kvarteren. En av dem hade just kommit hem från New York. Området har inga exakta gränser, men brukar räknas till Götgatan i väster, Vita bergen i öster och Ringvägen i söder. Här finns många restauranger, kaféer och småbutiker. Gå gärna en sväng längs Skånegatan eller Bondegatan.",
+   "story_en": "We've just crossed Folkungagatan. From here southwards begins what people call SoFo, South of Folkungagatan. The name follows the same pattern as SoHo in Manhattan, South of Houston Street. It was coined in the late 1990s by three people who felt the neighbourhood lacked a name. One of them had just come home from New York. SoFo has no exact borders, but it's usually reckoned to run from Götgatan in the west to Vita bergen in the east and Ringvägen in the south. It's packed with restaurants, cafés and small shops. Do take a detour along Skånegatan or Bondegatan.",
+   "src": [
+    "SoFo"
+   ],
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Ett registrerat varumärke",
+     "t": "SoFo är registrerat som varumärke hos Patent- och registreringsverket. Namnet hittades på av Per Holm, Fredrik Glejpner och Henrik Borggren, och det är Borggren som fick idén efter tiden i New York. I dag används ordet mest av mäklare, butiker och restauranger.",
+     "src": "SoFo",
+     "h_en": "A registered trademark",
+     "t_en": "SoFo is actually a registered trademark with the Swedish patent office. The name was invented by Per Holm, Fredrik Glejpner and Henrik Borggren, and it was Borggren who came up with it after his time in New York. Today the word is used mostly by estate agents, shops and restaurants."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Gatan som sprängdes ner",
+     "t": "Renstiernas gata, som du just gått längs, sprängdes ner i berget på 1930-talet. Den delade Fjällgatan i två delar. Den bröt också sambandet i trähusbebyggelsen, som en gång sträckte sig hela vägen från Nytorget upp mot Vita bergen.",
+     "src": "Nytorget",
+     "h_en": "The street blasted through the rock",
+     "t_en": "Renstiernas gata, the street you've just walked along, was blasted down into the rock in the 1930s. It cut the old Fjällgatan in two. It also broke up the wooden houses that once ran all the way from Nytorget up towards Vita bergen."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Punk på 44:an",
+     "t": "Kafé 44 på Tjärhovsgatan, i folkmun 44:an, är en kulturförening med kafé, bokhandel och scen. Kaféet öppnade 1984 och har haft konserter sedan 1990. Bland banden som spelat där finns The Hives, Kent, Bob Hund och Joakim Thåström.",
+     "src": "Kafé 44",
+     "h_en": "Punk at the 44",
+     "t_en": "Kafé 44 on Tjärhovsgatan, known locally as the 44, is a volunteer-run cultural club with a café, bookshop and stage. It opened in 1984 and has put on gigs since 1990. Bands who've played there include The Hives, Kent, Bob Hund and Joakim Thåström."
+    }
+   ]
+  },
+  {
+   "name": "Nytorget",
+   "lat": 59.31233,
+   "lon": 18.08336,
+   "story": "Här är Nytorget. I dag är det en park, och runt den ligger kaféer, barer och restauranger tätt. Men torget är gammalt. Det nämns redan 1671. Förr stod en väderkvarn här, och kring Nytorget växte textilindustrin fram. Torget har också en hård historia. Här piskades Anckarström, Gustav III:s mördare. Titta på husen längs torgets östra sida. Det är gamla arbetarbostäder i trä och sten, i dag kulturreservat. Per Anders Fogelström lät Nytorget spela huvudrollen i sina romaner om staden.",
+   "story_en": "This is Nytorget. Today it's a park, ringed with cafés, bars and restaurants. But the square is old. It's mentioned as early as 1671. A windmill once stood here, and the textile industry grew up around Nytorget. The square has a harsh past, too. This is where Anckarström, the man who shot King Gustav III, was flogged. Look at the houses along the east side of the square. They're old workers' homes in wood and stone, now a protected heritage area. Per Anders Fogelström put Nytorget at the heart of his novels about the city.",
+   "src": [
+    "Nytorget"
+   ],
+   "kids": {
+    "t": "Här finns en lekpark. Gå och hitta den, och se efter om spegeldammen har vatten i dag!",
+    "t_en": "There's a playground here. Go and find it, and check whether the reflecting pool has water in it today!"
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Holger Bloms park",
+     "t": "På 1930-talet fick torget en lekplats, och på 1940-talet ritade stadsträdgårdsmästaren Holger Blom en park här. Han använde den så kallade Stockholmsstilen, med stenmurar, trappor, spegeldamm och parklek.",
+     "src": "Nytorget",
+     "h_en": "Holger Blom's park",
+     "t_en": "In the 1930s the square got a playground, and in the 1940s the city's head gardener Holger Blom designed a park here. He used the so-called Stockholm style, with stone walls, steps, a reflecting pool and a supervised play area."
+    },
+    {
+     "k": "Historia",
+     "h": "Malongen från 1660-talet",
+     "t": "Vid Nytorget 15 står Malongen, en industribyggnad från 1660-talet. Den har varit fabrik, sjukhus, nödbostäder och folkskola, och i dag finns konstnärsateljéer där. Den är en av Stockholms äldsta bevarade industribyggnader.",
+     "src": "Nytorget",
+     "h_en": "Malongen from the 1660s",
+     "t_en": "At Nytorget 15 stands Malongen, an industrial building from the 1660s. It has been a factory, a hospital, emergency housing and a school, and today it holds artists' studios. It's one of the oldest surviving industrial buildings in Stockholm."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Prästens kvarn",
+     "t": "Kvarnen som stod här på 1600-talet kallades Mäster Pärs kvarn och ägdes av Katarinas kyrkoherde Per Arenbechius. På torgets norra sida fanns från 1730-talet ett spruthus där brandförsvaret hämtade släckvatten. Det blev senare saluhall.",
+     "src": "Nytorget",
+     "h_en": "The vicar's windmill",
+     "t_en": "The windmill that stood here in the 1600s was called Master Per's mill and belonged to Per Arenbechius, the vicar of Katarina. From the 1730s the north side of the square had a fire-engine house where firefighters filled up with water. It later became a market hall."
+    }
+   ]
+  },
+  {
+   "name": "Stugorna i Vita bergen",
+   "lat": 59.31285,
+   "lon": 18.0862,
+   "story": "Nu går vi upp i Vita bergen, längs Bergsprängargränd. Titta på de små trähusen. På 1700-talet bosatte sig fattiga människor i den här steniga terrängen. Många arbetade i traktens textilfabriker. I slutet av 1800-talet kallades det stadens fattigaste och mest vanlottade trakt. Strindberg skildrade det i Röda rummet. När kyrkan byggdes och parken anlades revs det mesta. Men några stugor räddades. Politikern Anna Lindhagen kämpade för dem, och 1956 blev de kulturreservat. Stugan på Mäster Pers gränd 1 hade varken vatten, el eller avlopp ända till 2011.",
+   "story_en": "Now we're heading up into Vita bergen, the White Hills, along Bergsprängargränd. Look at the little wooden houses. In the 1700s poor families settled on this rocky ground, many of them working in the local textile mills. By the late 1800s it was called the poorest, most wretched part of town, and Strindberg wrote about it in The Red Room. When the church was built and the park laid out, most of the shacks were torn down. But a few cottages were saved. The politician Anna Lindhagen fought for them, and in 1956 they became a protected heritage area. The cottage at Mäster Pers gränd 1 had no water, electricity or drains until 2011.",
+   "src": [
+    "Vita bergen"
+   ],
+   "kids": {
+    "t": "Leta efter det minsta huset du kan hitta. Hur många fönster har det?",
+    "t_en": "Look for the smallest house you can find. How many windows does it have?"
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Hasse och Tages skrivstuga",
+     "t": "Högt över Renstiernas gata, i parkens sydvästra del, ligger ett litet trähus från 1700-talet. Där hade Hans Alfredson och Tage Danielsson sin författarstuga i många år. Här skrevs manus till alla deras klassiska sketcher, revyer och filmer.",
+     "src": "Vita bergen",
+     "h_en": "Hasse and Tage's writing cabin",
+     "t_en": "High above Renstiernas gata, in the south-west of the park, stands a little 18th-century wooden house. For many years it was the writing cabin of the comedy duo Hans Alfredson and Tage Danielsson. The scripts for all their classic sketches, revues and films were written here."
+    },
+    {
+     "k": "Natur",
+     "h": "Kråkberget som blev vitt",
+     "t": "Bergets äldsta kända namn är Kråkberget, belagt 1668. Namnet Vita bergen finns sedan 1819 och kommer troligen från den ljusa berggrunden på det en gång kala berget. På 1600- och 1700-talskartor finns en väderkvarn utmärkt här uppe.",
+     "src": "Vita bergen",
+     "h_en": "Crow Hill turned white",
+     "t_en": "The hill's oldest known name is Kråkberget, Crow Hill, recorded in 1668. The name Vita bergen appears from 1819 and probably comes from the pale bedrock of what was once a bare hill. Maps from the 1600s and 1700s show a windmill up here."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Bunkern under berget",
+     "t": "Under Vita bergen finns Pionen, ett skyddsrum för en ledningscentral från 1943. Den atomvapensäkra bunkern har bland annat använts för fester, och sedan 2007 är den ombyggd till datahall med den största serverparken i Stockholms innerstad.",
+     "src": "Vita bergen",
+     "h_en": "The bunker inside the hill",
+     "t_en": "Inside Vita bergen is Pionen, a command-centre shelter from 1943. The nuclear-proof bunker has hosted parties among other things, and since 2007 it has been a data centre with the largest server farm in central Stockholm."
+    },
+    {
+     "k": "Historia",
+     "h": "Vägen som aldrig byggdes",
+     "t": "Enligt stadsplaner från slutet av 1800-talet skulle Ringvägen dras genom dalen mellan Vita bergens två kullar, och Blekingegatan skulle sluta i en monumental stentrappa upp till kyrkan. Folkopinionen, med Anna Lindhagen i spetsen, stoppade planerna.",
+     "src": "Vita bergen",
+     "h_en": "The road that never came",
+     "t_en": "Late 19th-century plans would have run the Ringvägen ring road through the valley between Vita bergen's two hilltops, and ended Blekingegatan in a grand stone staircase up to the church. Public opinion, led by Anna Lindhagen, stopped the plans."
+    }
+   ]
+  },
+  {
+   "name": "Sofia kyrka",
+   "lat": 59.31233,
+   "lon": 18.08847,
+   "story": "Sista stoppet. Vi står vid Sofia kyrka, på den högsta punkten av Vita bergen, 46 meter över havet. Kung Oscar II lade grundstenen 1903, och kyrkan invigdes 1906. Den fick namn efter hans drottning, Sofia. Titta upp på den kopparklädda spiran och de små tornen runt om. Nu har du gått från Katarinahissen, längs Fjällgatans branter, genom bödelns gata och ner till Nytorget. Och här uppe slutar vi, bland stugor som nästan revs och en park som stockholmarna kämpade för. Tack för att du gick med mig genom östra Söder!",
+   "story_en": "Our final point. We're standing by Sofia Church, on the highest point of Vita bergen, 46 metres above sea level. King Oscar II laid the foundation stone in 1903, and the church was consecrated in 1906. It was named after his queen, Sofia. Look up at the copper-clad spire and the little turrets around it. You've walked from the Katarina Lift, along the cliffs of Fjällgatan, down the executioner's street and on to Nytorget. And up here we finish, among cottages that were nearly torn down and a park that Stockholmers fought for. Thank you for walking with me through eastern Söder!",
+   "src": [
+    "Sofia kyrka",
+    "Vita bergen"
+   ],
+   "kids": {
+    "t": "Kyrkan ser ut som ett plus. Den har fyra lika långa armar. Gå runt och räkna de små tornen kring spiran!",
+    "t_en": "The church is shaped like a plus sign, with four arms of equal length. Walk around and count the little turrets around the spire!"
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Röd granit och tysk förebild",
+     "t": "Kyrkan ritades av Gustaf Hermansson efter en arkitekttävling 1899. Murarna är av ljusröd granit med inslag av mörkare sandsten, och stilen kallas rhenländsk övergångsromanik. När kyrkan var ny kritiserades den för att kopiera tyska förebilder.",
+     "src": "Sofia kyrka",
+     "h_en": "Red granite, German model",
+     "t_en": "The church was designed by Gustaf Hermansson after a competition in 1899. Its walls are pale red granite with darker sandstone, in a Rhineland Romanesque style. When it was new, critics complained that it copied German models."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Betald med gatumark",
+     "t": "Katarina församling betalade hela kyrkan själv, utan extra skatter. Pengarna kom främst från att församlingen sålde mark till Stockholms stad, som behövde den till nya gator i området.",
+     "src": "Sofia kyrka",
+     "h_en": "Paid for with street land",
+     "t_en": "Katarina parish paid for the whole church itself, without raising extra taxes. The money came mainly from selling land to the City of Stockholm, which needed it for new streets in the area."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Carl-Anton i Vita bergen",
+     "t": "I parken nedanför kyrkan ligger en friluftsteater från 1954, byggd på initiativ av Holger Blom. Där spelar Parkteatern på sommaren, och därifrån sändes tv-programmet Carl-Anton i Vita Bergen somrarna 1981–1995.",
+     "src": "Vita bergen",
+     "h_en": "Carl-Anton in Vita bergen",
+     "t_en": "In the park below the church is an open-air theatre from 1954, built at Holger Blom's suggestion. The city's Parkteatern plays there in summer, and from 1981 to 1995 the TV show Carl-Anton i Vita Bergen was broadcast from it every summer."
+    },
+    {
+     "k": "Natur",
+     "h": "Musikpaviljongen och kolonilotterna",
+     "t": "På parkens andra topp står en musikpaviljong från 1907, formad som ett ekotempel och restaurerad 2008. I norra delen ligger sedan 1906 en av Stockholms äldsta koloniträdgårdar, anlagd på initiativ av Anna Lindhagen.",
+     "src": "Vita bergen",
+     "h_en": "The bandstand and the allotments",
+     "t_en": "On the park's other summit stands a bandstand from 1907, shaped like a little temple and restored in 2008. In the northern part, since 1906, is one of Stockholm's oldest allotment gardens, started at Anna Lindhagen's initiative."
+    }
+   ]
+  }
+ ]
+}

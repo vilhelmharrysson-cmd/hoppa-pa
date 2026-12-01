@@ -1,0 +1,422 @@
+{
+ "id": "stockholm-walk-skeppsholmen",
+ "city": "Stockholm",
+ "title": "Skeppsholmen och Kastellholmen",
+ "title_en": "Skeppsholmen and Kastellholmen",
+ "teaser": "En lugn ö-runda över bron med de gyllene kronorna, förbi af Chapman och upp till Kastellet med örlogsflaggan.",
+ "teaser_en": "A calm island loop over the bridge with the golden crowns, past af Chapman and up to the Citadel with its naval flag.",
+ "themes": [
+  "historia",
+  "arkitektur",
+  "konst"
+ ],
+ "tones": [
+  "upplysande",
+  "barnvänlig"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "En solig förmiddag",
+ "best_time_en": "A sunny morning",
+ "start": {
+  "stop": "Östasiatiska museet",
+  "note": "Buss 65"
+ },
+ "end": {
+  "stop": "Östasiatiska museet",
+  "note": "Buss 65"
+ },
+ "pitch": "Gå över bron med de gyllene kronorna och gör en lugn runda på flottans gamla öar. Du passerar fullriggaren af Chapman, spanar efter skeppsvrak vid Kastellholmsbron och ser flaggan som hissas varje morgon på Kastellet. Längre fram väntar gamla träfartyg, Moderna museets skulpturpark och ett bergrum som sprängdes för marinens krigsledning.",
+ "pitch_en": "Cross the bridge with the golden crowns and take an easy loop around the navy's old islands. You'll pass the full-rigged ship af Chapman, look for shipwrecks by the Kastellholmen bridge and see the flag that is raised every morning on the Citadel. Further on wait old wooden boats, the Moderna Museet sculpture park and a cavern blasted out as the navy's wartime command post.",
+ "highlights": [
+  "Gyllene kronor på Skeppsholmsbron",
+  "Fullriggaren af Chapman",
+  "Örlogsflaggan på Kastellet",
+  "Skeppsvrak runt Kastellholmen"
+ ],
+ "highlights_en": [
+  "Golden crowns on Skeppsholmsbron",
+  "The full-rigger af Chapman",
+  "The naval flag on the Citadel",
+  "Shipwrecks around Kastellholmen"
+ ],
+ "points": [
+  {
+   "name": "Skeppsholmsbron",
+   "lat": 59.32722,
+   "lon": 18.07917,
+   "story": "Välkommen till Skeppsholmen! Det här är en lugn runda runt två små öar mitt i stan, Skeppsholmen och Kastellholmen. Vi går förbi ett gammalt segelfartyg, upp till ett litet slott med en flagga, och tillbaka hit igen. Vi börjar på bron. Titta på räcket. Där sitter förgyllda kronor, en hel rad av dem. Bron du står på är byggd 1861 i stål, 165 meter lång. Den första bron här var av trä, med en vindbrygga, och den byggdes redan 1638 till 1640. Titta åt höger. Där ligger Gamla stan och slottet.",
+   "story_en": "Welcome to Skeppsholmen! This is an easy loop around two small islands in the middle of the city, Skeppsholmen and Kastellholmen. We'll pass an old sailing ship, climb up to a little castle with a flag, and come back here again. We start on the bridge. Look at the railing. It's decorated with golden crowns, a whole row of them. The bridge under your feet was built of steel in 1861 and is 165 metres long. The first bridge here was wooden, with a drawbridge, and went up as early as 1638 to 1640. Look to your right. There's the Old Town and the Royal Palace.",
+   "src": [
+    "Skeppsholmsbron",
+    "Skeppsholmen"
+   ],
+   "kids": {
+    "t": "Räkna kronorna på räcket medan ni går över bron. Hur många hittar du på din sida?",
+    "t_en": "Count the crowns on the railing as you cross the bridge. How many can you find on your side?"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Kronorna som försvinner",
+     "t": "De gyllene kronorna på broräcket är så populära att de ibland försvinner och blir turistsouvenirer. Bron själv är en stålkonstruktion i fem fack, ungefär 9,5 meter bred. Den är så smal att mötande bilar inte får plats, så trafiken styrs med signaler.",
+     "src": "Skeppsholmsbron",
+     "h_en": "The disappearing crowns",
+     "t_en": "The golden crowns on the railing are so popular that some of them now and then vanish as souvenirs. The bridge itself is a steel structure in five spans, about 9.5 metres wide. It's too narrow for cars to pass each other, so traffic lights take turns letting them across."
+    },
+    {
+     "k": "Historia",
+     "h": "Bron som räddades",
+     "t": "På 1990-talet ansåg Statens fastighetsverk att bron var så sönderrostad att den inte gick att rädda. En ny bro ritades. Men stora protester mot rivningen fick beslutet att ändras, och den gamla bron restaurerades i stället.",
+     "src": "Skeppsholmsbron",
+     "h_en": "The bridge that was saved",
+     "t_en": "In the 1990s the state property agency judged the bridge so badly rusted that it couldn't be saved, and a new one was designed. But loud protests against tearing it down changed the decision, and the old bridge was restored instead."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Holmbron brann",
+     "t": "Den gamla träbron, som också kallades Holmbron, förstördes i en brand 1822. Efter det fick man gå över en provisorisk flottbro, och den låg kvar i nästan 40 år, ända tills dagens bro stod klar 1861. Den tillverkades av Motala Verkstad.",
+     "src": "Skeppsholmsbron",
+     "h_en": "The burning of Holmbron",
+     "t_en": "The old wooden bridge, also known as Holmbron, was destroyed by fire in 1822. After that people had to cross on a temporary pontoon bridge, which stayed in place for almost 40 years until today's bridge was finished in 1861. It was made by Motala Verkstad."
+    }
+   ]
+  },
+  {
+   "name": "af Chapman",
+   "lat": 59.32528,
+   "lon": 18.08056,
+   "story": "Här ligger hon, den vita fullriggaren af Chapman. Tre master, 26 segel, och stormasten är 41,6 meter hög. Hon byggdes 1888 i Whitehaven i England och hette då Dunboyne. Hon seglade på Australien. Sedan blev hon skolskepp, och 1923 köpte svenska flottan henne. Då fick hon namn efter Fredrik Henrik af Chapman, en av 1700-talets stora skeppsbyggare. Sedan 1949 ligger hon förtöjd just här. I över sjuttio år var hon vandrarhem, och många resenärer har sovit i hennes kojer. Titta över vattnet mot Gamla stan. Det är en av stadens finaste vyer.",
+   "story_en": "Here she is, the white full-rigged ship af Chapman. Three masts, 26 sails, and a mainmast 41.6 metres tall. She was built in 1888 in Whitehaven in England, under the name Dunboyne, and sailed the route to Australia. Later she became a training ship, and in 1923 the Swedish navy bought her. She was named after Fredrik Henrik af Chapman, one of the great shipbuilders of the 1700s. Since 1949 she has been moored right here. For more than seventy years she was a youth hostel, and countless travellers slept in her bunks. Look across the water towards the Old Town. It's one of the finest views in the city.",
+   "src": [
+    "HMS af Chapman (1888)",
+    "Skeppsholmen"
+   ],
+   "kids": {
+    "t": "Räkna masterna. Kan du se repstegarna som sjömännen klättrade upp för när de skulle sätta segel?",
+    "t_en": "Count the masts. Can you see the rope ladders the sailors climbed when they had to set the sails?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Skolskepp med frakt",
+     "t": "År 1915 köpte rederiet Transatlantic skeppet och döpte om det till G.D. Kennedy. Med Göteborg som hemmahamn seglade hon frakt över haven, mest mellan Skandinavien och Australien, med plats för åtta befälselever. Utbildningen ombord var tvåårig.",
+     "src": "HMS af Chapman (1888)",
+     "h_en": "A school ship carrying cargo",
+     "t_en": "In 1915 the shipping line Transatlantic bought her and renamed her G.D. Kennedy. With Gothenburg as her home port she carried cargo across the oceans, mostly between Scandinavia and Australia, with room for eight officer cadets. Their training on board lasted two years."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Från vandrarhem till kafé",
+     "t": "Stockholms stad köpte fartyget 1947. Från 1949 till 2022 var hon STF-vandrarhem. Efter en renovering och en tvist om hyran stod hon tom i flera år. I slutet av maj 2026 öppnade hon igen för allmänheten, till en början med ett sommarkafé.",
+     "src": "HMS af Chapman (1888)",
+     "h_en": "From hostel to café",
+     "t_en": "The City of Stockholm bought the ship in 1947. From 1949 to 2022 she was a youth hostel. After a renovation and a dispute over rent she stood empty for several years. At the end of May 2026 she opened to the public again, starting with a summer café."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Renovering på Beckholmen",
+     "t": "Den 7 oktober 2021 bogserades af Chapman från Skeppsholmen till GV-dockan på Beckholmen för att renoveras. Riggen och däcket var först på tur. Redan 2006–2008 hade hon renoverats vid Musköbasen, ett jobb som tog dubbelt så lång tid som planerat.",
+     "src": "HMS af Chapman (1888)",
+     "h_en": "A refit on Beckholmen",
+     "t_en": "On 7 October 2021 af Chapman was towed from Skeppsholmen to the dry dock on Beckholmen for renovation, starting with the rigging and deck. She'd already had a refit at the Muskö naval base in 2006 to 2008, a job that took twice as long as planned."
+    }
+   ]
+  },
+  {
+   "name": "Kastellholmsbron",
+   "lat": 59.32371,
+   "lon": 18.08764,
+   "story": "Här går vi över Kastellholmsbron till den lilla holmen Kastellholmen. Den är bara 3,1 hektar stor. Titta ner i vattnet. Runt de två öarna har man hittat ett trettiotal skeppsvrak. Några är till och med inbyggda i kajerna och i den här bron. Ett vrak ligger ett tiotal meter från Kastellholmens västra strand. När vattnet står riktigt lågt kan man se det med blotta ögat. Marinarkeologerna tror att det är ett örlogsfartyg från 1600-talet. Kanske är det danska Grå ulven, som svenskarna erövrade i ett sjöslag 1659.",
+   "story_en": "Here we cross the Kastellholmen bridge to the little island of Kastellholmen. It's only 3.1 hectares. Look down into the water. Around these two islands some thirty shipwrecks have been found. Some are even built into the quays and into this very bridge. One wreck lies about ten metres off Kastellholmen's western shore. When the water is really low, you can see it with the naked eye. Marine archaeologists think it's a 17th-century warship. Perhaps it's the Danish Grå ulven, the Grey Wolf, captured by the Swedes in a sea battle in 1659.",
+   "src": [
+    "Kastellholmen"
+   ],
+   "kids": {
+    "t": "Kika ner i vattnet vid stranden. Kanske ser du en gammal skeppsplanka? Här under ytan ligger ett trettiotal vrak.",
+    "t_en": "Peer into the water by the shore. Maybe you'll spot an old ship's plank? About thirty wrecks lie under the surface around here."
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Notholmen och Skansholmen",
+     "t": "Holmen har haft flera namn, bland dem Notholmen, Lilla Beckholmen och Skansholmen. Sedan 1720-talet heter den Kastellholmen. Mellan 1905 och 1934 var den till och med en egen stadsdel.",
+     "src": "Kastellholmen",
+     "h_en": "Net Island and Fort Island",
+     "t_en": "The island has had several names, among them Notholmen, Lilla Beckholmen and Skansholmen. It has been called Kastellholmen since the 1720s. From 1905 to 1934 it was even a district of its own."
+    },
+    {
+     "k": "Historia",
+     "h": "Flaggan betyder fred",
+     "t": "Örlogsflaggan på Kastellet har vajat sedan 1665. Den visar att Sverige är i fred och att Stockholm inte står under främmande styre. Vid kastellets fot fanns förr ett batteri med åtta tolvpundiga kanoner, och en krutkällare byggdes en bit därifrån.",
+     "src": "Kastellholmen",
+     "h_en": "The flag means peace",
+     "t_en": "The naval ensign on the Citadel has flown since 1665. It shows that Sweden is at peace and that Stockholm is not under foreign rule. A battery of eight twelve-pounder guns once stood at the foot of the Citadel, with a powder cellar a little way off."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Hus som syns från vattnet",
+     "t": "Liksom på Skeppsholmen ritades husen på Kastellholmen främst av flottans egna arkitekter. Längs västra stranden ligger Hantverksbostället och Underofficersbostället, som båda syns långt ut över Saltsjön. Här finns också en skridskopaviljong.",
+     "src": "Kastellholmen",
+     "h_en": "Houses seen from the water",
+     "t_en": "As on Skeppsholmen, the buildings on Kastellholmen were mostly designed by the navy's own architects. Along the western shore stand the old craftsmen's and petty officers' residences, both visible far out across the water. There's also a skating pavilion here."
+    }
+   ]
+  },
+  {
+   "name": "Kastellet",
+   "lat": 59.32264,
+   "lon": 18.09028,
+   "story": "Vi har gått över till Kastellholmen, och här uppe står Kastellet. Det ser ut som en liten medeltida borg i rött tegel, men det är byggt 1846 till 1848. Varför? Jo, eftermiddagen den 21 juni 1845 skakades Stockholm av en smäll. Krutförrådet i det gamla kastellet flög i luften. Titta upp på tornet. Där vajar den tretungade örlogsflaggan. Den har hissats här sedan 1660-talet. Varje morgon kommer två vakter från slottets högvakt hit för att hissa den, och varje kväll halar de ner den igen. Från terrassen hälsar fyra kanoner besökande örlogsfartyg.",
+   "story_en": "We've crossed to Kastellholmen, and up here stands the Citadel. It looks like a little medieval castle in red brick, but it was built between 1846 and 1848. Why? Well, on the afternoon of 21 June 1845 Stockholm was shaken by a huge bang. The gunpowder store in the old citadel had blown up. Look up at the tower. That's the swallow-tailed naval flag flying there. A flag has been raised here since the 1660s. Every morning two soldiers from the palace guard come out to hoist it, and every evening they take it down again. From the terrace, four saluting guns greet visiting warships.",
+   "src": [
+    "Kastellet, Stockholm"
+   ],
+   "kids": {
+    "t": "Titta på flaggan högst upp. Den har tre spetsar, inte två. Det är marinens egen flagga. Kan du se kanonerna på terrassen?",
+    "t_en": "Look at the flag at the very top. It has three tails, not two. It's the navy's own flag. Can you see the cannons on the terrace?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Kaptenen som hissade flaggan",
+     "t": "När marinen lämnade Kastellet 1990 halades flaggan, för gott trodde man. Men den 2 april 1990 skickade fartygschefen på HMS Stockholm iland några matroser som hissade flaggan igen medan skeppet sköt salut. Sedan den 6 juni 1990 sköter slottets högvakt flaggan varje dag.",
+     "src": "Kastellet, Stockholm",
+     "h_en": "The captain who raised the flag",
+     "t_en": "When the navy left the Citadel in 1990 the flag came down, for good, people thought. But on 2 April 1990 the captain of the corvette HMS Stockholm sent sailors ashore to raise it again as his ship fired a salute. Since 6 June 1990 the palace guard has raised it every day."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Spiraltrappa utan mittstolpe",
+     "t": "Arkitekten Fredrik Blom ändrade de första ritningarna. Han gav Kastellet ett 20 meter högt runt trapptorn med en spiraltrappa utan spindel, alltså utan mittstolpe. Flyglarna är byggda i rött formpressat tegel på en hög sockel av gråsten.",
+     "src": "Kastellet, Stockholm",
+     "h_en": "A spiral stair with no centre post",
+     "t_en": "The architect Fredrik Blom reworked the first plans. He gave the Citadel a round stair tower 20 metres high with a spiral staircase that has no central column. The wings are built of red moulded brick on a tall base of grey stone."
+    },
+    {
+     "k": "Historia",
+     "h": "Dahlberghs första kastell",
+     "t": "Det första kastellet byggdes 1667 av Erik Dahlbergh. När flottan flyttade till Karlskrona 1680 förföll det. År 1784 bestämdes att det bara skulle vara minnesmärke och användas för salut åt skepp som kom och gick.",
+     "src": "Kastellet, Stockholm",
+     "h_en": "Dahlbergh's first citadel",
+     "t_en": "The first citadel was built in 1667 by Erik Dahlbergh. When the navy moved to Karlskrona in 1680 it fell into decay. In 1784 it was decided that it would serve only as a monument and as a place to salute ships coming and going."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Luftvärn på taket",
+     "t": "Under andra världskriget fick Kastellet tillbaka en roll i försvaret. Det blev en del av Stockholms luftförsvar, och tornet och batteriplanen rustades med snabbskjutande luftvärnskanoner.",
+     "src": "Kastellet, Stockholm",
+     "h_en": "Anti-aircraft guns on the roof",
+     "t_en": "During the Second World War the Citadel got a defensive job again. It became part of Stockholm's air defences, and the tower and gun platform were fitted with rapid-fire anti-aircraft guns."
+    }
+   ]
+  },
+  {
+   "name": "Östra brobänken",
+   "lat": 59.32545,
+   "lon": 18.08885,
+   "story": "Nu är vi tillbaka på Skeppsholmen och går längs Östra brobänken. Känn efter. Doftar det tjära? Längs östra och norra kajen ligger ett fyrtiotal gamla fartyg, från trålare till fyrskepp. De flesta ägs av privatpersoner och sköts med kärlek. Skeppsholmen var flottans ö i ungefär 300 år. Här låg varvet, kasernerna och förråden. De sista militära funktionerna flyttade härifrån först 1968 och 1969. Titta österut över vattnet. Där ligger Djurgården.",
+   "story_en": "Now we're back on Skeppsholmen, walking along the eastern quay, Östra brobänken. Take a sniff. Can you smell tar? Along the eastern and northern quays lie some forty old vessels, from trawlers to lightships. Most belong to private owners who look after them lovingly. Skeppsholmen was the navy's island for about 300 years. The shipyard, barracks and stores were all here. The last military functions only moved out in 1968 and 1969. Look east across the water. That's Djurgården.",
+   "src": [
+    "Skeppsholmen"
+   ],
+   "kids": {
+    "t": "Hitta en båt med ett namn du tycker om. Vilken båt skulle du vilja segla iväg med?",
+    "t_en": "Find a boat with a name you like. Which boat would you like to sail away on?"
+   },
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "En brigg växte fram",
+     "t": "Mellan 1997 och 2005 byggdes briggen Tre Kronor af Stockholm här, på en stapelbädd intill Norra fundamentet vid Östra brobänken. Stockholmarna kunde se fartyget växa fram och själva skänka pengar till bygget.",
+     "src": "Skeppsholmen",
+     "h_en": "A brig took shape",
+     "t_en": "Between 1997 and 2005 the brig Tre Kronor af Stockholm was built right here, on a slipway next to the Norra fundamentet building on this quay. Stockholmers could watch the ship grow and chip in money to help build her."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Jazz vid gamla varvet",
+     "t": "Sedan 1980 har Stockholm Jazz Festival återkommit varje sommar på området vid det gamla örlogsvarvet nedanför Moderna museet. Kulturen tog över ön när flottan lämnade den: Teater Galeasen och Moderna Dansteatern håller till i gamla torpeddepartementet.",
+     "src": "Skeppsholmen",
+     "h_en": "Jazz at the old shipyard",
+     "t_en": "Since 1980 the Stockholm Jazz Festival has come back every summer to the old naval dockyard below the Moderna Museet. Culture took over the island when the navy left: Teater Galeasen and the Modern Dance Theatre are housed in the former torpedo department."
+    },
+    {
+     "k": "Historia",
+     "h": "Varvet flyttade till Karlskrona",
+     "t": "Marinstaben flyttade hit 1634, och Skeppsholmen blev Stockholms örlogsbas. Under skånska kriget 1675–1679 bestämdes att flottbasen skulle flytta till nygrundade Karlskrona, närmare de nyss erövrade landskapen i söder. Men mycket militärt blev kvar här länge.",
+     "src": "Skeppsholmen",
+     "h_en": "The fleet moved to Karlskrona",
+     "t_en": "The naval staff moved here in 1634 and Skeppsholmen became Stockholm's naval base. During the Scanian War of 1675 to 1679 it was decided to move the fleet to the newly founded town of Karlskrona, closer to the recently conquered provinces in the south. Plenty of military activity stayed here for a long time, though."
+    }
+   ]
+  },
+  {
+   "name": "Moderna museet och ArkDes",
+   "lat": 59.326,
+   "lon": 18.0855,
+   "story": "Här är Moderna museet, ett av Sveriges främsta museer för modern och samtida konst. Huset ritades av den spanske arkitekten Rafael Moneo och invigdes 1998. Bredvid ligger ArkDes, Statens centrum för arkitektur och design. Museet öppnade 1958 i flottans gamla exercishus här på ön. Titta runt dig på gräset utanför. Här står en skulpturpark, med verk av bland andra Alexander Calder och Niki de Saint Phalle.",
+   "story_en": "This is the Moderna Museet, one of Sweden's leading museums of modern and contemporary art. The building was designed by the Spanish architect Rafael Moneo and opened in 1998. Next door is ArkDes, the national centre for architecture and design. The museum first opened in 1958 in the navy's old drill hall here on the island. Look around you on the lawns outside. There's a sculpture park here, with works by Alexander Calder and Niki de Saint Phalle among others.",
+   "src": [
+    "Moderna Museet",
+    "Skeppsholmen"
+   ],
+   "kids": {
+    "t": "Gå runt i skulpturparken. Vilken skulptur tycker du är konstigast? Hitta på ett eget namn på den!",
+    "t_en": "Wander round the sculpture park. Which sculpture do you think is the strangest? Make up your own name for it!"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Kuppen genom taket",
+     "t": "Den 8 november 1993 bröt sig tjuvar in genom taket på Moderna museet. De stal verk av Pablo Picasso och Georges Braque värda nästan 500 miljoner kronor. Det mesta kom till rätta 1994–1995, men Braques Den vita duken från 1928 saknas fortfarande.",
+     "src": "Moderna Museet",
+     "h_en": "The break-in through the roof",
+     "t_en": "On 8 November 1993 thieves broke in through the roof of the Moderna Museet. They stole works by Pablo Picasso and Georges Braque worth almost 500 million kronor. Most were recovered in 1994 and 1995, but Braque's 1928 still life The White Cloth is still missing."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Picasso först",
+     "t": "Redan 1956 visades en Picassoutställning i Exercishuset, två år innan museet formellt invigdes den 9 maj 1958. Innan dess visades modern konst på Nationalmuseum. År 1970 hoppade museet av planerna på att flytta in i Kulturhuset vid Sergels torg och stannade på Skeppsholmen.",
+     "src": "Moderna Museet",
+     "h_en": "Picasso first",
+     "t_en": "A Picasso exhibition was shown in the drill hall as early as 1956, two years before the museum was officially opened on 9 May 1958. Until then modern art had been shown at the Nationalmuseum. In 1970 the museum pulled out of plans to move into the new Kulturhuset on Sergels torg and stayed on Skeppsholmen."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "I spårvagnshallen och tillbaka",
+     "t": "Medan Moneos nya hus byggdes flyttade museet 1994 till Spårvagnshallarna på Birger Jarlsgatan. Efter invigningen 1998 drabbades huset av mögel, och museet fick flytta ut igen en tid. Den 14 februari 2004 återinvigdes det. Sedan 2009 finns också en filial i Malmö.",
+     "src": "Moderna Museet",
+     "h_en": "To the tram depot and back",
+     "t_en": "While Moneo's new building went up, the museum moved in 1994 to the old tram depot on Birger Jarlsgatan. After the 1998 opening the building was hit by mould and the museum had to move out again for a while. It reopened on 14 February 2004. Since 2009 there's also a branch in Malmö."
+    }
+   ]
+  },
+  {
+   "name": "Östasiatiska museet",
+   "lat": 59.32738,
+   "lon": 18.08167,
+   "story": "Det långa huset framför dig är flottans gamla tyghus. Det byggdes 1699 till 1704 som stall åt Karl XII:s drabanter, efter ritningar av slottsarkitekten Nicodemus Tessin den yngre. Sedan 1963 ligger Östasiatiska museet här. Det har några av Europas största samlingar från Kina, Japan, Indien och andra delar av Asien, nästan 100 000 föremål. Kärnan är fynd som geologen Johan Gunnar Andersson, kallad Kina-Gunnar, tog hem från Kina. Och under dina fötter? Där finns ett bergrum som sprängdes ut på 1940-talet åt marinchefen och hans stab i händelse av krig.",
+   "story_en": "The long building in front of you is the navy's old armoury. It was built between 1699 and 1704 as stables for Charles XII's bodyguard, to designs by the palace architect Nicodemus Tessin the Younger. Since 1963 it has housed the Museum of Far Eastern Antiquities, with some of Europe's largest collections from China, Japan, India and other parts of Asia, close to 100,000 objects. At its heart are finds brought home from China by the geologist Johan Gunnar Andersson, known as China Gunnar. And under your feet? There's a cavern blasted out of the rock in the 1940s for the head of the navy and his staff in case of war.",
+   "src": [
+    "Östasiatiska museet",
+    "Skeppsholmens bergrum"
+   ],
+   "kids": {
+    "t": "Under marken här finns en stor leksaksutställning, inne i berget, med omkring 40 000 leksaker. Vilken leksak skulle du vilja hitta där?",
+    "t_en": "Under the ground here, inside the rock, there's a huge toy museum with around 40,000 toys. Which toy would you most like to find there?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Stridsledning i berget",
+     "t": "Bergrummet består av åtta tunnlar sammanlänkade med tvärgångar, totalt 4 800 kvadratmeter. Här fanns en stor stridsledningscentral med officerare och marinlottor, sovsalar, matsal och sjukavdelning. Övningar hölls här in på 1960-talet.",
+     "src": "Skeppsholmens bergrum",
+     "h_en": "A command centre in the rock",
+     "t_en": "The cavern is made up of eight tunnels linked by cross-passages, 4,800 square metres in all. It held a large naval command centre staffed by officers and women auxiliaries, with dormitories, a mess hall and a sick bay. Exercises were held here into the 1960s."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Kuliss för Martin Beck",
+     "t": "När inredningen rivits på 1990-talet fick bergrummet bli filmkuliss, bland annat för några Martin Beck-filmer och tv-serien Kommissionen. Vintern 2010–2011 visade Östasiatiska museet delar av Terrakottaarmén här nere, 315 föremål från Shaanxi i Kina.",
+     "src": "Skeppsholmens bergrum",
+     "h_en": "A film set for Martin Beck",
+     "t_en": "Once the fittings were stripped out in the 1990s, the cavern became a film set, among others for some of the Martin Beck crime films and the TV series Kommissionen. In winter 2010 to 2011 the museum showed part of the Terracotta Army down here, 315 objects from Shaanxi in China."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Leksaker från Tidö",
+     "t": "Sedan 2017 fyller Stockholm Toy Museum drygt halva bergrummet. Samlingen började 1974 som leksaksmuseum på Tidö slott utanför Västerås. I dag rymmer den omkring 40 000 leksaker från 1600-talet och framåt, norra Europas största leksakssamling.",
+     "src": "Stockholm Toy Museum",
+     "h_en": "Toys from Tidö",
+     "t_en": "Since 2017 the Stockholm Toy Museum has filled just over half of the cavern. The collection began in 1974 as a toy museum at Tidö Castle near Västerås. Today it holds about 40,000 toys from the 1600s onwards, the largest toy collection in northern Europe."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Därför heter det Tyghuset",
+     "t": "Husets södra halva byggdes om 1724–1728 till förråd för galärflottans tygmateriel, och det är därifrån namnet Tyghuset kommer. I mitten av 1800-talet fick huset en våning till, ritad av Gustav Adolf Blom, och 1917 hade det fått sitt nuvarande utseende.",
+     "src": "Östasiatiska museet",
+     "h_en": "Why it's called the Armoury",
+     "t_en": "The southern half was rebuilt in 1724 to 1728 as a store for the galley fleet's ordnance, which is where the name Tyghuset, the Armoury, comes from. In the mid-1800s it gained an extra storey by Gustav Adolf Blom, and by 1917 it looked as it does today."
+    }
+   ]
+  },
+  {
+   "name": "Skeppsholmskyrkan",
+   "lat": 59.32635,
+   "lon": 18.08236,
+   "story": "Titta på den runda kyrkan med den stora kupolen. Det är Skeppsholmskyrkan, egentligen Karl Johans kyrka. Bygget började 1824, sedan den gamla Holmkyrkan brunnit 1822. Den låg där Nationalmuseum ligger i dag. Arkitekten Fredrik Blom inspirerades av Pantheon i Rom. Planen är åttkantig, och kupolen är 30 meter hög inuti. Kyrkan var klar 1833 men invigdes först 1842. År 2001 slutade den vara kyrka. I dag heter salen Eric Ericsonhallen. Här hålls konserter, och här finns ett internationellt centrum för körsång.",
+   "story_en": "Look at the round church with the great dome. This is Skeppsholmen Church, officially Karl Johan's Church. Building began in 1824, after the old Holm Church burned down in 1822. That one stood where the Nationalmuseum is today. The architect Fredrik Blom took inspiration from the Pantheon in Rome. The plan is eight-sided, and the dome rises 30 metres inside. The church was finished in 1833 but not consecrated until 1842. In 2001 it stopped being a church. Today the hall is called the Eric Ericson Hall. It hosts concerts and is home to an international centre for choral singing.",
+   "src": [
+    "Skeppsholmskyrkan"
+   ],
+   "kids": {
+    "t": "Kyrkan har åtta sidor. Gå runt den och räkna själv. Stämmer det?",
+    "t_en": "The church has eight sides. Walk around it and count for yourself. Is it true?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Minnesstenar över sjömän",
+     "t": "I kyrkans entrévalv sitter minnesstenar över män från Ostkustens marindistrikt som omkom under flottans beredskapstjänst 1939–1945. Bland dem är offren för den stora jagarolyckan på Hårsfjärden den 17 september 1941.",
+     "src": "Skeppsholmskyrkan",
+     "h_en": "Memorial stones for sailors",
+     "t_en": "In the entrance vault are memorial stones for men of the East Coast naval district who died on wartime readiness duty between 1939 and 1945. Among them are the victims of the great destroyer disaster at Hårsfjärden on 17 September 1941."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Orgeln från 1930",
+     "t": "Kyrkans orgel byggdes 1930 av E A Setterquist & Son i Örebro, men fasaden är från en äldre orgel från 1873. Åren 2021–2022 återställdes orgeln till sin ursprungliga uppsättning stämmor från 1930.",
+     "src": "Skeppsholmskyrkan",
+     "h_en": "The 1930 organ",
+     "t_en": "The organ was built in 1930 by E A Setterquist & Son of Örebro, but its front comes from an older instrument of 1873. In 2021 and 2022 it was restored to its original 1930 set of stops."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Lanterninen kom sist",
+     "t": "Kupolen stod klar 1833, men lanterninen, den lilla lyktformade toppen på kupolen, kom först 1842, samma år som kyrkan invigdes den 24 juli. Förutom Pantheon hade Fredrik Blom Trefaldighetskyrkan i Karlskrona som förebild.",
+     "src": "Skeppsholmskyrkan",
+     "h_en": "The lantern came last",
+     "t_en": "The dome was finished in 1833, but the lantern, the small lantern-shaped top of the dome, only came in 1842, the year the church was finally consecrated on 24 July. As well as the Pantheon, Fredrik Blom looked to Trinity Church in Karlskrona."
+    }
+   ]
+  },
+  {
+   "name": "Tillbaka vid Skeppsholmsbron",
+   "lat": 59.3269,
+   "lon": 18.0805,
+   "story": "Nu är vi tillbaka vid bron, där vi började. Alldeles i närheten ligger Högvakten, byggd 1777. Förr låg brofästet vid den, och alla som kom till Skeppsholmen fick passera genom en arkad, förbi vakten. Ön var flottans i ungefär 300 år, och en gång var den mest kala klippor. De första Vasakungarna höll fester här, och Gustav Vasa lät anlägga en trädgård. I dag har du gått förbi ett fartyg som seglat på Australien, en flagga som hissas varje morgon och en kyrka som liknar Pantheon. Tack för att du gick med runt Skeppsholmen och Kastellholmen!",
+   "story_en": "Now we're back at the bridge where we started. Close by stands the Guardhouse, Högvakten, built in 1777. The bridge used to land right beside it, and everyone coming onto Skeppsholmen had to pass through an arcade, right past the guard. The island belonged to the navy for about 300 years, and long ago it was mostly bare rock. The first Vasa kings held parties here, and Gustav Vasa had a garden laid out. Today you've passed a ship that sailed to Australia, a flag that's raised every morning and a church modelled on the Pantheon. Thank you for walking with me around Skeppsholmen and Kastellholmen!",
+   "src": [
+    "Högvakten, Skeppsholmen",
+    "Skeppsholmen"
+   ],
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "Vakten som tappade bron",
+     "t": "Den första vaktstugan vid bron var en enkel trästuga med torvtak, byggd kring 1640. Dagens Högvakten ritades av flottans konstruktör Charles Apelquist. När bron fick ett nytt läge förlorade huset sin roll som entré, och arkaden revs 1874. I dag huserar Skärgårdsstiftelsen här.",
+     "src": "Högvakten, Skeppsholmen",
+     "h_en": "The guardhouse that lost its bridge",
+     "t_en": "The first guard post by the bridge, around 1640, was a simple wooden hut with a turf roof. Today's Högvakten was designed by the navy's constructor Charles Apelquist. When the bridge was moved, the house lost its role as the gateway, and the arcade was torn down in 1874. Today the Archipelago Foundation is based here."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Ön hette Wangsö",
+     "t": "Under medeltiden kallades Skeppsholmen Wangsö, efter vång som betyder gärde. På södra delen fanns jord för odling och bete. I slutet av 1500-talet kallades den Lustholmen, och Johan III lät bygga ett lusthus här.",
+     "src": "Skeppsholmen",
+     "h_en": "The island was called Wangsö",
+     "t_en": "In the Middle Ages Skeppsholmen was called Wangsö, from vång, meaning a field. The southern part had soil for crops and grazing. In the late 1500s it was known as Lustholmen, the pleasure island, and John III had a summer house built here."
+    },
+    {
+     "k": "Historia",
+     "h": "Drottningen ville inte se varvet",
+     "t": "På 1630-talet flyttade flottans varv hit från Blasieholmen, och ön fick namnet Skeppsholmen. En del berodde på platsbrist, men förmodligen främst på att drottning Kristina inte ville se byggarbetsplatser från slottet.",
+     "src": "Skeppsholmen",
+     "h_en": "The queen didn't want to see the shipyard",
+     "t_en": "In the 1630s the navy's shipyard moved here from Blasieholmen, and the island got the name Skeppsholmen. Partly it was down to lack of space, but mostly, it seems, Queen Christina didn't want to see building sites from the palace windows."
+    }
+   ]
+  }
+ ]
+}

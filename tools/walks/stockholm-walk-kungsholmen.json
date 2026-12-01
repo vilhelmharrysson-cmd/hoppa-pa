@@ -1,0 +1,448 @@
+{
+ "id": "stockholm-walk-kungsholmen",
+ "draft": true,
+ "city": "Stockholm",
+ "title": "Stadshuset och Norr Mälarstrand",
+ "title_en": "City Hall and Norr Mälarstrand",
+ "teaser": "Från rådhuset som förlorade tävlingen, genom Stadshusets gård och längs Mälarens strand till utsikten högst upp på Västerbron.",
+ "teaser_en": "From the courthouse that lost the competition, through City Hall's courtyard and along the shore of Lake Mälaren to the view from the top of Västerbron.",
+ "themes": [
+  "historia",
+  "arkitektur",
+  "natur",
+  "musik"
+ ],
+ "tones": [
+  "upplysande",
+  "barnvänlig"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "En klar kväll, när ljuset faller över Riddarfjärden",
+ "best_time_en": "A clear evening, when the light falls across Riddarfjärden",
+ "start": {
+  "stop": "Rådhuset",
+  "note": "Buss 61, tunnelbana 10, 11"
+ },
+ "end": {
+  "stop": "Västerbroplan",
+  "note": "Buss 4, 54, 74, 94"
+ },
+ "pitch": "Följ två arkitekter som tävlade om samma tomt: den ene fick bygga rådhuset, den andre Stadshuset med åtta miljoner tegelstenar och tre gyllene kronor i toppen. Sedan går du längs Norr Mälarstrand, förbi en simhall som blev potatislager och husen där Tove Jansson och Olle Adolphson bodde, och slutar mitt på Västerbron med hela Riddarfjärden framför dig.",
+ "pitch_en": "Follow two architects who competed for the same plot: one got to build the courthouse, the other City Hall, with eight million bricks and three golden crowns on top. Then stroll along Norr Mälarstrand, past a swimming palace that became a potato store and the houses where Tove Jansson and Olle Adolphson lived, and finish high on Västerbron with all of Riddarfjärden spread out before you.",
+ "highlights": [
+  "Östbergs nejlika på Stadshuset",
+  "Birger jarls tomma grav",
+  "Strandpromenaden i Stockholmsstil",
+  "Utsikten från Västerbron"
+ ],
+ "highlights_en": [
+  "Östberg's carnation on City Hall",
+  "Birger Jarl's empty tomb",
+  "The lakeside promenade",
+  "The view from Västerbron"
+ ],
+ "points": [
+  {
+   "name": "Stockholms rådhus",
+   "lat": 59.33075,
+   "lon": 18.044,
+   "story": "Välkommen till Kungsholmen! Den här promenaden tar dig till Stadshuset och sedan längs Mälarens strand ända upp på Västerbron. Men vi börjar med en tävling. År 1903 tävlade arkitekterna Carl Westman och Ragnar Östberg om ett nytt rådhus. Det slutade med att båda fick bygga. Westman fick rita det här huset, Stockholms rådhus, som invigdes 1915. Östberg fick Stadshuset nere vid vattnet. Titta på tornet och de enkla taken. Westman ville att huset skulle påminna om Vasatidens arkitektur, och tornet leder tanken till Vadstena slott. I dag är det Stockholms tingsrätt som dömer här.",
+   "story_en": "Welcome to Kungsholmen! This walk takes you to City Hall and then along the shore of Lake Mälaren all the way up onto Västerbron bridge. But we begin with a competition. In 1903 two architects, Carl Westman and Ragnar Östberg, competed to design a new courthouse. In the end they both got to build. Westman designed this one, Stockholm's courthouse, opened in 1915, and Östberg got City Hall down by the water. Look at the tower and the plain roofs. Westman wanted the building to echo the architecture of the 1500s, and the tower calls to mind Vadstena Castle. Today the Stockholm District Court sits here.",
+   "src": [
+    "Stockholms rådhus",
+    "Stockholms stadshus"
+   ],
+   "kids": {
+    "t": "Leta efter bokstäverna SSRS på fasaden. De betyder Stockholms stads rådstuga. Vid ingången sitter också fyra kopparansikten. Ser de arga eller glada ut?",
+    "t_en": "Look for the letters SSRS on the walls. They stand for Stockholm City Court House in old Swedish. By the entrance there are four copper faces too. Do they look cross or cheerful?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Hörn mot Mälardrott",
+     "t": "I tävlingen ställdes Östbergs förslag Mälardrott, med fasader i granit, mot Westmans Hörn i tegel. År 1908 bestämde stadsfullmäktige att dela upp uppdraget: ett rådhus här vid Scheelegatan och ett kommunalhus vid Mälaren. Rådhuset kunde då bli klart snabbare.",
+     "src": "Stockholms rådhus",
+     "h_en": "Hörn versus Mälardrott",
+     "t_en": "The competition pitted Östberg's entry Mälardrott, faced in granite, against Westman's Hörn in brick. In 1908 the city council split the job: a courthouse here on Scheelegatan and a municipal hall by the lake, which meant the courthouse could be finished sooner."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Dödssynder vid porten",
+     "t": "Skulptören Gustaf Sandberg gjorde S:t Erik i granit, Justitia i driven koppar och De sju dödssynderna i granit vid huvudporten. Hans bror Aron Sandberg gjorde flera av fasadskulpturerna. Bröderna jobbade sedan också med Stadshuset.",
+     "src": "Stockholms rådhus",
+     "h_en": "Deadly sins at the door",
+     "t_en": "The sculptor Gustaf Sandberg carved Saint Erik in granite, Justice in hammered copper and the Seven Deadly Sins in granite at the main door. His brother Aron made several of the facade sculptures, and both went on to work on City Hall too."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Från Stortorget till Kungsholmen",
+     "t": "Stockholms första rådhus var Rådstugan vid Stortorget i Gamla stan. Mellan 1731 och 1915 var Bondeska palatset vid Riddarhustorget stadens rådhus. Det här huset invigdes den 3 december 1915 av Gustaf V och prinsarna Carl och Eugen.",
+     "src": "Stockholms rådhus",
+     "h_en": "From Stortorget to Kungsholmen",
+     "t_en": "Stockholm's first courthouse stood on Stortorget in the Old Town. From 1731 to 1915 the Bonde Palace on Riddarhustorget served instead. This building was opened on 3 December 1915 by King Gustaf V and Princes Carl and Eugen."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Rättvisan Kopparmatte",
+     "t": "Inne i huset, på våning två, står Kopparmatte, symbolen för hela verksamheten i rådhuset. Det är en kopia av en staty från 1600-talet som föreställer rättvisan och ska varna för att begå brott.",
+     "src": "Stockholms rådhus",
+     "h_en": "Justice called Copper Matte",
+     "t_en": "Inside, on the second floor, stands Kopparmatte, 'Copper Matte', the symbol of everything that goes on in the courthouse. It's a copy of a 17th-century statue representing justice, meant as a warning against committing crimes."
+    }
+   ]
+  },
+  {
+   "name": "Kungsholms kyrka",
+   "lat": 59.3287,
+   "lon": 18.0486,
+   "story": "Här på Hantverkargatan ligger Kungsholms kyrka, som officiellt heter Ulrika Eleonora kyrka. Kungsholmens församling bildades 1671, och först firades gudstjänsterna i en liten träbyggnad. Karl XI skänkte pengar till en riktig kyrka, och grunden lades 1673. Sedan tog pengarna slut och bygget stod still i nästan tio år. Kyrkan invigdes 1688, med kungaparet på plats. Men taket saknade valv ända till 1757. Titta upp mot tornet. Det kom först 1810, med en kopparklädd kupol där klockorna hänger. Innan dess ringde klockorna från en klockstapel här på kyrkogården.",
+   "story_en": "Here on Hantverkargatan stands Kungsholmen Church, officially Ulrika Eleonora Church. The parish was founded in 1671, and at first services were held in a small wooden building. King Karl XI gave money for a proper church and the foundations were laid in 1673. Then the money ran out and work stood still for almost ten years. The church was consecrated in 1688 with the king and queen present, but the ceiling didn't get its vaults until 1757. Look up at the tower. It only arrived in 1810, with a copper-clad dome where the bells hang. Before that they rang from a separate bell tower here in the churchyard.",
+   "src": [
+    "Kungsholms kyrka"
+   ],
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Det är ingen tavla",
+     "t": "Altartavlan föreställer Kristi uppståndelse och målades av Fredric Westin. Den sattes upp påskdagen 1823. När biskop Frans Michael Franzén såg den sägs han ha utbrustit: ”Det är ingen tavla, det är en uppenbarelse!” Ett av änglahuvudena ska vara hans dotter.",
+     "src": "Kungsholms kyrka",
+     "h_en": "Not a painting, a vision",
+     "t_en": "The altarpiece of the Resurrection was painted by Fredric Westin and put up on Easter Sunday 1823. When Bishop Frans Michael Franzén first saw it, he reportedly cried: 'That's no painting, it's a revelation!' One of the angels' heads is said to be his daughter."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Fönstren som kom tillbaka",
+     "t": "Kyrkans 23 fönster från 1600-talet försvann vid en restaurering 1882. Vid ombyggnaden 1954–1956 lyckades man hitta och rekonstruera dem. Varje fönster har en krona, ett bibelspråk, givarens namn och årtalet 1688, och de ger kyrkan ett guldgult ljus.",
+     "src": "Kungsholms kyrka",
+     "h_en": "The windows that came back",
+     "t_en": "The church's 23 original 17th-century windows vanished in an 1882 restoration. During the rebuilding of 1954 to 1956 they were tracked down and reconstructed. Each has a crown, a Bible verse, the donor's name and the year 1688, and together they fill the church with golden light."
+    },
+    {
+     "k": "Historia",
+     "h": "Kungens porträtt",
+     "t": "Kyrkan äger ett porträtt av Gustav II Adolf som målades av Jacob Elbfas och skänktes 1684. Det anses vara ett av de bästa porträtten av kungen. På predikstolen ligger hans kyrkobibel, tryckt 1618.",
+     "src": "Kungsholms kyrka",
+     "h_en": "The king's portrait",
+     "t_en": "The church owns a portrait of King Gustav II Adolf by Jacob Elbfas, given in 1684 and considered one of the finest likenesses of him. His church Bible, printed in 1618, lies on the pulpit."
+    }
+   ]
+  },
+  {
+   "name": "Stockholms stadshus",
+   "lat": 59.32805,
+   "lon": 18.0547,
+   "story": "Här är Stadshuset, Ragnar Östbergs mästerverk. Det tog femton år att bygga och invigdes på midsommaraftonen 1923, fyrahundra år efter Gustav Vasas intåg i Stockholm. Ungefär åtta miljoner tegelstenar gick åt, och tornet är 106 meter högt. Titta längst upp. De tre förgyllda kronorna är vinklade mot slottet. Varje krona är 2,2 meter bred. Titta nu på reliefen till höger om huvudporten. Där signerade Östberg sitt hus med en nejlika och årtalen 1901–1923, som de gamla byggmästarna gjorde. Gå sedan in genom porten till Borgargården och vidare ner mot vattnet.",
+   "story_en": "This is City Hall, Ragnar Östberg's masterpiece. It took fifteen years to build and opened on Midsummer Eve 1923, four hundred years after Gustav Vasa rode into Stockholm. Around eight million bricks went into it, and the tower is 106 metres tall. Look right up to the top. The three gilded crowns are angled towards the Royal Palace, and each one is 2.2 metres across. Now look at the relief to the right of the main door. Östberg signed his building there with a carnation and the years 1901 to 1923, just as master builders did in the Middle Ages. Then head through the archway into the courtyard and on down to the water.",
+   "src": [
+    "Stockholms stadshus"
+   ],
+   "kids": {
+    "t": "Hitta nejlikan som arkitekten högg in bredvid porten, som en signatur. Upp i tornet går det 365 trappsteg, ett för varje dag på året!",
+    "t_en": "Find the carnation the architect left beside the door, like a signature. Climbing the tower takes 365 steps, one for every day of the year!"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Blå hallen är inte blå",
+     "t": "Östberg hade tänkt putsa den stora salen blå. Men när han såg det röda teglet ändrade han sig, och namnet blev kvar. Orgeln i Blå hallen har 10 271 pipor. Efter Nobelmiddagen här går gästerna upp till Gyllene salen och dansar.",
+     "src": "Stockholms stadshus",
+     "h_en": "The Blue Hall isn't blue",
+     "t_en": "Östberg planned to plaster the great hall blue, but when he saw the red brick he changed his mind, and the name stuck. The organ in the Blue Hall has 10,271 pipes. After the Nobel banquet here, the guests go up to the Golden Hall to dance."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Tegel från Tre kronor",
+     "t": "Östbergs tegelstenar är större än vanligt. Förebilden var ett tegel som hittades 1909 vid utgrävningar utanför slottet, och som man trodde kom från gamla slottet Tre kronor. På tornet skjuter vissa stenar ut några centimeter, för att muren ska se kraftigare ut.",
+     "src": "Stockholms stadshus",
+     "h_en": "Bricks from Tre Kronor",
+     "t_en": "Östberg's bricks are bigger than normal. The model was a brick dug up outside the Royal Palace in 1909 and thought to come from the old Tre Kronor castle. On the tower some bricks stick out a few centimetres to make the wall look more muscular."
+    },
+    {
+     "k": "Historia",
+     "h": "Helgonet som aldrig kom upp",
+     "t": "En 7,6 meter hög Sankt Erik skulle stå i tornet, 67 meter upp. Ett prov med en fullstor staty visade att det inte gick. I stället blev torntoppen en utsiktsplats, och gipsmodellen står i tornmuseet.",
+     "src": "Stockholms stadshus",
+     "h_en": "The saint who never went up",
+     "t_en": "A 7.6-metre Saint Erik was meant to stand in the tower, 67 metres up. A trial with a full-size statue showed it couldn't be done, so the top became a viewing platform instead, and the plaster model now stands in the tower museum."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Jönssonligan på tornet",
+     "t": "I filmen Jönssonligan får guldfeber från 1984 klättrar ligan på visarna till en enorm klocka högst upp på stadshustornets södra sida. Den klockan finns inte i verkligheten. Tornets riktiga ur sitter på norra sidan och har bara timvisare.",
+     "src": "Stockholms stadshus",
+     "h_en": "The Jönsson Gang on the tower",
+     "t_en": "In the 1984 film Jönssonligan får guldfeber, the gang clamber over the hands of a huge clock near the top of the tower's south side. That clock doesn't exist. The tower's real clock is on the north side, and it only has an hour hand."
+    }
+   ]
+  },
+  {
+   "name": "Stadshusträdgården",
+   "lat": 59.327,
+   "lon": 18.056,
+   "story": "Nu står vi i Stadshusträdgården, mellan huset och Riddarfjärden. Östberg ritade den själv. Titta upp på den höga kolonnen mot Riddarholmen. Där uppe står Engelbrekt med sin fana, gjord av Christian Eriksson och invigd 1932. Den förgyllda gravkistan under baldakinen är Birger jarls, Stockholms grundare. Men den är tom! Planen var att flytta hans kvarlevor hit från Varnhems klosterkyrka, men församlingen i Varnhem sa nej. De tre nakna marmorstatyerna av Carl Eldh föreställer Strindberg, Fröding och Josephson. Nakenheten väckte anstöt när de kom hit 1923. Ta en stund och titta ut över vattnet.",
+   "story_en": "We're now in the City Hall garden, between the building and the water. Östberg designed it himself. Look up at the tall column facing Riddarholmen. That's Engelbrekt up there with his banner, by Christian Eriksson, unveiled in 1932. The gilded coffin under the canopy belongs to Birger Jarl, the founder of Stockholm. But it's empty! The plan was to bring his remains here from Varnhem Abbey, but the parish in Varnhem said no. The three nude marble figures by Carl Eldh stand for Strindberg, Fröding and Josephson, and their nakedness caused quite a stir when they arrived in 1923. Take a moment to look out over the water.",
+   "src": [
+    "Stockholms stadshus"
+   ],
+   "kids": {
+    "t": "Birger jarl ligger med fötterna mot Riddarholmen och Gamla stan. Kan du se åt vilket håll de pekar? Leta också efter Näcken, en liten fontän som är infälld i stenläggningen vid kajen.",
+    "t_en": "Birger Jarl lies with his feet pointing towards Riddarholmen and the Old Town. Can you see which way they point? And look for Näcken, a little fountain set into the paving by the quay."
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Wallenbergs gård",
+     "t": "Den västra delen heter Wallenbergs gård, efter bankmannen Knut Wallenberg. Hans donationer var avgörande för att Stadshuset fick sin form. Murens stenar kommer från hans privatpalats, Barclayska huset, som revs 1915. Ansiktet i Wallenbergs fontän är gjort av Gustaf Sandberg.",
+     "src": "Stockholms stadshus",
+     "h_en": "Wallenberg's Court",
+     "t_en": "The western part is called Wallenberg's Court, after the banker Knut Wallenberg, whose donations shaped City Hall. The wall's stones come from his private mansion, the Barclay House, demolished in 1915. The face in Wallenberg's fountain is by Gustaf Sandberg."
+    },
+    {
+     "k": "Visste du?",
+     "h": "En gammal bro i muren",
+     "t": "I Birgerskansen, den upphöjda delen vid Birger jarls grav, är det gamla valvet från Erik Palmstedts Riddarholmsbro från 1780-talet inmurat. I valvet sitter Ida Mattons skulptur Lokes straff från 1923.",
+     "src": "Stockholms stadshus",
+     "h_en": "An old bridge in the wall",
+     "t_en": "Built into the raised terrace by Birger Jarl's tomb is the old arch of Erik Palmstedt's Riddarholmen bridge from the 1780s. Inside the arch sits Ida Matton's sculpture Loki's Punishment from 1923."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Simning från trädgården",
+     "t": "Riddarfjärdssimningen, som brukar gå i början av augusti, har numera sin start vid Stadshuset. Simmarna samlas och laddar upp här i trädgården innan de hoppar i. Trädgården är uppdelad i flera delar, med bland annat en barockinspirerad parterr med kortklippta buxbomshäckar.",
+     "src": "Stockholms stadshus",
+     "h_en": "Swimming from the garden",
+     "t_en": "The Riddarfjärden open-water swim, usually held in early August, now starts at City Hall. The swimmers gather and warm up here in the garden before they dive in. The garden itself is split into several parts, including a baroque-style parterre of neatly clipped box hedges."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Sången och Dansen",
+     "t": "Nere på muren vid Mälarens vatten står Carl Eldhs bronsfigurer Sången och Dansen. Vid kolonnraden mot parken finns en relief över Carl Larsson, gjord av Christian Eriksson. I parkens västra del står också en kopia av Tore Strindbergs Crocus.",
+     "src": "Stockholms stadshus",
+     "h_en": "Song and Dance",
+     "t_en": "Down on the wall by the water stand Carl Eldh's bronze figures Song and Dance. By the colonnade facing the garden there's a relief portrait of Carl Larsson by Christian Eriksson, and in the western part of the garden stands a copy of Tore Strindberg's Crocus."
+    }
+   ]
+  },
+  {
+   "name": "Norr Mälarstrand",
+   "lat": 59.32665,
+   "lon": 18.0483,
+   "story": "Nu går vi västerut längs Norr Mälarstrand. Gatan ligger på utfylld mark. Förr fanns här bryggor och industrier, bland annat Eldkvarn, där Stadshuset står i dag, och S:t Eriks bryggeri. Titta på huset med nummer 12. Där öppnade Mälarbadet 1906, Skandinaviens största och mest exklusiva inomhusbad. Bassängerna låg på gården under stora takfönster, och vid simtävlingarna rymde läktarna omkring 600 åskådare. Men redan 1918 fick badet stänga. Allt fler fick eget badrum hemma. Simhallen blev lager för potatis. Hängpilarna här bildar en allé från Kungsholmstorg ända fram till Stadshuset.",
+   "story_en": "Now we head west along Norr Mälarstrand. This street is built on reclaimed land. Before, the shore was all jetties and industry, including the Eldkvarn mill, where City Hall stands today, and the S:t Erik brewery. Look at number 12. In 1906 Mälarbadet opened there, the largest and most exclusive indoor baths in Scandinavia. The pools lay in the courtyard under great skylights, and at swimming races the stands held around 600 spectators. But by 1918 the baths had to close, as more and more people had bathrooms of their own. The pool hall ended up as a potato store. The weeping willows here form an avenue from Kungsholmstorg all the way to City Hall.",
+   "src": [
+    "Norr Mälarstrand",
+    "Mälarbadet"
+   ],
+   "kids": {
+    "t": "I huset nummer 12 fanns förr en simhall med en trampolin på åtta meter. Hur högt tror du det är? Ungefär som tre våningar!",
+    "t_en": "Number 12 once had a swimming pool with an eight-metre diving board. How high do you think that is? About three storeys!"
+   },
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "Hängpilarna från Tyskland",
+     "t": "Försommaren 2011 upptäcktes att sex av hängpilarna i allén hade förgiftats genom små borrhål. Träden sågades ner i september, och i slutet av året planterades sex nya fullvuxna pilar som hade importerats från Tyskland. Vandaliseringen kostade 900 000 kronor.",
+     "src": "Norr Mälarstrand",
+     "h_en": "Willows from Germany",
+     "t_en": "In early summer 2011 six of the weeping willows in the avenue were found poisoned through tiny drill holes. They were cut down that September, and at the end of the year six fully grown willows imported from Germany took their place. The vandalism cost 900,000 kronor."
+    },
+    {
+     "k": "Historia",
+     "h": "Gatan som fick namn 1885",
+     "t": "Norr Mälarstrand fick sitt namn 1885, samtidigt som Söder Mälarstrand på andra sidan fjärden. Gatan planerades redan 1863–1864 och började anläggas i slutet av 1880-talet, framför dåvarande Karolinska institutet och Kungliga myntet.",
+     "src": "Norr Mälarstrand",
+     "h_en": "Named in 1885",
+     "t_en": "Norr Mälarstrand got its name in 1885, at the same time as Söder Mälarstrand across the water. It was planned as early as 1863 to 1864 and building began in the late 1880s, in front of what were then the Karolinska Institute and the Royal Mint."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Badet med Mälarvatten",
+     "t": "Mälarbadets vatten hämtades direkt ur Mälaren och renades i tre steg. Här fanns varmluftsbad med massage med ”självfrotterande borstar”. Simtävlingar vid Nordiska spelen hölls i bassängen 1908, 1913 och 1917.",
+     "src": "Mälarbadet",
+     "h_en": "Baths filled from the lake",
+     "t_en": "Mälarbadet's water was pumped straight from Lake Mälaren and cleaned in three stages. There were hot-air baths with massage by 'self-rubbing brushes', and swimming events of the Nordic Games were held in the pool in 1908, 1913 and 1917."
+    }
+   ]
+  },
+  {
+   "name": "Trappstegsgavlarna",
+   "lat": 59.32665,
+   "lon": 18.044,
+   "story": "Stanna här och vänd dig mot husen. Ser du de höga gavlarna som går i trappsteg? Det är Norr Mälarstrand 26 till 32. Efter en ny stadsplan 1930 blev gatan en paradgata, och husen byggdes med kortsidorna mot vattnet. Titta upp. Gavlarna pryds av bronsskulpturer av Aron Sandberg, samma skulptör som var med och smyckade Stadshuset. Här har kända människor bott. På nummer 26 bodde en ung Tove Jansson hos sin morbror under 1930-talet. Och på nummer 28 växte visdiktaren Olle Adolphson upp, han som skrev Trubbel.",
+   "story_en": "Stop here and turn to face the buildings. See the tall gables that rise in steps? That's Norr Mälarstrand 26 to 32. After a new city plan in 1930 this became a grand boulevard, and the houses were built with their short ends facing the water. Look up. The gables carry bronze sculptures by Aron Sandberg, the same sculptor who helped decorate City Hall. Some famous people have lived here. At number 26 a young Tove Jansson stayed with her uncle in the 1930s. And at number 28 the songwriter Olle Adolphson grew up, the man who wrote Trubbel.",
+   "src": [
+    "Norr Mälarstrand",
+    "Olle Adolphson"
+   ],
+   "kids": {
+    "t": "Gavlarna ser ut som trappor upp mot himlen. Räkna trappstegen på en av dem! Kan du se någon skulptur högt uppe?",
+    "t_en": "The gables look like staircases up to the sky. Count the steps on one of them! Can you spot a sculpture high up?"
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Trubbel från nummer 28",
+     "t": "Olle Adolphson föddes 1934 i Kungsholms församling. Hans Trubbel blev känd inte minst genom Monica Zetterlund. Han skrev också svensk text till Trettifyran, om den gamla kåken som skulle rivas, och visor tillsammans med Beppe Wolgers.",
+     "src": "Olle Adolphson",
+     "h_en": "Trubbel from number 28",
+     "t_en": "Olle Adolphson was born in 1934 in Kungsholmen parish. His song Trubbel became famous not least through Monica Zetterlund. He also wrote the Swedish words to Trettifyran, about an old house facing demolition, and songs with Beppe Wolgers."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Två faser längs stranden",
+     "t": "Husen längs gatan byggdes i två omgångar. Den östra delen byggdes kring sekelskiftet 1900, den västra på 1930- och 1940-talen. Husen från 1930-talet ritades av arkitekter som Cyrillus Johansson, Björn Hedvall och Ture Ryberg och är i dag Kungsholmens tydligaste kännetecken tillsammans med Stadshuset.",
+     "src": "Norr Mälarstrand",
+     "h_en": "Built in two waves",
+     "t_en": "The buildings went up in two waves: the eastern part around 1900, the western part in the 1930s and 1940s. The 1930s blocks, by architects such as Cyrillus Johansson, Björn Hedvall and Ture Ryberg, are together with City Hall the most distinctive sight on Kungsholmen."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Grannar längs gatan",
+     "t": "Fler kända namn har bott här. Skådespelaren Sickan Carlsson och forskaren Hugo Theorell bodde båda på nummer 38. Tove Janssons morbror på nummer 26 var medicine doktor Einar Hammarsten. Längre västerut, på nummer 66, bodde Sven Hedin.",
+     "src": "Norr Mälarstrand",
+     "h_en": "Famous neighbours",
+     "t_en": "More well-known names have lived along here. The actress Sickan Carlsson and the scientist Hugo Theorell both lived at number 38. Tove Jansson's uncle at number 26 was Dr Einar Hammarsten, and further west, at number 66, lived Sven Hedin."
+    }
+   ]
+  },
+  {
+   "name": "Norr Mälarstrands strandpromenad",
+   "lat": 59.3274,
+   "lon": 18.0355,
+   "story": "Nu går vi på strandpromenaden, ett grönt stråk på ungefär 800 meter längs vattnet. Den anlades 1941–1943 av stadsträdgårdsmästaren Holger Blom och hans medarbetare Erik Glemme. Holger Blom är förresten samme man som ritade Svampen på Stureplan. De ville att parkerna skulle vara till för alla, för lek, spel och samvaro, och inte bara för finpromenader. Stilen blev känd över hela världen som Stockholmsstilen. Här finns lekparker och sommarcaféer. Titta upp mot husen på andra sidan gatan. På nummer 66 bodde upptäcktsresanden Sven Hedin från 1935 till 1952.",
+   "story_en": "We're now on the lakeside promenade, a green strip about 800 metres long beside the water. It was laid out in 1941 to 1943 by the city gardener Holger Blom and his colleague Erik Glemme. Blom, by the way, is the same man who designed the concrete Mushroom on Stureplan. They wanted parks to be for everyone, for play, games and getting together, not just for Sunday-best strolls. The approach became famous around the world as the Stockholm Style. You'll find playgrounds and summer cafés along here. Look up at the buildings across the street. The explorer Sven Hedin lived at number 66 from 1935 to 1952.",
+   "src": [
+    "Norr Mälarstrand",
+    "Stockholmsstilen"
+   ],
+   "kids": {
+    "t": "Holger Blom tyckte att parker skulle vara till för lek. Hitta en lekplats längs promenaden och testa den!",
+    "t_en": "Holger Blom thought parks should be for playing in. Find a playground along the promenade and try it out!"
+   },
+   "more": [
+    {
+     "k": "Natur",
+     "h": "Parker som luckrar staden",
+     "t": "I Holger Bloms parkprogram från 1946 skulle parken luckra upp staden, ge plats för friluftsliv, vara en samlingsplats och bevara natur och kultur. Stockholmsstilen räknades på sin tid som världens mest progressiva parkpolitik.",
+     "src": "Stockholmsstilen",
+     "h_en": "Parks to loosen up the city",
+     "t_en": "Holger Blom's park programme of 1946 said parks should loosen up the city, make room for outdoor life, serve as meeting places and protect nature and heritage. In its day the Stockholm Style was seen as the most progressive park policy in the world."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Fotot som gick världen runt",
+     "t": "Ett foto som K.W. Gullers tog 1946 gjorde Stockholmsstilen känd internationellt. Det visar barn som badar i plaskdammen i Fredhällsparken, inte långt härifrån, med flerfamiljshus i bakgrunden. Bilden publicerades i facktidskrifter över hela världen.",
+     "src": "Stockholmsstilen",
+     "h_en": "The photo that went global",
+     "t_en": "A photo taken by K.W. Gullers in 1946 made the Stockholm Style famous abroad. It shows children splashing in the paddling pool in Fredhällsparken, not far from here, with apartment blocks behind them, and it was published in journals around the world."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Glemmes paviljong",
+     "t": "Erik Glemme ritade också Mälarpaviljongen i parkstråket vid Norr Mälarstrand. Promenaden är omkring 20 meter bred och rustades upp 2002–2003. Den hör till Kungsholmens parkstråk, tillsammans med Rålambshovsparken och Fredhällsparken.",
+     "src": "Stockholmsstilen",
+     "h_en": "Glemme's pavilion",
+     "t_en": "Erik Glemme also designed the Mälarpaviljongen pavilion along this park strip. The promenade is about 20 metres wide and was spruced up in 2002 to 2003. It's part of Kungsholmen's chain of parks, together with Rålambshovsparken and Fredhällsparken."
+    }
+   ]
+  },
+  {
+   "name": "Rålambshovsparken",
+   "lat": 59.328,
+   "lon": 18.027,
+   "story": "Välkommen till Rålis, som stockholmarna säger. Rålambshovsparken började anläggas 1936 efter ritningar av Erik Glemme och var en av stadens första parker i funktionalistisk stil. Namnet kommer från gården Rålambshov som låg här. Lite längre bort i parken ligger amfiteatern, byggd till Stockholms 700-årsjubileum 1953. Den rymmer 5 000 personer, och på somrarna spelar Parkteatern där. Och den 18 juli 1994 var det fullsatt här på riktigt. Fotbollslandslaget firade sitt VM-brons, och över 70 000 människor sjöng När vi gräver guld i USA. Ovanför oss går Västerbron. Dit ska vi nu.",
+   "story_en": "Welcome to Rålis, as Stockholmers call it. Rålambshovsparken was laid out from 1936 to designs by Erik Glemme, one of the city's first parks in the functionalist style, and named after the Rålambshov estate that stood here. A little further into the park is the amphitheatre, built for Stockholm's 700th anniversary in 1953. It holds 5,000 people, and the touring Park Theatre plays there in summer. On 18 July 1994 this place was truly packed. The Swedish football team celebrated their World Cup bronze, and over 70,000 people sang along to När vi gräver guld i USA. Above us runs Västerbron. That's where we're heading.",
+   "src": [
+    "Rålambshovsparken",
+    "Västerbron"
+   ],
+   "kids": {
+    "t": "I parken finns en lekskulptur som heter Domarring, från 1945, och en skulptur som heter Fjärilen. Kan du hitta någon av dem?",
+    "t_en": "The park has a play sculpture called Domarring, from 1945, and a sculpture called the Butterfly. Can you find either of them?"
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Bronsfesten 1994",
+     "t": "För många utanför Stockholm är Rålis främst platsen där herrlandslaget i fotboll firade VM-bronset 1994. Tillsammans med gruppen GES och över 70 000 människor sjöng spelarna När vi gräver guld i USA.",
+     "src": "Rålambshovsparken",
+     "h_en": "The bronze party of 1994",
+     "t_en": "To many Swedes outside Stockholm, Rålis is above all where the men's football team celebrated their 1994 World Cup bronze, singing När vi gräver guld i USA with the band GES and more than 70,000 fans."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Skulpturer i gräset",
+     "t": "I parken står flera skulpturer: lekskulpturen Domarring av Egon Möller Nielsen från 1945, Monument över yxman av Eric Grate från 1966, Fjärilen av Elli Hemberg från 1980 och Färgtorn av Lars Erik Falk.",
+     "src": "Rålambshovsparken",
+     "h_en": "Sculptures in the grass",
+     "t_en": "Several sculptures stand in the park: the play sculpture Domarring by Egon Möller Nielsen from 1945, Monument to the Axeman by Eric Grate from 1966, the Butterfly by Elli Hemberg from 1980 and Colour Tower by Lars Erik Falk."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Skateparken som tog 25 år",
+     "t": "Föreningen Stockholm Sub Surfers började arbeta för en skatepark 1985. Rålis Skatepark under Lilla Västerbron invigdes den 3 november 2010, med flera bowls av olika djup och form och en stor streetdel.",
+     "src": "Rålambshovsparken",
+     "h_en": "A skatepark 25 years in the making",
+     "t_en": "The Stockholm Sub Surfers club started campaigning for a skatepark in 1985. Rålis Skatepark, under the little Västerbron viaduct, finally opened on 3 November 2010, with several bowls of different depths and shapes and a big street section."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Tobak vid Västerbroplan",
+     "t": "Vid Västerbroplan, alldeles intill parken, fanns det på 1800-talet tobaksodlingar och tobakslador. Huset som ligger under bron nära Västerbroplan heter Stora Rålambshov. När bron invigdes 1935 blev platsen en knutpunkt i staden.",
+     "src": "Rålambshovsparken",
+     "h_en": "Tobacco by the bridge",
+     "t_en": "In the 1800s there were tobacco fields and drying barns at Västerbroplan, right by the park. The house tucked beside the bridge near Västerbroplan is called Stora Rålambshov. When the bridge opened in 1935, the spot became a busy junction."
+    }
+   ]
+  },
+  {
+   "name": "Västerbron",
+   "lat": 59.3248,
+   "lon": 18.0267,
+   "story": "Nu står vi på Västerbron, Sveriges största bågbro i stål. Den öppnade 1935 och är drygt 600 meter lång med viadukter. Fartygen kan gå 26 meter under oss. Någonstans här på bron går faktiskt gränsen mellan Uppland och Södermanland. Vänd dig nu österut. Där ligger Riddarfjärden, Gamla stan och Stadshustornet med sina tre gyllene kronor, där vi gick nyss. Monica Zetterlund sjöng om den här bron i Sakta vi gå genom stan, och många har sjungit om den sedan dess. Tack för att du gick med! Stanna en stund och njut av en av Stockholms allra finaste utsikter.",
+   "story_en": "We're now on Västerbron, the largest steel arch bridge in Sweden. It opened in 1935 and is just over 600 metres long including the approaches, with 26 metres of clearance for ships below. Somewhere along here, believe it or not, runs the border between the provinces of Uppland and Södermanland. Now turn to face east. There's Riddarfjärden, the Old Town and the City Hall tower with its three golden crowns, where we were not long ago. Monica Zetterlund sang about this bridge in Sakta vi gå genom stan, and plenty have sung about it since. Thanks for walking with me! Stay a while and enjoy one of the finest views in Stockholm.",
+   "src": [
+    "Västerbron"
+   ],
+   "kids": {
+    "t": "Just nu står du på gränsen mellan två landskap, Uppland och Södermanland. Kan du se de tre gyllene kronorna på Stadshustornet härifrån?",
+    "t_en": "Right now you're standing on the border between two provinces, Uppland and Södermanland. Can you spot the three golden crowns on the City Hall tower from here?"
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Bron i sångerna",
+     "t": "Västerbron finns med i massor av låtar: Monica Zetterlunds Sakta vi gå genom stan med text av Beppe Wolgers, Ulf Lundells En stockholmstjej igen, Laaksos Västerbron och Thomas Stenströms Västerbron från 2020. Hov1 döpte ett album till Gudarna på Västerbron.",
+     "src": "Västerbron",
+     "h_en": "The bridge in song",
+     "t_en": "Västerbron turns up in a long list of songs: Monica Zetterlund's Sakta vi gå genom stan with words by Beppe Wolgers, Ulf Lundell's En stockholmstjej igen, Laakso's Västerbron and Thomas Stenström's Västerbron from 2020. Hov1 even named an album Gudarna på Västerbron."
+    },
+    {
+     "k": "Historia",
+     "h": "Tyska vinnare",
+     "t": "Bron kom till efter en tävling 1929–1930, där alla fyra priserna gick till tyska företag. Bron konstruerades av tyska ingenjörer, och delarna byggdes bland annat på Motala verkstad och Ekensbergs varv i Gröndal.",
+     "src": "Västerbron",
+     "h_en": "German winners",
+     "t_en": "The bridge came out of a 1929 to 1930 competition in which all four prizes went to German firms. German engineers designed the structure, and its parts were built at works including Motala and the Ekensberg yard in Gröndal."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Kärlekslås på räcket",
+     "t": "Många par har låst fast kärlekslås på Västerbrons räcke. Redan i december 2009 satt ett 40-tal hänglås här. Varje år springer också Stockholm Marathon över bron, där den höga bågen blir en utmaning för löparna.",
+     "src": "Västerbron",
+     "h_en": "Love locks on the railing",
+     "t_en": "Plenty of couples have fixed love locks to Västerbron's railings; by December 2009 there were already around 40. Every year the Stockholm Marathon crosses the bridge too, and the high arch is a real test for the runners."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "En roman om brobyggarna",
+     "t": "Josef Kjellgren skrev romanen Människor kring en bro, som kom 1935, samma år som bron invigdes. Den handlar om brobygget och om arbetarna som byggde den. Stadsfullmäktige beviljade 1931 knappt 15 miljoner kronor i lånemedel till bron.",
+     "src": "Västerbron",
+     "h_en": "A novel about the builders",
+     "t_en": "Josef Kjellgren's novel Människor kring en bro, People Around a Bridge, came out in 1935, the year the bridge opened. It tells the story of the construction and the workers who built it. In 1931 the city council set aside almost 15 million kronor in loans for the bridge."
+    }
+   ]
+  }
+ ]
+}

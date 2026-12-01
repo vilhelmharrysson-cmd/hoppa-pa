@@ -1,0 +1,433 @@
+{
+ "id": "stockholm-walk-ostermalm",
+ "draft": true,
+ "city": "Stockholm",
+ "title": "Östermalm och Strandvägen",
+ "title_en": "Östermalm and Strandvägen",
+ "teaser": "Från grevinnans palats och Dramatens marmor längs Stockholms paradgata, in i saluhallen och fram till Svampen på Stureplan.",
+ "teaser_en": "From the countess's palace and Dramaten's marble along Stockholm's grand boulevard, into the market hall and on to the Mushroom on Stureplan.",
+ "themes": [
+  "historia",
+  "arkitektur",
+  "mat",
+  "personer"
+ ],
+ "tones": [
+  "upplysande",
+  "barnvänlig"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "En vardagsförmiddag, när saluhallen är öppen",
+ "best_time_en": "A weekday morning, when the market hall is open",
+ "start": {
+  "stop": "Nybroplan",
+  "note": "Spårvagn 7, buss 57, 69, 76"
+ },
+ "end": {
+  "stop": "Stureplan",
+  "note": "Buss 1, 2, 75, 91, 96"
+ },
+ "pitch": "Börja i palatset där en grevinna numrerade 50 000 föremål och gå förbi Dramatens vita marmor ut på Strandvägen, gatan som fick bli 72 meter bred. Du står på kajen där ostindiefararen Götheborg byggdes, letar efter hermeshatten på saluhallens torn, hälsar på Linné i Humlegården och slutar under Svampen på Stureplan.",
+ "pitch_en": "Start in the palace where a countess numbered 50,000 objects, pass Dramaten's white marble and step out onto Strandvägen, a street built 72 metres wide. Stand on the quay where the East Indiaman Götheborg was built, hunt for the winged hat on the market hall's tower, say hello to Linnaeus in Humlegården and finish under the concrete Mushroom on Stureplan.",
+ "highlights": [
+  "Dramatens marmor och Milles masker",
+  "Strandvägen, 72 meter bred",
+  "Östermalms saluhall från 1888",
+  "Svampen på Stureplan"
+ ],
+ "highlights_en": [
+  "Dramaten's marble and Milles' masks",
+  "Strandvägen, 72 metres wide",
+  "Östermalm's market hall from 1888",
+  "The Mushroom on Stureplan"
+ ],
+ "points": [
+  {
+   "name": "Hallwylska museet",
+   "lat": 59.333,
+   "lon": 18.0742,
+   "story": "Välkommen till Östermalm! Den här promenaden går längs vattnet på Strandvägen, upp till saluhallen och Humlegården, och slutar på Stureplan. Vi börjar vid Hamngatan 4. Titta på den röda sandstensfasaden. Här bodde greve Walther och grevinnan Wilhelmina von Hallwyl från 1898. Själva kallade de aldrig huset för palats, bara ”Huset”. Det hade elektriskt ljus i alla rum, hiss och badrum med varmvatten. Grevinnan samlade konst, silver och vapen, och till slut skänkte paret alltihop till staten. Sedan 1938 är hemmet ett museum, med mer än 50 000 föremål kvar på sina platser. Nu går vi genom Berzelii park mot den vita teatern.",
+   "story_en": "Welcome to Östermalm! This walk follows the water along Strandvägen, heads up to the market hall and Humlegården park, and ends at Stureplan. We start at Hamngatan 4. Look at that red sandstone front. Count Walther and Countess Wilhelmina von Hallwyl moved in here in 1898. They never called it a palace, just 'the House'. It had electric light in every room, a lift and a bathroom with hot running water. The countess collected art, silver and weapons, and in the end the couple left the lot to the Swedish state. Since 1938 their home has been a museum, with more than 50,000 objects still in place. Now let's cut through Berzelii park towards the white theatre.",
+   "src": [
+    "Hallwylska museet",
+    "Berzelii park"
+   ],
+   "kids": {
+    "t": "Grevinnan hade en egen kägelbana uppe på vinden! Klot och käglor finns kvar där än i dag.",
+    "t_en": "The countess had her own bowling alley up in the attic! The balls and pins are still there today."
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Allt började med ett snäckskal",
+     "t": "Det första föremålet i grevinnans samlingar var ett snäckskal som hon fick av sin pappa som barn. Det finns kvar i hennes snäcksamling. Katalogen över hemmet påbörjades 1906 och blev klar först 1955, i 78 band.",
+     "src": "Hallwylska museet",
+     "h_en": "It all began with a seashell",
+     "t_en": "The very first item in the countess's collections was a seashell her father gave her as a child, and it is still in her shell collection. The catalogue of the house was begun in 1906 and only finished in 1955, filling 78 volumes."
+    },
+    {
+     "k": "Historia",
+     "h": "Tomten de inte fick",
+     "t": "Paret ville egentligen bygga längre österut, på en stadsägd tomt mot Strandvägen. Staden ville behålla den för ett eget praktbygge, och tio år senare började Dramaten byggas där. Grevinnan var med på bygget varje onsdag och lördag och hade åsikter om allt.",
+     "src": "Hallwylska museet",
+     "h_en": "The plot they didn't get",
+     "t_en": "The couple really wanted to build further east, on a city-owned plot facing Strandvägen. The city kept it for a showpiece of its own, and ten years later Dramaten went up there. The countess visited the building site every Wednesday and Saturday, with opinions on everything."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Parken som var ett träsk",
+     "t": "Berzelii park var en gång en stinkande vik, Packaretorgsviken eller ”Katthavet”. Den fylldes igen 1838–1848. Statyn av kemisten Berzelius avtäcktes klockan tre på natten den 13 juli 1858, för att nyfikna inte skulle trampa ner de nyplanterade träden.",
+     "src": "Berzelii park",
+     "h_en": "The park that was a swamp",
+     "t_en": "Berzelii park was once a stinking inlet nicknamed the Cat Sea. It was filled in between 1838 and 1848. The statue of the chemist Berzelius was unveiled at three in the morning on 13 July 1858, so that crowds of onlookers wouldn't trample the freshly planted trees."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Dyrare än en kyrka",
+     "t": "Huset ritades av Isak Gustaf Clason. Gatufasaden är av röd gävlesandsten, och portgången har spanska och venetianska förebilder. Bygget kostade 2,5 miljoner kronor. Johanneskyrkan, som byggdes ungefär samtidigt, kostade omkring 800 000.",
+     "src": "Hallwylska museet",
+     "h_en": "Pricier than a church",
+     "t_en": "The house was designed by Isak Gustaf Clason. The street front is red sandstone from Gävle, and the gateway borrows Spanish and Venetian motifs. It cost 2.5 million kronor to build, while Johannes Church, built around the same time, cost about 800,000."
+    }
+   ]
+  },
+  {
+   "name": "Dramaten",
+   "lat": 59.3329,
+   "lon": 18.0767,
+   "story": "Här är Dramaten, Sveriges nationalscen för talteater, grundad av Gustav III år 1788. Det marmorvita huset invigdes i februari 1908 med Strindbergs Mäster Olof. Titta upp mot fasaden. De fem kvinnorna i mitten och teatermaskerna på lyktstolparna är gjorda av Carl Milles. Kupolen kom till i efterhand, när grannhuset fick bygga en våning högre. Arkitekten ville inte att teatern skulle se för liten ut. Gå nu till hörnet mot Nybrogatan. Där står skådespelaren Margaretha Krook i brons, precis där hon brukade röka före föreställningarna. Statyn hålls varm året runt.",
+   "story_en": "This is Dramaten, Sweden's national stage for spoken drama, founded by King Gustav III in 1788. The marble-white building opened in February 1908 with Strindberg's Master Olof. Look up at the front. The five women in the middle and the theatre masks on the lamp posts are by the sculptor Carl Milles. The dome was an afterthought, added when the building next door was allowed an extra storey and the architect didn't want his theatre to look small. Now walk round to the corner facing Nybrogatan. The actress Margaretha Krook stands there in bronze, right where she used to have a smoke before the show. The statue is kept warm all year round.",
+   "src": [
+    "Kungliga Dramatiska Teatern",
+    "Margaretha Krook",
+    "Berzelii park"
+   ],
+   "kids": {
+    "t": "Titta på lyktstolparna framför teatern. Där sitter tio olika ansikten. Kan du hitta ett som ser glatt ut och ett som ser surt ut? Och vid parkens grind leker Milles björnar.",
+    "t_en": "Look at the lamp posts in front of the theatre. There are ten different faces on them. Can you find a happy one and a grumpy one? And by the park gate, Milles' bears are playing."
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Kungens dyra hobby",
+     "t": "Gustav III ville ha teater på svenska i stället för franska. Teatern var hans privata projekt, och så mycket som 80 procent av kungens handkassa gick till teatern och den nya operan. De första föreställningarna gavs i Bollhuset på Slottsbacken.",
+     "src": "Kungliga Dramatiska Teatern",
+     "h_en": "The king's costly hobby",
+     "t_en": "Gustav III wanted theatre in Swedish rather than French. The company was his private project, and as much as 80 per cent of the king's privy purse went on it and the new opera. The first performances were staged in the old ball-game house on Slottsbacken."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Byggt på lotterier",
+     "t": "Teatern betalades med pengar från lotterier. De 25 dragningarna gav sammanlagt 7 miljoner kronor, betydligt mer än man räknat med, och därför blev huset mer påkostat än planerat. Grunden var svår: på sina ställen fick man påla 19 meter ner till berget.",
+     "src": "Kungliga Dramatiska Teatern",
+     "h_en": "Built on lottery money",
+     "t_en": "The theatre was paid for by lotteries. Its 25 draws raised 7 million kronor in total, far more than expected, so the building ended up grander than planned. The ground was tricky too: in places the piles had to go 19 metres down to reach bedrock."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Strindbergs debut",
+     "t": "August Strindberg debuterade som dramatiker 21 år gammal med enaktaren I Rom 1870, på teaterns dåvarande scen. Pjäsen spelades elva gånger. Och det var hans Mäster Olof, i fem akter, som invigde det nya huset 1908.",
+     "src": "Kungliga Dramatiska Teatern",
+     "h_en": "Strindberg's debut",
+     "t_en": "August Strindberg made his debut as a playwright at 21 with the one-act play In Rome in 1870, on the theatre's stage of the day. It ran for eleven performances. And it was his Master Olof, in five acts, that opened the new house in 1908."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Stockholms första trafikljus",
+     "t": "I december 1924 fick Stockholm sitt första trafikljus, och det sattes upp just här på Nybroplan. Det var en ”trafikfyr” efter amerikansk förebild. Sedan 1916 visar Tornbergs klocka tiden på platsen, men enligt uppgift inte alltid exakt.",
+     "src": "Nybroplan",
+     "h_en": "Stockholm's first traffic light",
+     "t_en": "In December 1924 Stockholm got its first traffic light, right here on Nybroplan, a 'traffic beacon' modelled on American ones. Since 1916 Tornberg's clock has told the time on the square, though reportedly not always accurately."
+    }
+   ]
+  },
+  {
+   "name": "Strandvägen",
+   "lat": 59.3322,
+   "lon": 18.08,
+   "story": "Nu står vi på Strandvägen, Stockholms paradgata. Det är svårt att tro, men här fanns en gång bara ruckel och skjul längs en lerig strandgata. En byggherre klagade på att han bara kunde ta sig hit via Storgatan eller genom att ro. År 1859 bestämde staden att gatan skulle bli hela 72 meter bred. Drottninggatan var då bara nio till tolv meter. Kajen och gatan byggdes i femton år, och de första lindarna planterades 1879. Titta längs husraden. Nästan alla stenhusen är från sekelskiftet 1900. Många skulle stå klara till den stora utställningen 1897.",
+   "story_en": "We're now on Strandvägen, Stockholm's grandest boulevard. Hard to believe, but this was once a muddy shoreline lane lined with shacks and sheds. One builder complained that the only ways to get here were via Storgatan or by rowing. In 1859 the city decided the new street would be a full 72 metres wide, when Drottninggatan was just nine to twelve. The quay and street took fifteen years to build, and the first lime trees went in in 1879. Look along the row of buildings. Almost every one of these stone houses dates from around 1900, many rushed to be ready for the great exhibition of 1897.",
+   "src": [
+    "Strandvägen, Stockholm",
+    "Strandvägskajen"
+   ],
+   "kids": {
+    "t": "Gatan är 72 meter bred. Gissa hur många av dina steg det är, och prova sedan att stega tvärs över alléerna!",
+    "t_en": "The street is 72 metres wide. Guess how many of your steps that is, then try pacing it out across the tree-lined paths!"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "En gata utan make i Europa",
+     "t": "När Strandvägen debatterades målade en förespråkare upp drömmen: ståtliga hus, skuggiga alléer, en kaj full av fartyg och fri utsikt över hamnen. Då skulle staden få en gata ”vars make knappt skulle finnas i Europa”. Gatan fick sitt namn 1885.",
+     "src": "Strandvägen, Stockholm",
+     "h_en": "A street unmatched in Europe",
+     "t_en": "When Strandvägen was being debated, one supporter painted the dream: stately buildings, shady avenues, a quay lined with ships and open views of the harbour. The city would get a street 'whose equal could hardly be found in Europe'. It got its name in 1885."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Veterinärerna på nummer 11",
+     "t": "Mellan 1819 och 1880 hade Veterinärinrättningen sina lokaler i kvarteret där Strandvägen 11–15 ligger i dag. Innan paradgatan fanns låg här också ångsåg, sillupplag och lagerskjul vid vattnet.",
+     "src": "Strandvägskajen",
+     "h_en": "Vets at number 11",
+     "t_en": "From 1819 to 1880 the veterinary institute had its premises in the block where Strandvägen 11 to 15 stands today. Before the boulevard arrived, the waterfront here also held a steam sawmill, herring stores and storage sheds."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Nobelpalatset som aldrig byggdes",
+     "t": "År 1906 fick arkitekten Ferdinand Boberg i uppdrag att rita ett Nobelpalats vid Strandvägens östra ände. Det skulle torna upp sig på en klippa 20 meter över vattnet. Efter långa diskussioner lade Nobelkommittén ner projektet 1913.",
+     "src": "Strandvägen, Stockholm",
+     "h_en": "The Nobel Palace that never was",
+     "t_en": "In 1906 the architect Ferdinand Boberg was asked to design a Nobel Palace at the eastern end of Strandvägen. It would have towered on a rocky ledge 20 metres above the water. After years of debate the Nobel committee dropped the project in 1913."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Det sista huset 1923",
+     "t": "Första världskriget bromsade bygget. Det dröjde ända till 1923 innan Strandvägens sista och ostligaste fastighet bebyggdes. Gatan är cirka 1,3 kilometer lång och går från Nybroplan till Oxenstiernsgatan.",
+     "src": "Strandvägen, Stockholm",
+     "h_en": "The last house, 1923",
+     "t_en": "The First World War slowed things down, and it was 1923 before the last and easternmost plot on Strandvägen was built on. The street runs about 1.3 kilometres, from Nybroplan to Oxenstiernsgatan."
+    }
+   ]
+  },
+  {
+   "name": "Strandvägskajen",
+   "lat": 59.3318,
+   "lon": 18.085,
+   "story": "Gå ner till kajen. Strandvägskajen är ungefär 900 meter lång, och härifrån går båtar ut i skärgården, till exempel till Fjäderholmarna och Sandhamn. Men det här är också en gammal varvsplats. Mellan 1716 och 1817 låg skeppsvarvet Terra Nova här. Där byggdes ostindiefararen Götheborg år 1738. Titta nu lite österut, på tegelhuset med de olika tornen. Det är Bünsowska huset, byggt 1886–1888 åt trämiljonären Friedrich Bünsow. Arkitekten Isak Gustaf Clason gjorde tornen olika med flit. ”Lite asymmetri lifvar upp”, sa han.",
+   "story_en": "Head down to the quayside. Strandvägskajen is about 900 metres long, and from here boats leave for the archipelago, out to Fjäderholmarna and Sandhamn among other places. But this is an old shipyard too. From 1716 to 1817 the Terra Nova yard stood here, and in 1738 it launched the East Indiaman Götheborg. Now look a little further east, at the brick building with the mismatched towers. That's the Bünsow House, built in 1886 to 1888 for the timber millionaire Friedrich Bünsow. The architect, Isak Gustaf Clason, made the towers different on purpose. 'A little asymmetry livens things up,' he said.",
+   "src": [
+    "Strandvägskajen",
+    "Bünsowska huset",
+    "Strandvägen, Stockholm"
+   ],
+   "kids": {
+    "t": "För nästan 300 år sedan byggdes stora segelskepp precis här. Titta ut över vattnet och tänk dig ett skepp med höga master som glider ut!",
+    "t_en": "Almost 300 years ago, big sailing ships were built right here. Look out over the water and imagine a tall-masted ship gliding out!"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Götheborg föddes här",
+     "t": "Varvet Terra Nova, även kallat Köpmannavarvet, låg ungefär där Strandvägen 29–41 ligger i dag. Här byggdes många ostindiefarare, bland dem Götheborg 1738. En kopia av skeppet byggdes i Göteborg 1995–2003.",
+     "src": "Strandvägskajen",
+     "h_en": "Where the Götheborg was born",
+     "t_en": "The Terra Nova yard, also known as the Merchants' Yard, stood roughly where Strandvägen 29 to 41 is today. Many East Indiamen were built here, the Götheborg among them in 1738. A replica of the ship was built in Gothenburg between 1995 and 2003."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Portar av skeppsvirke",
+     "t": "Ovanför porten på Strandvägen 31 sitter porträtt av Friedrich Bünsow och hans hustru Allona. Det sägs att portarna är gjorda av skeppsvirke som hittades på byggplatsen. Huset fick några av Stockholms första hissar och hade el från början.",
+     "src": "Bünsowska huset",
+     "h_en": "Doors of ship's timber",
+     "t_en": "Above the door at Strandvägen 31 are portraits of Friedrich Bünsow and his wife Allona. The doors are said to be made of ship's timber found on the building site. The house got some of Stockholm's first lifts and had electricity from day one."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Slott vid Loire",
+     "t": "Clason skissade fasaderna under en resa bland renässansslotten i Loiredalen. Han valde äkta material, tyskt tegel med mönster av svart glaserat tegel och ljus kalksten, som en protest mot 1880-talets putsade fasader med ”fuskmaterial”.",
+     "src": "Bünsowska huset",
+     "h_en": "Loire châteaux on the quay",
+     "t_en": "Clason sketched the facades while touring the Renaissance châteaux of the Loire valley. He chose genuine materials, German brick patterned with black glazed brick and pale limestone, as a reaction against the 1880s fashion for rendered fronts in fake materials."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Från parkering till kaj",
+     "t": "Under 1900-talet blev kajen mest en stor parkeringsplats, med fyra bensinstationer. Kvar finns bara den gamla Shell-macken som Peter Celsing ritade 1954. Där ligger i dag en restaurang.",
+     "src": "Strandvägskajen",
+     "h_en": "From car park to quay",
+     "t_en": "For much of the 20th century the quay was basically a big car park with four petrol stations. Only one survives, the old Shell station designed by Peter Celsing in 1954, which now houses a restaurant."
+    }
+   ]
+  },
+  {
+   "name": "Hedvig Eleonora kyrka",
+   "lat": 59.3349,
+   "lon": 18.0806,
+   "story": "Framför oss ligger Hedvig Eleonora kyrka, som många kallar Östermalmskyrkan. Den har fått sitt namn efter drottning Hedvig Eleonora, gift med Karl X Gustav. Bygget blev en riktig långkörare. Grunden lades 1669, men pengarna tog slut. Under tiden fick församlingen nöja sig med en liten träkyrka. Först 1737 kunde kyrkan invigas. Titta nu upp mot kupolen. Den ser lite annorlunda ut än resten, och det är ingen slump. Den byggdes mer än hundra år senare, 1866–1868. Och de två låga gravkoren vid västra sidan? De är det enda som blev av två torn som aldrig byggdes färdigt.",
+   "story_en": "In front of us is Hedvig Eleonora Church, which many people simply call the Östermalm church. It's named after Queen Hedvig Eleonora, wife of King Karl X Gustav. Building it took forever. The foundations were laid in 1669, then the money ran out, and the parish had to make do with a small wooden church in the meantime. The church was finally consecrated in 1737. Now look up at the dome. It doesn't quite match the rest, and that's no accident: it was added more than a century later, in 1866 to 1868. And those two low burial chapels on the west side? They're all that came of two towers that were never finished.",
+   "src": [
+    "Hedvig Eleonora kyrka"
+   ],
+   "kids": {
+    "t": "Kyrkan byggdes efter en åttkantig plan. Försök att räkna hörnen när du går runt den!",
+    "t_en": "The church was built to an eight-sided plan. Try counting the corners as you walk round it!"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Från Kyrkholmen till Östermalm",
+     "t": "Församlingen hade sedan 1615 en kyrka på Kyrkholmen, nuvarande Blasieholmen, där Nationalmuseum ligger i dag. År 1672 blev Ladugårdslandet en egen församling. Den nya kyrkan ritades först av Jean de la Vallée, och 1725 tog Göran Josuae Adelcrantz över.",
+     "src": "Hedvig Eleonora kyrka",
+     "h_en": "From Kyrkholmen to Östermalm",
+     "t_en": "From 1615 the congregation had a church on Kyrkholmen, today's Blasieholmen, where the National Museum now stands. In 1672 this district became a parish of its own. The new church was first designed by Jean de la Vallée, and in 1725 Göran Josuae Adelcrantz took over."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Två altartavlor på prov",
+     "t": "År 1868 skänktes en ny altartavla, men meningarna gick isär. Kyrkorådet lät då den gamla och den nya tavlan hänga bredvid varandra i fjorton dagar, så att man kunde göra ett slutgiltigt val.",
+     "src": "Hedvig Eleonora kyrka",
+     "h_en": "Two altarpieces on trial",
+     "t_en": "In 1868 the church was given a new altarpiece, but opinions were split. So the church council hung the old and new paintings side by side for fourteen days before making a final choice."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Gyllene altaret",
+     "t": "Det förgyllda altaret i trä var en gåva av brukspatronen Johan Clason och invigdes på Alla helgons dag 1747. Den väldiga predikstolen med kolonner ritades av Jean Eric Rehn och invigdes på juldagen 1784.",
+     "src": "Hedvig Eleonora kyrka",
+     "h_en": "The golden altar",
+     "t_en": "The gilded wooden altar was a gift from the ironmaster Johan Clason and was consecrated on All Saints' Day 1747. The massive columned pulpit, designed by Jean Eric Rehn, was first used on Christmas Day 1784."
+    }
+   ]
+  },
+  {
+   "name": "Östermalms saluhall",
+   "lat": 59.33597,
+   "lon": 18.07809,
+   "story": "Välkommen till Östermalmstorg. Torget finns redan på kartor från 1600-talet, och 1797 kallades det ”i många afseenden ett bedröfligt torg”. Det ändrades 1888, när Östermalms saluhall byggdes. Det gick fort. Bara sex månader efter byggstarten invigdes hallen, med kung Oscar II på plats. Ibland jobbade 300 till 500 man samtidigt. Arkitekterna var Isak Gustaf Clason, samme man som ritade Hallwylska palatset, och Kasper Salin. Titta upp mot hörntornet. Högst upp sitter en bevingad hatt, guden Hermes hatt, symbolen för handel. Gå gärna in och känn doften av fisk, ost och nybakat.",
+   "story_en": "Welcome to Östermalmstorg. The square already appears on 17th-century maps, and in 1797 it was described as 'a wretched square in many respects'. That changed in 1888, when Östermalm's market hall went up. And fast: the hall opened just six months after work began, with King Oscar II in attendance, and at times 300 to 500 men were on site at once. The architects were Isak Gustaf Clason, the same man who designed the Hallwyl palace, and Kasper Salin. Look up at the corner tower. Right at the top sits a winged hat, the hat of Hermes, the symbol of trade. Do pop inside and breathe in the fish, cheese and fresh bread.",
+   "src": [
+    "Östermalms saluhall",
+    "Östermalmstorg"
+   ],
+   "kids": {
+    "t": "Leta efter hatten med vingar högst upp på tornet. Den tillhör Hermes, handelns gud. Varför tror du att den sitter just på en saluhall?",
+    "t_en": "Look for the hat with wings right at the top of the tower. It belongs to Hermes, the god of trade. Why do you think it's on a market hall?"
+   },
+   "more": [
+    {
+     "k": "Mat och fika",
+     "h": "Samma kö för alla",
+     "t": "När hallen öppnade den 1 december 1888 kom alla som brydde sig om god mat. Kökschefer, hovtraktörer och vanliga stockholmare köade på lika villkor hos sina favorithandlare. Redan från början hade hallen elektriskt ljus från båglampor och glödlampor.",
+     "src": "Östermalms saluhall",
+     "h_en": "One queue for everyone",
+     "t_en": "When the hall opened on 1 December 1888, everyone who cared about good food came. Head chefs, royal caterers and ordinary Stockholmers queued on equal terms at their favourite stalls. From the very start the hall was lit by electric arc lamps and light bulbs."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "En katedral av tegel",
+     "t": "Hallen är cirka 3 000 kvadratmeter och byggdes av Börringetegel kring en avancerad gjutjärnskonstruktion. Clason och Salin hade inspirerats av franska förebilder på en studieresa 1883–1886. Byggnaden räknas som en av Sveriges finaste i tegel från sent 1800-tal.",
+     "src": "Östermalms saluhall",
+     "h_en": "A cathedral of brick",
+     "t_en": "The hall covers about 3,000 square metres, built of Börringe brick around an advanced cast-iron frame. Clason and Salin had been inspired by French examples on a study trip in 1883 to 1886. It's counted among Sweden's finest late-19th-century brick buildings."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Fyra år i en tillfällig hall",
+     "t": "Hallen renoverades 2016–2020. Under tiden flyttade handlarna in i en provisorisk saluhall mitt på torget, ritad av Tengbom. Den 5 mars 2020 öppnade den gamla hallen igen, och stockholmarna röstade fram den till Årets Stockholmsbyggnad 2021.",
+     "src": "Östermalms saluhall",
+     "h_en": "Four years in a stand-in",
+     "t_en": "The hall was renovated from 2016 to 2020. Meanwhile the traders moved into a temporary hall in the middle of the square, designed by Tengbom. The old hall reopened on 5 March 2020, and Stockholmers voted it Stockholm Building of the Year 2021."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Folkan vid torget",
+     "t": "På torgets norra sida låg teatern Folkan, som öppnade 1856 under namnet Ladugårdsteatern. Folkan stängde 2001 och huset revs. Sedan 2010 står en ny byggnad på platsen, med ett varuhus i bottenvåningen.",
+     "src": "Östermalmstorg",
+     "h_en": "Folkan on the square",
+     "t_en": "On the north side of the square stood the Folkan theatre, which opened in 1856 as the Ladugård Theatre. Folkan closed in 2001 and the building was torn down. Since 2010 a new building has stood on the site, with a department store on the ground floor."
+    }
+   ]
+  },
+  {
+   "name": "Humlegården och Kungliga biblioteket",
+   "lat": 59.33833,
+   "lon": 18.07194,
+   "story": "Nu är vi i Humlegården. Gustav II Adolf anlade en kunglig trädgård här 1619. Här odlades frukt och kryddor, och senare humle, därav namnet. Det stora huset framför oss är Kungliga biblioteket, Sveriges nationalbibliotek. Det flyttade hit 1877 och öppnade i januari 1878. Biblioteket samlar in allt som trycks i Sverige, och den regeln har gällt sedan 1661. I dag rymmer samlingarna drygt 18 miljoner föremål. En av de anställda en gång i tiden var en ung August Strindberg. Gå nu några steg norrut i parken. Där står Carl von Linné på sin sockel och håller i sin favoritblomma.",
+   "story_en": "We're now in Humlegården. King Gustav II Adolf laid out a royal garden here in 1619, growing fruit and herbs and later hops, humle in Swedish, which gave the park its name. The big building in front of us is the National Library of Sweden. It moved here in 1877 and opened its doors in January 1878. The library collects everything printed in Sweden, a rule that has applied since 1661, and its collections now hold more than 18 million items. One of its staff, once upon a time, was a young August Strindberg. Now walk a few steps north in the park. Carl Linnaeus stands there on his plinth, holding his favourite flower.",
+   "src": [
+    "Humlegården",
+    "Kungliga biblioteket",
+    "Linnémonumentet"
+   ],
+   "kids": {
+    "t": "Gå fram till Linnés staty. Runt foten sitter fyra kvinnor. En av dem håller en fjäril. Kan du hitta den? Och vilken blomma håller Linné själv i?",
+    "t_en": "Go up to the Linnaeus statue. Four women sit round its base, and one of them is holding a butterfly. Can you find it? And which flower is Linnaeus holding?"
+   },
+   "more": [
+    {
+     "k": "Natur",
+     "h": "Linné och linnéan",
+     "t": "Statyn gjordes av Frithiof Kjellberg och avtäcktes den 13 maj 1885. Linné håller sin bok Systema naturae och blomman linnéa. Kvinnorna på sockeln står för botaniken, zoologin, medicinen och mineralogin. Runt statyn planterades 21 000 växter i mönster.",
+     "src": "Linnémonumentet",
+     "h_en": "Linnaeus and his twinflower",
+     "t_en": "The statue is by Frithiof Kjellberg and was unveiled on 13 May 1885. Linnaeus holds his book Systema Naturae and the twinflower named after him. The women on the base stand for botany, zoology, medicine and mineralogy, and 21,000 plants were laid out in patterns around it."
+    },
+    {
+     "k": "Historia",
+     "h": "Böckerna som brann",
+     "t": "Förr låg biblioteket i slottet Tre Kronor. Vid slottsbranden 1697 förlorades 17 286 band och 1 103 handskrifter. Bara 6 700 band klarade sig. Sedan flyttade böckerna mellan olika adelspalats tills de fick plats i det nya slottet 1768.",
+     "src": "Kungliga biblioteket",
+     "h_en": "The books that burned",
+     "t_en": "The library used to be housed in Tre Kronor castle. In the castle fire of 1697, 17,286 volumes and 1,103 manuscripts were lost, and only 6,700 volumes survived. The books then moved between noble palaces until they found room in the new palace in 1768."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Strindberg bland hyllorna",
+     "t": "Mellan 1874 och 1882 arbetade August Strindberg som extra amanuens på Kungliga biblioteket. Där fick han tillfälle att botanisera bland samlingarna, innan han slog igenom som författare.",
+     "src": "Kungliga biblioteket",
+     "h_en": "Strindberg among the shelves",
+     "t_en": "From 1874 to 1882 August Strindberg worked as an assistant librarian at the National Library, which gave him the chance to browse the collections before his breakthrough as a writer."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Teater, tivoli och kälkbacke",
+     "t": "Humlegården har varit teater, djurpark, tivoli och värdshus. På Floras kulle i parken låg en populär kälkbacke, och på 1850-talet kunde man hyra en kälke för tolv skilling i timmen. Helt öppen för alla har parken varit sedan 1869.",
+     "src": "Humlegården",
+     "h_en": "Theatre, fairground and sledging hill",
+     "t_en": "Humlegården has been a theatre, a zoo, a fairground and an inn. Flora's Hill in the park was a popular sledging slope, and in the 1850s you could hire a sledge for twelve shillings an hour. The park has been fully open to everyone since 1869."
+    }
+   ]
+  },
+  {
+   "name": "Stureplan och Svampen",
+   "lat": 59.33611,
+   "lon": 18.07278,
+   "story": "Vi är framme vid Stureplan, och här står Svampen. Ett regnskydd i betong på en tunn pelare, ritat av Holger Blom och invigt 1937. Alla var inte förtjusta. Arkitekten Ragnar Östberg tyckte att den här ”betongklumpen” inte passade in. Men stockholmarna älskade den. När Svampen revs 1988 blev det så starka protester att en kopia byggdes året efter, bara några meter från den gamla platsen. Tack för att du följde med! Från grevinnans palats och längs paradgatan har du nu gått till stadens kanske mest kända mötesplats. Säg ”vi ses under Svampen”, så vet varje stockholmare var.",
+   "story_en": "We've arrived at Stureplan, and here stands Svampen, the Mushroom: a concrete rain shelter on a slender stalk, designed by Holger Blom and opened in 1937. Not everyone was charmed. The architect Ragnar Östberg thought this 'lump of concrete' didn't belong here. But Stockholmers loved it, and when the Mushroom was torn down in 1988 the protests were so fierce that a copy went up the following year, just a few metres from the original spot. Thanks for walking with me! From the countess's palace and along the grand boulevard, you've reached what may be the city's best-known meeting place. Say 'see you under the Mushroom', and every Stockholmer knows where.",
+   "src": [
+    "Svampen, Stockholm",
+    "Stureplan"
+   ],
+   "kids": {
+    "t": "Ställ dig under Svampen. Hur många av er får plats under taket om det börjar regna?",
+    "t_en": "Stand under the Mushroom. How many of you would fit under the roof if it started to rain?"
+   },
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "Sveriges dyraste reklamplats",
+     "t": "På 1950-talet var Stureplan Sveriges dyraste plats för ljusskyltar. Fasaderna var täckta av reklam för bland annat Marabou, Pommac och Osram. En fastighetsägare med fyra eller fem skyltar kunde få in runt 50 000 kronor om året.",
+     "src": "Stureplan",
+     "h_en": "Sweden's priciest billboards",
+     "t_en": "In the 1950s Stureplan was the most expensive spot in Sweden for illuminated signs. The facades were plastered with ads for Marabou, Pommac, Osram and more, and a landlord with four or five signs could earn around 50,000 kronor a year."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Bäcken under muren",
+     "t": "Graniten i muren mot Birger Jarlsgatan följer en gammal bäck, ”rännilen”, som rann från Träsket vid Jarlaplan ner till Katthavet i Nybroviken. Det är samma Katthav som blev Berzelii park, där promenaden började.",
+     "src": "Stureplan",
+     "h_en": "The stream beneath the wall",
+     "t_en": "The granite wall facing Birger Jarlsgatan follows an old stream that once ran from a marsh at Jarlaplan down to the Cat Sea in Nybroviken. That's the same Cat Sea that became Berzelii park, where this walk began."
+    },
+    {
+     "k": "Arkitektur",
+     "h": "Carlssons lykta",
+     "t": "Utanför Sturegallerian står en gaslykta i rikt dekorerat gjutjärn, med Stockholms vapen och lejonhuvuden. Den formgavs 1885 av bildhuggaren Daniel Carlsson och tillverkades på Bolinders verkstad på Kungsholmen. När torget gjordes om 1990 fick lyktan en hedersplats.",
+     "src": "Stureplan",
+     "h_en": "Carlsson's lantern",
+     "t_en": "Outside the Sturegallerian mall stands a richly decorated cast-iron gas lamp with Stockholm's coat of arms and lions' heads. It was designed in 1885 by the sculptor Daniel Carlsson and cast at the Bolinder works on Kungsholmen, and it got a place of honour when the square was redone in 1990."
+    },
+    {
+     "k": "Mat och fika",
+     "h": "Sturehof sedan 1897",
+     "t": "Vid Stureplan ligger Sturehof, en anrik fisk- och skaldjursrestaurang sedan 1897. Här finns också Sturebadet, bad- och friskvårdsanläggningen som invigdes 1885 och skapades av Carl Curman.",
+     "src": "Stureplan",
+     "h_en": "Sturehof since 1897",
+     "t_en": "On Stureplan you'll find Sturehof, a classic fish and seafood restaurant since 1897, and Sturebadet, the bathhouse and spa created by Carl Curman and opened in 1885."
+    }
+   ]
+  }
+ ]
+}

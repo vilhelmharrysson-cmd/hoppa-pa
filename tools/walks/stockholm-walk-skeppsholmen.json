@@ -608,5 +608,12 @@
     "Prästgården, Skeppsholmen"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "ja",
+  "wheelchair": "delvis",
+  "hilly": false,
+  "note": "Lugna, mest plana vägar på ön, en del grus. Vid af Chapman och vid Skeppsholmskyrkan tar gångvägen trappor, den senare med drygt 40 steg; med rullstol följer du vägen runt i stället. Upp till Kastellet är det en kort brant backe.",
+  "note_en": "Quiet, mostly flat roads on the island, some gravel. By af Chapman and by Skeppsholmen Church the route takes steps, the latter just over 40; in a wheelchair, follow the road around instead. Up to Kastellet is a short steep slope."
+ }
 }

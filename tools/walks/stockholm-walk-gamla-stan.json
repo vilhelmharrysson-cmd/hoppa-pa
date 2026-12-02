@@ -701,5 +701,12 @@
     "Strömbron"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "delvis",
+  "wheelchair": "delvis",
+  "hilly": false,
+  "note": "Ungefär halva vägen är kullersten, som skakar för barnvagn och är tung med rullstol. Mårten Trotzigs gränd är 36 trappsteg; med barnvagn eller rullstol kan du gå runt via Västerlånggatan och Tyska brinken.",
+  "note_en": "About half the route is cobblestones, bumpy for a pram and hard work in a wheelchair. Mårten Trotzigs gränd is 36 steps; with a pram or wheelchair you can go around via Västerlånggatan and Tyska brinken."
+ }
 }

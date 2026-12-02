@@ -592,5 +592,12 @@
     "Franska reformerta församlingen"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "ja",
+  "wheelchair": "ja",
+  "hilly": false,
+  "note": "Plant och breda trottoarer längs Strandvägen. Grusgångar vid Hedvig Eleonora kyrka och i Humlegården.",
+  "note_en": "Flat with wide pavements along Strandvägen. Gravel paths by Hedvig Eleonora Church and in Humlegården."
+ }
 }

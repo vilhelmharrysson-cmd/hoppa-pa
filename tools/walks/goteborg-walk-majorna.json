@@ -667,5 +667,12 @@
     "David Carnegie den yngre"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "delvis",
+  "wheelchair": "delvis",
+  "hilly": true,
+  "note": "Promenaden börjar med Vatten-Annas trappor, över hundra steg upp till Masthuggskyrkan och ner igen. Med barnvagn eller rullstol kan du ta gatan upp till kyrkan eller hoppa över den. Sedan är det mest plan asfalt ut mot Klippan, med några korta trappor.",
+  "note_en": "The walk starts with Vatten-Annas trappor, over a hundred steps up to Masthugget Church and down again. With a pram or wheelchair you can take the road up to the church or skip it. After that it is mostly flat tarmac out to Klippan, with a few short flights of steps."
+ }
 }

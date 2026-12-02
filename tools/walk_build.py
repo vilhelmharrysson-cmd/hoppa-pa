@@ -144,7 +144,7 @@ def build(w, cache):
          "speedKmh": SPEED_KMH, "dwellSec": 25, "route": route, "stops": stops, "looks": looks,
          "from": start, "to": end, "startNote": w.get("start", {}).get("note", ""), "endNote": w.get("end", {}).get("note", ""),
          "startLines": stop_lines(w["city"], w.get("start", {}).get("stop", "")), "endLines": stop_lines(w["city"], w.get("end", {}).get("stop", "")),
-         "km": round(km, 1), "minutes": minutes, "variant": "", "color": color,
+         "km": round(km, 1), "minutes": minutes, "variant": "", "color": color, "access": w.get("access"),
          "source": "Fakta: svenska Wikipedia och Hoppa på:s kunskapsbank. Gångvägen: © OpenStreetMaps bidragsgivare (ODbL), OSRM. Bilder: Wikimedia Commons."}
     return t
 
@@ -166,7 +166,7 @@ def main():
         img = next((s["images"][0]["src"] for s in t["stops"] if s.get("images")), "")
         index["tours"].append({k: t.get(k) for k in ("id", "group", "city", "mode", "line", "badge", "label", "title", "title_en", "teaser", "teaser_en", "pitch", "pitch_en",
                                                      "themes", "tones", "ghost", "kidsOk", "best_time", "best_time_en", "vehicleLong", "from", "to",
-                                                     "variant", "color", "tab", "guide", "operator", "km", "minutes", "startLines", "endLines")}
+                                                     "variant", "color", "tab", "guide", "operator", "km", "minutes", "startLines", "endLines", "access")}
                               | {"guided": len(t["stops"]), "img": img})
     json.dump(index, open(ip, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
     print("Promenader:", [(t["id"], len(t["stops"]), t["km"], t["minutes"]) for t in walks])

@@ -690,5 +690,12 @@
     "Tandpetaren på Söder"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "nej",
+  "wheelchair": "nej",
+  "hilly": true,
+  "note": "Promenaden följer Söders branter och tar ett tiotal trappor, flera med 40 till 100 steg, plus grusgångar i Vita bergen. Katarinahissen hjälper i början, men resten passar inte barnvagn eller rullstol.",
+  "note_en": "The walk follows Söder's steep slopes and takes around ten flights of steps, several with 40 to 100 steps, plus gravel paths in Vita bergen. Katarinahissen helps at the start, but the rest does not suit a pram or wheelchair."
+ }
 }

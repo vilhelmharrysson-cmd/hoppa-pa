@@ -571,5 +571,12 @@
     "Stockholmshems plusenergihus"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "delvis",
+  "wheelchair": "delvis",
+  "hilly": true,
+  "note": "Från Ropsten går det uppför till Hjorthagen, och gångvägen tar flera trappor, en del med barnvagnsränna. Vid Husarviken och Fisksjöäng är det grus- och jordstigar som kan vara leriga efter regn.",
+  "note_en": "From Ropsten it is uphill to Hjorthagen, and the route takes several flights of steps, some with a pram ramp. By Husarviken and Fisksjöäng the paths are gravel and dirt and can be muddy after rain."
+ }
 }

@@ -669,5 +669,12 @@
     "Elizabeth II"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "delvis",
+  "wheelchair": "delvis",
+  "hilly": true,
+  "note": "Parkvägarna är asfalterade, men det är brant upp till museet och till observatoriet på parkens högsta punkt. Gångvägen tar Museibackens trappor och några trappor till; parkens bilvägar går runt dem med barnvagn eller rullstol.",
+  "note_en": "The park roads are tarmac, but it is steep up to the museum and to the observatory at the park's highest point. The route uses the Museibacken steps and a few more flights; with a pram or wheelchair the park roads take you around them."
+ }
 }

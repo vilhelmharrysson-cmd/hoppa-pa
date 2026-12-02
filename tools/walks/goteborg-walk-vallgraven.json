@@ -672,5 +672,12 @@
     "Göteborgs konserthus"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "ja",
+  "wheelchair": "ja",
+  "hilly": false,
+  "note": "Plant inom vallgraven, med en del stenlagda gator och torg som kan skaka lite. Avenyn går svagt uppför mot Götaplatsen.",
+  "note_en": "Flat inside the old moat, with some stone-paved streets and squares that can be a little bumpy. Avenyn rises gently towards Götaplatsen."
+ }
 }

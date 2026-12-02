@@ -534,5 +534,12 @@
     "Bonniers konsthall"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "delvis",
+  "wheelchair": "delvis",
+  "hilly": true,
+  "note": "Gatorna är plana, men Vanadislunden och Observatoriekullen ligger på höjder och gångvägen tar flera trappor där, den längsta med drygt 50 steg. Parkvägarna går runt de flesta trappor.",
+  "note_en": "The streets are flat, but Vanadislunden and Observatoriekullen are hills and the route takes several flights of steps there, the longest just over 50 steps. Park paths go around most of them."
+ }
 }

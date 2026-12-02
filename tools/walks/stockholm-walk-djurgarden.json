@@ -653,5 +653,12 @@
     "Apotekshuset, Djurgården"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "ja",
+  "wheelchair": "ja",
+  "hilly": false,
+  "note": "Plant och bred väg längs vattnet, delvis på grusgångar och lite gatsten i Djurgårdsstaden. Hem med Djurgårdsfärjan, som tar barnvagn och rullstol.",
+  "note_en": "Flat, wide paths along the water, partly gravel and some cobbles in Djurgårdsstaden. Back by the Djurgården ferry, which takes prams and wheelchairs."
+ }
 }

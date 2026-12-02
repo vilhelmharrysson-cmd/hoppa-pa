@@ -534,5 +534,12 @@
     "Gentlemen (roman)"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "delvis",
+  "wheelchair": "delvis",
+  "hilly": true,
+  "note": "Gatorna runt Medborgarplatsen är plana, men upp till Fiskargatan och ner längs Götgatsbacken tar gångvägen flera trappor. Det går att följa gatorna i stället, men de är branta.",
+  "note_en": "The streets around Medborgarplatsen are flat, but up to Fiskargatan and down along Götgatsbacken the route takes several flights of steps. You can follow the streets instead, but they are steep."
+ }
 }

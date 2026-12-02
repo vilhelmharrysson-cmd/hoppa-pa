@@ -560,5 +560,12 @@
     "Eolsgatan"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "delvis",
+  "wheelchair": "nej",
+  "hilly": true,
+  "note": "Kajen är plan, men vid Heleneborg tar gångvägen långa trappor, på Långholmen är det grusstigar och upp till Västerbron och Skinnarviksberget är det trappor och kala klippor. Med barnvagn får du räkna med att bära.",
+  "note_en": "The quay is flat, but at Heleneborg the route climbs long flights of steps, on Långholmen the paths are gravel, and up to Västerbron and Skinnarviksberget there are steps and bare rock. With a pram, expect to carry it."
+ }
 }

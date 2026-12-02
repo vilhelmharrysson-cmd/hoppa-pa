@@ -499,5 +499,12 @@
     "Göteborgs Korsettfabrik"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "delvis",
+  "wheelchair": "delvis",
+  "hilly": true,
+  "note": "Inne i stan är det plant, med stenläggning och grusgångar i parkerna. Sista biten upp till Skansen Kronan är en brant backe med grus på toppen, och kvällstid är det mörkt där.",
+  "note_en": "In the city centre it is flat, with stone paving and gravel paths in the parks. The last stretch up to Skansen Kronan is a steep slope with gravel at the top, and in the evening it is dark up there."
+ }
 }

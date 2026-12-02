@@ -538,5 +538,12 @@
     "Anders Franzéns park"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "ja",
+  "wheelchair": "delvis",
+  "hilly": true,
+  "note": "Mest plana kajer och breda trottoarer. Gångvägen tar några trappor ner mot vattnet, men oftast finns ramp eller en väg runt. Sista biten upp till Danviksklippan är brant med trappor.",
+  "note_en": "Mostly flat quays and wide pavements. The route takes a few flights of steps down to the water, but there is usually a ramp or a way around. The last stretch up to Danviksklippan is steep with steps."
+ }
 }

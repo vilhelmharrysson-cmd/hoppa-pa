@@ -576,5 +576,12 @@
     "Nya Varvet"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "ja",
+  "wheelchair": "delvis",
+  "hilly": false,
+  "note": "Plan promenad längs vattnet, mest asfalt. Vid Gamla Älvsborg går vägen över två korta trappor; där kan rullstol behöva ta en liten omväg på gatan.",
+  "note_en": "A flat walk along the water, mostly tarmac. By Gamla Älvsborg the route crosses two short flights of steps; a wheelchair may need a small detour along the street there."
+ }
 }

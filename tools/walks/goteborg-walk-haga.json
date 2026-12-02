@@ -551,5 +551,12 @@
     "https://www.goteborg.com/en/places/elektrotekniska-byran"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "delvis",
+  "wheelchair": "delvis",
+  "hilly": true,
+  "note": "Haga och Linnégatan är plana, med en del stenläggning. Upp till Skansen Kronan är det en brant backe och en kort trappa (cirka 17 steg), och uppe vid tornet är det grus. Hoppa över klättringen om det känns tungt.",
+  "note_en": "Haga and Linnégatan are flat, with some stone paving. The way up to Skansen Kronan is a steep slope plus a short flight of about 17 steps, and the top is gravel. Skip the climb if it feels too much."
+ }
 }

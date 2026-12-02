@@ -639,5 +639,12 @@
     "Folkoperan"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "delvis",
+  "wheelchair": "nej",
+  "hilly": true,
+  "note": "Brant uppför Bastugatan på gatsten, sedan grus och trappsteg på Monteliusvägen och flera trappor ner mot Mariatorget, bland annat Blecktornsgränd med cirka 50 steg. Med barnvagn går det om du kan bära ibland.",
+  "note_en": "A steep climb up Bastugatan on cobbles, then gravel and steps on Monteliusvägen and several flights down towards Mariatorget, including about 50 steps at Blecktornsgränd. With a pram it works if you can carry it now and then."
+ }
 }

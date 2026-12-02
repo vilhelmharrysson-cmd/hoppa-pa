@@ -499,5 +499,12 @@
     "Saltholmen"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "ja",
+  "wheelchair": "delvis",
+  "hilly": false,
+  "note": "Mest asfalt och plana gångvägar längs havet. Vid Oscar II:s fort och Ängholmen finns korta trappor och lite grus; med rullstol kan du hålla dig till gatan nedanför.",
+  "note_en": "Mostly tarmac and flat paths along the sea. By Oscar II's fort and Ängholmen there are short flights of steps and a little gravel; in a wheelchair you can stay on the road below."
+ }
 }

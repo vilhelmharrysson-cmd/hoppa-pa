@@ -556,5 +556,12 @@
     "Blå tornet"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "delvis",
+  "wheelchair": "delvis",
+  "hilly": true,
+  "note": "Kullersten i Gamla stan och två långa trappor: Högvaktstrappan vid slottet och nästan hundra steg upp till S:t Johannes kyrkogård på Brunkebergsåsen. Slottsbacken och gatorna runt åsen går runt trapporna, men de är branta.",
+  "note_en": "Cobbles in Gamla stan and two long flights of steps: Högvaktstrappan by the palace and almost a hundred steps up to S:t Johannes churchyard on the Brunkeberg ridge. Slottsbacken and the streets around the ridge avoid the steps, but they are steep."
+ }
 }

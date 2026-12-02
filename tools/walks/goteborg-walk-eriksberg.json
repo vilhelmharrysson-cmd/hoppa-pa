@@ -642,5 +642,12 @@
     "Purpursnäckan"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "delvis",
+  "wheelchair": "delvis",
+  "hilly": true,
+  "note": "Mest plan asfalt längs kajerna. Vid Färjenäs går du på grusgångar uppe på berget, och på Slottsberget är gångarna branta och smala med några trappsteg – där kan du titta från gatan nedanför i stället.",
+  "note_en": "Mostly flat tarmac along the quays. At Färjenäs you walk on gravel paths up on the hill, and on Slottsberget the lanes are steep and narrow with a few steps – you can look up from the street below instead."
+ }
 }

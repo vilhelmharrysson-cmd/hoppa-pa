@@ -550,5 +550,12 @@
     "Slottsskogen"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "ja",
+  "wheelchair": "delvis",
+  "hilly": false,
+  "note": "Lugna gator med jämna trottoarer och några svaga backar. En kort trappa vid Plaskis och en grusgång genom koloniområdet; med rullstol går det att ta gatorna runt.",
+  "note_en": "Quiet streets with even pavements and a few gentle slopes. One short flight of steps by Plaskis and a gravel path through the allotments; in a wheelchair you can follow the streets around them."
+ }
 }

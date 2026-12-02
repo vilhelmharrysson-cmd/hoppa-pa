@@ -656,5 +656,12 @@
     "Rålambshovs gård"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "ja",
+  "wheelchair": "delvis",
+  "hilly": true,
+  "note": "Plan strandpromenad längs Norr Mälarstrand. En trappa vid Stadshuset, och sista biten upp på Västerbron är en lång uppförsbacke.",
+  "note_en": "A flat waterfront promenade along Norr Mälarstrand. One flight of steps by the City Hall, and the last stretch up onto Västerbron is a long climb."
+ }
 }

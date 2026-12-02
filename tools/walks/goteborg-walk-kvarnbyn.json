@@ -587,5 +587,12 @@
     "Mölndalsbro"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "delvis",
+  "wheelchair": "nej",
+  "hilly": true,
+  "note": "Det går uppför hela vägen längs forsen, delvis på gatsten, och Kråkan är mycket brant. Vägen tar också Royens trappor. Med barnvagn går det om du orkar och tar gatan i stället för trapporna.",
+  "note_en": "It is uphill all the way along the rapids, partly on cobbles, and Kråkan is very steep. The route also takes the Royens trappor steps. With a pram it works if you have the energy and use the street instead of the steps."
+ }
 }

@@ -568,5 +568,12 @@
     "Landsvägsgatan"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "ja",
+  "wheelchair": "ja",
+  "hilly": false,
+  "note": "Stadsgator och trottoarer hela vägen, med svaga backar upp mot Skanstorget. En del gångar är stenlagda och kan skaka lite.",
+  "note_en": "City streets and pavements all the way, with gentle slopes up towards Skanstorget. Some paths are stone-paved and a bit bumpy."
+ }
 }

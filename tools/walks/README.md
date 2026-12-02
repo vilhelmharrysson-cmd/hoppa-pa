@@ -16,6 +16,9 @@ En fil per promenad: `tools/walks/<id>.json`. `tools/walk_build.py` gör om dem 
   "kids": true,                           // passar barn
   "best_time": "",                        // t.ex. "Efter mörkrets inbrott"
   "best_time_en": "",
+  // tillgänglighet, handskriven (trappor från practical.steps i turen, som tools/walk_practical.py räknar fram ur OSM)
+  "access": {"pram": "ja|delvis|nej", "wheelchair": "ja|delvis|nej", "hilly": true,
+             "note": "Kort om trappor, backar, gatsten, grus, färja …", "note_en": "…"},
   // start och end är valfria. Börjar eller slutar promenaden nära en hållplats anges den, så visar appen
   // "Promenad härifrån" där och "Hit kommer du med …" i promenaden. stop = exakt namn ur public/data/lines-<stad>.json.
   "start": {"stop": "Järntorget", "note": "Spårvagn 1, 3, 6, 9, 11"},

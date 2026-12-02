@@ -595,5 +595,12 @@
     "Kårholmen"
    ]
   }
- ]
+ ],
+ "access": {
+  "pram": "delvis",
+  "wheelchair": "nej",
+  "hilly": true,
+  "note": "Båt dit och hem. Ön är bilfri med smala asfaltvägar, men en stor del går på grus- och klippstigar, uppför till Stora Rös och vidare via Svea Lunds trappor. En rejäl barnvagn klarar grusvägarna, men inte klipporna.",
+  "note_en": "Boat there and back. The island is car-free with narrow tarmac roads, but a large part follows gravel and rocky paths, uphill to Stora Rös and on via the Svea Lund steps. A sturdy pram handles the gravel roads, but not the rocks."
+ }
 }

@@ -514,9 +514,34 @@ button.sd-row{cursor:pointer;align-items:center}
 .compass{font-size:11px;fill:var(--muted)}
 .look-mark rect{fill:var(--accent);stroke:var(--route);stroke-width:2}
 .gps-dot{fill:#2f7de1;stroke:#fff;stroke-width:3}
+/* Förslag just nu */
+.sugg-wx{display:inline-flex;align-items:center;color:var(--muted);font-size:13.5px;font-weight:600;white-space:nowrap}
+.sugg-wx .ic{width:18px;height:18px;margin-right:5px}
+.near-row.sugg{align-items:center}
+.sugg .sg-ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex-shrink:0;background:var(--faint);color:var(--ink)}
+.sugg .sg-ic .ic{width:21px;height:21px;margin:0}
+.sugg .sg-sun{background:#fff1c2;color:#8a6410}.sugg .sg-moon{background:#2b2547;color:#e6defc}
+.sugg .sg-rain,.sugg .sg-snow,.sugg .sg-boat{background:#dcecf2;color:#1f5f73}
+.sugg .sg-calendar{background:#e3f0e8;color:#2f6b4f}
+:root[data-theme="dark"] .sugg .sg-sun{background:#3a3112;color:#ffd970}
+:root[data-theme="dark"] .sugg .sg-rain,:root[data-theme="dark"] .sugg .sg-snow,:root[data-theme="dark"] .sugg .sg-boat{background:#16313b;color:#8fd0e2}
+:root[data-theme="dark"] .sugg .sg-calendar{background:#173326;color:#8fd3ad}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sugg .sg-sun{background:#3a3112;color:#ffd970}
+  :root:not([data-theme="light"]) .sugg .sg-rain,:root:not([data-theme="light"]) .sugg .sg-snow,:root:not([data-theme="light"]) .sugg .sg-boat{background:#16313b;color:#8fd0e2}
+  :root:not([data-theme="light"]) .sugg .sg-calendar{background:#173326;color:#8fd3ad}}
+.sugg .what .why{display:block;font-weight:650;font-size:14.5px;line-height:1.3}
+.sugg .what small{margin-top:2px;line-height:1.3;overflow-wrap:anywhere}
+.sugg .what .sg-ev{color:var(--ink);opacity:.8}
+.sugg .what .sg-ev .ic{width:14px;height:14px;margin-right:4px}
+.sugg>.badge{flex-shrink:0}
+/* Vykort */
+.stamp-share{display:flex;justify-content:flex-end;margin:-4px 0 14px}
+.pc-img{display:block;width:100%;height:auto;aspect-ratio:1080/1350;max-height:62vh;object-fit:contain;border-radius:14px;margin:4px 0 14px;background:var(--faint)}
+.pc-offer .btn .ic{margin-right:0}
 </style>
 <script>try{var t=localStorage.getItem("hp_theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l10.6-6.8a.8.8 0 0 0 0-1.4L9.2 4.5A.8.8 0 0 0 8 5.2z" fill="currentColor" stroke="none"/></symbol><symbol id="i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="5" width="4" height="14" rx="1.2" fill="currentColor" stroke="none"/><rect x="13.5" y="5" width="4" height="14" rx="1.2" fill="currentColor" stroke="none"/></symbol><symbol id="i-stop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2.5" fill="currentColor" stroke="none"/></symbol><symbol id="i-rotate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 4.5v4h4"/></symbol><symbol id="i-volume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5.5 6.8 9H4v6h2.8l4.2 3.5z"/><path d="M15.3 9a4.5 4.5 0 0 1 0 6"/><path d="M18.2 6.2a8.5 8.5 0 0 1 0 11.6"/></symbol><symbol id="i-mute" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5.5 6.8 9H4v6h2.8l4.2 3.5z"/><path d="m15.5 9.5 5 5m0-5-5 5"/></symbol><symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.2 16.5V11a5.8 5.8 0 0 1 11.6 0v5.5l1.7 1.8h-15z"/><path d="M10 20.8a2.2 2.2 0 0 0 4 0"/></symbol><symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19.5h3.8L19 8.8a2.7 2.7 0 0 0-3.8-3.8L4.5 15.7z"/><path d="m13.8 6.4 3.8 3.8"/></symbol><symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9.3 4v16M14.7 4v16M4 9.3h16M4 14.7h16"/></symbol><symbol id="i-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18.80 10.34 L21.10 10.63 L21.10 13.37 L18.80 13.66 L17.98 15.63 L19.40 17.46 L17.46 19.40 L15.63 17.98 L13.66 18.80 L13.37 21.10 L10.63 21.10 L10.34 18.80 L8.37 17.98 L6.54 19.40 L4.60 17.46 L6.02 15.63 L5.20 13.66 L2.90 13.37 L2.90 10.63 L5.20 10.34 L6.02 8.37 L4.60 6.54 L6.54 4.60 L8.37 6.02 L10.34 5.20 L10.63 2.90 L13.37 2.90 L13.66 5.20 L15.63 6.02 L17.46 4.60 L19.40 6.54 L17.98 8.37Z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol><symbol id="i-back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5.5"/><path d="m11 6-6 6 6 6"/></symbol><symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h14"/><path d="m14.5 5 3.5 3.5-3.5 3.5"/><path d="M20 15.5H6"/><path d="m9.5 12-3.5 3.5L9.5 19"/></symbol><symbol id="i-locate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/></symbol><symbol id="i-radar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1.8" fill="currentColor"/><path d="M8.3 8.3a5.2 5.2 0 0 0 0 7.4M15.7 8.3a5.2 5.2 0 0 1 0 7.4"/><path d="M5.4 5.4a9.3 9.3 0 0 0 0 13.2M18.6 5.4a9.3 9.3 0 0 1 0 13.2"/></symbol><symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 0 1 13 0c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol><symbol id="i-headphones" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 15.5V12a7.5 7.5 0 0 1 15 0v3.5"/><rect x="3.5" y="13.5" width="4.5" height="7" rx="1.8"/><rect x="16" y="13.5" width="4.5" height="7" rx="1.8"/></symbol><symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.8C10 5.2 7 4.7 4 5.1v13.2c3-.4 6 .1 8 1.7 2-1.6 5-2.1 8-1.7V5.1c-3-.4-6 .1-8 1.7z"/><path d="M12 6.8V20"/></symbol><symbol id="i-battery" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7.5" width="16" height="9" rx="2.5"/><path d="M21.5 10.5v3"/><path d="M6.5 10.5v3M9.7 10.5v3"/></symbol><symbol id="i-smile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M8.7 14.2a4 4 0 0 0 6.6 0"/><path d="M9.3 9.8h.01M14.7 9.8h.01" stroke-width="2.6"/></symbol><symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15.5v-1.7l-7.5-4.8V4.6a1.5 1.5 0 0 0-3 0V9L3 13.8v1.7l7.5-2.3v4.7l-2.2 1.6v1.4l3.7-1 3.7 1v-1.4l-2.2-1.6v-4.7z" fill="currentColor" stroke="none"/></symbol><symbol id="i-train" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="3" width="13" height="13.5" rx="3.5"/><path d="M5.5 10h13"/><path d="M9 13.4h.01M15 13.4h.01" stroke-width="2.6"/><path d="m8.5 16.5-2.5 4.5M15.5 16.5l2.5 4.5"/></symbol><symbol id="i-walk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="4.3" r="1.9" fill="currentColor" stroke="none"/><path d="m10.5 21 2-5.5 2.5 2.4V21"/><path d="m12.5 15.5-.9-5.7 3.2 2.5 3 .7"/><path d="M11.6 9.8 8.2 11.5 7.5 15"/></symbol><symbol id="i-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5a2 2 0 0 1-2 2H9.5L5 20V6a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2z"/></symbol><symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></symbol><symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" fill="currentColor"/></symbol><symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 4.5 2.9 17.4A2 2 0 0 0 4.6 20.4h14.8a2 2 0 0 0 1.7-3L13.7 4.5a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4.5"/><path d="M12 17h.01" stroke-width="2.6"/></symbol><symbol id="i-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/></symbol><symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14.5V4"/><path d="m7.8 8 4.2-4.2L16.2 8"/><path d="M5 12.5V18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5.5"/></symbol><symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.8"/><path d="M12 11v5.3"/><path d="M12 7.8h.01" stroke-width="2.6"/></symbol><symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></symbol><symbol id="i-ghost" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 20.5V11a6.5 6.5 0 0 1 13 0v9.5l-2.2-1.7-2.1 1.7-2.2-1.7-2.2 1.7-2.1-1.7z"/><path d="M9.6 10.6h.01M14.4 10.6h.01" stroke-width="2.6"/></symbol><symbol id="i-live" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none"/></symbol></defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></symbol><symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol><symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.2 11.1 3.5 3.5 0 0 0 7 18z"/></symbol><symbol id="i-rain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 14h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.2 7.1 3.5 3.5 0 0 0 7 14z"/><path d="m8 17.5-1 2.5M12 17.5l-1 2.5M16 17.5l-1 2.5"/></symbol><symbol id="i-snow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 14h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.2 7.1 3.5 3.5 0 0 0 7 14z"/><circle cx="8" cy="18.5" r=".9" fill="currentColor"/><circle cx="12" cy="20.5" r=".9" fill="currentColor"/><circle cx="16" cy="18.5" r=".9" fill="currentColor"/></symbol><symbol id="i-thermo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13.5V5a2 2 0 1 1 4 0v8.5a4 4 0 1 1-4 0z"/><path d="M12 9v7"/></symbol><symbol id="i-boat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 14h17l-2.2 4.2a1.5 1.5 0 0 1-1.3.8H7a1.5 1.5 0 0 1-1.3-.8z"/><path d="M7 14V9.5h8l2 4.5M11 9.5V6"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M8.5 3v4M15.5 3v4"/></symbol></defs></svg>
 <!-- ================= Startsidan ================= -->
 <main class="home" id="home">
   <div class="home-top">
@@ -532,6 +557,11 @@ button.sd-row{cursor:pointer;align-items:center}
     <h1>Upptäck <span id="cityName">Göteborg</span> från fönstret</h1>
     <p>En guide som berättar om det du åker förbi – på vanliga spårvagnar, bussar och båtar. Hoppa av där det låter spännande.</p>
   </div>
+
+  <section class="sec sugg-sec" aria-labelledby="suggH" id="suggSec" hidden>
+    <div class="sec-head"><h2 id="suggH">Förslag just nu</h2><small class="sugg-wx" id="suggWx"></small></div>
+    <div class="near-card"><div class="near-list" id="suggList"></div></div>
+  </section>
 
   <section class="sec" aria-labelledby="detH">
     <div class="sec-head"><h2 id="detH">Sitter du på…?</h2></div>
@@ -583,6 +613,7 @@ button.sd-row{cursor:pointer;align-items:center}
       <div class="stamp-body">
         <p class="muted" id="stampEmpty">Ha GPS påslagen, så får du en stämpel för varje linje du åker, varje promenad du går och varje runda du gör. Gör du hela linjen, promenaden eller rundan blir stämpeln guld.</p>
         <div class="stamp-stats" id="stampStats"></div>
+        <div class="stamp-share" id="stampShareRow" hidden><button class="btn" type="button" id="stampShare"><svg class="ic" aria-hidden="true"><use href="#i-share"/></svg>Dela</button></div>
         <div class="stamp-coll" id="stampColl"></div>
         <div class="stamp-grid" id="stampGrid"></div>
       </div>
@@ -650,6 +681,7 @@ button.sd-row{cursor:pointer;align-items:center}
         <div class="lookout" id="lookout" hidden><img id="lookoutImg" alt="" hidden><div><b>Titta ut</b><span id="lookoutText"></span><a class="credit-mini" id="lookoutCredit" target="_blank" rel="noopener" hidden></a></div></div>
         <p class="gpsmsg" id="gpsMsg" hidden></p>
         <div class="save-offer" id="saveOffer" hidden><span id="saveOfferText">Batteriet börjar ta slut.</span><button class="btn" type="button" id="saveOfferBtn">Slå på sparläge</button></div>
+        <div class="save-offer pc-offer" id="pcOffer" hidden><span id="pcOfferText"></span><button class="btn primary" type="button" id="pcOfferBtn"><svg class="ic" aria-hidden="true"><use href="#i-share"/></svg>Dela vykort</button></div>
         <div class="mytrain" id="myTrain" hidden aria-live="polite">
           <div><b id="myTrainName"></b><small id="myTrainInfo"></small></div>
           <div class="mt-actions"><button class="btn" type="button" id="myTrainAbout">Om tåget</button><button class="btn" type="button" id="myTrainClear" aria-label="Glöm tåget"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
@@ -857,6 +889,17 @@ button.sd-row{cursor:pointer;align-items:center}
   </form>
 </dialog>
 
+<dialog id="pcDlg" aria-labelledby="pcH">
+  <form method="dialog" class="dlg">
+    <div class="dlg-head"><h2 id="pcH">Dela vykort</h2><button class="iconbtn" value="close" aria-label="Stäng"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+    <img class="pc-img" id="pcImg" alt="">
+    <div class="actions">
+      <button class="btn primary" type="button" id="pcShare"><svg class="ic" aria-hidden="true"><use href="#i-share"/></svg>Dela</button>
+      <button class="btn" type="button" id="pcSave"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Spara bild</button>
+    </div>
+  </form>
+</dialog>
+
 <dialog id="share" aria-labelledby="shareH">
   <form method="dialog" class="dlg">
     <div class="dlg-head"><h2 id="shareH">Dela turen</h2><button class="iconbtn" value="close" aria-label="Stäng"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
@@ -1049,7 +1092,7 @@ button.sd-row{cursor:pointer;align-items:center}
     const cities=[...new Set(DATA.tours.map(e=>e.city))];
     segButtons($("cityPick"),cities.map(c=>[c,LANG==="en"&&c==="Göteborg"?"Gothenburg":c]),pick.city,c=>{ pick.city=c; pick.mode=null; saveCity(c); buildTabs(); });
     const inCity=DATA.tours.filter(e=>e.city===pick.city || (e.cities||[]).includes(pick.city));
-    $("cityName").textContent=LANG==="en"&&pick.city==="Göteborg"?"Gothenburg":pick.city; buildFeatured(); buildWalks(); buildRounds(); buildStamps();
+    $("cityName").textContent=LANG==="en"&&pick.city==="Göteborg"?"Gothenburg":pick.city; buildSuggest(); buildFeatured(); buildWalks(); buildRounds(); buildStamps();
     const modes=["tram","bus","boat","train","flyg"].filter(m=>inCity.some(e=>e.mode===m));
     if(!modes.includes(pick.mode)) pick.mode=modes[0];
     segButtons($("modePick"),modes.map(m=>[m,MODE_LABEL[m]+" ("+new Set(inCity.filter(e=>e.mode===m).map(e=>e.group)).size+")"]),pick.mode,m=>{ pick.mode=m; buildTabs(); });
@@ -1342,6 +1385,7 @@ button.sd-row{cursor:pointer;align-items:center}
     return n;
   }
   function stopNarr(){
+    lsCut();
     if(S.narr){ clearTimeout(S.narr.timer); clearTimeout(S.narr.watch); S.narr.done=true; S.narr=null; }
     try{ player.pause(); }catch(e){}
     setSpeaking(false);
@@ -1557,6 +1601,7 @@ button.sd-row{cursor:pointer;align-items:center}
     const chip=$("status"); chip.className="chip";
     const at=nearestStopAt(), ng=nextGuided();
     const finished = S.started && S.s>=T.stops[last].s-10;
+    if(finished) lsFinished(); pcOfferUpdate(finished);
     if(finished && !S.narr && !asked.has(T.group)) setTimeout(maybeAskRating,2500);
     if(S.hopped){ chip.textContent=tr("Avstigen"); chip.classList.add("off"); }
     else if(finished){ chip.textContent=tr("Framme"); }
@@ -1765,6 +1810,7 @@ button.sd-row{cursor:pointer;align-items:center}
     return Math.min(trigger, st.s-prevS-40);  // inte innan vi lämnat förra guidade hållplatsen
   }
   function startStory(i){
+    lsStory(i);
     S.played.add(i); S.topic=i; showLook(""); S.cur={kind:"stop",i,t:Date.now()};
     const so=storyOf(T.stops[i]); play("story",i,so.audio,readMs(so.text));
     mediaMeta(i); histAdd("stop",i,T.stops[i].name,so.text);
@@ -2075,12 +2121,13 @@ button.sd-row{cursor:pointer;align-items:center}
     try{ navigator.wakeLock && navigator.wakeLock.request("screen").then(l=>{ wakeLock=l; }).catch(()=>{}); }catch(e){}
     gpsMsg(tr("Söker din position… Ha telefonen framme, så hålls skärmen tänd.")); hit("gps",T.id);
     S.gpsSeen=false; S.started=true; S.gpsOn=true; S.lastFix=0; if(rideOf!==T.id){ rideT0=Date.now(); rideOf=T.id; }
+    lsEnsure();
     gpsWatchOn(); batteryCheck(); dimArm();
     render();
   }
   function stopGps(){
     gpsWatchOff(); clearTimeout(S.gpsPoll); S.gpsPoll=null; S.gpsPolling=false;
-    S.gpsOn=false; S.gps=null; S.gpsSeen=false;
+    S.gpsOn=false; S.gps=null; S.gpsSeen=false; lsEnd();
     try{ wakeLock && wakeLock.release(); }catch(e){} wakeLock=null;
     dimOff(); clearTimeout(SAVE.idle); $("saveOffer").hidden=true;
     gpsMsg(""); render(); drawPosition();
@@ -2261,7 +2308,7 @@ button.sd-row{cursor:pointer;align-items:center}
     const nRide=L.filter(([,x])=>x.mode!=="walk").length, nWalk=L.length-nRide;
     const nL=L.length+RS.length, nGold=L.filter(([,x])=>x.full).length+RS.filter(([,x])=>x.full).length;
     $("stampSum").textContent = nL ? nL+" "+(nL===1?tr("stämpel"):tr("stämplar"))+(nGold?" · "+nGold+" "+tr("guld"):"") : tr("Samla stämplar för linjer, promenader och rundor");
-    $("stampEmpty").hidden=nL>0;
+    $("stampEmpty").hidden=nL>0; $("stampShareRow").hidden=!nL;
     const st=$("stampStats"); st.textContent="";
     if(nL){
       [[nRide,tr(nRide===1?"linje":"linjer")],[nWalk,tr(nWalk===1?"promenad":"promenader")],[RS.length,tr(RS.length===1?"runda":"rundor")],[Math.round(STAMPS.km||0),"km"]].forEach(([n,l])=>{
@@ -2403,6 +2450,7 @@ button.sd-row{cursor:pointer;align-items:center}
   let loadSeq=0;
   async function loadTour(key){
     const tok=++loadSeq;
+    lsEnd();
     if(!byId[key]) key=DEFAULT_TOUR in byId ? DEFAULT_TOUR : DATA.tours[0].id;
     if(S.gpsOn) stopGps();
     try{ await fetchTour(key); }catch(e){ if(tok===loadSeq) $("signText").textContent=tr("Kunde inte ladda turen. Försök igen."); return; }
@@ -3247,7 +3295,7 @@ button.sd-row{cursor:pointer;align-items:center}
     if(!(state==="granted" || (state==="prompt" && !savedCity()))) return;
     // läser bara av staden – "Nära dig" fälls ut först när man trycker på Visa
     navigator.geolocation.getCurrentPosition(pos=>{
-      const p={lat:pos.coords.latitude,lon:pos.coords.longitude};
+      const p={lat:pos.coords.latitude,lon:pos.coords.longitude}; SUGG.pos=p;
       const c=CITY_CENTERS.map(c=>({...c,d:distM(p,c,p.lat)})).sort((a,b)=>a.d-b.d)[0];
       if(c.d<=60000 && pick.city!==c.city && document.body.dataset.view==="home"){ pick.city=c.city; pick.mode=null; saveCity(c.city); buildTabs(); }
       else if(c.d<=60000) saveCity(c.city);
@@ -3266,6 +3314,7 @@ button.sd-row{cursor:pointer;align-items:center}
       if(T && S.started) maybeAskRating();
       if(S.playing){ S.playing=false; stopNarr(); }
       if(S.gpsOn) stopGps();
+      lsEnd();
       setView("home"); setTimeout(detAuto,300);
       if(!pick.city){ pick.city=savedCity() || DATA.tours[0].city; autoLocate(); }
       buildTabs();
@@ -3372,6 +3421,351 @@ button.sd-row{cursor:pointer;align-items:center}
   $("setAbout").addEventListener("click",()=>$("settings").close(),true);
   document.querySelectorAll("[data-about]").forEach(b=>b.addEventListener("click",()=>$("about").showModal()));
   $("backBtn").addEventListener("click",e=>{ e.preventDefault(); location.hash=""; });
+
+  // ---- Förslag just nu, vykort och lyssningsstatistik: engelska texter ----
+  Object.assign(EN_UI,{"Förslag just nu":"Suggestions right now","Det regnar – åk spårvagn och lyssna":"It's raining – take the tram and listen",
+    "Det regnar – åk buss och lyssna":"It's raining – take the bus and listen","Det regnar – se staden från båten":"It's raining – see the city from the boat",
+    "Det snöar – sitt varmt och lyssna":"It's snowing – stay warm on board and listen","Kallt ute – sitt varmt och lyssna":"Cold outside – stay warm on board and listen",
+    "Se staden från vattnet, varmt inne i båten":"See the city from the water, warm inside the boat","Mörkt ute – dags för en spökvandring":"Dark outside – time for a ghost walk",
+    "Mörkt ute – klä dig varmt och gå en spökvandring":"Dark outside – wrap up warm for a ghost walk","Mörkt ute – åk och lyssna":"Dark outside – ride and listen",
+    "Sommarväder – ta båten ut i skärgården":"Summer weather – take the boat out to the archipelago","Sommarväder – se staden från vattnet":"Summer weather – see the city from the water",
+    "Uppehåll och milt – perfekt för en promenad":"Dry and mild – perfect for a walk","Uppehåll – klä dig varmt och ta en promenad":"Dry – wrap up warm and take a walk",
+    "Helg – gör en dagstur":"Weekend – make a day of it","Åk en tur och lyssna":"Take a ride and listen","I dag i närheten: ":"Today nearby: ",
+    "Klart":"Clear","Molnigt":"Cloudy","Dimma":"Fog","Regn":"Rain","Snö":"Snow",
+    "Dela":"Share","Dela vykort":"Share postcard","Spara bild":"Save image","Mitt stämpelhäfte":"My stamp book",
+    "Jag har gått hela":"I walked the whole","Jag har åkt hela":"I rode the whole","Jag har lyssnat på hela":"I listened to the whole",
+    "och":"and","berättelser":"stories","Guidade turer med vanlig kollektivtrafik":"Guided tours on ordinary public transport",
+    "Guldstämpel! Dela ett vykort från turen.":"Gold stamp! Share a postcard from the tour.","Framme! Dela ett vykort från turen.":"You made it! Share a postcard from the tour.",
+    "Kunde inte skapa vykortet.":"Couldn't create the postcard."});
+
+  // ---- Förslag just nu: väder (Open-Meteo, ingen nyckel), tid på dygnet, årstid och helg ----
+  // Vädret hämtas från telefonen för stadens mitt (eller ungefärlig position, avrundad till ~1 km) och sparas 30 min.
+  var SUGG={pos:null,key:"",seq:0};
+  const SUN_UP=[8.8,7.9,6.7,6.2,5,4.2,4.4,5.4,6.6,7.6,8,8.8], SUN_DOWN=[15.6,16.8,18.1,20.1,21.2,22,21.8,20.8,19.3,17.8,16,15.2];
+  const SUGG_BOAT=["goteborg-boat-286-lindholmspiren","stockholm-boat-80-ropsten"], SUGG_ARCHI=["goteborg-walk-styrso"];
+  const WX_SV={clear:"Klart",cloudy:"Molnigt",fog:"Dimma",rain:"Regn",snow:"Snö"}, WX_ICO={clear:"sun",cloudy:"cloud",fog:"cloud",rain:"rain",snow:"snow"};
+  async function loadWx(city){
+    const c=CITY_CENTERS.find(x=>x.city===city); if(!c) return null;
+    const key="hp_wx_"+(city==="Göteborg"?"gbg":"sthlm");
+    try{ const j=JSON.parse(localStorage.getItem(key)||"null"); if(j && j.d && Date.now()-j.at<30*60e3) return j.d; }catch(e){}
+    let lat=c.lat, lon=c.lon;
+    if(SUGG.pos && distM(SUGG.pos,c,c.lat)<60000){ lat=SUGG.pos.lat; lon=SUGG.pos.lon; }
+    const ctl=window.AbortController ? new AbortController() : null, to=setTimeout(()=>ctl && ctl.abort(),6000);
+    try{
+      const r=await fetch("https://api.open-meteo.com/v1/forecast?latitude="+lat.toFixed(2)+"&longitude="+lon.toFixed(2)+"&current=temperature_2m,precipitation,weather_code,is_day&timezone=auto",ctl?{signal:ctl.signal}:{});
+      if(!r.ok) throw 0;
+      const cu=(await r.json()).current;
+      if(!cu || typeof cu.temperature_2m!=="number") throw 0;
+      const d={t:cu.temperature_2m, p:Number(cu.precipitation)||0, c:Number(cu.weather_code)||0, day:cu.is_day!==0};
+      try{ localStorage.setItem(key,JSON.stringify({at:Date.now(),d})); }catch(e){}
+      return d;
+    }catch(e){ return null; }
+    finally{ clearTimeout(to); }
+  }
+  function wxKind(w){
+    if(!w) return null; const c=w.c;
+    if((c>=71 && c<=77) || c===85 || c===86) return "snow";
+    if((c>=51 && c<=67) || (c>=80 && c<=82) || c>=95 || w.p>=0.2) return "rain";
+    if(c===45 || c===48) return "fog";
+    return c<=1 ? "clear" : "cloudy";
+  }
+  function suggestions(city,w){
+    const now=new Date(), mon=now.getMonth(), h=now.getHours()+now.getMinutes()/60, dow=now.getDay();
+    const k=wxKind(w), wet=k==="rain"||k==="snow", cold=!!w && w.t<2;
+    const dark = w ? !w.day : (h<SUN_UP[mon] || h>=SUN_DOWN[mon]);
+    const warm = w ? w.t>=10 : (mon>=4 && mon<=8), summer=mon>=5 && mon<=7, weekend=dow===0 || dow===6, evening=h>=15 && h<23;
+    const doy=Math.floor((now-new Date(now.getFullYear(),0,0))/864e5);
+    const out=[], seen=new Set();
+    const add=(o,ic,why,isRound)=>{ if(!o || seen.has(o.id) || o.round) return; seen.add(o.id); out.push(isRound?{ic,why,r:o}:{ic,why,e:o}); };
+    const inCity=DATA.tours.filter(e=>e.city===city && !e.round);
+    const guideT=inCity.find(e=>e.guide && e.mode==="tram") || inCity.find(e=>e.guide) || inCity.find(e=>e.mode==="tram");
+    const boat=SUGG_BOAT.map(id=>byId[id]).find(e=>e && e.city===city) || inCity.find(e=>e.mode==="boat");
+    const ghost=inCity.find(e=>e.ghost);
+    const walks=walksIn(city).filter(e=>!e.ghost && !SUGG_ARCHI.includes(e.id)), walk=walks.length ? walks[doy%walks.length] : null;
+    const archi=SUGG_ARCHI.map(id=>byId[id]).find(e=>e && e.city===city);
+    const days=ROUNDS.filter(r=>r.city===city && r.type==="dag"), dayR=days.length ? days[doy%days.length] : null;
+    const gm=guideT && guideT.mode;
+    if(wet || cold){
+      const why = k==="snow" ? tr("Det snöar – sitt varmt och lyssna") : !wet ? tr("Kallt ute – sitt varmt och lyssna")
+        : gm==="tram" ? tr("Det regnar – åk spårvagn och lyssna") : gm==="bus" ? tr("Det regnar – åk buss och lyssna") : tr("Det regnar – se staden från båten");
+      add(guideT, k==="snow"?"snow":wet?"rain":"thermo", why);
+      if(dark && evening && !wet) add(ghost,"moon",tr("Mörkt ute – klä dig varmt och gå en spökvandring"));
+      add(boat,"boat",wet ? tr("Det regnar – se staden från båten") : tr("Se staden från vattnet, varmt inne i båten"));
+    } else if(dark){
+      if(evening) add(ghost,"moon",tr("Mörkt ute – dags för en spökvandring"));
+      add(guideT,"moon",tr("Mörkt ute – åk och lyssna"));
+    } else {
+      if(summer && warm){ if(archi) add(archi,"boat",tr("Sommarväder – ta båten ut i skärgården")); else add(boat,"boat",tr("Sommarväder – se staden från vattnet")); }
+      add(walk, warm?"sun":"walk", warm ? tr("Uppehåll och milt – perfekt för en promenad") : tr("Uppehåll – klä dig varmt och ta en promenad"));
+    }
+    if(weekend && !dark && !wet) add(dayR,"calendar",tr("Helg – gör en dagstur"),true);
+    if(!out.length) add(guideT,"headphones",tr("Åk en tur och lyssna"));
+    return out.slice(0,3);
+  }
+  async function buildSuggest(){
+    const city=pick.city; if(!DATA || !city) return;
+    const key=city+"|"+LANG+"|"+Math.floor(Date.now()/18e5)+"|"+ROUNDS.length;
+    if(SUGG.key===key) return; SUGG.key=key;
+    const seq=++SUGG.seq;
+    const w=await loadWx(city);
+    if(seq!==SUGG.seq || pick.city!==city) return;
+    drawSuggest(city,w);
+  }
+  function drawSuggest(city,w){
+    $("suggH").textContent=tr("Förslag just nu");
+    const list=$("suggList"), items=suggestions(city,w); list.textContent="";
+    $("suggSec").hidden=!items.length;
+    const wx=$("suggWx"), k=wxKind(w); wx.textContent="";
+    if(w) label(wx,WX_ICO[k],String(Math.round(w.t)).replace("-","−")+"° · "+tr(WX_SV[k]));
+    items.forEach(s=>{
+      const b=document.createElement("button"); b.type="button"; b.className="near-row sugg";
+      const ic=document.createElement("span"); ic.className="sg-ic sg-"+s.ic; ic.appendChild(icoEl(s.ic));
+      const what=document.createElement("span"); what.className="what";
+      const why=document.createElement("span"); why.className="why"; why.textContent=s.why;
+      const t=document.createElement("small");
+      if(s.r) t.textContent=tr("Dagstur")+": "+rf(s.r,"title");
+      else t.textContent=s.e.mode==="walk" ? nameOf(s.e)+" · "+walkMeta(s.e) : nameOf(s.e)+" · "+tr("Mot ")+dest(s.e);
+      what.append(why,t); b.append(ic,what);
+      if(s.e && s.e.mode!=="walk"){ const n=document.createElement("span"); n.className="badge"; putBadge(n,badgeOf(s.e)); paintNum(n,s.e.color); b.append(n); }
+      b.addEventListener("click",()=>{ if(s.r){ hit("suggest",""); openRound(s.r); return; } hit("suggest",s.e.id); if(s.e.mode==="walk") hit("walk",s.e.id); location.hash=s.e.id; });
+      list.appendChild(b);
+      if(s.e && s.e.mode==="walk") suggEvent(s.e,what);
+    });
+  }
+  // ett evenemang i dag (inte långa utställningar) nära någon punkt på promenaden nämns under förslaget
+  async function suggEvent(e,box){
+    await loadEvents(e.city);
+    const E=EVENTS[e.city]; if(!E || !E.events) return;
+    let t; try{ t=await fetchTour(e.id); }catch(x){ return; }
+    const now=new Date(), today=new Date(now.getTime()-now.getTimezoneOffset()*60000).toISOString().slice(0,10);
+    const best=E.events.filter(x=>x.s<=today && x.e>=today && (new Date(x.e)-new Date(x.s))/864e5<=3 && typeof x.lat==="number")
+      .map(x=>({x, d:Math.min(...t.stops.map(st=>distM(st,x,st.lat)))})).filter(o=>o.d<=500).sort((a,b)=>a.d-b.d)[0];
+    if(!best || !box.isConnected || box.querySelector(".sg-ev")) return;
+    const m=document.createElement("small"); m.className="sg-ev"; label(m,"calendar",tr("I dag i närheten: ")+(LANG==="en"?(best.x.t_en||best.x.t):best.x.t));
+    box.appendChild(m);
+  }
+
+  // ---- Vykort: dela stämpelhäftet eller en hel tur som bild (1080×1350, ritas på en canvas) ----
+  var PC={blob:null,objUrl:"",text:"",url:"",tour:""};
+  const pcNum=n=>LANG==="en"?String(n):String(n).replace(".",",");
+  const pcColor=c=>c ? (c[0].toLowerCase()==="#ffffff"?c[1]:c[0]) : "#0d2a33";
+  function pcStampOf(x,isRound){
+    if(isRound) return {ic:"pin",txt:"",color:"#2f6b4f",gold:!!x.full};
+    const b=x.badge||x.line||"", ic=BADGE_ICO[b] || (x.mode==="walk"?"walk":x.mode==="flyg"?"plane":x.mode==="train"?"train":null);
+    return {ic, txt:ic?"":b, color:pcColor(x.color), gold:!!x.full};
+  }
+  function pcRecent(skip){
+    const L=Object.entries(STAMPS.lines).filter(([g])=>!g.startsWith("round-") && g!==skip), RS=Object.entries(STAMPS.rounds||{});
+    return [...RS.map(([,x])=>({last:x.last||"",s:pcStampOf(x,true),city:x.city})), ...L.map(([,x])=>({last:x.last||"",s:pcStampOf(x),city:x.city}))]
+      .sort((a,b)=>b.last.localeCompare(a.last));
+  }
+  function pcFromStamps(){
+    STAMPS=stampLoad();
+    const city=pick.city, allL=Object.entries(STAMPS.lines).filter(([g])=>!g.startsWith("round-")), allR=Object.entries(STAMPS.rounds||{});
+    let L=allL.filter(([,x])=>x.city===city), RS=allR.filter(([,x])=>x.city===city), inCity=true;
+    if(!L.length && !RS.length){ L=allL; RS=allR; inCity=false; }
+    const nRide=L.filter(([,x])=>x.mode!=="walk").length, nWalk=L.length-nRide, nR=RS.length, nGold=[...L,...RS].filter(([,x])=>x.full).length;
+    const parts=[]; if(nRide) parts.push(nRide+" "+tr(nRide===1?"linje":"linjer")); if(nWalk) parts.push(nWalk+" "+tr(nWalk===1?"promenad":"promenader")); if(nR) parts.push(nR+" "+tr(nR===1?"runda":"rundor"));
+    let title=parts.length>1 ? parts.slice(0,-1).join(", ")+" "+tr("och")+" "+parts[parts.length-1] : (parts[0]||"");
+    if(inCity) title+=" "+tr("i")+" "+cityL(city);
+    const stats=[[nRide,tr(nRide===1?"linje":"linjer")],[nWalk,tr(nWalk===1?"promenad":"promenader")],[nR,tr(nR===1?"runda":"rundor")],[nGold,tr("guld")]].filter(s=>s[0]>0).slice(0,3);
+    stats.push([pcNum(Math.round(STAMPS.km||0)),"km"]);
+    const stamps=pcRecent().filter(o=>!inCity || o.city===city).slice(0,6).map(o=>o.s);
+    return {kicker:tr("Mitt stämpelhäfte"), title, stats, stamps, city:inCity?city:"", url:location.origin+location.pathname, tour:""};
+  }
+  function pcFromTour(){
+    STAMPS=stampLoad();
+    const e=byId[T.id]||T, x=STAMPS.lines[T.group], gold=!!(x && x.full), walk=T.mode==="walk", real=S.mode==="gps" || gold;
+    const kicker=!real ? tr("Jag har lyssnat på hela") : walk ? tr("Jag har gått hela") : tr("Jag har åkt hela");
+    const heard=guided.filter(i=>S.played.has(i)).length;
+    const stats=[[heard+"/"+guided.length,tr("berättelser")],[pcNum(Math.round(R.len/100)/10),"km"],[T.total,"min"]];
+    const own=pcStampOf({badge:badgeOf(e),line:T.line,mode:T.mode,color:T.color,full:gold});
+    const st=T.stops.find(s=>s.images && s.images.length);
+    return {kicker, title:walk ? nameOf(T) : nameOf(T)+tr(" mot ")+dest(T), stats, stamps:[own,...pcRecent(T.group).slice(0,4).map(o=>o.s)],
+      city:T.city, url:location.origin+location.pathname+"#"+T.id, tour:T.id, img:(st && st.images[0].src) || e.img || ""};
+  }
+  // ikonerna ur spriten blir små SVG-bilder som kan ritas på canvas
+  function pcIcon(name,color){
+    return new Promise(res=>{
+      const sym=document.getElementById("i-"+name); if(!sym) return res(null);
+      const at=["fill","stroke","stroke-width","stroke-linecap","stroke-linejoin"].map(a=>sym.getAttribute(a)!=null?" "+a+"=\""+sym.getAttribute(a)+"\"":"").join("");
+      const s="<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\""+(sym.getAttribute("viewBox")||"0 0 24 24")+"\" width=\"96\" height=\"96\" color=\""+color+"\""+at+">"+sym.innerHTML+"</svg>";
+      const im=new Image(); im.onload=()=>res(im); im.onerror=()=>res(null); im.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(s);
+    });
+  }
+  // turens bild bara om servern tillåter (CORS), annars blir canvasen "smutsig" och kan inte sparas
+  function pcPhoto(src){
+    return new Promise(res=>{
+      if(!src || !/^https:\/\//.test(src)) return res(null);
+      const im=new Image(), t=setTimeout(()=>res(null),7000); im.crossOrigin="anonymous";
+      im.onload=()=>{ clearTimeout(t); res(im.naturalWidth ? im : null); }; im.onerror=()=>{ clearTimeout(t); res(null); }; im.src=src;
+    });
+  }
+  function pcRR(x,a,b,w,h,r){ x.beginPath(); x.moveTo(a+r,b); x.arcTo(a+w,b,a+w,b+h,r); x.arcTo(a+w,b+h,a,b+h,r); x.arcTo(a,b+h,a,b,r); x.arcTo(a,b,a+w,b,r); x.closePath(); }
+  function pcWrap(x,text,maxW){ const lines=[]; let cur="";
+    for(const w of String(text).split(/\s+/)){ const t=cur?cur+" "+w:w; if(!cur || x.measureText(t).width<=maxW) cur=t; else { lines.push(cur); cur=w; } }
+    if(cur) lines.push(cur); return lines; }
+  async function pcRender(o){
+    const W=1080, H=1350, M=64, c=document.createElement("canvas"); c.width=W; c.height=H;
+    const x=c.getContext("2d"), F='system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif';
+    const icons={}, want=[["logo","#2b2100"],...o.stamps.filter(s=>s.ic).map(s=>[s.ic,s.gold?"#8a6410":s.color])];
+    await Promise.all(want.map(async([n,col])=>{ icons[n+col]=await pcIcon(n,col); }));
+    const photo=await pcPhoto(o.img);
+    const now=new Date(), date=now.getDate()+" "+(LANG==="en"?MON_EN:MON_SV)[now.getMonth()]+" "+now.getFullYear();
+    const draw=ph=>{
+      x.setTransform(1,0,0,1,0,0); x.setLineDash([]); x.shadowColor="transparent"; x.textAlign="left"; x.textBaseline="alphabetic";
+      const g=x.createLinearGradient(0,0,0,H); g.addColorStop(0,"#0d2a33"); g.addColorStop(.55,"#0d2a33"); g.addColorStop(1,"#061519");
+      x.fillStyle=g; x.fillRect(0,0,W,H);
+      let y;
+      if(ph){
+        const PH=560, s=Math.max(W/ph.naturalWidth,PH/ph.naturalHeight), w=ph.naturalWidth*s, h=ph.naturalHeight*s;
+        x.drawImage(ph,(W-w)/2,(PH-h)/2,w,h);
+        const ov=x.createLinearGradient(0,0,0,PH); ov.addColorStop(0,"rgba(13,42,51,.6)"); ov.addColorStop(.3,"rgba(13,42,51,.15)"); ov.addColorStop(1,"#0d2a33");
+        x.fillStyle=ov; x.fillRect(0,0,W,PH+1); y=540;
+      }else{
+        // ingen bild: en linje med hållplatser, som på en linjekarta
+        x.lineWidth=12; x.lineCap="round"; x.lineJoin="round"; x.strokeStyle="rgba(255,204,51,.35)";
+        x.beginPath(); x.moveTo(-20,360); x.bezierCurveTo(240,250,420,430,620,330); x.bezierCurveTo(800,240,900,320,1100,280); x.stroke();
+        x.fillStyle="#0d2a33"; x.strokeStyle="rgba(255,255,255,.7)"; x.lineWidth=6;
+        [[120,312],[390,352],[640,322],[930,300]].forEach(([a,b])=>{ x.beginPath(); x.arc(a,b,15,0,7); x.fill(); x.stroke(); });
+        y=480;
+      }
+      // logga och namn
+      x.shadowColor="rgba(0,0,0,.35)"; x.shadowBlur=ph?14:0;
+      x.fillStyle="#ffcc33"; pcRR(x,M,M,88,88,22); x.fill(); x.shadowBlur=0;
+      if(icons["logo#2b2100"]) x.drawImage(icons["logo#2b2100"],M+14,M+14,60,60);
+      x.shadowBlur=ph?14:0; x.fillStyle="#fff"; x.font="800 52px "+F; x.fillText("Hoppa på",M+112,M+62); x.shadowBlur=0;
+      // poststämpel med stad och datum
+      x.save(); x.translate(W-176,M+86); x.rotate(-0.16); x.strokeStyle="rgba(255,255,255,.85)"; x.fillStyle="rgba(255,255,255,.92)";
+      x.lineWidth=5; x.beginPath(); x.arc(0,0,98,0,7); x.stroke(); x.lineWidth=2; x.beginPath(); x.arc(0,0,84,0,7); x.stroke();
+      x.textAlign="center"; x.font="700 30px "+F; x.fillText((o.city?cityL(o.city):"Hoppa på").toUpperCase(),0,-6,150);
+      x.font="500 25px "+F; x.fillText(date,0,32,150); x.restore();
+      // rubrik
+      x.fillStyle="#ffcc33"; x.font="700 42px "+F; x.fillText(o.kicker,M,y,W-2*M); y+=22;
+      // helst två rader i stor stil, annars tre i mindre
+      let size=88, lines;
+      for(const [fs,max] of [[88,2],[76,2],[66,3],[56,3]]){ size=fs; x.font="800 "+fs+"px "+F; lines=pcWrap(x,o.title,W-2*M); if(lines.length<=max) break; }
+      if(lines.length>3){ lines=lines.slice(0,3); lines[2]+="…"; }
+      x.fillStyle="#fff"; lines.forEach(l=>{ y+=size*1.06; x.fillText(l,M,y,W-2*M); }); y+=44;
+      // siffror
+      const n=o.stats.length, gap=18, tw=(W-2*M-gap*(n-1))/n, th=156;
+      o.stats.forEach(([num,lab],i)=>{
+        const a=M+i*(tw+gap); x.fillStyle="rgba(255,255,255,.09)"; pcRR(x,a,y,tw,th,26); x.fill();
+        x.textAlign="center"; x.fillStyle="#fff"; let fs=64; x.font="800 "+fs+"px "+F;
+        while(fs>36 && x.measureText(String(num)).width>tw-24){ fs-=4; x.font="800 "+fs+"px "+F; }
+        x.fillText(String(num),a+tw/2,y+82); x.fillStyle="rgba(255,255,255,.72)"; x.font="500 28px "+F; x.fillText(lab,a+tw/2,y+126,tw-16); x.textAlign="left";
+      });
+      y+=th+40;
+      // stämplar
+      const D=132, sg=24, ns=Math.min(o.stamps.length,6);
+      if(ns && y+D<=H-168){
+        let a=(W-(ns*D+(ns-1)*sg))/2+D/2;
+        o.stamps.slice(0,ns).forEach((s,i)=>{
+          x.save(); x.translate(a,y+D/2); x.rotate(((i*37)%7-3)*0.03);
+          if(s.gold){ const gg=x.createRadialGradient(0,0,8,0,0,D/2); gg.addColorStop(0,"#fff3c4"); gg.addColorStop(1,"#f7d774"); x.fillStyle=gg; } else x.fillStyle="#f4efe4";
+          x.beginPath(); x.arc(0,0,D/2,0,7); x.fill();
+          const col=s.gold?"#c9971b":s.color; x.strokeStyle=col; x.lineWidth=7; x.beginPath(); x.arc(0,0,D/2-8,0,7); x.stroke();
+          x.lineWidth=2; x.setLineDash([6,6]); x.beginPath(); x.arc(0,0,D/2-20,0,7); x.stroke(); x.setLineDash([]);
+          const im=s.ic && icons[s.ic+(s.gold?"#8a6410":s.color)];
+          if(im) x.drawImage(im,-32,-32,64,64);
+          else{ x.fillStyle=s.gold?"#8a6410":col; x.textAlign="center"; x.textBaseline="middle"; const t=String(s.txt||"").slice(0,5);
+            x.font="800 "+(t.length<=2?54:t.length<=3?40:30)+"px "+F; x.fillText(t,0,3,D-44); }
+          x.restore(); a+=D+sg;
+        });
+      }
+      // fot: adressen
+      x.fillStyle="rgba(255,255,255,.15)"; x.fillRect(M,H-150,W-2*M,2);
+      x.textAlign="left"; x.textBaseline="alphabetic";
+      x.fillStyle="rgba(255,255,255,.75)"; x.font="500 30px "+F; x.fillText(tr("Guidade turer med vanlig kollektivtrafik"),M,H-94,W-2*M);
+      x.fillStyle="#ffcc33"; x.font="700 36px "+F; x.fillText(o.url.replace(/^https?:\/\//,"").replace(/index\.html/,""),M,H-46,W-2*M);
+    };
+    draw(photo);
+    if(photo){ try{ x.getImageData(0,0,1,1); }catch(e){ draw(null); } }
+    return c;
+  }
+  async function pcOpen(o){
+    const d=$("pcDlg"); if(d.open) return;
+    $("pcH").textContent=tr("Dela vykort"); label($("pcShare"),"share",tr("Dela")); label($("pcSave"),"download",tr("Spara bild"));
+    $("pcImg").removeAttribute("src"); $("pcImg").alt=o.kicker+" "+o.title; $("pcShare").disabled=$("pcSave").disabled=true; PC.blob=null;
+    d.showModal();
+    let blob=null;
+    try{ const c=await pcRender(o); blob=await new Promise(r=>{ try{ c.toBlob(r,"image/png"); }catch(e){ r(null); } }); }catch(e){}
+    if(!blob){ d.close(); toast(tr("Kunde inte skapa vykortet.")); return; }
+    if(PC.objUrl) URL.revokeObjectURL(PC.objUrl);
+    Object.assign(PC,{blob, objUrl:URL.createObjectURL(blob), text:o.kicker+" "+o.title+" – Hoppa på", url:o.url, tour:o.tour});
+    $("pcImg").src=PC.objUrl; $("pcShare").disabled=$("pcSave").disabled=false;
+    hit("postcard",o.tour);
+  }
+  function pcDownload(){ const a=document.createElement("a"); a.href=PC.objUrl; a.download="hoppa-pa-vykort.png"; document.body.appendChild(a); a.click(); a.remove(); }
+  $("pcShare").addEventListener("click",async()=>{
+    if(!PC.blob) return;
+    const f=new File([PC.blob],"hoppa-pa-vykort.png",{type:"image/png"});
+    try{ if(navigator.canShare && navigator.canShare({files:[f]})){ await navigator.share({files:[f],text:PC.text,url:PC.url}); hit("share",PC.tour); return; } }
+    catch(e){ if(e && e.name==="AbortError") return; }
+    pcDownload();
+  });
+  $("pcSave").addEventListener("click",()=>{ if(PC.blob) pcDownload(); });
+  $("stampShare").addEventListener("click",()=>pcOpen(pcFromStamps()));
+  $("pcOfferBtn").addEventListener("click",()=>{ if(T) pcOpen(pcFromTour()); });
+  label($("stampShare"),"share",tr("Dela"));
+  // i turen: när man är framme eller har fått guldstämpel
+  function pcOfferUpdate(finished){
+    const x=T && STAMPS.lines[T.group], gold=!!(x && x.full && RIDE.id===T.id && RIDE.gold), show=!!T && (finished || gold), o=$("pcOffer");
+    if(o.hidden===!show && o.dataset.g===String(gold)) return;
+    o.hidden=!show; o.dataset.g=String(gold);
+    $("pcOfferText").textContent=gold ? tr("Guldstämpel! Dela ett vykort från turen.") : tr("Framme! Dela ett vykort från turen.");
+    label($("pcOfferBtn"),"share",tr("Dela vykort"));
+  }
+
+  // ---- Lyssningsstatistik: var slutar folk lyssna? ----
+  // Ett anonymt utskick per turtillfälle (slumpat id som bara gäller tillfället, inget sparas i telefonen):
+  // hur många berättelser som spelats av hur många, den sista, om turen gjordes klart, lyssnad tid och avbrutna klipp.
+  var LS=null, lsPlayAt=0;
+  function lsEnsure(){
+    if(!T) return null;
+    if(LS && !LS.sent && (LS.tour!==T.id || LS.nav!==S.mode)) lsEnd();
+    if(!LS || LS.sent){
+      let sid=""; try{ sid=[...crypto.getRandomValues(new Uint8Array(8))].map(b=>b.toString(16).padStart(2,"0")).join(""); }catch(e){ sid=Math.random().toString(16).slice(2,18); }
+      LS={sid, tour:T.id, mode:T.mode, nav:S.mode, t0:Date.now(), total:guided.length, guided:guided.slice(), played:new Set(), last:-1, cuts:[], listen:0, done:false, sent:false, voice:"listen", fin:0};
+    }
+    LS.voice=S.voice==="off" ? "read" : "listen";
+    return LS;
+  }
+  function lsStory(i){ const L=lsEnsure(); if(L && L.guided.includes(i)){ L.played.add(i); L.last=i; } }
+  function lsCut(){
+    const n=S.narr, L=LS;
+    if(!L || L.sent || !T || L.tour!==T.id || !n || n.kind!=="story" || !n.audio || n.done) return;
+    const pr=player.duration>0 ? player.currentTime/player.duration : 0;
+    if(pr<0.8 && L.cuts.length<50) L.cuts.push(n.idx);
+  }
+  function lsTick(){ if(lsPlayAt && LS && !LS.sent) LS.listen+=(performance.now()-lsPlayAt)/1000; lsPlayAt=0; }
+  player.addEventListener("playing",()=>{ lsTick(); if(S.narr && S.narr.audio && LS && !LS.sent) lsPlayAt=performance.now(); });
+  ["pause","ended","emptied","abort","error"].forEach(ev=>player.addEventListener(ev,lsTick));
+  // framme: skickas när sista berättelsen har talat klart
+  function lsFinished(){
+    const L=LS; if(!L || L.sent || !T || L.tour!==T.id || L.fin) return;
+    L.done=true;
+    L.fin=setInterval(()=>{ if(L.sent || LS!==L){ clearInterval(L.fin); return; } if(!S.narr){ clearInterval(L.fin); lsEnd(); } },3000);
+  }
+  function lsEnd(){
+    const L=LS; if(!L || L.sent) return;
+    lsTick(); L.sent=true; if(L.fin) clearInterval(L.fin);
+    const secs=Math.round((Date.now()-L.t0)/1000);
+    if(!L.played.size && secs<10) return;
+    const p={sid:L.sid, tour:L.tour, mode:L.mode, nav:L.nav, total:L.total, played:L.played.size, last:L.last, lastN:L.guided.indexOf(L.last)+1,
+      // klar = framme med minst hälften av berättelserna (inte bara hoppat till slutet), eller alla berättelser spelade
+      done:((L.done && L.played.size*2>=L.total) || (L.total>0 && L.played.size>=L.total)) ? 1 : 0, secs, listen:Math.round(L.listen), cuts:L.cuts.length,
+      cutAt:[...new Set(L.cuts)].slice(0,20), lang:LANG, voice:L.voice, kids:KIDS?1:0};
+    if(ugcOk===false) return;
+    try{
+      const body=JSON.stringify(p);
+      if(!(navigator.sendBeacon && navigator.sendBeacon("/api/listen",new Blob([body],{type:"text/plain;charset=UTF-8"}))))
+        fetch("/api/listen",{method:"POST",keepalive:true,headers:{"content-type":"application/json"},body}).catch(()=>{});
+    }catch(e){}
+  }
+  // stängs sidan skickas tillfället; göms den i simuleringsläge också (med GPS fortsätter turen i fickan)
+  window.addEventListener("pagehide",()=>lsEnd());
+  document.addEventListener("visibilitychange",()=>{ if(document.visibilityState==="hidden" && LS && !LS.sent && !S.gpsOn) lsEnd(); });
 
   document.body.dataset.view="home";
   applyLang(); setKids(KIDS);

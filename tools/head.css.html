@@ -496,4 +496,28 @@ button.sd-row{cursor:pointer;align-items:center}
 .compass{font-size:11px;fill:var(--muted)}
 .look-mark rect{fill:var(--accent);stroke:var(--route);stroke-width:2}
 .gps-dot{fill:#2f7de1;stroke:#fff;stroke-width:3}
+/* Förslag just nu */
+.sugg-wx{display:inline-flex;align-items:center;color:var(--muted);font-size:13.5px;font-weight:600;white-space:nowrap}
+.sugg-wx .ic{width:18px;height:18px;margin-right:5px}
+.near-row.sugg{align-items:center}
+.sugg .sg-ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex-shrink:0;background:var(--faint);color:var(--ink)}
+.sugg .sg-ic .ic{width:21px;height:21px;margin:0}
+.sugg .sg-sun{background:#fff1c2;color:#8a6410}.sugg .sg-moon{background:#2b2547;color:#e6defc}
+.sugg .sg-rain,.sugg .sg-snow,.sugg .sg-boat{background:#dcecf2;color:#1f5f73}
+.sugg .sg-calendar{background:#e3f0e8;color:#2f6b4f}
+:root[data-theme="dark"] .sugg .sg-sun{background:#3a3112;color:#ffd970}
+:root[data-theme="dark"] .sugg .sg-rain,:root[data-theme="dark"] .sugg .sg-snow,:root[data-theme="dark"] .sugg .sg-boat{background:#16313b;color:#8fd0e2}
+:root[data-theme="dark"] .sugg .sg-calendar{background:#173326;color:#8fd3ad}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sugg .sg-sun{background:#3a3112;color:#ffd970}
+  :root:not([data-theme="light"]) .sugg .sg-rain,:root:not([data-theme="light"]) .sugg .sg-snow,:root:not([data-theme="light"]) .sugg .sg-boat{background:#16313b;color:#8fd0e2}
+  :root:not([data-theme="light"]) .sugg .sg-calendar{background:#173326;color:#8fd3ad}}
+.sugg .what .why{display:block;font-weight:650;font-size:14.5px;line-height:1.3}
+.sugg .what small{margin-top:2px;line-height:1.3;overflow-wrap:anywhere}
+.sugg .what .sg-ev{color:var(--ink);opacity:.8}
+.sugg .what .sg-ev .ic{width:14px;height:14px;margin-right:4px}
+.sugg>.badge{flex-shrink:0}
+/* Vykort */
+.stamp-share{display:flex;justify-content:flex-end;margin:-4px 0 14px}
+.pc-img{display:block;width:100%;height:auto;aspect-ratio:1080/1350;max-height:62vh;object-fit:contain;border-radius:14px;margin:4px 0 14px;background:var(--faint)}
+.pc-offer .btn .ic{margin-right:0}
 </style>

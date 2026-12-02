@@ -44,11 +44,14 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}
   <div id="items"></div>
   <h2>Statistik, senaste 30 dagarna</h2>
   <div class="grid" id="stats"></div>
+  <h2>Lyssning, senaste 30 dagarna</h2>
+  <p class="muted">Ett anonymt utskick per turtillfälle. "Slutar oftast vid" räknar bara tillfällen som inte gjordes klart: den sista berättelsen som spelades. "Avbryter klipp" är berättelser som stängdes av innan de var slut.</p>
+  <div id="listen"></div>
 </main>
 <script>
 const $=id=>document.getElementById(id);
 const KIND={tips:"Tips",fel:"Fel",berattelse:"Berättelse",bild:"Bild",annat:"Annat",lokal:"Lokal berättare"};
-const EV={open:"Öppnade turer",start:"Startade simuleringar",gps:"Startade med GPS",offline:"Sparade offline",share:"Delningar",more:"Öppnade Läs mer",alight:"Säg till före",lang_en:"Engelska",kids:"Barnläge",theme:"Temarundor",train:"Valde sitt tåg",voice_listen:"Valde att lyssna",voice_read:"Valde att läsa",voice_on:"Slog på ljudet under turen",voice_off:"Stängde av ljudet under turen",audio_done:"Berättelser lyssnade till slut",audio_cut:"Berättelser avbrutna (Tyst)",listen_again:"Läsare som tryckte Lyssna igen"};
+const EV={open:"Öppnade turer",start:"Startade simuleringar",gps:"Startade med GPS",offline:"Sparade offline",share:"Delningar",more:"Öppnade Läs mer",alight:"Säg till före",lang_en:"Engelska",kids:"Barnläge",theme:"Temarundor",train:"Valde sitt tåg",voice_listen:"Valde att lyssna",voice_read:"Valde att läsa",voice_on:"Slog på ljudet under turen",voice_off:"Stängde av ljudet under turen",audio_done:"Berättelser lyssnade till slut",audio_cut:"Berättelser avbrutna (Tyst)",listen_again:"Läsare som tryckte Lyssna igen",suggest:"Valde ett förslag på startsidan",postcard:"Skapade vykort"};
 try{ $("key").value=localStorage.getItem("hp_admin")||""; }catch(e){}
 async function api(method,body){
   const k=$("key").value; try{ localStorage.setItem("hp_admin",k); }catch(e){}
@@ -108,7 +111,36 @@ async function load(){
       s.append(table("Lyssna eller läsa",[{k:"Väljer att lyssna",n:pct(L,L+R)},{k:"Väljer att läsa",n:pct(R,L+R)},{k:"Berättelser hörda till slut",n:pct(D,D+C)},{k:"Stängde av ljudet under turen",n:n("voice_off")},{k:"Läsare som ville höra ändå",n:n("listen_again")}],r=>r.k)); }
     s.append(table("Mest öppnade turer",j.stats.topTours,r=>r.tour));
     s.append(table("Öppnade turer per dag",j.stats.byDay.slice().reverse(),r=>r.day));
+    renderListen(j.listen||[]);
   }catch(e){ $("msg").textContent="Fel: "+e.message; }
+}
+// ---- Lyssning: var slutar folk lyssna? Hållplatsnamnen hämtas ur turens datafil ----
+const tourCache={};
+function tourData(id){ if(!tourCache[id]) tourCache[id]=fetch("data/tours/"+encodeURIComponent(id)+".json").then(r=>r.ok?r.json():null).catch(()=>null); return tourCache[id]; }
+const pctTxt=x=>Math.round(x*100)+" %";
+async function renderListen(rows){
+  const box=$("listen"); box.textContent="";
+  if(!rows.length){ const p=document.createElement("p"); p.className="muted"; p.textContent="Inget ännu."; box.append(p); return; }
+  const wrap=document.createElement("div"); wrap.style.overflowX="auto";
+  const t=document.createElement("table");
+  const hd=document.createElement("tr");
+  ["Tur","Tillfällen","Fullföljt","Median hört","Läser","Slutar oftast vid","Avbryter klipp oftast vid"].forEach(h=>{ const th=document.createElement("th"); th.textContent=h; hd.append(th); });
+  t.append(hd); wrap.append(t); box.append(wrap);
+  for(const r of rows){
+    const tr=document.createElement("tr");
+    const cell=(txt,num)=>{ const td=document.createElement("td"); if(num) td.className="n"; td.textContent=txt; tr.append(td); return td; };
+    const name=cell(r.tour);
+    cell(r.n,true); cell(pctTxt(r.done/r.n),true); cell(pctTxt(r.med),true); cell(pctTxt(r.read/r.n),true);
+    const drop=cell("…"), cuts=cell("…");
+    t.append(tr);
+    const d=await tourData(r.tour);
+    const guided=d&&d.stops ? d.stops.map((s,i)=>s.story?i:-1).filter(i=>i>=0) : [];
+    const stopTxt=i=>{ const s=d&&d.stops&&d.stops[i]; const pos=guided.indexOf(i); return (s?s.name:"#"+i)+(pos>=0?" ("+(pos+1)+"/"+guided.length+")":""); };
+    if(d){ const nm=(d.title||((d.vehicleLong||"")+" "+(d.line||"")+" mot "+(d.to||"")).trim()); name.textContent=nm.charAt(0).toUpperCase()+nm.slice(1)+" · "+r.tour; }
+    const notDone=r.n-r.done;
+    drop.textContent=r.drop.length ? r.drop.slice(0,3).map(x=>stopTxt(x.i)+": "+x.n+(notDone?" ("+pctTxt(x.n/notDone)+")":"")).join(" · ") : "–";
+    cuts.textContent=r.cuts.length ? r.cuts.slice(0,3).map(x=>stopTxt(x.i)+": "+x.n).join(" · ") : "–";
+  }
 }
 $("load").onclick=load; $("status").onchange=load;
 if($("key").value) load();

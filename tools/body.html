@@ -2896,8 +2896,8 @@
     "Helg – gör en dagstur":"Weekend – make a day of it","Åk en tur och lyssna":"Take a ride and listen","I dag i närheten: ":"Today nearby: ",
     "Klart":"Clear","Molnigt":"Cloudy","Dimma":"Fog","Regn":"Rain","Snö":"Snow",
     "Dela":"Share","Dela vykort":"Share postcard","Spara bild":"Save image","Mitt stämpelhäfte":"My stamp book",
-    "Jag har gått hela":"I walked the whole","Jag har åkt hela":"I rode the whole","Jag har lyssnat på hela":"I listened to the whole",
-    "och":"and","berättelser":"stories","Guidade turer med vanlig kollektivtrafik":"Guided tours on ordinary public transport",
+    "Jag har gått hela":"I walked the whole","Jag har åkt hela":"I rode the whole","Jag har följt med på hela":"I came along for the whole",
+    "och":"and","berättelser":"stories","Guidade turer med kollektivtrafik och till fots":"Guided tours by public transport and on foot",
     "Guldstämpel! Dela ett vykort från turen.":"Gold stamp! Share a postcard from the tour.","Framme! Dela ett vykort från turen.":"You made it! Share a postcard from the tour.",
     "Kunde inte skapa vykortet.":"Couldn't create the postcard."});
 
@@ -3039,7 +3039,8 @@
   function pcFromTour(){
     STAMPS=stampLoad();
     const e=byId[T.id]||T, x=STAMPS.lines[T.group], gold=!!(x && x.full), walk=T.mode==="walk", real=S.mode==="gps" || gold;
-    const kicker=!real ? tr("Jag har lyssnat på hela") : walk ? tr("Jag har gått hela") : tr("Jag har åkt hela");
+    // en promenad har man gått; en åkning utan GPS eller guld har man följt med på
+    const kicker=walk ? tr("Jag har gått hela") : real ? tr("Jag har åkt hela") : tr("Jag har följt med på hela");
     const heard=guided.filter(i=>S.played.has(i)).length;
     const stats=[[heard+"/"+guided.length,tr("berättelser")],[pcNum(Math.round(R.len/100)/10),"km"],[T.total,"min"]];
     const own=pcStampOf({badge:badgeOf(e),line:T.line,mode:T.mode,color:T.color,full:gold});
@@ -3082,7 +3083,7 @@
       let y;
       if(ph){
         const PH=560, s=Math.max(W/ph.naturalWidth,PH/ph.naturalHeight), w=ph.naturalWidth*s, h=ph.naturalHeight*s;
-        x.drawImage(ph,(W-w)/2,(PH-h)/2,w,h);
+        x.save(); x.beginPath(); x.rect(0,0,W,PH); x.clip(); x.drawImage(ph,(W-w)/2,(PH-h)/2,w,h); x.restore();   // bilden får inte gå ner under rubriken
         const ov=x.createLinearGradient(0,0,0,PH); ov.addColorStop(0,"rgba(13,42,51,.6)"); ov.addColorStop(.3,"rgba(13,42,51,.15)"); ov.addColorStop(1,"#0d2a33");
         x.fillStyle=ov; x.fillRect(0,0,W,PH+1); y=540;
       }else{
@@ -3139,7 +3140,7 @@
       // fot: adressen
       x.fillStyle="rgba(255,255,255,.15)"; x.fillRect(M,H-150,W-2*M,2);
       x.textAlign="left"; x.textBaseline="alphabetic";
-      x.fillStyle="rgba(255,255,255,.75)"; x.font="500 30px "+F; x.fillText(tr("Guidade turer med vanlig kollektivtrafik"),M,H-94,W-2*M);
+      x.fillStyle="rgba(255,255,255,.75)"; x.font="500 30px "+F; x.fillText(tr("Guidade turer med kollektivtrafik och till fots"),M,H-94,W-2*M);
       x.fillStyle="#ffcc33"; x.font="700 36px "+F; x.fillText(o.url.replace(/^https?:\/\//,"").replace(/index\.html/,""),M,H-46,W-2*M);
     };
     draw(photo);

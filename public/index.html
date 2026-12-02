@@ -3582,7 +3582,7 @@ button.sd-row{cursor:pointer;align-items:center}
     const own=pcStampOf({badge:badgeOf(e),line:T.line,mode:T.mode,color:T.color,full:gold});
     const st=T.stops.find(s=>s.images && s.images.length);
     return {kicker, title:walk ? nameOf(T) : nameOf(T)+tr(" mot ")+dest(T), stats, stamps:[own,...pcRecent(T.group).slice(0,4).map(o=>o.s)],
-      city:T.city, url:location.origin+location.pathname+"#"+T.id, tour:T.id, img:(st && st.images[0].src) || e.img || ""};
+      city:T.city, url:T.round?location.origin+location.pathname+"#"+T.id:location.origin+"/t/"+T.id, tour:T.id, img:(st && st.images[0].src) || e.img || ""};
   }
   // ikonerna ur spriten blir små SVG-bilder som kan ritas på canvas
   function pcIcon(name,color){

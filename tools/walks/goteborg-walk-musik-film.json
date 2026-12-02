@@ -350,6 +350,95 @@
    "src": [
     "https://www.goteborg.com/guider/en-guide-till-hakans-goteborg"
    ]
+  },
+  {
+   "id": "gothia-towers",
+   "lat": 57.6972,
+   "lon": 11.98828,
+   "r": 60,
+   "text": "Till vänster reser sig Gothia Towers, ett av Europas största hotell, med omkring 1 200 rum. Hotellet ligger i tre torn, och det högsta är hundra meter högt.",
+   "text_en": "On your left rise the Gothia Towers, one of Europe's largest hotels, with around 1,200 rooms. The hotel fills three towers, the tallest of them a hundred metres high.",
+   "src": [
+    "Gothia Towers"
+   ]
+  },
+  {
+   "id": "johannebergs-landeri",
+   "lat": 57.69647,
+   "lon": 11.98658,
+   "r": 60,
+   "text": "Till vänster, uppe på slänten, ligger Johannebergs landeri från slutet av 1700-talet. Det har gett namn åt hela stadsdelen Johanneberg. På gräset nedanför står skulpturen Diskussion, tre skolflickor böjda över en bok.",
+   "text_en": "On your left, up the slope, is Johanneberg's landeri, a country house from the late 1700s that gave its name to the whole Johanneberg district. On the grass below stands the sculpture Discussion: three schoolgirls bent over a book.",
+   "src": [
+    "Johannebergs landeri",
+    "Diskussion (skulptur)"
+   ]
+  },
+  {
+   "id": "sodra-vagen",
+   "lat": 57.69765,
+   "lon": 11.98327,
+   "r": 60,
+   "text": "Här går du på Södra vägen. Förr var det här landsvägen söderut ut ur staden, och den hette helt enkelt Landsvägen. Namnet Södra vägen fick gatan först 1882.",
+   "text_en": "You are walking along Södra vägen, the Southern Road. This was once the country road heading south out of town, and it was simply called Landsvägen, the Highway. It only got its present name in 1882.",
+   "src": [
+    "Södra Vägen"
+   ]
+  },
+  {
+   "id": "universitetet",
+   "lat": 57.69824,
+   "lon": 11.97122,
+   "r": 60,
+   "text": "Till höger, på andra sidan parken, ligger Göteborgs universitets huvudbyggnad, invigd 1907. Köpmannen Oscar Ekman erbjöd sig att bekosta bygget. Bottenvåningen är av grå bohusgranit, resten av rödbrunt tegel.",
+   "text_en": "On your right, across the park, is the main building of the University of Gothenburg, opened in 1907. The merchant Oscar Ekman offered to pay for the whole thing. The ground floor is grey Bohuslän granite; the rest is red-brown brick.",
+   "src": [
+    "Universitetsbyggnaden i Vasaparken, Göteborg"
+   ]
+  },
+  {
+   "id": "tomtehuset",
+   "lat": 57.69762,
+   "lon": 11.96522,
+   "r": 60,
+   "text": "Till vänster, i hörnet, ligger Tomtehuset från 1890. Titta upp mot väggmålningarna: tomtar som arbetar som arkitekt, boktryckare och fotograf, yrken hos husets första invånare. Övervåningen var från början en fotoateljé.",
+   "text_en": "On the corner to your left is the Gnome House from 1890. Look up at the murals: gnomes at work as an architect, a printer and a photographer – the trades of the house's first residents. The top floor was originally a photo studio.",
+   "src": [
+    "Tomtehuset"
+   ]
+  },
+  {
+   "id": "haga-kyrkogata-28",
+   "lat": 57.6965,
+   "lon": 11.96295,
+   "r": 60,
+   "text": "Till vänster ligger Haga Kyrkogata 26–28, ett jugendhus från 1903 med tinnar och torn, ritat av Hjalmar Cornilsen. Huset har röstats fram som ett av Göteborgs vackraste.",
+   "text_en": "On your left is Haga Kyrkogata 26–28, an Art Nouveau building from 1903 with turrets and a tower, designed by Hjalmar Cornilsen. It has been voted one of the most beautiful buildings in Gothenburg.",
+   "src": [
+    "Haga Kyrkogata 28"
+   ]
+  },
+  {
+   "id": "skansen-kronan",
+   "lat": 57.69749,
+   "lon": 11.95495,
+   "r": 60,
+   "text": "Till vänster, uppe på Risåsberget, ser du Skansen Kronan med sin förgyllda krona. Försvarstornet byggdes i slutet av 1600-talet för att skydda staden söderifrån. Det är 33 meter högt.",
+   "text_en": "To your left, up on Risåsberget, you can see Skansen Kronan with its gilded crown. The defensive tower was built in the late 1600s to guard the city from the south. It is 33 metres tall.",
+   "src": [
+    "Skansen Kronan"
+   ]
+  },
+  {
+   "id": "landsvagsgatan",
+   "lat": 57.69784,
+   "lon": 11.95258,
+   "r": 60,
+   "text": "Här går du på Landsvägsgatan, en av Hagas allra äldsta gator. Den hette först Tullgatan. Vid Järntorget stod en tullbom, och bönderna fick betala tull för att sälja sina varor i Haga och Masthugget.",
+   "text_en": "You are on Landsvägsgatan, one of the very oldest streets in Haga. It was first called Tullgatan, Toll Street: a toll barrier stood at Järntorget, and farmers had to pay duty to sell their goods in Haga and Masthugget.",
+   "src": [
+    "Landsvägsgatan"
+   ]
   }
  ]
 }

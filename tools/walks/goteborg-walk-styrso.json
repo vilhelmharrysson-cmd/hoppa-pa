@@ -387,6 +387,85 @@
    "src": [
     "Styrsö"
    ]
+  },
+  {
+   "id": "labyrinter",
+   "lat": 57.61792,
+   "lon": 11.77902,
+   "r": 60,
+   "text": "Runt om på Styrsö finns några stenlabyrinter, så kallade trojeborgar, med stenar lagda i slingrande mönster. Längs kusten ligger många labyrinter vid gamla fiskeplatser. Att gå i dem sades ge god fångst och bra vind.",
+   "text_en": "Scattered around Styrsö are a few stone labyrinths, known as Troy towns: stones laid out in winding patterns. Along the coast, many labyrinths lie by old fishing grounds, and walking them was said to bring a good catch and a fair wind.",
+   "src": [
+    "Styrsö",
+    "Labyrint (fornminne)"
+   ]
+  },
+  {
+   "id": "tomtningar",
+   "lat": 57.61795,
+   "lon": 11.77501,
+   "r": 60,
+   "text": "Runt omkring dig, ute i öns berg, finns hundratals tomtningar. Det är låga stenvallar, oftast rektangulära, där själva marken var golv. De anses vara rester av enkla kojor som användes vid fiske och fångst.",
+   "text_en": "All around you, out on the island's rocky hills, are hundreds of tomtningar: low stone walls, usually rectangular, where the bare ground served as the floor. They are thought to be the remains of simple huts used for fishing and hunting.",
+   "src": [
+    "Styrsö",
+    "Tomtning"
+   ]
+  },
+  {
+   "id": "gnejs",
+   "lat": 57.611,
+   "lon": 11.78768,
+   "r": 60,
+   "text": "Här går du uppåt mot öns högsta punkt, över hällar av grå gnejs, den vanligaste bergarten i den här skärgården. Inlandsisen slipade berget slätt, och sedan isen smälte har ön sakta lyft sig ur havet.",
+   "text_en": "Here you are climbing towards the island's highest point, over slabs of grey gneiss, the most common rock in this archipelago. The ice sheet ground the rock smooth, and since the ice melted the island has slowly risen out of the sea.",
+   "src": [
+    "https://resource.sgu.se/dokument/publikation/aa/aa195beskrivning/aa195-beskrivning.pdf"
+   ]
+  },
+  {
+   "id": "ensmarke",
+   "lat": 57.60976,
+   "lon": 11.78888,
+   "r": 60,
+   "text": "Här, på väg ner från Stora Rös: höjden du just lämnat är också ett sjömärke. Fartyg som kommer söderifrån in mot Göteborg styr på en linje mellan Matskär och Stora Rös.",
+   "text_en": "Here, on the way down from Stora Rös: the hilltop you have just left is also a navigation mark. Ships approaching Gothenburg from the south steer along a line from Matskär to Stora Rös.",
+   "src": [
+    "https://www.sjofartsverket.se/en/services/pilotage/pilot-area-gothenburg/nautical-information/"
+   ]
+  },
+  {
+   "id": "donso-kyrka",
+   "lat": 57.60786,
+   "lon": 11.79353,
+   "r": 60,
+   "text": "Rakt fram, över sundet på Donsö, skymtar du kanske Donsö kyrkas smala kopparspira. Kyrkan började som ett gravkapell 1932. När den byggdes om 1955 höjdes tornet från sju till arton meter.",
+   "text_en": "Straight ahead, across the sound on Donsö, you may glimpse the slender copper spire of Donsö church. It began as a funeral chapel in 1932, and when it was rebuilt as a church in 1955 the tower was raised from seven to eighteen metres.",
+   "src": [
+    "Donsö kyrka"
+   ]
+  },
+  {
+   "id": "ambulansbat",
+   "lat": 57.60935,
+   "lon": 11.79245,
+   "r": 60,
+   "text": "Här på ön finns inga privatbilar, och ingen vanlig ambulans kan köra ut hit. I slutet av 2015 fick södra skärgården i stället en snabb ambulanskatamaran, stationerad på Donsö, med en hel ambulans parkerad på däck.",
+   "text_en": "There are no private cars on the island, and no ordinary ambulance can drive out here. Instead, at the end of 2015 the southern archipelago got a fast ambulance catamaran, based on Donsö, with a whole ambulance parked on its deck.",
+   "src": [
+    "M/V Rescuer"
+   ]
+  },
+  {
+   "id": "karholmen",
+   "lat": 57.60594,
+   "lon": 11.78996,
+   "r": 60,
+   "text": "Längre söderut, åt det håll du går, ligger lilla Kårholmen. År 1933 hyrde tjugo fattiga arbetare en motorbåt och fick ta ön i besittning. De byggde stugor av begagnat virke, och i dag står där ett åttiotal sommarstugor.",
+   "text_en": "Further south, in the direction you are walking, lies little Kårholmen. In 1933 twenty poor workers hired a motorboat and were allowed to take over the island. They built cabins from second-hand timber, and today it holds some eighty summer cottages.",
+   "src": [
+    "Kårholmen"
+   ]
   }
  ]
 }

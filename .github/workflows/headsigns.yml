@@ -25,5 +25,5 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add tools/headsigns.json tools/headsigns_raw.json public/data/index.json public/data/tours
           git commit -m "Skyltar ($(date -u +%Y-%m-%d))" || exit 0
-          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((i*15)); done
+          for i in 1 2 3 4; do git pull --rebase --autostash && git push && exit 0; sleep $((i*15)); done
           exit 1

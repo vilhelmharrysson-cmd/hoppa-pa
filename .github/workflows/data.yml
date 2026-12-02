@@ -106,5 +106,5 @@ jobs:
             echo "Inga ändringar i linjerna."
           else
             git commit -m "Uppdatera linjer från GTFS ($(date -u +%Y-%m-%d))"
-            for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((i*15)); done; exit 1
+            for i in 1 2 3 4; do git pull --rebase --autostash && git push && exit 0; sleep $((i*15)); done; exit 1
           fi

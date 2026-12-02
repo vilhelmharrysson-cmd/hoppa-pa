@@ -27,4 +27,4 @@ jobs:
           git add tools/research
           git commit -m "Faktainsamling från Wikipedia ($(date -u +%Y-%m-%d))" || exit 0
           git pull --rebase
-          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((i*15)); done; exit 1
+          for i in 1 2 3 4; do git pull --rebase --autostash && git push && exit 0; sleep $((i*15)); done; exit 1

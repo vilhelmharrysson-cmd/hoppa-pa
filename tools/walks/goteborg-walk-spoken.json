@@ -302,5 +302,74 @@
     }
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "ostindiska-huset",
+   "lat": 57.70639,
+   "lon": 11.96333,
+   "r": 60,
+   "text": "Till vänster ligger Ostindiska huset, i dag stadsmuseum. Det byggdes på tomter som stod svartbrända efter den stora branden 1746, och blev klart först 1762.",
+   "text_en": "On your left is the East India House, now the city museum. It was built on plots left charred and empty by the great fire of 1746, and was not finished until 1762.",
+   "src": [
+    "Ostindiska huset"
+   ]
+  },
+  {
+   "id": "sjotrollen",
+   "lat": 57.70198,
+   "lon": 11.96691,
+   "r": 60,
+   "text": "Till höger, uppe på Floras kulle, står en fontän från 1919. En naken flicka står på en pelare, och runt karet lurar tre sjötroll. Fontänen kallas också Skogsråfontänen.",
+   "text_en": "Up on Flora's Hill to your right stands a fountain from 1919. A naked girl stands on a pillar while three sea trolls lurk around the basin. It is also called the Skogsrå Fountain, after the forest spirit of folklore.",
+   "src": [
+    "Flickan och sjötrollen"
+   ]
+  },
+  {
+   "id": "kungsparken",
+   "lat": 57.70035,
+   "lon": 11.96765,
+   "r": 60,
+   "text": "Här i Kungsparkens mörker möttes på 1940- och 50-talen stadens homosexuella män, i en tid när kärleken ofta måste hållas hemlig. Parken anlades där stadens befästningar en gång låg.",
+   "text_en": "Here in the darkness of Kungsparken, in the 1940s and '50s, the city's gay men used to meet – at a time when love often had to be kept secret. The park was laid out where the city's fortifications once stood.",
+   "src": [
+    "Kungsparken, Göteborg"
+   ]
+  },
+  {
+   "id": "wallenberg",
+   "lat": 57.69839,
+   "lon": 11.96163,
+   "r": 60,
+   "text": "Till vänster står ett minnesmärke över Raoul Wallenberg. Framför hans ungdomsporträtt sover två pojkar. Kofi Annan invigde det 2007. Vad som till sist hände Wallenberg i sovjetisk fångenskap har aldrig klarlagts.",
+   "text_en": "On your left is a memorial to Raoul Wallenberg. In front of his portrait as a young man, two boys lie asleep. Kofi Annan unveiled it in 2007. What finally became of Wallenberg in Soviet captivity has never been established.",
+   "src": [
+    "Minnesmärke – Raoul Wallenberg",
+    "Raoul Wallenberg"
+   ]
+  },
+  {
+   "id": "hagaskolan",
+   "lat": 57.69859,
+   "lon": 11.95862,
+   "r": 60,
+   "text": "Till höger ligger Hagaskolan, en av stadens äldsta folkskolor. År 1857 gick knappt hälften av stadens barn i skolan. Vid skolgården låg sopphuset, där fattiga barn fick gratis mat.",
+   "text_en": "On your right is Hagaskolan, one of the city's oldest elementary schools. In 1857, fewer than half the city's children went to school at all. By the schoolyard stood the soup house, where poor children were fed for free.",
+   "src": [
+    "Hagaskolan, Göteborg"
+   ]
+  },
+  {
+   "id": "korsettfabriken",
+   "lat": 57.69539,
+   "lon": 11.95638,
+   "r": 60,
+   "text": "Titta upp mot tegelhuset till höger, Korsettfabriken från 1898. Den översta våningen har inga fönster alls. Där satt kvinnorna och sydde korsetter, i ljus som bara föll in genom taket.",
+   "text_en": "Look up at the brick building on your right, the Corset Factory from 1898. Its top floor has no windows at all. That is where the women sat sewing corsets, in light that fell only through the roof.",
+   "src": [
+    "Göteborgs Korsettfabrik"
+   ]
+  }
  ]
 }

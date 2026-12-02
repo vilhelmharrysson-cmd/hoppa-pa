@@ -328,5 +328,84 @@
     "t_en": "Back at the fountain! Do you remember how many women it had?"
    }
   }
+ ],
+ "looks": [
+  {
+   "id": "majoren",
+   "lat": 57.69919,
+   "lon": 11.95708,
+   "r": 60,
+   "text": "Till höger ligger kvarteret Majoren. Stenhuset stod klart 1899 som bostäder för arbetare, ritat av Hans Hedlund. Lägg märke till den detaljrika fasaden, ovanligt påkostad för ett arbetarhus.",
+   "text_en": "On your right is the Majoren block. This stone building was finished in 1899 as housing for workers, designed by Hans Hedlund. Notice the richly detailed façade – unusually lavish for working-class homes.",
+   "src": [
+    "Kvarteret Majoren"
+   ]
+  },
+  {
+   "id": "juteskramman",
+   "lat": 57.69675,
+   "lon": 11.95656,
+   "r": 60,
+   "text": "Rakt fram reser sig Risåsberget. Redan 1639 började man bygga en skans med jordvallar här uppe, långt före tornet. Den fick ett kaxigt namn: Juteskrämman. Den skulle skrämma juten, alltså danskarna.",
+   "text_en": "Ahead of you rises Risåsberget. Work on an earthwork fort up here began as early as 1639, long before the tower. It had a cheeky name: Juteskrämman, the Jute-scarer – meant to frighten the Jutes, in other words the Danes.",
+   "src": [
+    "Skansen Kronan"
+   ]
+  },
+  {
+   "id": "korsettfabriken",
+   "lat": 57.69539,
+   "lon": 11.95638,
+   "r": 60,
+   "text": "Till vänster står Korsettfabriken från 1898, i mönstrat rött och gult tegel. Här sydde mest kvinnor korsetter ända till 1960. Översta våningen saknar fönster. Sysalen fick sitt ljus genom taket.",
+   "text_en": "On your left is the Corset Factory from 1898, in patterned red and yellow brick. Mostly women worked here, sewing corsets until 1960. The top floor has no windows at all: the sewing room was lit from the roof.",
+   "src": [
+    "Göteborgs Korsettfabrik"
+   ]
+  },
+  {
+   "id": "nyckelhalshuset",
+   "lat": 57.695,
+   "lon": 11.95396,
+   "r": 60,
+   "text": "Till vänster, i hörnet, ser du en port formad som ett nyckelhål. På huset sitter en skylt som påstår att det spökar här, en lång man utan huvud. Skylten sattes upp som ett konstprojekt, men har blivit kvar.",
+   "text_en": "On the corner to your left is a doorway shaped like a keyhole. A plaque on the house claims it is haunted by a tall man with no head. The sign went up as an art project – and never came down.",
+   "src": [
+    "https://www.atlasobscura.com/places/keyhole-house-ghost-plaque"
+   ]
+  },
+  {
+   "id": "olivedalsgatan",
+   "lat": 57.69198,
+   "lon": 11.95259,
+   "r": 60,
+   "text": "Här korsar du Olivedalsgatan. Den har fått namn efter en försvunnen egendom, Olivedal, som troligen döptes efter Olivia Melin, dotter till ägaren Olof Melin.",
+   "text_en": "Here you cross Olivedalsgatan. It is named after a long-gone estate, Olivedal, which was most likely named after Olivia Melin, the daughter of its owner, Olof Melin.",
+   "src": [
+    "Olivedalsgatan"
+   ]
+  },
+  {
+   "id": "villa-ideborg",
+   "lat": 57.69597,
+   "lon": 11.95205,
+   "r": 60,
+   "text": "Till höger, på Linnégatan 32, ligger Villa Ideborg från 1898. Det är gatans enda trähus, byggt av kraftigt kärnvirke mitt bland alla stenhus.",
+   "text_en": "On your right, at Linnégatan 32, is Villa Ideborg from 1898 – the only wooden house on the whole street, built of sturdy heartwood among all the stone.",
+   "src": [
+    "Linnégatan, Göteborg"
+   ]
+  },
+  {
+   "id": "elektrotekniska",
+   "lat": 57.69806,
+   "lon": 11.95175,
+   "r": 60,
+   "text": "Här, på Linnégatan 14, ligger Elektrotekniska byrån, en lampbutik som funnits på samma adress sedan 1925. Här säljs fortfarande fotogenlampor och reservdelar.",
+   "text_en": "Here at Linnégatan 14 is Elektrotekniska byrån, a lamp shop that has been at the same address since 1925. It still sells oil lamps and spare parts.",
+   "src": [
+    "https://www.goteborg.com/en/places/elektrotekniska-byran"
+   ]
+  }
  ]
 }

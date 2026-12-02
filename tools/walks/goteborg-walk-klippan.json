@@ -370,5 +370,51 @@
     }
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "auktionsverket",
+   "lat": 57.6893,
+   "lon": 11.9045,
+   "r": 60,
+   "text": "Till vänster har Göteborgs Auktionsverk sina lokaler sedan 2022. Det grundades redan 1681 och är världens näst äldsta auktionsverk som fortfarande är i drift.",
+   "text_en": "On your left is Göteborgs Auktionsverk, here since 2022. It was founded back in 1681 and is the world's second-oldest auction house still in business.",
+   "src": [
+    "Göteborgs Auktionsverk"
+   ]
+  },
+  {
+   "id": "lindbergska-strandvagen",
+   "lat": 57.6867,
+   "lon": 11.89657,
+   "r": 60,
+   "text": "Stigen du går på längs vattnet heter Lindbergska strandvägen. Den anlades 1933 och bekostades av donatorn Charles Felix Lindberg, för 35 000 kronor.",
+   "text_en": "The waterside path you are walking on is called Lindbergska strandvägen. It was laid out in 1933, paid for by the benefactor Charles Felix Lindberg at a cost of 35,000 kronor.",
+   "src": [
+    "Röda sten"
+   ]
+  },
+  {
+   "id": "flygstationen",
+   "lat": 57.68494,
+   "lon": 11.89224,
+   "r": 60,
+   "text": "Till vänster heter gatorna Flygare Netzlers väg och Flygare Tåhlins väg. Här på Nya Varvet låg från 1916 en flygstation för sjöflygplan, med tälthangar och en slip ner i hamnen.",
+   "text_en": "The streets on your left are named after two aviators, Netzler and Tåhlin. From 1916 Nya Varvet had a seaplane station here, with a tent hangar and a slipway down into the harbour.",
+   "src": [
+    "Nya Varvet"
+   ]
+  },
+  {
+   "id": "eskadern",
+   "lat": 57.68524,
+   "lon": 11.88571,
+   "r": 60,
+   "text": "Platsen här heter Göteborgseskaderns plats. År 1699 fick tre experter leta hamn åt flottans eskader på västkusten. Två av dem, Otto Siöstierna och skeppsbyggaren Charles Sheldon, har fått gator här.",
+   "text_en": "This spot is called Göteborgseskaderns plats, after the navy's west coast squadron. In 1699 three experts were sent to find it a harbour. Two of them, Otto Siöstierna and shipbuilder Charles Sheldon, have streets named after them here.",
+   "src": [
+    "Nya Varvet"
+   ]
+  }
  ]
 }

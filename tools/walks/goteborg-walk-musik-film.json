@@ -303,5 +303,53 @@
     }
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "opalen",
+   "lat": 57.70172,
+   "lon": 11.98529,
+   "r": 60,
+   "text": "Till höger ligger hotell Opalen. Natten till den 4 januari 1968 slog Jimi Hendrix sönder sitt hotellrum här. Polisen kom och grep honom, och han dömdes sedan för skadegörelsen.",
+   "text_en": "On your right is the Hotel Opalen. In the early hours of 4 January 1968, Jimi Hendrix smashed up his room here. The police came and arrested him, and he was later convicted for the damage.",
+   "src": [
+    "https://jimihendrix.com/encyclopedia-tag/gothenburg",
+    "https://ultimateclassicrock.com/jimi-hendrix-arrested-sweden/"
+   ]
+  },
+  {
+   "id": "lorensbergsteatern",
+   "lat": 57.69797,
+   "lon": 11.98042,
+   "r": 60,
+   "text": "Till höger ligger Lorensbergsteatern från 1916. Mellan 1934 och 1987 var den biograf, och 1966 jagade polisen Clark Olofsson mellan bänkraderna. I samma park låg Cirkus, där Beatles spelade i oktober 1963.",
+   "text_en": "On your right is the Lorensberg Theatre from 1916. From 1934 to 1987 it was a cinema, and in 1966 police hunted the fugitive Clark Olofsson between its rows of seats. The Beatles played at Cirkus, in the same park, in October 1963.",
+   "src": [
+    "Lorensbergsteatern",
+    "https://beatlesbible.com/1963/10/27/live-cirkus-gothenburg-sweden"
+   ]
+  },
+  {
+   "id": "vasaparken",
+   "lat": 57.69772,
+   "lon": 11.97392,
+   "r": 60,
+   "text": "Till höger ligger Vasaparken, som Nationalteatern nämner i låten Bängen trålar. Förr låg här ett slumkvarter, Skojarbacken, där det bodde bluffmakare, lönnkrögare och spågummor.",
+   "text_en": "On your right is Vasaparken, which Nationalteatern mention in their song Bängen trålar. A slum once stood here, known as Skojarbacken, home to swindlers, bootleggers and fortune-tellers.",
+   "src": [
+    "Vasaparken, Göteborg"
+   ]
+  },
+  {
+   "id": "chinatown",
+   "lat": 57.69815,
+   "lon": 11.96728,
+   "r": 60,
+   "text": "Nu är du mitt i Vasastan, med stenhus byggda för den välbärgade medelklassen. Håkan Hellström sjunger att Vasastan är som Chinatown, i låten Magiskt men tragiskt från år 2000.",
+   "text_en": "You are now in the heart of Vasastan, with stone houses built for the well-off middle classes. In his 2000 song Magiskt men tragiskt, Håkan Hellström sings that Vasastan is like Chinatown.",
+   "src": [
+    "https://www.goteborg.com/guider/en-guide-till-hakans-goteborg"
+   ]
+  }
  ]
 }

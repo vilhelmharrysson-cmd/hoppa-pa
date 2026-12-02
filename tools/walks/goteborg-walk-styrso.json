@@ -331,5 +331,62 @@
     "Göteborg|Styrsö Bratten (tools/more.json)"
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "arbores",
+   "lat": 57.61671,
+   "lon": 11.78711,
+   "r": 60,
+   "text": "Skogen runt dig heter Arbores. Länge trodde man att ingen skog kunde slå rot på öns kala berg. Men sällskapet Arbores, bildat på 1880-talet, lät skolbarn plantera tall, björk och ask.",
+   "text_en": "The woods around you are called Arbores. For a long time people believed no forest could take root on the island's bare rock. But the Arbores society, founded in the 1880s, had schoolchildren plant pine, birch and ash.",
+   "src": [
+    "https://filer.hembygd.se/styrso/uploads/files/2021/07/05/Arbores_skog_2_1_1626356989.388.pdf"
+   ]
+  },
+  {
+   "id": "tangen-hus",
+   "lat": 57.61849,
+   "lon": 11.77138,
+   "r": 60,
+   "text": "Rakt fram börjar Tången, öns gamla fiskeläge. Här byggdes husen tätt intill varandra, längs smala och slingrande gator. Förr var Tången nästan en egen by, skild från resten av ön.",
+   "text_en": "Ahead lies Tången, the island's old fishing village. The houses here were built close together along narrow, winding lanes. Tången used to be almost a village of its own, apart from the rest of the island.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Styrsö"
+   ]
+  },
+  {
+   "id": "prastelyckan",
+   "lat": 57.61572,
+   "lon": 11.78525,
+   "r": 60,
+   "text": "Vägen här heter Prästelyckan. En lycka är ett gammalt ord för en inhägnad bit mark, en åker eller en äng. Namnet minns alltså prästens mark, här en bit från kyrkan.",
+   "text_en": "This lane is called Prästelyckan. A lycka is an old word for a fenced-in plot, a field or a meadow – so the name remembers the priest's land, not far from the church.",
+   "src": [
+    "Styrsö kyrka"
+   ]
+  },
+  {
+   "id": "personstigar",
+   "lat": 57.6134,
+   "lon": 11.7871,
+   "r": 60,
+   "text": "Här korsar du Sigrid Engströms backe, och strax efter kommer Kalle Svensas stig. På Styrsö bär många stigar och backar namn efter människor, som Långes gata och Svea Lunds stig.",
+   "text_en": "Here you cross Sigrid Engström's Hill, and just after comes Kalle Svensa's Path. On Styrsö, many paths and slopes are named after people – like Långe's Street and Svea Lund's Path.",
+   "src": [
+    "Styrsö"
+   ]
+  },
+  {
+   "id": "simhallen",
+   "lat": 57.6076,
+   "lon": 11.78967,
+   "r": 60,
+   "text": "Till höger ligger Styrsö simhall, ett inomhusbad mitt på en ö där det inte finns några privata bilar. Stigen du går på heter Svea Lunds stig.",
+   "text_en": "On your right is Styrsö's indoor swimming pool – on an island with no private cars at all. The path you are walking along is Svea Lund's Path.",
+   "src": [
+    "Styrsö"
+   ]
+  }
  ]
 }

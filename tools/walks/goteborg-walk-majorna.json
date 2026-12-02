@@ -416,5 +416,96 @@
     "Ankarsmedjan"
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "sjomanskyrkan",
+   "lat": 57.69955,
+   "lon": 11.93439,
+   "r": 60,
+   "text": "Till höger ligger Sjömanskyrkan. Huset byggdes 1954 som fritidshem för sjömän, betalt med en donation. Själva sjömanskyrkan började redan 1875, i en lokal vid Järntorget.",
+   "text_en": "On your right is the Seamen's Church. The building went up in 1954 as a recreation home for sailors, paid for by a donation. The seamen's mission itself began back in 1875, in rooms by Järntorget.",
+   "src": [
+    "Sjömanskyrkan i Göteborg"
+   ]
+  },
+  {
+   "id": "sjofolkets-gator",
+   "lat": 57.6979,
+   "lon": 11.92817,
+   "r": 60,
+   "text": "Här korsar du Kaptensgatan och Skeppsgossegatan. Runt omkring ligger också Styrmansgatan, Lotsgatan och Kommendörsgatan. I det gamla sjöfartskvarteret bär gatorna sjöfolkets titlar.",
+   "text_en": "Here you cross Captain Street and Ship's Boy Street. Nearby are Mate Street, Pilot Street and Commander Street too. In this old seafaring district, the streets carry the titles of the men at sea.",
+   "src": [
+    "Majorna"
+   ]
+  },
+  {
+   "id": "bergslagsurnan",
+   "lat": 57.69583,
+   "lon": 11.9241,
+   "r": 60,
+   "text": "Till vänster, på John E Olsons plats, står Bergslagsurnan av Eric Grate. Reliefen berättar om järnet, från gruvan till masugnen. Urnan göts i elva exemplar, och en av dem visades i Paris 1925.",
+   "text_en": "On your left, on John E Olsons plats, is the Bergslagen Urn by Eric Grate. Its reliefs tell the story of iron, from the mine to the blast furnace. Eleven were cast, and one was shown in Paris in 1925.",
+   "src": [
+    "Bergslagsurnan"
+   ]
+  },
+  {
+   "id": "chapmans-torg",
+   "lat": 57.69408,
+   "lon": 11.91945,
+   "r": 60,
+   "text": "Till vänster ligger Chapmans torg. Det fick sitt namn 1939, efter sjökaptenen Charles Chapman som var verksam här i Majorna på 1700-talet. I dag ligger biblioteket och en teater vid torget.",
+   "text_en": "On your left is Chapmans torg. It was named in 1939 after the sea captain Charles Chapman, who was active here in Majorna in the 1700s. Today the square has the local library and a theatre.",
+   "src": [
+    "Chapmans torg"
+   ]
+  },
+  {
+   "id": "taubehuset",
+   "lat": 57.69501,
+   "lon": 11.91738,
+   "r": 60,
+   "text": "Till höger, uppe på berget, ligger Taubehuset, byggt 1796 av Kustens varv. Evert Taubes familj bodde här från 1906. När huset hotades av rivning tog Taube strid för det, och 1967 flyttades det i stället.",
+   "text_en": "Up on the hill to your right is the Taube House, built in 1796 by the Kusten shipyard. Evert Taube's family lived here from 1906. When it was threatened with demolition, Taube fought for it, and in 1967 it was moved instead.",
+   "src": [
+    "Taubehuset"
+   ]
+  },
+  {
+   "id": "majnabbe",
+   "lat": 57.69274,
+   "lon": 11.91349,
+   "r": 60,
+   "text": "Till höger ligger Majnabbe. En nabbe är en udde som sticker ut i älven. Här startade 1821 ett väveri för segelduk med ett hundratal vävare, och på ängen intill blektes väven.",
+   "text_en": "On your right is Majnabbe. A nabbe is a point jutting out into the river. In 1821 a sailcloth mill opened here with around a hundred weavers, and the cloth was bleached on the meadow next to it.",
+   "src": [
+    "Majnabbe"
+   ]
+  },
+  {
+   "id": "auktionsverket",
+   "lat": 57.6893,
+   "lon": 11.9045,
+   "r": 60,
+   "text": "Till höger har Göteborgs Auktionsverk sina lokaler sedan 2022. Det grundades redan 1681 och är världens näst äldsta auktionsverk som fortfarande är i drift.",
+   "text_en": "On your right is Göteborgs Auktionsverk, here since 2022. It was founded back in 1681 and is the world's second-oldest auction house still in business.",
+   "src": [
+    "Göteborgs Auktionsverk"
+   ]
+  },
+  {
+   "id": "lorents-gata",
+   "lat": 57.68868,
+   "lon": 11.90777,
+   "r": 60,
+   "text": "Här korsar du A R Lorents gata. Abraham Robert Lorent startade både porterbryggeriet och ett sockerbruk här vid Klippan. Efter hans död köpte en ung skotte, David Carnegie, alltihop på auktion.",
+   "text_en": "Here you cross A R Lorents gata. Abraham Robert Lorent founded both the porter brewery and a sugar works here at Klippan. After his death, a young Scot named David Carnegie bought the lot at auction.",
+   "src": [
+    "D. Carnegie & Co",
+    "David Carnegie den yngre"
+   ]
+  }
  ]
 }

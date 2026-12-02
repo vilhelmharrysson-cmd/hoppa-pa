@@ -1944,7 +1944,8 @@
   // ---- Dela turen (länk och QR-kod) ---------------------------------------------------
   function loadScript(src){ return new Promise((res,rej)=>{ const sc=document.createElement("script"); sc.src=src; sc.onload=res; sc.onerror=rej; document.head.appendChild(sc); }); }
   $("shareBtn").addEventListener("click",async()=>{
-    const url=location.origin+location.pathname+"#"+T.id;
+    // vanliga turer har en egen delningssida (public/t/<id>.html) med bild och förhandsvisning
+    const url=T.round?location.origin+location.pathname+"#"+T.id:location.origin+"/t/"+T.id;
     const title=tr("Hoppa på: ")+nameOf(T)+tr(" mot ")+dest(T);
     $("shareText").textContent=title+tr(" – en guidad tur med ")+guided.length+tr(" berättelser.");
     $("shareUrl").value=url;

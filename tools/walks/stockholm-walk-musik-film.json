@@ -304,5 +304,107 @@
     }
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "soderbio",
+   "lat": 59.31148,
+   "lon": 18.0747,
+   "r": 60,
+   "text": "Till vänster, på Götgatan 73, låg biografen Söderbio. När den invigdes 1942 med filmen Snapphanar kom stjärnan Edvard Persson själv till premiären. Sedan 1985 spelar Boulevardteatern i den gamla salongen.",
+   "text_en": "On your left, at Götgatan 73, was the Söderbio cinema. When it opened in 1942 with the film Snapphanar, the star Edvard Persson came to the premiere in person. Since 1985 the Boulevard Theatre has used the old auditorium.",
+   "src": [
+    "Söderbio"
+   ]
+  },
+  {
+   "id": "pelikan",
+   "lat": 59.31062,
+   "lon": 18.07641,
+   "r": 60,
+   "text": "Här, på Blekingegatan 40, ligger ölhallen Pelikan i ett jugendhus från 1904. Arkitekten var Sam Kjellberg, samma som ritade Kvarnen. Namnet är ännu äldre: en krog som hette Pelikan fanns i Gamla stan redan 1664.",
+   "text_en": "Here, at Blekingegatan 40, is the Pelikan beer hall, in an Art Nouveau building from 1904 by Sam Kjellberg, the same architect who designed Kvarnen. The name is older still: a tavern called Pelikan existed in Gamla stan as early as 1664.",
+   "src": [
+    "Restaurang Pelikan"
+   ]
+  },
+  {
+   "id": "nytorget",
+   "lat": 59.31265,
+   "lon": 18.0815,
+   "r": 60,
+   "text": "Till höger ligger Nytorget. Torget spelar en huvudroll i Per Anders Fogelströms romaner om Stockholm, som börjar med Mina drömmars stad. På östra sidan står fortfarande gamla arbetarbostäder i trä.",
+   "text_en": "On your right is Nytorget. The square plays a central part in Per Anders Fogelström's novels about Stockholm, starting with City of My Dreams. Old wooden workers' houses still line its east side.",
+   "src": [
+    "Nytorget, Stockholm"
+   ]
+  },
+  {
+   "id": "folkungakyrkan",
+   "lat": 59.31472,
+   "lon": 18.08056,
+   "r": 60,
+   "text": "Till höger ligger Folkungakyrkan, byggd 1877 till 1878 för en baptistförsamling och länge kallad Salemkyrkan. Runt år 1900 hade söndagsskolan här upp till tusen barn.",
+   "text_en": "On your right is Folkungakyrkan, built in 1877–1878 for a Baptist congregation and long known as the Salem Church. Around 1900 its Sunday school had up to a thousand children.",
+   "src": [
+    "Folkungakyrkan"
+   ]
+  },
+  {
+   "id": "katarina-kyrka",
+   "lat": 59.31694,
+   "lon": 18.07806,
+   "r": 60,
+   "text": "Till vänster ligger Katarina kyrka. En natt i maj 1990 brann den, och på morgonen stod nästan bara ytterväggarna kvar. En nyinstallerad orgel och predikstolen gick förlorade. Kyrkan återinvigdes 1995.",
+   "text_en": "On your left is Katarina Church. One night in May 1990 it caught fire, and by morning little more than the outer walls was left. A newly installed organ and the pulpit were lost. The church was reconsecrated in 1995.",
+   "src": [
+    "Katarinabranden 1990",
+    "Katarina kyrka"
+   ]
+  },
+  {
+   "id": "sodra-teatern",
+   "lat": 59.3183,
+   "lon": 18.0742,
+   "r": 60,
+   "text": "Till höger ligger Södra Teatern från 1859, en av Sveriges äldsta bevarade teatrar. När den hotades av rivning 1958 ledde Evert Taube protesterna. Ingmar Bergman filmade scener till Fanny och Alexander här.",
+   "text_en": "On your right is Södra Teatern from 1859, one of Sweden's oldest surviving theatres. When it was threatened with demolition in 1958, Evert Taube led the protests. Ingmar Bergman filmed scenes for Fanny and Alexander here.",
+   "src": [
+    "Södra Teatern"
+   ]
+  },
+  {
+   "id": "bellmanhuset",
+   "lat": 59.31861,
+   "lon": 18.07139,
+   "r": 60,
+   "text": "Till höger, i Urvädersgränd, ligger Bellmanhuset. Carl Michael Bellman bodde här 1770 till 1774, sina mest produktiva år, och skrev de flesta av Fredmans epistlar och sånger i huset.",
+   "text_en": "On your right, in Urvädersgränd, is the Bellman House. Carl Michael Bellman lived here from 1770 to 1774, his most productive years, and wrote most of Fredman's Epistles and Fredman's Songs in this house.",
+   "src": [
+    "Bellmanhuset, Södermalm"
+   ]
+  },
+  {
+   "id": "evert-taubes-grav",
+   "lat": 59.31912,
+   "lon": 18.06718,
+   "r": 60,
+   "text": "Till vänster ligger Maria Magdalena kyrkogård. Här vilar visdiktaren Evert Taube, liksom Bellmans Ulla Winblad, i verkligheten Maria Kristina Kiellström.",
+   "text_en": "On your left is Maria Magdalena churchyard. The songwriter Evert Taube is buried here, and so is Bellman's Ulla Winblad, in real life Maria Kristina Kiellström.",
+   "src": [
+    "Maria Magdalena kyrka, Stockholm"
+   ]
+  },
+  {
+   "id": "gentlemen",
+   "lat": 59.31897,
+   "lon": 18.06428,
+   "r": 60,
+   "text": "Här, på Hornsgatan 29, utspelar sig Klas Östergrens roman Gentlemen från 1980, om bröderna Morgan. Den blev film 2014, regisserad av Mikael Marcimain och med David Dencik som Henry Morgan.",
+   "text_en": "Here, at Hornsgatan 29, is where Klas Östergren's 1980 novel Gentlemen, about the Morgan brothers, is set. It became a film in 2014, directed by Mikael Marcimain, with David Dencik as Henry Morgan.",
+   "src": [
+    "Gentlemen (roman)"
+   ]
+  }
  ]
 }

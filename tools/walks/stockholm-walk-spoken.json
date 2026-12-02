@@ -314,5 +314,119 @@
     }
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "apoteket-korpen",
+   "lat": 59.32567,
+   "lon": 18.06881,
+   "r": 60,
+   "text": "Titta upp. Över hörnet hänger en förgylld korp med en orm slingrad runt en stav. Det är skylten till Apoteket Korpen, grundat 1674. Inne i butiken är inredningen av björk inlagd med gifttecken.",
+   "text_en": "Look up. Above the corner hangs a gilded raven holding a staff with a snake coiled around it. It's the sign of the Korpen pharmacy, founded in 1674. Inside, the birchwood fittings are inlaid with poison symbols.",
+   "src": [
+    "Apoteket Korpen"
+   ]
+  },
+  {
+   "id": "kristina-gyllenstierna",
+   "lat": 59.32614,
+   "lon": 18.07039,
+   "r": 60,
+   "text": "Till höger, på slottets yttre borggård, står Kristina Gyllenstierna på en mur. Hon ledde försvaret av Stockholm mot danskarna 1520. Efter blodbadet grävdes hennes döde make Sten Sture upp och brändes tillsammans med de avrättade.",
+   "text_en": "On your right, in the palace's outer courtyard, Kristina Gyllenstierna stands on a wall. She led the defence of Stockholm against the Danes in 1520. After the Bloodbath, her dead husband Sten Sture was dug up and burned along with the executed.",
+   "src": [
+    "Kristina Gyllenstierna (staty)",
+    "Kristina Gyllenstierna"
+   ]
+  },
+  {
+   "id": "medeltidsmuseet",
+   "lat": 59.32833,
+   "lon": 18.07028,
+   "r": 60,
+   "text": "Här under dig ligger Medeltidsmuseet. När riksdagen skulle bygga ett garage här i slutet av 1970-talet hittade arkeologerna en kyrkogård från 1300-talet, med sju ton skelett från omkring 2 800 människor.",
+   "text_en": "Right beneath you is the Museum of Medieval Stockholm. When parliament planned an underground car park here in the late 1970s, archaeologists found a 14th-century graveyard, with seven tonnes of skeletons from around 2,800 people.",
+   "src": [
+    "Medeltidsmuseet"
+   ]
+  },
+  {
+   "id": "nackstrom",
+   "lat": 59.33042,
+   "lon": 18.07334,
+   "r": 60,
+   "text": "Till höger, där husen står i dag, rann förr Näckström, ett vatten mellan Norrmalm och Blasieholmen. Efter slaget vid Brunkeberg 1471 flydde danskarna över bron här. Den rasade under dem, och många drunknade.",
+   "text_en": "On your right, where the buildings stand today, ran Näckström, a strip of water between Norrmalm and Blasieholmen. After the Battle of Brunkeberg in 1471, the fleeing Danes crossed the bridge here. It collapsed under them, and many drowned.",
+   "src": [
+    "Näckström"
+   ]
+  },
+  {
+   "id": "katthavet",
+   "lat": 59.33278,
+   "lon": 18.07528,
+   "r": 60,
+   "text": "Till vänster ligger Berzelii park. Här fanns förr en stinkande vik som kallades Katthavet. Hit kastades allsköns avfall, och åtskilliga katter dränktes i det gyttjiga vattnet. Viken fylldes igen på 1840-talet.",
+   "text_en": "On your left is Berzelii Park. This used to be a stinking inlet known as Katthavet, the Cat Sea. All kinds of rubbish were dumped here, and many cats were drowned in the muddy water. The inlet was filled in during the 1840s.",
+   "src": [
+    "Packaretorgsviken",
+    "Berzelii park"
+   ]
+  },
+  {
+   "id": "norrmalmstorg",
+   "lat": 59.33345,
+   "lon": 18.07445,
+   "r": 60,
+   "text": "Till vänster, nere vid Norrmalmstorg, tog en rånare gisslan i Kreditbanken i augusti 1973. Under sex dygn i bankvalvet började gisslan ta rånarnas parti. Så föddes ordet Stockholmssyndromet.",
+   "text_en": "To your left, down at Norrmalmstorg, a robber took hostages in the Kreditbanken bank in August 1973. During six days in the vault the hostages came to side with their captors. That's how the term Stockholm syndrome was born.",
+   "src": [
+    "Norrmalmstorgsdramat"
+   ]
+  },
+  {
+   "id": "hoken-och-duvan",
+   "lat": 59.33636,
+   "lon": 18.07242,
+   "r": 60,
+   "text": "Till höger, högt uppe på en granitpelare, slår en hök ner på en duva. Skulptören Torsten Fridh fick idén från en tidningsnotis. Duvan försvarade sig så tappert att höken till slut gav upp och flydde.",
+   "text_en": "On your right, high up on a granite pillar, a hawk swoops down on a dove. The sculptor Torsten Fridh got the idea from a newspaper story: the dove fought back so bravely that the hawk finally gave up and fled.",
+   "src": [
+    "Höken och duvan"
+   ]
+  },
+  {
+   "id": "zita",
+   "lat": 59.3386,
+   "lon": 18.0682,
+   "r": 60,
+   "text": "Här ligger biografen Zita, som öppnade 1913. Av den gamla salongen finns bara förgyllda amoriner kvar, högt uppe vid duken. Takets gamla ljuskupol finns också kvar, men den är gömd ovanför ett nedsänkt tak.",
+   "text_en": "This is the Zita cinema, which opened in 1913. All that remains of the old auditorium are gilded cherubs high up by the screen. The old skylight dome in the ceiling survives too, but it's hidden above a lowered ceiling.",
+   "src": [
+    "Zita"
+   ]
+  },
+  {
+   "id": "jehanderska-huset",
+   "lat": 59.33958,
+   "lon": 18.06361,
+   "r": 60,
+   "text": "Till höger, på Kammakargatan 12, stirrar masker och lejonhuvuden ner från fasaden. Huset byggdes 1886 åt järnvägskungen Carl Jehander. Leta efter släggan, hackan och det bevingade hjulet bland ornamenten.",
+   "text_en": "On your right, at Kammakargatan 12, masks and lion heads stare down from the facade. The house was built in 1886 for the railway king Carl Jehander. Look for the sledgehammer, the pick and the winged wheel among the ornaments.",
+   "src": [
+    "Hägerberget 56"
+   ]
+  },
+  {
+   "id": "bla-tornet",
+   "lat": 59.33847,
+   "lon": 18.05667,
+   "r": 60,
+   "text": "Till vänster, i huset med hörntornet, bodde August Strindberg sina sista år. Han dog här i maj 1912. Det sägs att han kallade huset Blå tornet efter Blåtårn, ett gammalt fängelsetorn för adliga fångar i Köpenhamn.",
+   "text_en": "On your left, in the building with the corner tower, August Strindberg spent his last years. He died here in May 1912. It's said he named it the Blue Tower after Blåtårn, an old prison tower for noble captives in Copenhagen.",
+   "src": [
+    "Blå tornet"
+   ]
+  }
  ]
 }

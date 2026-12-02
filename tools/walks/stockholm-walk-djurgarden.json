@@ -462,5 +462,52 @@
     }
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "bla-porten",
+   "lat": 59.33066,
+   "lon": 18.09439,
+   "r": 60,
+   "text": "Till vänster står Blå porten, den enda bevarade av grindarna in till Djurgården. Porten i gjutjärn sattes upp 1848, med Oscar I:s krönta monogram mellan två kronhjortar. Den har flyttats två gånger innan den kom tillbaka hit.",
+   "text_en": "On your left is the Blue Gate, the only surviving one of the gates into Djurgården. The cast-iron gate went up in 1848, with Oscar I's crowned monogram between two red deer. It was moved twice before it came back here.",
+   "src": [
+    "Blå porten"
+   ]
+  },
+  {
+   "id": "museifartygen",
+   "lat": 59.32843,
+   "lon": 18.0895,
+   "r": 60,
+   "text": "Till höger vid piren ligger två museifartyg. Isbrytaren Sankt Erik från 1915 var Sveriges första havsisbrytare. Det röda fyrskeppet Finngrundet från 1903 låg förankrat ute i Bottenhavet och lyste för sjöfarten.",
+   "text_en": "On your right by the pier are two museum ships. The icebreaker Sankt Erik from 1915 was Sweden's first seagoing icebreaker. The red lightship Finngrundet from 1903 was anchored out in the Bothnian Sea, guiding shipping with her light.",
+   "src": [
+    "S/S Sankt Erik (1914)",
+    "Fyrskepp Nr 25 Finngrundet"
+   ]
+  },
+  {
+   "id": "dyktankhuset",
+   "lat": 59.32694,
+   "lon": 18.09389,
+   "r": 60,
+   "text": "Här står Dyktankhuset från 1934. Inne finns en sex meter djup tank där ubåtsbesättningar övade att ta sig ut ur en sjunken ubåt. I dag är huset ett museum om dykningens historia.",
+   "text_en": "Here is the Diving Tank House from 1934. Inside is a six-metre-deep tank where submarine crews practised escaping from a sunken submarine. Today the building is a museum of diving history.",
+   "src": [
+    "Dyktankhuset"
+   ]
+  },
+  {
+   "id": "apotekshuset",
+   "lat": 59.32349,
+   "lon": 18.09738,
+   "r": 60,
+   "text": "Till höger ligger Apotekshuset från 1741, byggt åt chefen för Djurgårdsvarvet. Namnet kommer från ett apotek som låg här 1896 till 1934. En väggmålning i huset ska ha inspirerat Bellman till Fredmans epistel nummer 22.",
+   "text_en": "On your right is the Pharmacy House from 1741, built for the head of the Djurgården shipyard. It takes its name from a pharmacy that was here from 1896 to 1934. A wall painting in the house is said to have inspired Bellman's Fredman's Epistle no. 22.",
+   "src": [
+    "Apotekshuset, Djurgården"
+   ]
+  }
  ]
 }

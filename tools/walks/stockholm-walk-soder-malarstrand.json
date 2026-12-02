@@ -336,5 +336,85 @@
     }
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "balett-och-ems",
+   "lat": 59.32105,
+   "lon": 18.052,
+   "r": 60,
+   "text": "Till vänster, i bryggeriets gamla lokaler, finns i dag Kungliga Svenska Balettskolan, där bland andra Alicia Vikander och Zara Larsson gått. I samma hus ligger Elektronmusikstudion, som 1967 blev en av världens första studior med datorstyrt ljud.",
+   "text_en": "On your left, in the old brewery premises, is the Royal Swedish Ballet School, whose former pupils include Alicia Vikander and Zara Larsson. The same building houses the Electronic Music Studio, which in 1967 became one of the world's first studios with computer-controlled sound.",
+   "src": [
+    "Kungliga Svenska Balettskolan",
+    "Elektronmusikstudion"
+   ]
+  },
+  {
+   "id": "palsundsberget",
+   "lat": 59.32012,
+   "lon": 18.041,
+   "r": 60,
+   "text": "Till vänster reser sig Pålsundsberget, ett av bara två naturminnen i Stockholms kommun. Från 1830 sprängde fångar från Långholmen gatsten här, och i den kala bergväggen syns spår av urgamla rörelser i jordskorpan.",
+   "text_en": "On your left rises Pålsundsberget, one of only two protected natural monuments in the City of Stockholm. From 1830, prisoners from Långholmen blasted paving stones out of it, and the bare rock face still shows traces of ancient movements in the earth's crust.",
+   "src": [
+    "Pålsundsberget"
+   ]
+  },
+  {
+   "id": "varvsgatan",
+   "lat": 59.31981,
+   "lon": 18.03908,
+   "r": 60,
+   "text": "Till vänster går Varvsgatan upp mot Hornsgatan. Förr hette den Pipbruksgränden, efter ett bruk som gjorde kritpipor vid Heleneborg på 1700-talet. Det nya namnet fick den 1885, efter varvet på Långholmen dit vi snart kommer.",
+   "text_en": "On your left, Varvsgatan climbs towards Hornsgatan. It used to be called Pipbruksgränden, after an 18th-century works by Heleneborg that made clay tobacco pipes. It got its present name in 1885, after the shipyard on Långholmen, where we're heading.",
+   "src": [
+    "Varvsgatan"
+   ]
+  },
+  {
+   "id": "heleneborgs-batklubb",
+   "lat": 59.31991,
+   "lon": 18.03227,
+   "r": 60,
+   "text": "Till vänster, längs sundet, ligger Heleneborgs båtklubb, grundad 1919 av fjorton båtägare. Klubben har bryggor på båda sidor om Pålsundet, och de flesta av dess omkring 200 båtar är byggda före 1980, många av dem i trä.",
+   "text_en": "On your left, along the channel, is Heleneborg Boat Club, founded in 1919 by fourteen boat owners. It has jetties on both sides of Pålsundet, and most of its roughly 200 boats were built before 1980, many of them wooden.",
+   "src": [
+    "Heleneborgs båtklubb"
+   ]
+  },
+  {
+   "id": "suckarnas-bro",
+   "lat": 59.31968,
+   "lon": 18.02835,
+   "r": 60,
+   "text": "Till vänster går Långholmsbron över sundet till Södermalm. Eftersom den ledde till fängelseön kallas den ibland Suckarnas bro, efter bron i Venedig. Dagens bro byggdes 1931 och ersatte en träbro från 1845.",
+   "text_en": "On your left, Långholmsbron crosses the channel to Södermalm. Because it led to the prison island, it's sometimes called the Bridge of Sighs, after the one in Venice. Today's bridge dates from 1931 and replaced a wooden bridge from 1845.",
+   "src": [
+    "Långholmsbron"
+   ]
+  },
+  {
+   "id": "centralvakten",
+   "lat": 59.32111,
+   "lon": 18.02806,
+   "r": 60,
+   "text": "Till höger ligger Centralvakten, en stor kasern från 1859 för soldaterna som vaktade fångarna. När militären ersattes av civila vakter på 1880-talet blev huset fängelsets vaktcentral. Sedan 1986 finns här en förskola.",
+   "text_en": "On your right is Centralvakten, a large barracks built in 1859 for the soldiers who guarded the prisoners. When civilian warders replaced the military in the 1880s, it became the prison's central guardhouse. Since 1986 it has housed a preschool.",
+   "src": [
+    "Centralvakten"
+   ]
+  },
+  {
+   "id": "eolsgatan",
+   "lat": 59.31986,
+   "lon": 18.04397,
+   "r": 60,
+   "text": "Här mynnar Eolsgatan, bara 46 meter lång. Först föreslogs namnet Utsiktsgatan, men det godkändes inte, och 1885 döptes den i stället efter vindguden Eol. På gatans östra sida stod länge Münchenbryggeriets stall.",
+   "text_en": "Here is the mouth of Eolsgatan, just 46 metres long. The name Utsiktsgatan, View Street, was proposed first but not approved, so in 1885 it was named after Aeolus, god of the winds. Münchenbryggeriet's stables long stood on its east side.",
+   "src": [
+    "Eolsgatan"
+   ]
+  }
  ]
 }

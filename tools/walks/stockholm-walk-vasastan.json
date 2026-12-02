@@ -305,5 +305,106 @@
     }
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "pygmeteatern",
+   "lat": 59.34232,
+   "lon": 18.05001,
+   "r": 60,
+   "text": "Till höger, en bit ner på Vegagatan, ligger Pygméteatern. Den har spelat dockteater för barn sedan 1976, i en salong med plats för bara nittio personer.",
+   "text_en": "On your right, a little way down Vegagatan, is Pygméteatern, which has staged puppet theatre for children since 1976, in an auditorium that seats only ninety.",
+   "src": [
+    "Pygméteatern"
+   ]
+  },
+  {
+   "id": "rialto",
+   "lat": 59.34386,
+   "lon": 18.05594,
+   "r": 60,
+   "text": "Här på hörnet av Sveavägen och Odengatan öppnade biografen Rialto 1921. Den blev starten på biografkedjan Ri-Teatrarna och visade film ända till 1986. I dag är salongen en teaterscen.",
+   "text_en": "Here, on the corner of Sveavägen and Odengatan, the Rialto cinema opened in 1921. It became the first of the Ri-Teatrarna cinema chain and showed films until 1986. Today the auditorium is a theatre stage.",
+   "src": [
+    "Rialto, biograf"
+   ]
+  },
+  {
+   "id": "norra-brunn",
+   "lat": 59.34535,
+   "lon": 18.0576,
+   "r": 60,
+   "text": "Till höger, på Surbrunnsgatan, ligger Norra Brunn, en krog sedan 1903. Här hade Stand Up Comedy Klubben premiär 1989, och tv-programmet Släng dig i brunnen spelades in här under 1990-talet.",
+   "text_en": "On your right, on Surbrunnsgatan, is Norra Brunn, a restaurant since 1903. The Stand Up Comedy Club premiered here in 1989, and the TV show Släng dig i brunnen was recorded here through the 1990s.",
+   "src": [
+    "Norra Brunn"
+   ]
+  },
+  {
+   "id": "stefanskyrkan",
+   "lat": 59.34742,
+   "lon": 18.05515,
+   "r": 60,
+   "text": "Till vänster ligger Stefanskyrkan, invigd 1904. Den är byggd i ljus sandsten från Närke och ser nästan engelsk ut, i viktoriansk stil med ett lågt och kraftigt torn. Krucifixet på gaveln är gjort av Carl Eldh.",
+   "text_en": "On your left is St Stephen's Church, consecrated in 1904. Built of pale sandstone from Närke, it looks almost English, Victorian in style with a low, stocky tower. The crucifix on the gable is by Carl Eldh.",
+   "src": [
+    "Stefanskyrkan, Stockholm"
+   ]
+  },
+  {
+   "id": "kentauren",
+   "lat": 59.3425,
+   "lon": 18.05444,
+   "r": 60,
+   "text": "Till höger, uppe i hörnet av kullen, stegrar sig en kentaur i brons och spänner en båge. Sigrid Fridmans skulptur väckte så hård debatt att det tog nästan tio år innan den till slut restes 1939.",
+   "text_en": "On your right, up on the corner of the hill, a bronze centaur rears up and draws a bow. Sigrid Fridman's sculpture caused such fierce debate that it took almost ten years before it was finally put up in 1939.",
+   "src": [
+    "Kentauren (skulptur)"
+   ]
+  },
+  {
+   "id": "schefflerska-palatset",
+   "lat": 59.34014,
+   "lon": 18.0555,
+   "r": 60,
+   "text": "Till vänster ligger Schefflerska palatset, byggt omkring år 1700 som sommarnöje åt köpmannen Hans Petter Scheffler. Hans initialer sitter över porten. Sedan 1830-talet kallas huset Spökslottet.",
+   "text_en": "On your left is the Scheffler Palace, built around 1700 as a summer retreat for the merchant Hans Petter Scheffler, whose initials are above the gate. Since the 1830s the house has been known as the Ghost Castle.",
+   "src": [
+    "Schefflerska palatset"
+   ]
+  },
+  {
+   "id": "sankt-peters-kyrka",
+   "lat": 59.33722,
+   "lon": 18.05417,
+   "r": 60,
+   "text": "Till vänster ligger Sankt Peters kyrka, byggd 1900 till 1901 åt metodisterna, i jugendstil med vitt torn och ett rosettfönster. Orgeln från 1905 var den tyska firman Walckers första i Sverige.",
+   "text_en": "On your left is St Peter's Church, built in 1900–1901 for the Methodists, in Art Nouveau style with a white tower and a rose window. Its 1905 organ was the German firm Walcker's first in Sweden.",
+   "src": [
+    "Sankt Peters kyrka, Stockholm"
+   ]
+  },
+  {
+   "id": "flat-iron",
+   "lat": 59.33589,
+   "lon": 18.04916,
+   "r": 60,
+   "text": "Till vänster ser du ett smalt, trekantigt kontorshus från 2009. Det kallas Flat Iron Building och ska påminna om den berömda skyskrapan med samma namn i New York, färdig 1902.",
+   "text_en": "On your left is a narrow, triangular office block from 2009. It's called the Flat Iron Building and is meant to recall the famous New York skyscraper of the same name, completed in 1902.",
+   "src": [
+    "Flat Iron Building, Stockholm"
+   ]
+  },
+  {
+   "id": "bonniers-konsthall",
+   "lat": 59.337,
+   "lon": 18.0433,
+   "r": 60,
+   "text": "Till vänster ligger Bonniers konsthall, ett glashus i fem våningar som öppnade 2006. Huset är trekantigt med rundade hörn och följer Torsgatans böj.",
+   "text_en": "On your left is Bonniers Konsthall, a five-storey glass building that opened in 2006. It is triangular with rounded corners and follows the curve of Torsgatan.",
+   "src": [
+    "Bonniers konsthall"
+   ]
+  }
  ]
 }

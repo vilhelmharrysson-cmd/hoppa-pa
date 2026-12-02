@@ -337,5 +337,95 @@
     }
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "stockholmsfyren",
+   "lat": 59.35739,
+   "lon": 18.10222,
+   "r": 60,
+   "text": "Här vid brofästet ritades 2009 en skyskrapa som skulle heta Stockholmsfyren, med 54 våningar och 187 meter hög. Projektet lades ner och blev aldrig av.",
+   "text_en": "Here by the bridgehead, a skyscraper called Stockholmsfyren, the Stockholm Lighthouse, was designed in 2009, with 54 storeys and a height of 187 metres. The project was dropped and never built.",
+   "src": [
+    "Stockholmsfyren"
+   ]
+  },
+  {
+   "id": "nimrodsgatan",
+   "lat": 59.3555,
+   "lon": 18.09973,
+   "r": 60,
+   "text": "Titta på gatuskyltarna. Nimrodsgatan har fått namn efter Nimrod, den väldige jägaren i Bibeln, och längre fram kommer Skogvaktargatan och parken Hagelbössan. Många namn i Hjorthagen har jakttema.",
+   "text_en": "Look at the street signs. Nimrodsgatan is named after Nimrod, the mighty hunter of the Bible, and further on come Skogvaktargatan, Gamekeeper Street, and the park Hagelbössan, the Shotgun. Many names in Hjorthagen have a hunting theme.",
+   "src": [
+    "Hjorthagen"
+   ]
+  },
+  {
+   "id": "gamla-skolan",
+   "lat": 59.3539,
+   "lon": 18.09939,
+   "r": 60,
+   "text": "Till vänster ligger Hjorthagens gamla skola från 1902, ett av få trähus som finns kvar i stadsdelen. I dag håller konstskolan Gerlesborgsskolan till här.",
+   "text_en": "On your left is Hjorthagen's old school from 1902, one of the few wooden buildings left in the district. Today it houses the Gerlesborg art school.",
+   "src": [
+    "Hjorthagen"
+   ]
+  },
+  {
+   "id": "hjorthagens-ip",
+   "lat": 59.35539,
+   "lon": 18.09651,
+   "r": 60,
+   "text": "Här ligger Hjorthagens idrottsplats, kallad Hjortis. Den anlades i slutet av 1930-talet som en buffert mellan smalhusen i Abessinien och gasverkets industrier. På vintern spolades den till skridskobana.",
+   "text_en": "This is Hjorthagen's sports ground, known as Hjortis. It was laid out in the late 1930s as a buffer between the narrow blocks of Abessinien and the gasworks. In winter it was flooded for ice skating.",
+   "src": [
+    "Hjorthagens IP"
+   ]
+  },
+  {
+   "id": "bobergsskolan",
+   "lat": 59.35744,
+   "lon": 18.09328,
+   "r": 60,
+   "text": "Här går du genom Bobergsskolan från 2019, med plats för omkring 800 elever. De nya husen i mörkt, mönstrat tegel med gula fönster är ihopbyggda med gamla gasverkshus, bland annat en verkstad från 1915.",
+   "text_en": "Here you're walking through Bobergsskolan, a school from 2019 with room for around 800 pupils. The new buildings of dark, patterned brick with yellow windows are joined to old gasworks buildings, including a workshop from 1915.",
+   "src": [
+    "Bobergsskolan"
+   ]
+  },
+  {
+   "id": "jaktgatorna",
+   "lat": 59.35735,
+   "lon": 18.08704,
+   "r": 60,
+   "text": "Titta på gatuskyltarna igen: Jaktgatan, Taxgatan, Fågelhundsgatan, Älgpassgatan och Högviltsgatan. De nya gatorna på gasverkets gamla mark har fått fortsätta Hjorthagens jakttema.",
+   "text_en": "Look at the street signs again: Jaktgatan, Taxgatan, Fågelhundsgatan, Älgpassgatan and Högviltsgatan, Hunt Street, Dachshund Street, Bird Dog Street, Moose Stand Street and Big Game Street. The new streets on the old gasworks land continue Hjorthagen's hunting theme.",
+   "src": [
+    "Hjorthagen"
+   ]
+  },
+  {
+   "id": "lyells-ek",
+   "lat": 59.35889,
+   "lon": 18.085,
+   "r": 60,
+   "text": "Till vänster står Lyells ek, med en omkrets på över sex meter. År 1835 använde den skotske geologen Charles Lyell eken för att räkna ut hur mycket landet runt Stockholm höjer sig.",
+   "text_en": "On your left stands Lyell's Oak, more than six metres round. In 1835 the Scottish geologist Charles Lyell used this oak to work out how fast the land around Stockholm is rising.",
+   "src": [
+    "Lyells ek"
+   ]
+  },
+  {
+   "id": "plusenergihuset",
+   "lat": 59.36035,
+   "lon": 18.0934,
+   "r": 60,
+   "text": "Till höger ligger Stockholmshems plusenergihus från 2019. Takåsarna är vridna rakt mot söder, och omkring 730 kvadratmeter solceller ska ge lika mycket el som husen gör av med till värme, varmvatten och drift.",
+   "text_en": "On your right are Stockholmshem's plus-energy houses from 2019. The roof ridges are turned to face due south, and about 730 square metres of solar panels are meant to produce as much electricity as the buildings use for heating, hot water and running costs.",
+   "src": [
+    "Stockholmshems plusenergihus"
+   ]
+  }
  ]
 }

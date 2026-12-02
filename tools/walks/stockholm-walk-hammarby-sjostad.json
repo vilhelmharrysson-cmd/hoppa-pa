@@ -337,5 +337,62 @@
  "start": {
   "name": "Hammarbyslussen",
   "note": "Tunnelbana till Skanstull, sedan 5 minuters promenad"
- }
+ },
+ "looks": [
+  {
+   "id": "fredriksdal",
+   "lat": 59.30256,
+   "lon": 18.08238,
+   "r": 60,
+   "text": "Till vänster, där de nya husen står i dag, öppnade General Motors en bilfabrik 1928. Här sattes framför allt Chevroletbilar ihop, i det som då var Stockholms största industribyggnad i ett plan. Fabriken revs 2011 till 2013.",
+   "text_en": "On your left, where the new buildings stand today, General Motors opened a car factory in 1928. Mostly Chevrolets were assembled here, in what was then Stockholm's largest single-storey industrial building. It was demolished in 2011–2013.",
+   "src": [
+    "Fredriksdal, Stockholm"
+   ]
+  },
+  {
+   "id": "martensdal",
+   "lat": 59.30267,
+   "lon": 18.08804,
+   "r": 60,
+   "text": "Till höger ligger Mårtensdal. Namnet kommer från ett gammalt torp under herrgården Hammarby gård, som ägde marken här ända tills staden köpte den 1917. Flera av torpens namn lever kvar, som Kärrtorp och Korphoppsgatan.",
+   "text_en": "On your right is Mårtensdal. The name comes from an old croft belonging to the Hammarby manor, which owned the land here until the city bought it in 1917. Several of the crofts' names live on, such as Kärrtorp and Korphoppsgatan.",
+   "src": [
+    "Hammarby gård"
+   ]
+  },
+  {
+   "id": "hammarby-gard",
+   "lat": 59.30442,
+   "lon": 18.09456,
+   "r": 60,
+   "text": "Här, ungefär där Lumaparken ligger, stod herrgården Hammarby gård. Den nämns redan år 1330 och gav namn åt hela området. På 1930-talet började husen rivas för industrihamnen, och 1945 försvann den sista byggnaden.",
+   "text_en": "Here, roughly where Luma Park is, stood the Hammarby manor. It is first mentioned in 1330 and gave its name to the whole area. Its buildings began to be torn down in the 1930s for the industrial harbour, and the last one disappeared in 1945.",
+   "src": [
+    "Hammarby gård"
+   ]
+  },
+  {
+   "id": "allebron",
+   "lat": 59.30417,
+   "lon": 18.10576,
+   "r": 60,
+   "text": "Här går du över Allébron, en stålbro från år 2000 över Sickla kanal. Arkitekterna ville att den skulle se ut som en tunn skiva som svävar över vattnet.",
+   "text_en": "Here you cross Allébron, a steel bridge from 2000 over Sickla Canal. The architects wanted it to look like a thin slab floating over the water.",
+   "src": [
+    "Allébron"
+   ]
+  },
+  {
+   "id": "anders-franzens-park",
+   "lat": 59.31181,
+   "lon": 18.10326,
+   "r": 60,
+   "text": "Här ligger Anders Franzéns park, uppkallad efter mannen som hittade regalskeppet Vasa. I lekparken finns ett litet varv, en dykarklocka och en knallröd bogserbåt som heter Hildur. Allt får barnen leka med.",
+   "text_en": "This is Anders Franzén Park, named after the man who found the warship Vasa. The playground has a miniature shipyard, a diving bell and a bright red tugboat called Hildur, and children are allowed to play with all of it.",
+   "src": [
+    "Anders Franzéns park"
+   ]
+  }
+ ]
 }

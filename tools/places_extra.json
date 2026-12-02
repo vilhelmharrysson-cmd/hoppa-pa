@@ -14047,7 +14047,32 @@
   "Rymdtorget": {
    "story": "",
    "imageOnly": true,
-   "images": [],
+   "images": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Bergsj%C3%B6ns_kyrka%2C_den_23_oktober_2005%2C_bild_2..JPG/1280px-Bergsj%C3%B6ns_kyrka%2C_den_23_oktober_2005%2C_bild_2..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "User Västgöten on sv.wikipedia",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Bergsj%C3%B6ns_kyrka,_den_23_oktober_2005,_bild_2..JPG",
+     "title": "Bergsjöns kyrka, den 23/10 2005. Klocktornet syns till vänster på bilden, som är tagen av Harri Blom",
+     "near": true
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/G%C3%B6teborg-Bergsj%C3%B6n_%28Rymdtorget_77%29_-_panoramio.jpg/1280px-G%C3%B6teborg-Bergsj%C3%B6n_%28Rymdtorget_77%29_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "murizvo57",
+     "license": "CC BY 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6teborg-Bergsj%C3%B6n_(Rymdtorget_77)_-_panoramio.jpg",
+     "title": "Göteborg/Bergsjön (Rymdtorget 77)",
+     "near": true
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kometstr%C3%A5ket.jpg/1280px-Kometstr%C3%A5ket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Alicia Fagerving",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kometstr%C3%A5ket.jpg",
+     "title": "Kometstråket, en promenadslinga i stadsdelen Bergsjön i Göteborg.",
+     "near": true
+    }
+   ],
    "historic": []
   },
   "Angered Centrum": {

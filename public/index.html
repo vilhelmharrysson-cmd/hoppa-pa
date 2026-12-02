@@ -484,6 +484,7 @@ button.sd-row{cursor:pointer;align-items:center}
 .quiz-a .btn.right{background:var(--ok);color:#fff;opacity:1}
 .quiz-a .btn.wrong{background:var(--danger);color:#fff;opacity:1}
 .quiz-r{margin:0;font-weight:600;min-height:1.2em}
+.quiz-fact{margin:0;font-size:14.5px;line-height:1.45;color:var(--muted);font-style:italic}
 .walk-end{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px;display:grid;gap:10px}
 .walk-end h3{margin:0;font-size:19px;display:flex;align-items:center;gap:8px}
 .walk-end h3 .ic{color:var(--sea)}
@@ -3870,18 +3871,27 @@ button.sd-row{cursor:pointer;align-items:center}
     const q=st.quiz, en=LANG==="en" && q.q_en, alts=en?q.a_en:q.a;
     const h=document.createElement("b"); h.className="quiz-h"; label(h,"trophy",tr("Skattjakt"));
     const p=document.createElement("p"); p.className="quiz-q"; p.textContent=en?q.q_en:q.q;
-    const hint=document.createElement("small"); hint.className="muted"; hint.textContent=q.how==="look"?tr("Titta dig omkring!"):tr("Lyssnade du på guiden?");
+    const hint=document.createElement("small"); hint.className="muted"; // "Lyssnade du på guiden?" bara när svaret finns i texten guiden faktiskt läser (barnversionen i barnläget)
+    const heard=((storyOf(st).text||"").toLowerCase()).includes(String(alts[q.c]).toLowerCase().replace(/[.!]+$/,""));
+    hint.textContent=q.how==="look"?tr("Titta dig omkring!"):heard?tr("Lyssnade du på guiden?"):tr("Gissa om du inte vet!");
     const opts=document.createElement("div"); opts.className="quiz-a";
     const res=document.createElement("p"); res.className="quiz-r"; res.setAttribute("aria-live","polite");
     const mark=pick=>{
       [...opts.children].forEach((b,i)=>{ b.disabled=true; b.classList.toggle("right",i===q.c); b.classList.toggle("wrong",i===pick && pick!==q.c); });
       const sc=quizScore();
       res.textContent=(pick===q.c ? tr("Rätt! ") : tr("Nästan! Rätt svar: ")+alts[q.c]+". ")+sc.right+tr(" av ")+sc.total+tr(" rätt hittills.");
+      // har guiden inte sagt svaret: visa meningen ur berättelsen där det står
+      if(!heard && q.how!=="look"){
+        const full=(LANG==="en" && st.story_en) ? st.story_en : st.story, a=String(alts[q.c]).toLowerCase().replace(/[.!]+$/,"");
+        const sent=(full||"").split(/(?<=[.!?])\s+/).find(x=>x.toLowerCase().includes(a));
+        fact.hidden=!sent; fact.textContent=sent||"";
+      }
     };
+    const fact=document.createElement("p"); fact.className="quiz-fact"; fact.hidden=true;
     alts.forEach((t,i)=>{ const b=document.createElement("button"); b.type="button"; b.className="btn"; b.textContent=t;
       b.addEventListener("click",()=>{ (QZ[T.id]=QZ[T.id]||{})[V.i]=i; quizSave(); mark(i); if(i===q.c && navigator.vibrate) navigator.vibrate(60); });
       opts.appendChild(b); });
-    box.append(h,p,hint,opts,res);
+    box.append(h,p,hint,opts,res,fact);
     const prev=(QZ[T.id]||{})[V.i]; if(prev!=null) mark(prev);
   }
   // framme: hem härifrån, fika vid målet och promenader som börjar nära
@@ -3934,7 +3944,7 @@ button.sd-row{cursor:pointer;align-items:center}
       });
     }catch(e){ el.textContent=tr("Kunde inte hämta avgångar just nu."); }
   }
-  Object.assign(EN_UI,{"Barnvagn":"Pram","Rullstol":"Wheelchair","ja":"yes","delvis":"partly","nej":"no","Backar":"Hills","Toalett":"Toilet","avgift":"fee","tillgänglig":"accessible","Trappa":"Stairs"," steg":" steps","med ramp":"with ramp","Längs vägen: ":"Along the way: ","toalett":"toilet","toaletter":"toilets","kafé":"café","kaféer":"cafés","trappa":"flight of stairs","trappor":"flights of stairs"," från start":" from the start","Skattjakt: en fråga vid varje punkt.":"Treasure hunt: one question at every point.","Med barn? Slå på barnläget för en skattjakt med en fråga vid varje punkt.":"With kids? Turn on kids mode for a treasure hunt with a question at every point.","Skattjakt":"Treasure hunt","Titta dig omkring!":"Look around!","Lyssnade du på guiden?":"Did you listen to the guide?","Rätt! ":"Correct! ","Nästan! Rätt svar: ":"Nearly! The answer is: "," rätt hittills.":" right so far.","Bra gått – du är framme!":"Well walked – you made it!","Skattjakten: ":"Treasure hunt: "," rätt":" right","alla rätt!":"all correct!","Hem härifrån":"Getting home","Fika eller mat nära målet":"Coffee or food near the finish","restaurang":"restaurant","glass":"ice cream","Orkar du mer?":"Up for more?","Börjar ":"Starts "," m härifrån":" m from here","Hämtar avgångar…":"Fetching departures…","Nu":"Now"});
+  Object.assign(EN_UI,{"Barnvagn":"Pram","Rullstol":"Wheelchair","ja":"yes","delvis":"partly","nej":"no","Backar":"Hills","Toalett":"Toilet","avgift":"fee","tillgänglig":"accessible","Trappa":"Stairs"," steg":" steps","med ramp":"with ramp","Längs vägen: ":"Along the way: ","toalett":"toilet","toaletter":"toilets","kafé":"café","kaféer":"cafés","trappa":"flight of stairs","trappor":"flights of stairs"," från start":" from the start","Skattjakt: en fråga vid varje punkt.":"Treasure hunt: one question at every point.","Med barn? Slå på barnläget för en skattjakt med en fråga vid varje punkt.":"With kids? Turn on kids mode for a treasure hunt with a question at every point.","Skattjakt":"Treasure hunt","Titta dig omkring!":"Look around!","Lyssnade du på guiden?":"Did you listen to the guide?","Gissa om du inte vet!":"Have a guess if you don't know!","Rätt! ":"Correct! ","Nästan! Rätt svar: ":"Nearly! The answer is: "," rätt hittills.":" right so far.","Bra gått – du är framme!":"Well walked – you made it!","Skattjakten: ":"Treasure hunt: "," rätt":" right","alla rätt!":"all correct!","Hem härifrån":"Getting home","Fika eller mat nära målet":"Coffee or food near the finish","restaurang":"restaurant","glass":"ice cream","Orkar du mer?":"Up for more?","Börjar ":"Starts "," m härifrån":" m from here","Hämtar avgångar…":"Fetching departures…","Nu":"Now"});
   applyLang(); setKids(KIDS);
   fetch("data/rounds.json").then(r=>r.ok?r.json():[]).then(r=>{ ROUNDS=r||[]; if(DATA) buildRounds(); updateRoundBar(); }).catch(()=>{});
   fetch("data/index.json").then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }).then(d=>{

@@ -72,7 +72,23 @@
      "h_en": "The ferry to Hisingen",
      "t_en": "In the early 1600s the first ferry service across the Göta älv started up, between Klippan and Färjestaden on Hisingen. The regular ferry from here only stopped running once the Älvsborg Bridge had opened."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Varifrån kom Ostindiska kompaniets skepp hem?",
+    "a": [
+     "Kina",
+     "Australien",
+     "Nordpolen"
+    ],
+    "c": 0,
+    "q_en": "Where did the East India Company's ships sail home from?",
+    "a_en": [
+     "China",
+     "Australia",
+     "The North Pole"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Ankarsmedjan",
@@ -105,7 +121,23 @@
      "h_en": "Carnegie the innkeeper",
      "t_en": "From 1762 to 1770 the Klippan Inn was leased by an innkeeper called James Carnegie, who then moved into town and ran a coffee house on Köpmansgatan, next to the German Church. In 1856 David Carnegie the Younger bought the inn from the city, and two years later it was turned into homes for three families."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad smiddes i Ankarsmedjan?",
+    "a": [
+     "Svärd och sköldar",
+     "Ankare och kätting",
+     "Kronor åt kungen"
+    ],
+    "c": 1,
+    "q_en": "What was forged in the Anchor Smithy?",
+    "a_en": [
+     "Swords and shields",
+     "Anchors and chains",
+     "Crowns for the king"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Sjömagasinet",
@@ -138,7 +170,23 @@
      "h_en": "Pilots in the attic",
      "t_en": "Around 1906–07 the harbour pilots moved in here from the company's old office, and the seaward side of the roof was rebuilt as a lookout. They shared the building with the harbour board and customs, and for many years it was also used to store herring."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad kom skeppen hem med?",
+    "a": [
+     "Te, porslin och siden",
+     "Bananer och kokosnötter",
+     "Snö och is"
+    ],
+    "c": 0,
+    "q_en": "What did the ships bring home?",
+    "a_en": [
+     "Tea, china and silk",
+     "Bananas and coconuts",
+     "Snow and ice"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Sankta Birgittas kapell",
@@ -170,7 +218,23 @@
      "h_en": "A backdrop for Albert and Herbert",
      "t_en": "The chapel appeared in the classic Gothenburg TV comedy Albert and Herbert, in the 1979 episode For Better, For Worse. Much earlier, the writer Viktor Rydberg had praised it, saying its exterior combined unadorned simplicity with clean, pleasing lines."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken färg har kapellets tegel?",
+    "a": [
+     "Blått",
+     "Rött",
+     "Grönt"
+    ],
+    "c": 1,
+    "q_en": "What colour are the chapel's bricks?",
+    "a_en": [
+     "Blue",
+     "Red",
+     "Green"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Porterbruket",
@@ -204,7 +268,23 @@
      "h_en": "Three kinds of porter",
      "t_en": "At first the brewery made three kinds: a premium Brown Stout, a Draft Porter and a lighter malt drink sold as Ale. During the First World War malt was rationed, and the alcohol ration book introduced in 1917 hit the brewery hard. It was taken over by the state wine and spirits company in 1920 and sold to the brewers Pripp & Lyckholm in 1938."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Spana på det gamla mälteriet! Vilken färg har tornen?",
+    "a": [
+     "Svarta",
+     "Rosa",
+     "Vita"
+    ],
+    "c": 0,
+    "q_en": "Look at the old malt house! What colour are the towers?",
+    "a_en": [
+     "Black",
+     "Pink",
+     "White"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Gamla Älvsborg",
@@ -237,7 +317,23 @@
      "h_en": "Artists in the castle",
      "t_en": "Sugar production ended in 1957. The city took the building over and restored it, and in the early 1970s hundreds of artists moved into the Artists' Collective Workshop here. The building is also known as the Big Castle."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Huset ser ut som en borg. Vad tillverkades här egentligen?",
+    "a": [
+     "Kanoner",
+     "Socker",
+     "Glass"
+    ],
+    "c": 1,
+    "q_en": "The building looks like a castle. What was really made here?",
+    "a_en": [
+     "Cannons",
+     "Sugar",
+     "Ice cream"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Röda Sten konsthall",
@@ -271,7 +367,23 @@
      "h_en": "The Cathedral",
      "t_en": "Some of the graffiti from the wild years survives, mostly in the biggest room, now known as the Cathedral. The quay between Röda Sten and the bridge is called Carnegiekajen, after David Carnegie the Younger."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad finns bredvid huset som man får måla på?",
+    "a": [
+     "En stor elefant",
+     "En gammal buss",
+     "En betongdrake"
+    ],
+    "c": 2,
+    "q_en": "What is next to the building that you're allowed to paint on?",
+    "a_en": [
+     "A big elephant",
+     "An old bus",
+     "A concrete dragon"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Röda stenen",
@@ -303,7 +415,23 @@
      "h_en": "A path paid for by a donor",
      "t_en": "The waterside path from here to Nya Varvet is called Lindbergska strandvägen. It was laid out in 1933 for 35,000 kronor, paid for with money from Charles Felix Lindberg, whose bequest was the biggest gift the city had ever received."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken form har den röda stenen?",
+    "a": [
+     "Ett päron",
+     "En kub",
+     "En stjärna"
+    ],
+    "c": 0,
+    "q_en": "What shape is the red stone?",
+    "a_en": [
+     "A pear",
+     "A cube",
+     "A star"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Nya Varvet",
@@ -336,7 +464,23 @@
      "h_en": "The shipworm",
      "t_en": "In the 1750s there was great worry about shipworm, which bores into timber in salt water. In 1762 the galley Greve Wrangel sank in the harbour. With no money for upkeep, the remaining galleys were deliberately sunk in 1765, as a scientific experiment to see what the worm and the brackish water would do to them."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken kung ville ha Nya Varvet?",
+    "a": [
+     "Gustav Vasa",
+     "Kung Melker",
+     "Karl XII"
+    ],
+    "c": 2,
+    "q_en": "Which king ordered the New Shipyard?",
+    "a_en": [
+     "Gustav Vasa",
+     "King Melker",
+     "Charles XII"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Nobis",
@@ -368,7 +512,23 @@
      "h_en": "The last flag",
      "t_en": "The navy left Nya Varvet during the 1980s. The site was sold in 1985, and on 28 January 1986 the Swedish naval ensign was lowered for the last time at the saluting station. Today there are homes, offices and a marina here."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Det här huset har flyttats! Hur långt?",
+    "a": [
+     "15 mil",
+     "1 meter",
+     "150 meter"
+    ],
+    "c": 2,
+    "q_en": "This house has been moved! How far?",
+    "a_en": [
+     "150 kilometres",
+     "1 metre",
+     "150 metres"
+    ],
+    "how": "story"
+   }
   }
  ],
  "looks": [

@@ -87,7 +87,23 @@
      "h_en": "Strengthened in three months",
      "t_en": "The bridge was built wide enough for Strandvägen's trams, with double tracks. As traffic grew it had to be strengthened in 1977, a job that took just three months, with 58-metre sections built at the Mälarvarvet yard on Långholmen. Today trams of both the City line and the Djurgården line cross it."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Spana på gudarna på bron! Vad håller Freja i handen?",
+    "a": [
+     "En glass",
+     "En falk",
+     "En katt"
+    ],
+    "c": 1,
+    "q_en": "Look at the gods on the bridge! What is Freja holding?",
+    "a_en": [
+     "An ice cream",
+     "A falcon",
+     "A cat"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Nordiska museet",
@@ -131,7 +147,23 @@
      "h_en": "It began on Drottninggatan",
      "t_en": "On 24 October 1873 Hazelius opened his Scandinavian Ethnographic Collection at Drottninggatan 71. It grew fast, and in 1880 it became the Nordic Museum. The museum and Skansen were one institution until 1963, and over 30,000 objects at Skansen still belong to the museum."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad kallade Hazelius sina hjälpare?",
+    "a": [
+     "Snokare",
+     "Skaffare",
+     "Hämtare"
+    ],
+    "c": 1,
+    "q_en": "What did Hazelius call his helpers?",
+    "a_en": [
+     "Snoopers",
+     "Fetchers (skaffare)",
+     "Grabbers"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Junibacken",
@@ -179,7 +211,23 @@
      "h_en": "From Pettson to Emil",
      "t_en": "Junibacken has staged a long line of exhibitions, from Pettson and Findus and Trazan and Banarne to Karlsson-on-the-Roof for Astrid Lindgren's centenary. The Elsa Beskow show now lives at Arlanda Airport, Terminal 5. Since 2023 Emil's carpentry shed has been on display."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vem sa ja till att låna ut sina sagor till Junibacken?",
+    "a": [
+     "Astrid Lindgren",
+     "Pippi Långstrump",
+     "Kungen"
+    ],
+    "c": 0,
+    "q_en": "Who agreed to lend her stories to Junibacken?",
+    "a_en": [
+     "Astrid Lindgren",
+     "Pippi Longstocking",
+     "The King"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Vasamuseet",
@@ -228,7 +276,23 @@
      "h_en": "It could have been on Beckholmen",
      "t_en": "The building, by Månsson and Dahlbäck, won the Kasper Salin Prize in 1990. Its timber panels are painted Falu red, black, blue, brown and yellow. Not everyone liked the site: one MP argued it should go on Beckholmen instead, so as not to break the shoreline."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad står uppe på museets tak?",
+    "a": [
+     "Master",
+     "Kanoner",
+     "Väderkvarnar"
+    ],
+    "c": 0,
+    "q_en": "What is standing on the museum roof?",
+    "a_en": [
+     "Masts",
+     "Cannons",
+     "Windmills"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Liljevalchs konsthall",
@@ -276,7 +340,23 @@
      "h_en": "A shipwreck in the foundations",
      "t_en": "The extension Liljevalchs+, by Wingårdh Architects with artist Ingegerd Råman, opened in 2021. During construction a centuries-old shipwreck turned up. The roof has 166 skylights. The budget was 130 million kronor, but the final bill came to 584 million."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vem står högst upp på den långa pelaren?",
+    "a": [
+     "En häst",
+     "En örn",
+     "En bågskytt"
+    ],
+    "c": 2,
+    "q_en": "Who stands at the top of the tall column?",
+    "a_en": [
+     "A horse",
+     "An eagle",
+     "An archer"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Gröna Lund",
@@ -325,7 +405,23 @@
      "h_en": "A carousel from 1883",
      "t_en": "The classic Circus Carousel, with hand-carved, hand-painted animals, dates back to the park's first year, 1883. The Tunnel of Love and the Fun House are from 1917. Highest of all is the Eclipse swing ride, spinning 121 metres above the ground."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur många berg- och dalbanor har Gröna Lund?",
+    "a": [
+     "Hundra",
+     "En",
+     "Sju"
+    ],
+    "c": 2,
+    "q_en": "How many roller coasters does Gröna Lund have?",
+    "a_en": [
+     "A hundred",
+     "One",
+     "Seven"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Skansen",
@@ -374,7 +470,23 @@
      "h_en": "Prince Eugen's altarpiece",
      "t_en": "Djurgården church was a gift in 1828 from shipowner John Burgman. There was no bridge, and parents did not want to ferry their children to school, so 217 pupils were taught here in 1876. The altarpiece, The Blessing Sun, was painted by Prince Eugen, and poet Hjalmar Gullberg wrote the words on the church bell."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilket djur fick man rida på här sommaren 1930?",
+    "a": [
+     "En zebra",
+     "En elefant",
+     "En giraff"
+    ],
+    "c": 1,
+    "q_en": "Which animal could you ride here in summer 1930?",
+    "a_en": [
+     "A zebra",
+     "An elephant",
+     "A giraffe"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Djurgårdsstaden",
@@ -422,7 +534,23 @@
      "h_en": "Fourteen sick cottages",
      "t_en": "The first buildings were fourteen small sick cottages for sailors. In 1736 Petrus Tillaeus drew up a street plan. Shipyard workers lived here, along with tar inspectors. Today about 200 people live in the houses, which are owned by the city company AB Stadsholmen."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur hög är dörren på Dödgrävarens lilla röda hus?",
+    "a": [
+     "Tio centimeter",
+     "Tre meter",
+     "En och en halv meter"
+    ],
+    "c": 2,
+    "q_en": "How tall is the door of the Gravedigger's little red house?",
+    "a_en": [
+     "Ten centimetres",
+     "Three metres",
+     "One and a half metres"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Allmänna gränd",
@@ -460,7 +588,23 @@
      "h_en": "A grave for Vasa's crew",
      "t_en": "Vasa capsized and sank in 32 metres of water, only 120 metres from shore. Excavators found the skeletons of 15 people. They were buried in the Galärvarvet cemetery on 10 August 1963, 335 years after the sinking, the grave marked by one of Vasa's anchors. In 1989 it was reopened for new research."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken båt går härifrån över till Slussen?",
+    "a": [
+     "Djurgårdsfärjan",
+     "Titanic",
+     "Vasa"
+    ],
+    "c": 0,
+    "q_en": "Which boat goes from here over to Slussen?",
+    "a_en": [
+     "The Djurgården ferry",
+     "The Titanic",
+     "The Vasa"
+    ],
+    "how": "story"
+   }
   }
  ],
  "looks": [

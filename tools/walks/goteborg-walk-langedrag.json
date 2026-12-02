@@ -72,7 +72,23 @@
      "h_en": "From Skåne via Lübeck",
      "t_en": "Nils August Johansson was born in Skåne in southern Sweden and spent his youth as a travelling journeyman in Europe. He earned his master's certificate in Lübeck, where he also met his wife. In Långedrag he ran a Viennese-style steam bakery."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad finns i varje hörn av Bagarens hus?",
+    "a": [
+     "En flaggstång",
+     "En kanon",
+     "Ett torn"
+    ],
+    "c": 2,
+    "q_en": "What is at every corner of the Baker's House?",
+    "a_en": [
+     "A flagpole",
+     "A cannon",
+     "A tower"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Oscar II:s fort",
@@ -104,7 +120,23 @@
      "h_en": "The older fortress out in the fjord",
      "t_en": "Out in the river mouth lies Nya Älvsborg, a fortress begun in 1653 to protect Gothenburg from the Danish fleet. It has been besieged but never taken. People often call it Älvsborg Fortress too."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad fick folk göra när kanonerna sköt?",
+    "a": [
+     "Öppna fönstren",
+     "Gömma sig i badkaret",
+     "Sjunga högt"
+    ],
+    "c": 0,
+    "q_en": "What did people have to do when the cannons fired?",
+    "a_en": [
+     "Open their windows",
+     "Hide in the bathtub",
+     "Sing loudly"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Långedrags hamn",
@@ -136,7 +168,23 @@
      "h_en": "A restaurant with a view",
      "t_en": "A Gothenburg guide from 1930 already describes the Långedrag restaurant as one of the loveliest around the city, with a view of the harbour entrance from its verandas. Today Långedrag Värdshus sits by the harbour."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad betyder drag i Långedrag?",
+    "a": [
+     "Öppet vatten där det blåser",
+     "En lång drake",
+     "Ett tåg"
+    ],
+    "c": 0,
+    "q_en": "What does 'drag' mean in Långedrag?",
+    "a_en": [
+     "Open water where the wind blows",
+     "A long dragon",
+     "A train"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Ängholmen",
@@ -170,7 +218,23 @@
      "h_en": "Olympic gold from the yacht club",
      "t_en": "The Royal Gothenburg Yacht Club has around 4,200 members. At the 1956 Melbourne Olympics, its sailors Folke Bohlin, Bengt Palmquist and Leif Wikström won gold."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad byggde lotsarna mest på varvet?",
+    "a": [
+     "Ubåtar",
+     "Små träbåtar",
+     "Flygplan"
+    ],
+    "c": 1,
+    "q_en": "What did the pilots mostly build at their boatyard?",
+    "a_en": [
+     "Submarines",
+     "Small wooden boats",
+     "Aeroplanes"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Saltholmsgatan",
@@ -203,7 +267,23 @@
      "h_en": "The snob boxes",
      "t_en": "The first carriages out to Långedrag had enclosed platforms and room for 50 people. They were the longest of their kind in Sweden at the time and were nicknamed 'snob boxes'. A ticket cost 20 öre, which many thought was far too much."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad var Saltholmen förr?",
+    "a": [
+     "En öken",
+     "En ö",
+     "En vulkan"
+    ],
+    "c": 1,
+    "q_en": "What was Saltholmen in the past?",
+    "a_en": [
+     "A desert",
+     "An island",
+     "A volcano"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Saltholmens varmbadhus",
@@ -236,7 +316,23 @@
      "h_en": "Its own power plant",
      "t_en": "The warm baths had their own power plant, delivering 2 x 110 volts of direct current. The Långedrag Company built the house at the same time as the cold-water baths and a restaurant pavilion."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilket sorts bad kunde man ta här?",
+    "a": [
+     "Tångbad",
+     "Mjölkbad",
+     "Chokladbad"
+    ],
+    "c": 0,
+    "q_en": "What kind of bath could you take here?",
+    "a_en": [
+     "Seaweed bath",
+     "Milk bath",
+     "Chocolate bath"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Saltholmens kallbadhus",
@@ -268,7 +364,23 @@
      "h_en": "The 1915 café",
      "t_en": "When the bathhouses went up, Saltholmen also got a refreshment pavilion. It was replaced in 1915 by the café that stands here today, next to the park and the cold-water baths."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur lång var simstadions bana?",
+    "a": [
+     "500 meter",
+     "50 meter",
+     "5 meter"
+    ],
+    "c": 1,
+    "q_en": "How long was the swimming stadium's pool?",
+    "a_en": [
+     "500 metres",
+     "50 metres",
+     "5 metres"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Bryggorna mot skärgården",
@@ -300,7 +412,23 @@
      "h_en": "Gateway to the islands",
      "t_en": "Saltholmen is the harbour for the boats to Gothenburg's southern archipelago. Freight for the islands has been moved to Fiskebäck harbour, because it got too crowded here."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad heter två av öarna där ute?",
+    "a": [
+     "Mallorca och Ibiza",
+     "Gotland och Öland",
+     "Asperö och Brännö"
+    ],
+    "c": 2,
+    "q_en": "What are two of the islands out there called?",
+    "a_en": [
+     "Mallorca and Ibiza",
+     "Gotland and Öland",
+     "Asperö and Brännö"
+    ],
+    "how": "story"
+   }
   }
  ],
  "looks": [

@@ -89,7 +89,23 @@
      "h_en": "Pricier than a church",
      "t_en": "The house was designed by Isak Gustaf Clason. The street front is red sandstone from Gävle, and the gateway borrows Spanish and Venetian motifs. It cost 2.5 million kronor to build, while Johannes Church, built around the same time, cost about 800,000."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad hade grevinnan uppe på vinden?",
+    "a": [
+     "En kägelbana",
+     "En djurpark",
+     "En simbassäng"
+    ],
+    "c": 0,
+    "q_en": "What did the countess have up in the attic?",
+    "a_en": [
+     "A bowling alley",
+     "A zoo",
+     "A swimming pool"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Dramaten",
@@ -139,7 +155,23 @@
      "h_en": "Stockholm's first traffic light",
      "t_en": "In December 1924 Stockholm got its first traffic light, right here on Nybroplan, a 'traffic beacon' modelled on American ones. Since 1916 Tornberg's clock has told the time on the square, though reportedly not always accurately."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad sitter på lyktstolparna framför teatern?",
+    "a": [
+     "Fåglar av guld",
+     "Ansikten, teatermasker",
+     "Klockor"
+    ],
+    "c": 1,
+    "q_en": "What is on the lamp posts in front of the theatre?",
+    "a_en": [
+     "Golden birds",
+     "Faces, theatre masks",
+     "Clocks"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Strandvägen",
@@ -188,7 +220,23 @@
      "h_en": "The last house, 1923",
      "t_en": "The First World War slowed things down, and it was 1923 before the last and easternmost plot on Strandvägen was built on. The street runs about 1.3 kilometres, from Nybroplan to Oxenstiernsgatan."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur bred blev Strandvägen?",
+    "a": [
+     "720 meter",
+     "7 meter",
+     "72 meter"
+    ],
+    "c": 2,
+    "q_en": "How wide was Strandvägen made?",
+    "a_en": [
+     "720 metres",
+     "7 metres",
+     "72 metres"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Strandvägskajen",
@@ -238,7 +286,23 @@
      "h_en": "From car park to quay",
      "t_en": "For much of the 20th century the quay was basically a big car park with four petrol stations. Only one survives, the old Shell station designed by Peter Celsing in 1954, which now houses a restaurant."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilket berömt skepp byggdes här 1738?",
+    "a": [
+     "Vasa",
+     "Ostindiefararen Götheborg",
+     "Titanic"
+    ],
+    "c": 1,
+    "q_en": "Which famous ship was built here in 1738?",
+    "a_en": [
+     "The Vasa",
+     "The East Indiaman Götheborg",
+     "The Titanic"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Hedvig Eleonora kyrka",
@@ -278,7 +342,23 @@
      "h_en": "The golden altar",
      "t_en": "The gilded wooden altar was a gift from the ironmaster Johan Clason and was consecrated on All Saints' Day 1747. The massive columned pulpit, designed by Jean Eric Rehn, was first used on Christmas Day 1784."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Kyrkan är byggd efter en åttkantig plan. Hur många hörn har den?",
+    "a": [
+     "Åtta",
+     "Tre",
+     "Tjugo"
+    ],
+    "c": 0,
+    "q_en": "The church has an octagonal plan. How many corners does it have?",
+    "a_en": [
+     "Eight",
+     "Three",
+     "Twenty"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Östermalms saluhall",
@@ -327,7 +407,23 @@
      "h_en": "Folkan on the square",
      "t_en": "On the north side of the square stood the Folkan theatre, which opened in 1856 as the Ladugård Theatre. Folkan closed in 2001 and the building was torn down. Since 2010 a new building has stood on the site, with a department store on the ground floor."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad sitter högst upp på saluhallens hörntorn?",
+    "a": [
+     "En fisk",
+     "En ost",
+     "En hatt med vingar"
+    ],
+    "c": 2,
+    "q_en": "What sits on top of the market hall's corner tower?",
+    "a_en": [
+     "A fish",
+     "A cheese",
+     "A hat with wings"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Humlegården och Kungliga biblioteket",
@@ -377,7 +473,23 @@
      "h_en": "Theatre, fairground and sledging hill",
      "t_en": "Humlegården has been a theatre, a zoo, a fairground and an inn. Flora's Hill in the park was a popular sledging slope, and in the 1850s you could hire a sledge for twelve shillings an hour. The park has been fully open to everyone since 1869."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad odlades här förr, som gett Humlegården sitt namn?",
+    "a": [
+     "Humlor",
+     "Humle",
+     "Hummer"
+    ],
+    "c": 1,
+    "q_en": "What was once grown here and gave Humlegården its name?",
+    "a_en": [
+     "Bumblebees",
+     "Hops (humle)",
+     "Lobsters"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Stureplan och Svampen",
@@ -426,7 +538,23 @@
      "h_en": "Sturehof since 1897",
      "t_en": "On Stureplan you'll find Sturehof, a classic fish and seafood restaurant since 1897, and Sturebadet, the bathhouse and spa created by Carl Curman and opened in 1885."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad är Svampen?",
+    "a": [
+     "Ett regnskydd i betong",
+     "En riktig jättesvamp",
+     "En glasskiosk"
+    ],
+    "c": 0,
+    "q_en": "What is 'the Mushroom'?",
+    "a_en": [
+     "A concrete rain shelter",
+     "A real giant mushroom",
+     "An ice-cream kiosk"
+    ],
+    "how": "look"
+   }
   }
  ],
  "looks": [

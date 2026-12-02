@@ -76,7 +76,23 @@
      "h_en": "Room for Gustav Vasa",
      "t_en": "In 1765 the House of Nobility gave part of its plot to the city so the square could grow and hold a statue of Gustav Vasa. When the square was remodelled in 1914 to 1916 the statue was moved to where it stands now. Today the square is a busy junction at the end of Myntgatan."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilka samlades förr i Riddarhuset?",
+    "a": [
+     "Adeln",
+     "Fotbollsspelarna",
+     "Clownerna"
+    ],
+    "c": 0,
+    "q_en": "Who used to meet in the House of Nobility?",
+    "a_en": [
+     "The nobles",
+     "The football players",
+     "The clowns"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Evert Taubes terrass",
@@ -116,7 +132,23 @@
      "h_en": "A bonfire since 1977",
      "t_en": "The Walpurgis Night bonfire has deep roots here. Since 1977 the Social Democrats' Södermalm branch has lit a May bonfire on Riddarholmen, and later on this very terrace. Only the pandemic years of 2020 to 2022 went without one."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad har Evert Taube på huvudet?",
+    "a": [
+     "En sombrero",
+     "En krona",
+     "En keps"
+    ],
+    "c": 0,
+    "q_en": "What is Evert Taube wearing on his head?",
+    "a_en": [
+     "A sombrero",
+     "A crown",
+     "A cap"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Riddarholmskyrkan",
@@ -165,7 +197,23 @@
      "h_en": "A spire in 2,000 pieces",
      "t_en": "The church rises 90.8 metres from the high choir to the top of the cross. In 2025 the National Property Board announced that the 42-metre cast-iron spire would be taken down in 2,000 pieces and restored, since it contains PCBs and asbestos. The work is expected to finish in 2028."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad är kyrktornets spets gjord av?",
+    "a": [
+     "Choklad",
+     "Gjutjärn",
+     "Glas"
+    ],
+    "c": 1,
+    "q_en": "What is the church spire made of?",
+    "a_en": [
+     "Chocolate",
+     "Cast iron",
+     "Glass"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Västerlånggatan",
@@ -213,7 +261,23 @@
      "h_en": "Iron columns, 1863–1904",
      "t_en": "It can be hard to tell whether a house here dates from the 1600s or the 1800s, because so many shopfronts were remodelled in the 19th century. The fashion was cast-iron columns between big new display windows. The first went up in 1863 in the Cephalus block, the last in 1904 in the Ulysses block."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken färg har stentavlan på Palmstedts hus?",
+    "a": [
+     "Blå",
+     "Grön",
+     "Röd"
+    ],
+    "c": 2,
+    "q_en": "What colour is the stone tablet on Palmstedt's house?",
+    "a_en": [
+     "Blue",
+     "Green",
+     "Red"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Mårten Trotzigs gränd",
@@ -262,7 +326,23 @@
      "h_en": "Taube's local round the corner",
      "t_en": "Taube's statue is here for a reason: his favourite tavern, Den gyldene freden, is only about twenty metres away. In 1605 King Charles IX ordered half a dozen inns to open in the city to help trade, and five of them ended up around Järntorget."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Räkna trappstegen i den smala gränden! Hur många är de?",
+    "a": [
+     "360",
+     "6",
+     "36"
+    ],
+    "c": 2,
+    "q_en": "Count the steps in the narrow alley! How many are there?",
+    "a_en": [
+     "360",
+     "6",
+     "36"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Tyska kyrkan",
@@ -310,7 +390,23 @@
      "h_en": "A ten-metre altar",
      "t_en": "The Baroque altarpiece is almost ten metres tall and was made in 1641 to 1659 by Marcus Hebel from Holstein. Medallions show the donors: merchant Hans Bremer, who built the Grill House on Stortorget, and his wife. The ebony and alabaster pulpit was a gift in 1660."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad sitter högst upp i kyrktornet?",
+    "a": [
+     "En guldfisk",
+     "En guldtupp",
+     "En stjärna"
+    ],
+    "c": 1,
+    "q_en": "What sits at the very top of the church tower?",
+    "a_en": [
+     "A goldfish",
+     "A golden rooster",
+     "A star"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Stortorget",
@@ -358,7 +454,23 @@
      "h_en": "The cellar under the cannonball",
      "t_en": "The cannonball gave the corner house its name, Huset Kulan, the Ball House. Furniture dealer Carl Adolph Grevesmühl built this Gustavian townhouse in 1795. Since 1938 it has housed the restaurant Stortorgskällaren, right below the ball."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad sitter inmurat i hörnhusets vägg?",
+    "a": [
+     "En klocka",
+     "En kanonkula",
+     "En fotboll"
+    ],
+    "c": 1,
+    "q_en": "What is stuck in the wall of the corner house?",
+    "a_en": [
+     "A clock",
+     "A cannonball",
+     "A football"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Storkyrkan",
@@ -407,7 +519,23 @@
      "h_en": "Medieval inside, Baroque outside",
      "t_en": "Inside the church is Gothic, but in 1736 to 1742 city architect Johan Eberhard Carlberg gave the exterior a Baroque face to match the new palace. Look inside for the Eel Pillar, where two lions fight over an eel. The relief was carved by Adam van Düren."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad slåss riddaren Sankt Göran mot?",
+    "a": [
+     "En drake",
+     "En jättespindel",
+     "Ett troll"
+    ],
+    "c": 0,
+    "q_en": "What is the knight Saint George fighting?",
+    "a_en": [
+     "A dragon",
+     "A giant spider",
+     "A troll"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Slottsbacken",
@@ -449,7 +577,23 @@
      "h_en": "Ball games, salt and telegraphs",
      "t_en": "Buildings that are long gone once stood here, such as the Great Ball House of 1627, demolished in 1793, and the Salt Company's house of 1647, demolished in 1868. That same year the city's telegraph station went up at the foot of the hill. Since 2018 the statue of Charles XIV John, which used to stand at Slussen, has been here."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur många rum har Kungliga slottet?",
+    "a": [
+     "1 430",
+     "14",
+     "43"
+    ],
+    "c": 0,
+    "q_en": "How many rooms does the Royal Palace have?",
+    "a_en": [
+     "1,430",
+     "14",
+     "43"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Kungsträdgården",
@@ -493,7 +637,23 @@
      "h_en": "Avenues for two opera stars",
      "t_en": "The park's western avenue has been named after tenor Jussi Björling since 1998, and the eastern after soprano Birgit Nilsson since 2007. The Royal Opera is right next door. In winter there is an artificial ice rink, which has been here since November 1962."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilka träd planterades här 1997–98?",
+    "a": [
+     "Bananträd",
+     "Palmer",
+     "Japanska körsbärsträd"
+    ],
+    "c": 2,
+    "q_en": "Which trees were planted here in 1997–98?",
+    "a_en": [
+     "Banana trees",
+     "Palm trees",
+     "Japanese cherry trees"
+    ],
+    "how": "look"
+   }
   }
  ],
  "looks": [

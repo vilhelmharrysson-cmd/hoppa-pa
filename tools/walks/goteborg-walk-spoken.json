@@ -69,7 +69,23 @@
      "h_en": "Ebba at the helm",
      "t_en": "When Axel Eggers died in 1942, his widow Ebba became managing director. She ran the hotel for six years, until she was killed in a plane crash near Frankfurt in 1948. The ghost stories vary. Some say room 357 rather than 397, and ghost hunters have claimed the paintings in one room moved on their own."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vem sägs titta till rummen på hotellet?",
+    "a": [
+     "En robot",
+     "En glad gris",
+     "En snäll gammal dam"
+    ],
+    "c": 2,
+    "q_en": "Who is said to check on the hotel rooms?",
+    "a_en": [
+     "A robot",
+     "A happy pig",
+     "A kind old lady"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Börsen",
@@ -102,7 +118,23 @@
      "h_en": "A book of haunted houses",
      "t_en": "The Bourse legends are collected in the book Spökhus i Göteborg (Haunted Houses of Gothenburg), written under the pen names Wulvaricht and Morgana. It tells of swaying chandeliers, stopped clocks and footsteps in the corridors. It also covers the Överås manor, where a woman in black is said to glide through the rooms at night."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad sägs hända med klockorna i Börsen på natten?",
+    "a": [
+     "De spelar musik",
+     "De blir gröna",
+     "De stannar av sig själva"
+    ],
+    "c": 2,
+    "q_en": "What is said to happen to the clocks in the Exchange at night?",
+    "a_en": [
+     "They play music",
+     "They turn green",
+     "They stop all by themselves"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Kronhuset",
@@ -135,7 +167,23 @@
      "h_en": "The haunting of Kronhuset",
      "t_en": "Kronhuset's ghostly reputation has become part of the city's cultural life. In 2006 a concert here was called Det spökar i Kronhuset, 'Kronhuset is haunted', and the Gothenburg Wind Orchestra did something similar in 2017. A local historian who went ghost hunting here in 2018 noted drily that he did not spot the slightest little ghost."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken färg har det stora tegelhuset?",
+    "a": [
+     "Rött",
+     "Blått",
+     "Rosa"
+    ],
+    "c": 0,
+    "q_en": "What colour is the big brick building?",
+    "a_en": [
+     "Red",
+     "Blue",
+     "Pink"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Lilla Torget",
@@ -168,7 +216,23 @@
      "h_en": "Hoofbeats in Majorna",
      "t_en": "The Gathenhielm House on Stigbergstorget was built in the 1740s, on land Charles XII granted Gathenhielm in 1717. According to Gothenburg's tourist guide, on dark autumn evenings you can hear hoofbeats outside the house, a sign that the privateer is paying a visit. The guide also points out, though, that the house was built some twenty years after he died."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vem slåss kaparen Lars mot på havet varje natt, enligt sägnen?",
+    "a": [
+     "Sjöhjälten Tordenskjold",
+     "En jättebläckfisk",
+     "Tomten"
+    ],
+    "c": 0,
+    "q_en": "Who does the privateer Lars fight at sea every night, says the legend?",
+    "a_en": [
+     "The naval hero Tordenskjold",
+     "A giant octopus",
+     "Santa Claus"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Domkyrkan",
@@ -201,7 +265,23 @@
      "h_en": "From graveyard to square",
      "t_en": "After the fire of 1802 the churchyard was turned into a square, but the dead were not moved. Instead a new burial ground was opened at Stampen in May 1804. During building work in the 1800s, several well-preserved coffins were found in the ground here."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur många gånger har kyrkan brunnit?",
+    "a": [
+     "Aldrig",
+     "Två",
+     "Tio"
+    ],
+    "c": 1,
+    "q_en": "How many times has the cathedral burned?",
+    "a_en": [
+     "Never",
+     "Twice",
+     "Ten times"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Stora Teatern",
@@ -234,7 +314,23 @@
      "h_en": "An expensive opening night",
      "t_en": "The theatre was built in 1856–59 and cost nearly 380,000 riksdaler, against an estimate of 100,000. It opened on 15 September 1859 as Nya Theatern, the New Theatre. Tickets started at 75 öre, and the auditorium held 987 seats. It became Stora Teatern in 1880."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad står den stora teatern på?",
+    "a": [
+     "Ballonger",
+     "Träpålar i lera",
+     "Fjädrar"
+    ],
+    "c": 1,
+    "q_en": "What does the big theatre stand on?",
+    "a_en": [
+     "Balloons",
+     "Wooden piles in clay",
+     "Feathers"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Nyckelhålshuset",
@@ -267,7 +363,23 @@
      "h_en": "An artwork turned legend",
      "t_en": "The plaque was part of a temporary art project by the artist Liljenberg. It was left in place and has become a modern urban legend. Today it draws ghost hunters, and the city's tourist guide lists the house among Gothenburg's haunted places."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken form har porten på huset?",
+    "a": [
+     "Ett nyckelhål",
+     "En stjärna",
+     "Ett hjärta"
+    ],
+    "c": 0,
+    "q_en": "What shape is the doorway of the house?",
+    "a_en": [
+     "A keyhole",
+     "A star",
+     "A heart"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Skansen Kronan",
@@ -300,7 +412,23 @@
      "h_en": "The day the roof blew off",
      "t_en": "On 12 June 1806 the whole copper roof blew off the fort. It took ten years before the crown sent money, 892 riksdaler, and then only for a cheaper roof of tarred wood rather than copper. Not until 1899 did the tower get a gilded copper crown again."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad sitter högst upp på tornet?",
+    "a": [
+     "En kanon",
+     "En gyllene krona",
+     "En svart katt"
+    ],
+    "c": 1,
+    "q_en": "What sits on the very top of the tower?",
+    "a_en": [
+     "A cannon",
+     "A golden crown",
+     "A black cat"
+    ],
+    "how": "look"
+   }
   }
  ],
  "looks": [

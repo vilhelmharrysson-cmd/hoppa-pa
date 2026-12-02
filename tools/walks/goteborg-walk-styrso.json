@@ -54,6 +54,22 @@
    "kids": {
     "t": "Ser du några bilar? Nej! På Styrsö kör man moped eller små golfbilar. Räkna hur många golfbilar du ser på promenaden.",
     "t_en": "Spot any cars? Nope! On Styrsö people get around on mopeds and little golf carts. Count how many golf carts you see on the walk."
+   },
+   "quiz": {
+    "q": "Vad finns det inga av på Styrsö?",
+    "a": [
+     "Vanliga bilar",
+     "Båtar",
+     "Hus"
+    ],
+    "c": 0,
+    "q_en": "What are there none of on Styrsö?",
+    "a_en": [
+     "Ordinary cars",
+     "Boats",
+     "Houses"
+    ],
+    "how": "story"
    }
   },
   {
@@ -92,7 +108,23 @@
      "h_en": "From resort to island centre",
      "t_en": "The resort hotels are gone, but Bratten is still the island's centre, with a health centre, a library and a pub. Styrsö in turn is the main hub for the whole southern archipelago, serving the islands' roughly 5,000 year-round residents."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur kom badgästerna hit från Göteborg förr?",
+    "a": [
+     "Med flygplan",
+     "Med tunnelbana",
+     "Med ångbåt"
+    ],
+    "c": 2,
+    "q_en": "How did bathers get here from Gothenburg long ago?",
+    "a_en": [
+     "By plane",
+     "By underground train",
+     "By steamboat"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Styrsö kyrka",
@@ -140,7 +172,23 @@
      "h_en": "The bell from the wooden church",
      "t_en": "The church bell carries an inscription from 1712. It was cast for the earlier wooden church and enlarged in 1838. The churchyard has been extended several times, most recently in 1995, and now has 565 graves."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken färg har kyrkans murar?",
+    "a": [
+     "Blå",
+     "Röda",
+     "Vita"
+    ],
+    "c": 2,
+    "q_en": "What colour are the church walls?",
+    "a_en": [
+     "Blue",
+     "Red",
+     "White"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Hembygdsmuseet",
@@ -177,7 +225,23 @@
      "h_en": "When people worked at home",
      "t_en": "The parish population grew from 1,116 in 1810 to 3,987 in 1990. Right up to the 1970s most people worked on the islands, because travel was awkward. Today only a third work here and most commute into the city. In summer the population triples."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Namnet Styrsö kommer från ett gammalt ord. Vad betyder det?",
+    "a": [
+     "Trollkung",
+     "Skeppsbefälhavare",
+     "Bagare"
+    ],
+    "c": 1,
+    "q_en": "The name Styrsö comes from an old word. What does it mean?",
+    "a_en": [
+     "Troll king",
+     "Ship's captain",
+     "Baker"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Tången",
@@ -226,7 +290,23 @@
      "h_en": "25,000 trees on a bare island",
      "t_en": "Känsö was originally treeless, used by people from Brännö only for cutting peat and grazing cattle. Quarantine chief Jacob Forsell laid out a garden in 1818, and by 1829 there were 25,000 trees. Today aspen and birch cover most of it, but it is a military zone and landing is not allowed."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken ö fick fartyg med smitta ombord åka till?",
+    "a": [
+     "Kanarieöarna",
+     "Känsö",
+     "Gotland"
+    ],
+    "c": 1,
+    "q_en": "Which island did ships with disease on board have to go to?",
+    "a_en": [
+     "The Canary Islands",
+     "Känsö",
+     "Gotland"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Stora Rös",
@@ -275,7 +355,23 @@
      "h_en": "A small island with deep roots",
      "t_en": "Styrsö covers barely four square kilometres and has around 1,300 permanent residents. Across the whole parish some fifteen Stone Age settlement sites have been found, and from the Bronze Age there are burial cairns like this one."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad är den stora stenhögen här uppe?",
+    "a": [
+     "En jättegammal grav",
+     "En vulkan",
+     "En trollkoja"
+    ],
+    "c": 0,
+    "q_en": "What is the big pile of stones up here?",
+    "a_en": [
+     "A very old grave",
+     "A volcano",
+     "A troll's hut"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Styrsöbron",
@@ -318,7 +414,23 @@
      "h_en": "Boat or bridge",
      "t_en": "The archipelago boat from Saltholmen to Styrsö takes 15 to 25 minutes, and the same route carries on via Asperö, Köpstadsö and Styrsö to Donsö and Vrångö. So between Styrsö and Donsö you have a choice: take the boat, or walk across the bridge."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken ö går bron över till?",
+    "a": [
+     "Island",
+     "Donsö",
+     "Öland"
+    ],
+    "c": 1,
+    "q_en": "Which island does the bridge go to?",
+    "a_en": [
+     "Iceland",
+     "Donsö",
+     "Öland"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Styrsö Skäret",
@@ -329,7 +441,23 @@
    "src": [
     "Styrsö kustsjukhus",
     "Göteborg|Styrsö Bratten (tools/more.json)"
-   ]
+   ],
+   "quiz": {
+    "q": "Vad låg nära Skäret förr?",
+    "a": [
+     "Ett sjukhus",
+     "Ett tivoli",
+     "En flygplats"
+    ],
+    "c": 0,
+    "q_en": "What used to be near Skäret?",
+    "a_en": [
+     "A hospital",
+     "A funfair",
+     "An airport"
+    ],
+    "how": "story"
+   }
   }
  ],
  "looks": [

@@ -76,7 +76,23 @@
      "h_en": "One ghost, many versions",
      "t_en": "Gideon's story appears in Stig Linnell's book Stockholms spökhus och andra ruskiga ställen (Stockholm's Haunted Houses and Other Gruesome Places). The versions vary. Some say he was a Benedictine monk from the abbey of Corbie in France who died in the 800s, others place him later. The islet where he washed up has had many names: Kidaskär, Gråbrödraholmen, Gråmunkeholmen and finally Riddarholmen."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad heter den snälla munken som sägs bo i källaren?",
+    "a": [
+     "Gustav",
+     "Gideon",
+     "Glenn"
+    ],
+    "c": 1,
+    "q_en": "What is the name of the kind monk said to live in the cellar?",
+    "a_en": [
+     "Gustav",
+     "Gideon",
+     "Glenn"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Stortorget",
@@ -110,7 +126,23 @@
      "h_en": "The square's first execution",
      "t_en": "The Bloodbath wasn't the square's first. As early as 1280, three nobles were executed here on the orders of King Magnus Ladulås. From 1603 to 1776 the square's pillory was topped by Kopparmatte, a copper figure with a raised whip meant to warn against crime. And the cannonball in the corner house on Skomakargatan? Legend says it was fired at Christian II. In fact it was set into the wall in 1795."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken färg har stenarna på det smala röda huset?",
+    "a": [
+     "Svarta",
+     "Vita",
+     "Gröna"
+    ],
+    "c": 1,
+    "q_en": "What colour are the stones on the narrow red house?",
+    "a_en": [
+     "Black",
+     "White",
+     "Green"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Kungliga slottet",
@@ -143,7 +175,23 @@
      "h_en": "Who was the White Lady?",
      "t_en": "White ladies haunt many European castles, and no one knows for certain who Stockholm's is. One theory says she is Agnes of Merania, a 13th-century German noblewoman said to haunt the castles of the Hohenzollern family. Another says she is Perchta von Rosenberg, unhappily married in the 1400s, who is said to haunt Český Krumlov castle in the Czech Republic. Her portrait is said to resemble the descriptions of the White Lady here."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilka djur av sten vaktar backen vid slottet?",
+    "a": [
+     "Grisar",
+     "Drakar",
+     "Lejon"
+    ],
+    "c": 2,
+    "q_en": "Which stone animals guard the slope by the palace?",
+    "a_en": [
+     "Pigs",
+     "Dragons",
+     "Lions"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Kungliga Operan",
@@ -177,7 +225,23 @@
      "h_en": "The fortune teller who became an opera",
      "t_en": "Ulrica Arfvidsson preferred to read coffee and was nicknamed the Coffee Pythoness. Her clients included Duke Charles, the future Charles XIII. The story of the king's visit comes from later accounts, but it became immortal. She appears in Auber's opera Gustave III and as the fortune teller Ulrica in Verdi's A Masked Ball."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad bar alla på maskeradbalerna här?",
+    "a": [
+     "Masker",
+     "Badmössor",
+     "Simfötter"
+    ],
+    "c": 0,
+    "q_en": "What did everyone wear at the masked balls here?",
+    "a_en": [
+     "Masks",
+     "Swimming caps",
+     "Flippers"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Dramaten",
@@ -211,7 +275,23 @@
      "h_en": "The part she never got",
      "t_en": "Harriet Bosse made her debut at the Royal Dramatic Theatre in 1899, aged 21. Only a few years later she left, unhappy at not being cast as Mélisande in Pelléas and Mélisande. She returned in 1911. The theatre's archivist Dag Kronlund has said the story of her ghost has circulated in the building for decades."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken färg har teaterhuset Dramaten?",
+    "a": [
+     "Svart",
+     "Marmorvitt",
+     "Lila"
+    ],
+    "c": 1,
+    "q_en": "What colour is the Dramaten theatre building?",
+    "a_en": [
+     "Black",
+     "Marble white",
+     "Purple"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "S:t Johannes kyrkogård",
@@ -245,7 +325,23 @@
      "h_en": "The curtain in the corner",
      "t_en": "From 1786 Ulrica Arfvidsson lived in the Torkan block on Johannes Östra kyrkogata, today's Johannesgatan. In her reception room a curtain hung across one corner. She would step behind it during her sessions, but no visitor was ever allowed to look. Her loyal maid Adrottja died in 1800 and was buried here in St John's churchyard."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vem bodde granne med kyrkogården?",
+    "a": [
+     "Spåkvinnan Ulrica Arfvidsson",
+     "Pippi Långstrump",
+     "Kungen"
+    ],
+    "c": 0,
+    "q_en": "Who lived next door to the churchyard?",
+    "a_en": [
+     "The fortune-teller Ulrica Arfvidsson",
+     "Pippi Longstocking",
+     "The King"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Adolf Fredriks kyrka",
@@ -279,7 +375,23 @@
      "h_en": "The skull in the hatbox",
      "t_en": "The guard is said to have been called Planström. When he died in debt, the skull went to a brewer, and then onward. In 1821 it turned up at an auction in Stockholm. The chemist Jöns Jacob Berzelius is said to have carried it to Paris in a hatbox. Today it is kept at the Musée de l'Homme, but the lower jaw never came back from Sweden. Researchers have even questioned whether it's the right skull."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken färg har kyrkans kupol?",
+    "a": [
+     "Rosa",
+     "Gul",
+     "Svart"
+    ],
+    "c": 2,
+    "q_en": "What colour is the church dome?",
+    "a_en": [
+     "Pink",
+     "Yellow",
+     "Black"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Spökslottet",
@@ -312,7 +424,23 @@
      "h_en": "From summer retreat to university",
      "t_en": "The house has been nicknamed the Haunted Castle since the 1830s. From 1874 it belonged to the widow and daughters of the publisher Lars Johan Hierta. The grave monument was torn down in 1907 and the unknown remains moved to a cemetery. In 1924 the house was donated to Stockholm University College. Today it holds Johan Adolf Berg's collection of 347 paintings, including works by Bruegel and Roslin."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad är Spökslottet i dag?",
+    "a": [
+     "Universitetets festhus",
+     "Ett badhus",
+     "En godisaffär"
+    ],
+    "c": 0,
+    "q_en": "What is the Ghost Castle today?",
+    "a_en": [
+     "The university's party house",
+     "A swimming bath",
+     "A sweet shop"
+    ],
+    "how": "story"
+   }
   }
  ],
  "looks": [

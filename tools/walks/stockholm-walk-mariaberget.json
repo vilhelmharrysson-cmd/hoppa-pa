@@ -76,7 +76,23 @@
      "h_en": "An old lock for the fish",
      "t_en": "Nils Ericson's old lock survives in its original form. Since July 2024, after a rebuild, it has served as a fish pass so fish can move between Lake Mälaren and the Baltic. Beside it lies the new Water Square with its four low bridges."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad kallas bron till Gamla stan ofta?",
+    "a": [
+     "Guldbron",
+     "Silverbron",
+     "Glassbron"
+    ],
+    "c": 0,
+    "q_en": "What is the bridge to the Old Town often called?",
+    "a_en": [
+     "The Golden Bridge",
+     "The Silver Bridge",
+     "The Ice-Cream Bridge"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Södermalmstorg",
@@ -121,7 +137,23 @@
      "h_en": "Where the trams turned",
      "t_en": "Trams have run past Södermalmstorg since 1889. From 1933 to 1950 the Enskede and Örby lines turned in a loop beneath the square. After Slussen was rebuilt, and until 1964, the lines to Mälarhöjden and Fruängen turned on the square itself."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad skickade Sverige ut i världen härifrån i över 200 år?",
+    "a": [
+     "Järn",
+     "Godis",
+     "Bananer"
+    ],
+    "c": 0,
+    "q_en": "What did Sweden send out to the world from here for over 200 years?",
+    "a_en": [
+     "Iron",
+     "Sweets",
+     "Bananas"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Mariahissen och Laurinska huset",
@@ -167,7 +199,23 @@
      "h_en": "Friends in the Laurin House",
      "t_en": "Hanna Pauli's famous painting Friends, with Ellen Key at its centre, was painted with the Paulis' flat here as its setting. The building, also called the Mälaren Palace, was designed by Valfrid Karlson. Later residents include Putte Wickman, Eva Dahlgren and Robyn."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken form har tornet på det röda Laurinska huset?",
+    "a": [
+     "Trekantigt",
+     "Stjärnformat",
+     "Runt"
+    ],
+    "c": 2,
+    "q_en": "What shape is the tower on the red Laurin house?",
+    "a_en": [
+     "Triangular",
+     "Star-shaped",
+     "Round"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Monteliusvägen",
@@ -216,7 +264,23 @@
      "h_en": "Built for the crowds",
      "t_en": "The path and railings were built to take tens of thousands of visitors during events on Riddarfjärden. While building it the city also restored all of Mariaberget's retaining walls. Every bit of material was lifted into place by cranes from the quay below."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad kan du hitta i stenmurarna längs vägen?",
+    "a": [
+     "Dinosaurieben",
+     "Bitar av gamla kvarnstenar",
+     "Gamla mobiltelefoner"
+    ],
+    "c": 1,
+    "q_en": "What can you find in the stone walls along the path?",
+    "a_en": [
+     "Dinosaur bones",
+     "Pieces of old millstones",
+     "Old mobile phones"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Mälarborgen",
@@ -266,7 +330,23 @@
      "h_en": "Inspired by Munch",
      "t_en": "Jansson was influenced by Edvard Munch, whose paintings he saw when they were shown in Stockholm in 1894. Fellow artist Richard Bergh called him 'our most thoroughly modern painter of atmosphere'. Next door, Bastugatan 40, where Jansson lived until his death, was built by the same man as Mälarborgen."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilka bokstäver sitter högt uppe på husets gavel?",
+    "a": [
+     "A och B",
+     "S och N",
+     "X och Y"
+    ],
+    "c": 1,
+    "q_en": "Which letters are high up on the gable of the building?",
+    "a_en": [
+     "A and B",
+     "S and N",
+     "X and Y"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Ivar Los park",
@@ -316,7 +396,23 @@
      "h_en": "Sledges and a hollow ash",
      "t_en": "The park is still mostly a playground. By the Bastugatan entrance stands an old hollow ash, and in winter the city recommends the south slope for sledging. In 2017 artist Tor Svae added a themed playground showing country life in the old days."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad står vid parkens ingång från Bastugatan?",
+    "a": [
+     "En staty av en häst",
+     "En karusell",
+     "Ett gammalt ihåligt träd"
+    ],
+    "c": 2,
+    "q_en": "What stands at the park entrance from Bastugatan?",
+    "a_en": [
+     "A statue of a horse",
+     "A merry-go-round",
+     "An old hollow tree"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Maria Magdalena kyrka",
@@ -361,7 +457,23 @@
      "h_en": "Largest of its kind",
      "t_en": "The organ front was designed in 1774 by Carl Fredrik Adelcrantz and is counted among the finest of Swedish Rococo. The organ behind it has 50 stops and is the country's largest late-Romantic Swedish-built organ with its original layout. Tessin the Younger's west doorway survived the fire of 1759."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad hände med kyrkan år 1759?",
+    "a": [
+     "Den målades rosa",
+     "Den flög iväg",
+     "Den brann"
+    ],
+    "c": 2,
+    "q_en": "What happened to the church in 1759?",
+    "a_en": [
+     "It was painted pink",
+     "It flew away",
+     "It burned"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Mariatorget",
@@ -410,7 +522,23 @@
      "h_en": "A spy archive in the basement bar",
      "t_en": "From October 1944 the basement bar of what was then Hotel Aston was used for Operation Stella Polaris. Finnish signals intelligence staff sorted and microfilmed secret material smuggled to Sweden at the end of the war. The archive was burned in 1960."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad har Tor fått på kroken i fontänen?",
+    "a": [
+     "En gummistövel",
+     "Midgårdsormen",
+     "En val"
+    ],
+    "c": 1,
+    "q_en": "What has Thor caught on his hook in the fountain?",
+    "a_en": [
+     "A rubber boot",
+     "The Midgard Serpent",
+     "A whale"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Bysis",
@@ -447,7 +575,23 @@
      "h_en": "Ingrid and Herbie Hancock",
      "t_en": "Since 2011 the studio has been called Ingrid, after Ingrid Bergman and its cinema past, and is run by Björn Yttling and Pontus Winnberg. Lykke Li and Chrissie Hynde have recorded here, and back in 1995 Herbie Hancock played piano in the studio. The square outside was named Bysistorget in 2005."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilka fick sitta i Bysis förr i tiden?",
+    "a": [
+     "Folk som inte kunde betala sina skulder",
+     "Kungens hundar",
+     "Ishockeyspelare"
+    ],
+    "c": 0,
+    "q_en": "Who had to stay in Bysis long ago?",
+    "a_en": [
+     "People who couldn't pay their debts",
+     "The king's dogs",
+     "Ice-hockey players"
+    ],
+    "how": "story"
+   }
   }
  ],
  "looks": [

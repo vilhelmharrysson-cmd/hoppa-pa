@@ -80,7 +80,23 @@
      "h_en": "An entrance remade",
      "t_en": "Early on, a long, narrow wooden building that looked like a ropewalk stood by the park's main entrance. It was used for hatching eggs. In 1962 the entrance was rebuilt, and the old curved driveway gave way to lawn and a traffic island."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur många färgglada pelare har skulpturen Gemenskap?",
+    "a": [
+     "Tre",
+     "Sju",
+     "Tolv"
+    ],
+    "c": 1,
+    "q_en": "How many colourful pillars does the sculpture have?",
+    "a_en": [
+     "Three",
+     "Seven",
+     "Twelve"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Naturhistoriska museet",
@@ -120,7 +136,23 @@
      "h_en": "A mystery among the dioramas",
      "t_en": "Marie Hermanson's crime novel Längst in i skogen, Deep in the Forest, came out in 2024. It is set in 1926, mostly here at the museum, where a girl named Alice vanishes among the dioramas. The title may hint at their dizzying illusion of depth."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad föreställer det gula klotet på museets vägg?",
+    "a": [
+     "En apelsin",
+     "Månen",
+     "Solen"
+    ],
+    "c": 2,
+    "q_en": "What is the yellow ball on the museum wall?",
+    "a_en": [
+     "An orange",
+     "The Moon",
+     "The Sun"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Plikta",
@@ -160,7 +192,23 @@
      "h_en": "Ski jumping in the park",
      "t_en": "Down in the south of the park, the Bragebacken ski jump opened as early as 1902. It was replaced in 1924 by a new jump with the same name. Today the old jumping hill is a ski slope, and a wooden lookout tower stands at the top of the height."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad var förr förbjudet här på Plikta?",
+    "a": [
+     "Att skratta",
+     "Att äta glass",
+     "Att gå på gräset"
+    ],
+    "c": 2,
+    "q_en": "What used to be forbidden here at Plikta?",
+    "a_en": [
+     "Laughing",
+     "Eating ice cream",
+     "Walking on the grass"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Slottsskogsobservatoriet",
@@ -210,7 +258,23 @@
      "h_en": "Ancient cup marks from Masthugget",
      "t_en": "By the open ground in front of the lookout tower lie two big gneiss boulders. The nearer one has three shallow cup marks carved into it, the further one eight. The stones were found in 1932 on Vattugatan in Masthugget and moved up here."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken planet i modellen finns här uppe?",
+    "a": [
+     "Jupiter",
+     "Pluto",
+     "Mars"
+    ],
+    "c": 0,
+    "q_en": "Which planet from the model is up here?",
+    "a_en": [
+     "Jupiter",
+     "Pluto",
+     "Mars"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Djurgårdarna",
@@ -250,7 +314,23 @@
      "h_en": "Bees and rhododendrons",
      "t_en": "In 1966 the slope west of the enclosures was cleared and planted with rhododendrons, creating the Azalea Valley. There have been beehives in Slottsskogen since at least the early 1900s, and today the Gothenburg beekeepers' society keeps an observation hive in the valley."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilka djur kom först till hägnet 1891?",
+    "a": [
+     "Dovhjortar",
+     "Giraffer",
+     "Lejon"
+    ],
+    "c": 0,
+    "q_en": "Which animals were the first in the enclosure in 1891?",
+    "a_en": [
+     "Fallow deer",
+     "Giraffes",
+     "Lions"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Pingvindammen",
@@ -291,7 +371,23 @@
      "h_en": "A species under threat",
      "t_en": "The Humboldt penguin is classed as vulnerable. The El Niño of 1982 and 1983 cut the world population from about 20,000 birds to around 5,000 or 6,000. The penguins nest in burrows in sand or guano and lay two eggs at a time."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Varifrån kommer humboldtpingvinerna?",
+    "a": [
+     "Grönland",
+     "Nordpolen",
+     "Sydamerika"
+    ],
+    "c": 2,
+    "q_en": "Where do Humboldt penguins come from?",
+    "a_en": [
+     "Greenland",
+     "The North Pole",
+     "South America"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Säldammen",
@@ -332,7 +428,23 @@
      "h_en": "Säl-Fia, the seal-pond novel",
      "t_en": "The Seal Pond even has its own novel. Osborn Bladini's book for young readers, Säl-Fia, came out in 1984 and is set right here by Slottsskogen's seal pond. It was published by Opal in Bromma and illustrated by Kenneth Derlow."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur länge kan en knubbsäl stanna under vattnet?",
+    "a": [
+     "En halvtimme",
+     "Tio sekunder",
+     "En hel vecka"
+    ],
+    "c": 0,
+    "q_en": "How long can a harbour seal stay under water?",
+    "a_en": [
+     "Half an hour",
+     "Ten seconds",
+     "A whole week"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Stora dammen och Villa Belparc",
@@ -372,7 +484,23 @@
      "h_en": "A cairn of scout stones",
      "t_en": "Between Vita bandet and the Halland cottage stands a memorial to Ebbe Lieberath, father of the Swedish scout movement, unveiled in 1959. One big stone rests on three smaller ones, surrounded by a cairn to which around a hundred scout troops each sent an engraved stone."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilka fåglar stod förr i dammen om somrarna?",
+    "a": [
+     "Strutsar",
+     "Flamingor",
+     "Papegojor"
+    ],
+    "c": 1,
+    "q_en": "Which birds used to stand in the pond in summer?",
+    "a_en": [
+     "Ostriches",
+     "Flamingos",
+     "Parrots"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Smålandsstugan",
@@ -412,7 +540,23 @@
      "h_en": "The park's own police station",
      "t_en": "A short way from here stands the park's old police station from 1905, designed by Emil Billing. It was staffed until the mid-1950s and known as the Police Watch. In 1983 the Gothenburg police pensioners' association took over the building."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad står bredvid Smålandsstugan?",
+    "a": [
+     "En hög klockstapel",
+     "En fyr",
+     "En väderkvarn"
+    ],
+    "c": 0,
+    "q_en": "What stands next to the Småland cottage?",
+    "a_en": [
+     "A tall bell tower",
+     "A lighthouse",
+     "A windmill"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Linnéplatsen",
@@ -426,6 +570,22 @@
    "kids": {
     "t": "Vilket djur var din favorit i dag? Rita det när du kommer hem!",
     "t_en": "Which animal was your favourite today? Draw it when you get home!"
+   },
+   "quiz": {
+    "q": "Hur många kom hit på en enda dag när parken fyllde 100 år?",
+    "a": [
+     "100",
+     "100 000",
+     "10"
+    ],
+    "c": 1,
+    "q_en": "How many people came on a single day for the park's 100th birthday?",
+    "a_en": [
+     "100",
+     "100,000",
+     "10"
+    ],
+    "how": "story"
    }
   }
  ],

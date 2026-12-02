@@ -80,7 +80,23 @@
      "h_en": "The burning of Holmbron",
      "t_en": "The old wooden bridge, also known as Holmbron, was destroyed by fire in 1822. After that people had to cross on a temporary pontoon bridge, which stayed in place for almost 40 years until today's bridge was finished in 1861. It was made by Motala Verkstad."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad sitter på brons räcke?",
+    "a": [
+     "Hjärtan",
+     "Förgyllda kronor",
+     "Ankor"
+    ],
+    "c": 1,
+    "q_en": "What is on the bridge railing?",
+    "a_en": [
+     "Hearts",
+     "Gilded crowns",
+     "Ducks"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "af Chapman",
@@ -121,7 +137,23 @@
      "h_en": "A refit on Beckholmen",
      "t_en": "On 7 October 2021 af Chapman was towed from Skeppsholmen to the dry dock on Beckholmen for renovation, starting with the rigging and deck. She'd already had a refit at the Muskö naval base in 2006 to 2008, a job that took twice as long as planned."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur många master har det vita skeppet af Chapman?",
+    "a": [
+     "En",
+     "Tre",
+     "Tio"
+    ],
+    "c": 1,
+    "q_en": "How many masts does the white ship af Chapman have?",
+    "a_en": [
+     "One",
+     "Three",
+     "Ten"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Kastellholmsbron",
@@ -161,7 +193,23 @@
      "h_en": "Houses seen from the water",
      "t_en": "As on Skeppsholmen, the buildings on Kastellholmen were mostly designed by the navy's own architects. Along the western shore stand the old craftsmen's and petty officers' residences, both visible far out across the water. There's also a skating pavilion here."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad ligger under vattnet runt öarna?",
+    "a": [
+     "Ett sjöodjur",
+     "En undervattensstad",
+     "Gamla skeppsvrak"
+    ],
+    "c": 2,
+    "q_en": "What lies under the water around the islands?",
+    "a_en": [
+     "A sea monster",
+     "An underwater city",
+     "Old shipwrecks"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Kastellet",
@@ -209,7 +257,23 @@
      "h_en": "Anti-aircraft guns on the roof",
      "t_en": "During the Second World War the Citadel got a defensive job again. It became part of Stockholm's air defences, and the tower and gun platform were fitted with rapid-fire anti-aircraft guns."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur många spetsar har flaggan på Kastellets torn?",
+    "a": [
+     "Två",
+     "Fem",
+     "Tre"
+    ],
+    "c": 2,
+    "q_en": "How many tails does the flag on the castle tower have?",
+    "a_en": [
+     "Two",
+     "Five",
+     "Three"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Östra brobänken",
@@ -249,7 +313,23 @@
      "h_en": "The fleet moved to Karlskrona",
      "t_en": "The naval staff moved here in 1634 and Skeppsholmen became Stockholm's naval base. During the Scanian War of 1675 to 1679 it was decided to move the fleet to the newly founded town of Karlskrona, closer to the recently conquered provinces in the south. Plenty of military activity stayed here for a long time, though."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad kan det dofta av vid de gamla båtarna?",
+    "a": [
+     "Tjära",
+     "Jordgubbar",
+     "Popcorn"
+    ],
+    "c": 0,
+    "q_en": "What might you smell by the old boats?",
+    "a_en": [
+     "Tar",
+     "Strawberries",
+     "Popcorn"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Moderna museet och ArkDes",
@@ -290,7 +370,23 @@
      "h_en": "To the tram depot and back",
      "t_en": "While Moneo's new building went up, the museum moved in 1994 to the old tram depot on Birger Jarlsgatan. After the 1998 opening the building was hit by mould and the museum had to move out again for a while. It reopened on 14 February 2004. Since 2009 there's also a branch in Malmö."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad står ute på gräset vid Moderna museet?",
+    "a": [
+     "Dinosaurier",
+     "Bilar",
+     "Skulpturer"
+    ],
+    "c": 2,
+    "q_en": "What stands on the grass outside the Modern Museum?",
+    "a_en": [
+     "Dinosaurs",
+     "Cars",
+     "Sculptures"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Östasiatiska museet",
@@ -339,7 +435,23 @@
      "h_en": "Why it's called the Armoury",
      "t_en": "The southern half was rebuilt in 1724 to 1728 as a store for the galley fleet's ordnance, which is where the name Tyghuset, the Armoury, comes from. In the mid-1800s it gained an extra storey by Gustav Adolf Blom, and by 1917 it looked as it does today."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Varifrån kommer mycket av Östasiatiska museets saker?",
+    "a": [
+     "Kina och Japan",
+     "Island och Norge",
+     "Mexiko och Peru"
+    ],
+    "c": 0,
+    "q_en": "Where do many of the East Asian Museum's things come from?",
+    "a_en": [
+     "China and Japan",
+     "Iceland and Norway",
+     "Mexico and Peru"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Skeppsholmskyrkan",
@@ -379,7 +491,23 @@
      "h_en": "The lantern came last",
      "t_en": "The dome was finished in 1833, but the lantern, the small lantern-shaped top of the dome, only came in 1842, the year the church was finally consecrated on 24 July. As well as the Pantheon, Fredrik Blom looked to Trinity Church in Karlskrona."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur ser Skeppsholmskyrkan ut?",
+    "a": [
+     "Rund med en stor kupol",
+     "Lång och smal",
+     "Trekantig"
+    ],
+    "c": 0,
+    "q_en": "What does Skeppsholmen church look like?",
+    "a_en": [
+     "Round with a big dome",
+     "Long and thin",
+     "Triangular"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Tillbaka vid Skeppsholmsbron",
@@ -416,7 +544,23 @@
      "h_en": "The queen didn't want to see the shipyard",
      "t_en": "In the 1630s the navy's shipyard moved here from Blasieholmen, and the island got the name Skeppsholmen. Partly it was down to lack of space, but mostly, it seems, Queen Christina didn't want to see building sites from the palace windows."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad lät Gustav Vasa anlägga här på ön?",
+    "a": [
+     "En flygplats",
+     "En trädgård",
+     "En fotbollsplan"
+    ],
+    "c": 1,
+    "q_en": "What did Gustav Vasa have made here on the island?",
+    "a_en": [
+     "An airport",
+     "A garden",
+     "A football pitch"
+    ],
+    "how": "story"
+   }
   }
  ],
  "looks": [

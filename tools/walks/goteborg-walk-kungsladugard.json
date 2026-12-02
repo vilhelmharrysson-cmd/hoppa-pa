@@ -73,7 +73,23 @@
      "h_en": "Swapped for three ships and 60 cannons",
      "t_en": "On 24 May 1716 King Charles XII gave the royal farm's land to the city of Gothenburg. In return the city had to provide three ships and 60 cannons for its defence. The land became part of the city in 1868, but even in the early 1900s it was still mostly fields."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad var Älvsborgs kungsladugård?",
+    "a": [
+     "Ett fotbollslag",
+     "Kungens gård",
+     "En badstrand"
+    ],
+    "c": 1,
+    "q_en": "What was Älvsborg's 'kungsladugård'?",
+    "a_en": [
+     "A football team",
+     "The king's farm",
+     "A beach"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Dalheimers hus",
@@ -106,7 +122,23 @@
      "h_en": "Emergency homes on the hill",
      "t_en": "In the spring of 1919 the Ekedalen emergency housing was finished up on Gråberget: eleven pavilions with 62 homes. At first there was no running water or drains. From 1950 they were gradually cleared, and a few pavilions were moved and became community halls, among them Majgården."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad är trädet Vårdträdet gjort av?",
+    "a": [
+     "Is",
+     "Brons",
+     "Papper"
+    ],
+    "c": 1,
+    "q_en": "What is the tree sculpture made of?",
+    "a_en": [
+     "Ice",
+     "Bronze",
+     "Paper"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Jaegerdorffsplatsen",
@@ -139,7 +171,23 @@
      "h_en": "Saved from the wrecking ball",
      "t_en": "In the 1960s and 70s many landshövdingehus were torn down, but protests halted some of the demolitions. The municipal housing company Familjebostäder bought up and restored the houses in Majorna and Kungsladugård, and its renovation of the Kungsljuset block here won an award from the Per and Alma Olsson foundation."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Kvarteren här har namn efter något. Vad?",
+    "a": [
+     "Planeter",
+     "Bilar",
+     "Blommor"
+    ],
+    "c": 2,
+    "q_en": "The blocks here are named after something. What?",
+    "a_en": [
+     "Planets",
+     "Cars",
+     "Flowers"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Älvsborgsgatan",
@@ -172,7 +220,23 @@
      "h_en": "A street built for trains",
      "t_en": "In Lilienberg's 1916 plan, Kungsladugårdsgatan was drawn twice as wide as it ended up. The idea was to leave room for a future railway between the harbour and the city. It never happened."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken färg har det stora huset längst bort på gatan?",
+    "a": [
+     "Gul",
+     "Svart",
+     "Grön"
+    ],
+    "c": 0,
+    "q_en": "What colour is the big building at the far end of the street?",
+    "a_en": [
+     "Yellow",
+     "Black",
+     "Green"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Kungsladugårdsskolan och Plaskis",
@@ -205,7 +269,23 @@
      "h_en": "A school for trainee teachers",
      "t_en": "When Gothenburg got a state teacher-training college in 1962, the upper years here became its experimental school. Today about 600 children go here, from preschool class up to year 6."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken färg har den stora kulan som heter Boll?",
+    "a": [
+     "Randig",
+     "Himmelsblå",
+     "Röd"
+    ],
+    "c": 1,
+    "q_en": "What colour is the big ball sculpture called Boll?",
+    "a_en": [
+     "Striped",
+     "Sky blue",
+     "Red"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Broströmska stiftelsen",
@@ -238,7 +318,23 @@
      "h_en": "Listed since 2017",
      "t_en": "The buildings were listed as a historic monument on 3 March 2017. They're remarkably well preserved, inside and out, and the assembly hall, unique in its design, is a memorial to the shipowner Axel Broström."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Räkna portarna på huset! Hur många är de?",
+    "a": [
+     "Sex",
+     "Tio",
+     "Tre"
+    ],
+    "c": 0,
+    "q_en": "Count the front doors of the building! How many are there?",
+    "a_en": [
+     "Six",
+     "Ten",
+     "Three"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Kungsladugårds kyrka",
@@ -271,7 +367,23 @@
      "h_en": "Four protected environments",
      "t_en": "Four areas of Kungsladugård are classed as being of national heritage interest: the landshövdingehus blocks, the allotment gardens, the Kungsladugård garden suburb and the apartment buildings at Svaleboplatsen. That's largely because the town plan was carried out so consistently."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vem samlade in pengar till kyrkan i trettio år?",
+    "a": [
+     "En cirkus",
+     "Ett fotbollslag",
+     "En syförening"
+    ],
+    "c": 2,
+    "q_en": "Who collected money for the church for thirty years?",
+    "a_en": [
+     "A circus",
+     "A football team",
+     "A sewing club"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Slottsskogskolonin",
@@ -303,7 +415,23 @@
      "h_en": "The meadow behind a park",
      "t_en": "Further north along the western edge of Slottsskogen is the Majvallen sports ground, opened on 5 June 1949. The site used to be called Söderling's Meadow, after the organ builder Johan Nikolaus Söderling, the first person to suggest turning Slottsskogen into a park."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Varför startade kolonin 1916?",
+    "a": [
+     "Man skulle bygga en zoo",
+     "Kungen ville ha jordgubbar",
+     "Det fanns för lite mat"
+    ],
+    "c": 2,
+    "q_en": "Why was the allotment garden started in 1916?",
+    "a_en": [
+     "They were building a zoo",
+     "The king wanted strawberries",
+     "There wasn't enough food"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Mariaplan",
@@ -335,7 +463,23 @@
      "h_en": "The Silver Spring",
      "t_en": "Kungsladugård once had the Silver Spring, a public well with sweet, almost crystal-clear water. In dry summers people came from far and wide, and water carriers would fetch it home for a fee. The spring was filled in during the early 1880s."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad var marken här en gång, under kungens gård?",
+    "a": [
+     "Åkrar",
+     "Hav",
+     "Ett stort slott"
+    ],
+    "c": 0,
+    "q_en": "What was the land here once, under the king's farm?",
+    "a_en": [
+     "Fields",
+     "Sea",
+     "A huge castle"
+    ],
+    "how": "story"
+   }
   }
  ],
  "looks": [

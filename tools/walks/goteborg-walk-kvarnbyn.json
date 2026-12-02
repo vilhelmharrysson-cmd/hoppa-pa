@@ -72,7 +72,23 @@
      "h_en": "A mill wheel on the coat of arms",
      "t_en": "Mölndal became a town in 1922. Two years later its coat of arms was approved: a red shield with a silver mill wheel above a band and a sickle below. The mills earned their place on it."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad betyder Mölndal?",
+    "a": [
+     "Molndalen",
+     "Mjölkdalen",
+     "Kvarndalen"
+    ],
+    "c": 2,
+    "q_en": "What does Mölndal mean?",
+    "a_en": [
+     "Cloud valley",
+     "Milk valley",
+     "Mill valley"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Villa Korndal",
@@ -105,7 +121,23 @@
      "h_en": "From manager's mansion to offices",
      "t_en": "In 2005 the villa and its park were bought by the company Forever Living Products and turned into offices. In autumn 2022 it was bought by Mölndala Fastighets AB, the municipal company building the new district next door."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Villa Korndal är större än vad?",
+    "a": [
+     "Globen",
+     "Gunnebo slott",
+     "Hela Mölndal"
+    ],
+    "c": 1,
+    "q_en": "Villa Korndal is bigger than what?",
+    "a_en": [
+     "The Globe Arena",
+     "Gunnebo Palace",
+     "All of Mölndal"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Forsåker",
@@ -138,7 +170,23 @@
      "h_en": "From mill to neighbourhood",
      "t_en": "After the closure, the town of Mölndal bought the land in 2009. The municipal company Mölndala Fastighets AB is now leading the construction of the Forsåker district, with homes, schools, shops and offices along the river."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad tillverkades här i över 350 år?",
+    "a": [
+     "Papper",
+     "Godis",
+     "Cyklar"
+    ],
+    "c": 0,
+    "q_en": "What was made here for more than 350 years?",
+    "a_en": [
+     "Paper",
+     "Sweets",
+     "Bicycles"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Götaforsliden",
@@ -171,7 +219,23 @@
      "h_en": "Not Miller Street after all",
      "t_en": "When the streets got official names in 1926, the naming committee suggested Mjölnaregatan, Miller Street. But the manager of the Götafors cotton mill preferred the local name Götaforsliden, and that's what stuck."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad är det sista kvarnhuset byggt av?",
+    "a": [
+     "Halm",
+     "Glas",
+     "Tegel"
+    ],
+    "c": 2,
+    "q_en": "What is the last mill building made of?",
+    "a_en": [
+     "Straw",
+     "Glass",
+     "Brick"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Royens gata",
@@ -204,7 +268,23 @@
      "h_en": "Water and light",
      "t_en": "Electric lighting reached Kvarnbyn in the 1910s. At about the same time a water main was laid from the lake Södra Långevattnet, and water posts were set up around the area where people could fetch water."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Varifrån kom bröderna Roy?",
+    "a": [
+     "Japan",
+     "Skottland",
+     "Spanien"
+    ],
+    "c": 1,
+    "q_en": "Where did the Roy brothers come from?",
+    "a_en": [
+     "Japan",
+     "Scotland",
+     "Spain"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Mölndals stadsmuseum",
@@ -237,7 +317,23 @@
      "h_en": "The Crow was straightened",
      "t_en": "The Crow used to be a winding cobbled hill and was only asphalted in 1956, ahead of the Swedish cycling championships. In the 1980s it was rebuilt: the crest was blasted away and the gradient cut by a third. The new road opened in June 1985."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad heter den branta backen nedanför museet?",
+    "a": [
+     "Kråkan",
+     "Måsen",
+     "Ugglan"
+    ],
+    "c": 0,
+    "q_en": "What is the steep hill below the museum called?",
+    "a_en": [
+     "The Crow",
+     "The Gull",
+     "The Owl"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Grevedämmet",
@@ -270,7 +366,23 @@
      "h_en": "The lake above the falls",
      "t_en": "Above Grevedämmet lies the lake Stensjön. Where the current keeps the water open in winter, hundreds of mallards and Canada geese spend the cold months, and since the 1930s around a hundred whooper swans as well."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad var en dammgreve?",
+    "a": [
+     "En som höll koll på dammarna",
+     "En riktig greve i ett slott",
+     "En stor fisk"
+    ],
+    "c": 0,
+    "q_en": "What was a 'dam count'?",
+    "a_en": [
+     "Someone who looked after the dams",
+     "A real count in a castle",
+     "A big fish"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Mölndalsfallen",
@@ -303,7 +415,23 @@
      "h_en": "Barges to Gothenburg",
      "t_en": "Until around 1900 the river was the main transport route between Gothenburg and Mölndal. Barges loaded with goods and coal were hauled by teams of about ten men walking along the bank with ropes over their shoulders. The barge traffic ended in the 1950s."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur långt faller ån genom Kvarnbyn?",
+    "a": [
+     "4 meter",
+     "480 meter",
+     "48 meter"
+    ],
+    "c": 2,
+    "q_en": "How far does the river drop through Kvarnbyn?",
+    "a_en": [
+     "4 metres",
+     "480 metres",
+     "48 metres"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Gamla torget",
@@ -336,7 +464,23 @@
      "h_en": "Cinema in the town hall",
      "t_en": "Mölndal's first cinema opened in 1914 in the People's Hall. It later moved into the town hall on Gamla torget and in 1929 changed its name to the Red Mill. A year later it moved to Kvarnbygatan 1, where this walk began."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad sitter på friskolans fasad?",
+    "a": [
+     "En stenplatta",
+     "En stor drake",
+     "En gökklocka"
+    ],
+    "c": 0,
+    "q_en": "What is on the front of the old free school?",
+    "a_en": [
+     "A stone plaque",
+     "A big dragon",
+     "A cuckoo clock"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Kvarnbygatans början",
@@ -368,7 +512,23 @@
      "h_en": "Of national interest",
      "t_en": "The industrial landscape and housing of Mölndals Kvarnby are designated a heritage area of national interest, which means the setting along the falls is protected by Swedish environmental law."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad drev nästan allt du sett i dag?",
+    "a": [
+     "Vindkraftverk",
+     "Det forsande vattnet",
+     "Hästar"
+    ],
+    "c": 1,
+    "q_en": "What powered almost everything you saw today?",
+    "a_en": [
+     "Wind turbines",
+     "The rushing water",
+     "Horses"
+    ],
+    "how": "story"
+   }
   }
  ],
  "looks": [

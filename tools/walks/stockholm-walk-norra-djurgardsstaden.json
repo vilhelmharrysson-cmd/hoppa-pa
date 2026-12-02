@@ -72,7 +72,23 @@
      "h_en": "The powder house that blew up",
      "t_en": "In the early 1700s a gunpowder store was built at the tip of the headland, with a short bridge out to the Calling Stone. In 1786 it exploded and was never rebuilt. Blasted rock has since been dumped in the water in several rounds, so the headland is much bigger today than it used to be."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Varför heter platsen Ropsten?",
+    "a": [
+     "Stenarna kunde ropa",
+     "Man ropade på färjan härifrån",
+     "En kung hette Rop"
+    ],
+    "c": 1,
+    "q_en": "Why is this place called Ropsten (Shout Stone)?",
+    "a_en": [
+     "The stones could shout",
+     "People shouted for the ferry from here",
+     "A king was called Rop"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Värtaverket",
@@ -105,7 +121,23 @@
      "h_en": "A harbour for coal",
      "t_en": "Värtahamnen was built in 1879–1886 for coal and other bulky cargo, and at first it served as the gasworks' coal harbour. Between 2013 and 2016 a new pier was built further out into the water, freeing up land for housing. Today ferries sail from here to Finland, Åland, Estonia and Latvia."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Varifrån hämtar de jättestora värmepumparna värme?",
+    "a": [
+     "Ur havsvattnet",
+     "Ur månen",
+     "Ur vulkaner"
+    ],
+    "c": 0,
+    "q_en": "Where do the giant heat pumps get their heat from?",
+    "a_en": [
+     "The sea water",
+     "The Moon",
+     "Volcanoes"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Hjorthagens kyrka",
@@ -138,7 +170,23 @@
      "h_en": "Red Hjorthagen",
      "t_en": "In 1903 Hjorthagen became the first industrial suburb within Stockholm's city limits. Workers from the gasworks and the power station lived here, the labour movement left a strong mark, and the area became known as Red Hjorthagen. Between 1900 and 1910 its population tripled."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken färg har kyrkans tegel?",
+    "a": [
+     "Vitt",
+     "Rött",
+     "Blått"
+    ],
+    "c": 1,
+    "q_en": "What colour are the church's bricks?",
+    "a_en": [
+     "White",
+     "Red",
+     "Blue"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Abessinien",
@@ -170,7 +218,23 @@
      "h_en": "The shopping street that fell quiet",
      "t_en": "Porjusvägen was once a busy shopping street with a big co-op store, a newsagent, a post office, a tobacconist, a fishmonger and a barber. Since the 1960s the shops have disappeared one by one. The flats were built for families, but today they're mostly home to people living alone."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad har de vita, smala husen för tak?",
+    "a": [
+     "Platta tak",
+     "Runda kupoltak",
+     "Spetsiga tält-tak"
+    ],
+    "c": 0,
+    "q_en": "What kind of roofs do the narrow white houses have?",
+    "a_en": [
+     "Flat roofs",
+     "Round dome roofs",
+     "Pointy tent roofs"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Gasklockorna",
@@ -203,7 +267,23 @@
      "h_en": "From gasworks to school",
      "t_en": "A gigantic steel gas holder from 1932 was demolished in the winter of 2017–2018. Next to the brick holders, Bobergsskolan opened in 2019, named after the architect. The new school is joined onto an old workshop building from 1915 and has room for around 800 pupils."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken form har gasklockorna?",
+    "a": [
+     "Fyrkantiga",
+     "Trekantiga",
+     "Runda"
+    ],
+    "c": 2,
+    "q_en": "What shape are the gasholders?",
+    "a_en": [
+     "Square",
+     "Triangular",
+     "Round"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Karl XI:s fiskarstuga",
@@ -236,7 +316,23 @@
      "h_en": "The world's first national city park",
      "t_en": "The Royal National City Park was created after a parliamentary decision in 1994. It covers 27 square kilometres and was probably the world's first national city park. It has northern Europe's largest stand of ancient oaks, and the oaks in the park may not be felled."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad växer på taket av den lilla gula stugan?",
+    "a": [
+     "Gräs",
+     "Bananer",
+     "Kaktusar"
+    ],
+    "c": 0,
+    "q_en": "What is growing on the roof of the little yellow cottage?",
+    "a_en": [
+     "Grass",
+     "Bananas",
+     "Cacti"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Fisksjöäng",
@@ -269,7 +365,23 @@
      "h_en": "The barn that moved",
      "t_en": "Fisksjöängsladan is the only building on the north shore of Husarviken. It once belonged to the gamekeeper's lodge at Ropsten and was probably moved here in the mid-1800s, with every log numbered. Today it's rented out for kayak hire."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilka djur betar på ängen?",
+    "a": [
+     "Zebror",
+     "Kameler",
+     "Lurviga highlandkor"
+    ],
+    "c": 2,
+    "q_en": "Which animals graze in the meadow?",
+    "a_en": [
+     "Zebras",
+     "Camels",
+     "Shaggy Highland cows"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Husarviksbron",
@@ -302,7 +414,23 @@
      "h_en": "A bridge that came back",
      "t_en": "As early as the 1600s and 1700s there was a bridge across the outer part of Husarviken, carrying the country road between Ropsten and Lilla Skuggan. The bridge vanished in the 1830s, and for almost 200 years the road simply stopped at the bay's southern shore."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad är den blanka bron gjord av?",
+    "a": [
+     "Is",
+     "Trä",
+     "Rostfritt stål"
+    ],
+    "c": 2,
+    "q_en": "What is the shiny bridge made of?",
+    "a_en": [
+     "Ice",
+     "Wood",
+     "Stainless steel"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Husarvikens södra strand",
@@ -335,7 +463,23 @@
      "h_en": "Award-nominated buildings",
      "t_en": "Almost all the surviving gasworks buildings are listed by the City Museum as being of exceptional heritage value. Several of the new buildings have been shortlisted for Stockholm Building of the Year, among them Zenhusen, Kvarteret Muddus, Bobergsskolan and Husarviksbron."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur många nya bostäder ska byggas i den nya stadsdelen?",
+    "a": [
+     "12",
+     "12 000",
+     "12 miljoner"
+    ],
+    "c": 1,
+    "q_en": "How many new homes are planned in the new district?",
+    "a_en": [
+     "12",
+     "12,000",
+     "12 million"
+    ],
+    "how": "story"
+   }
   }
  ],
  "looks": [

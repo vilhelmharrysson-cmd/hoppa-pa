@@ -52,6 +52,22 @@
    "kids": {
     "t": "Räkna kvinnorna i fontänen. Är de fem? Var och en ska föreställa en världsdel. Vilken tror du är vilken?",
     "t_en": "Count the women in the fountain. Are there five? Each one stands for a continent. Can you guess which is which?"
+   },
+   "quiz": {
+    "q": "Hur många kvinnor i brons står i fontänen?",
+    "a": [
+     "Fem",
+     "Tre",
+     "Sju"
+    ],
+    "c": 0,
+    "q_en": "How many bronze women stand in the fountain?",
+    "a_en": [
+     "Five",
+     "Three",
+     "Seven"
+    ],
+    "how": "look"
    }
   },
   {
@@ -97,7 +113,23 @@
      "h_en": "A bathhouse that tells of cramped homes",
      "t_en": "Hagabadet became a listed building in August 1997 because of its social history: it shows how people lived and socialised back then, when few homes had a bath. Restoration began in 1995, and today the building houses a spa, a gym, conference rooms and a restaurant."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad kunde folk göra i huset när det öppnade 1876?",
+    "a": [
+     "Åka skridskor",
+     "Köpa glass",
+     "Bada och tvätta sig"
+    ],
+    "c": 2,
+    "q_en": "What could people do in this building when it opened in 1876?",
+    "a_en": [
+     "Ice-skate",
+     "Buy ice cream",
+     "Bathe and wash"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Hagakyrkan",
@@ -111,6 +143,22 @@
    "kids": {
     "t": "Spana in tornet. Högst upp sitter ett kors av förgylld koppar som är tre meter högt. Kan du se det glimma?",
     "t_en": "Look right up to the top of the tower. There's a cross made of gilded copper, three metres tall. Can you see it glint?"
+   },
+   "quiz": {
+    "q": "Vad sitter högst upp på kyrktornet?",
+    "a": [
+     "En stor stjärna",
+     "Ett guldglänsande kors",
+     "En flagga"
+    ],
+    "c": 1,
+    "q_en": "What sits at the very top of the church tower?",
+    "a_en": [
+     "A big star",
+     "A shiny gold cross",
+     "A flag"
+    ],
+    "how": "look"
    }
   },
   {
@@ -161,7 +209,23 @@
      "h_en": "Albert & Herbert on Skolgatan",
      "t_en": "Albert and Herbert, the scrap-dealer father and son of the much-loved SVT comedy series, had their yard on Skolgatan here in Haga. They were made up, of course, but the show made this worn old district famous all over Sweden."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Titta på husen! Vad är bottenvåningen gjord av?",
+    "a": [
+     "Plast",
+     "Trä",
+     "Sten"
+    ],
+    "c": 2,
+    "q_en": "Look at the houses! What is the ground floor made of?",
+    "a_en": [
+     "Plastic",
+     "Wood",
+     "Stone"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Kaponjärgatan",
@@ -206,7 +270,23 @@
      "h_en": "Rubbish sucked into the hill",
      "t_en": "In 1985 Haga's waste terminal opened in a cavern under Skansberget. Rubbish was sucked through underground pipes from the chutes to the terminal three or four times a day, and the Korpralen block here was among the first to be connected."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken färg har Bagare Asklunds hus på Haga Nygata 13?",
+    "a": [
+     "Lila",
+     "Svart",
+     "Gul"
+    ],
+    "c": 2,
+    "q_en": "What colour is Baker Asklund's house at Haga Nygata 13?",
+    "a_en": [
+     "Purple",
+     "Black",
+     "Yellow"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Skansen Kronan",
@@ -254,7 +334,23 @@
      "h_en": "A hill bought for 74,491 kronor",
      "t_en": "The park around the tower was laid out in 1912, paid for with 130,000 kronor from Charles Felix Lindberg's bequest. In 1925 the city bought the whole hill from the state for exactly 74,491 kronor and 18 öre. Today the fort is a venue and café."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad sitter på taket av tornet?",
+    "a": [
+     "En kanon",
+     "En krona",
+     "En båt"
+    ],
+    "c": 1,
+    "q_en": "What sits on top of the tower roof?",
+    "a_en": [
+     "A cannon",
+     "A crown",
+     "A boat"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Linnéplatsen",
@@ -264,7 +360,23 @@
    "story_en": "Now we have come down to Linnéplatsen. Right in front of you is Slottsskogen, the city's big park. Until October 1928 there were gates at the entrance here, which made it a favourite meeting point. People would say: see you at the park gates! Horse-drawn trams reached this spot as early as 1879, and in 1902 the line went electric. On the hill to the south-west is the Natural History Museum, which has been there since 1923. From here we follow Linnégatan back towards Järntorget.",
    "src": [
     "Linnéplatsen"
-   ]
+   ],
+   "quiz": {
+    "q": "Vad fanns vid ingången till Slottsskogen fram till 1928?",
+    "a": [
+     "Grindar",
+     "En vattenrutschkana",
+     "En borg"
+    ],
+    "c": 0,
+    "q_en": "What stood at the entrance to Slottsskogen until 1928?",
+    "a_en": [
+     "Gates",
+     "A water slide",
+     "A castle"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Linnégatan",
@@ -312,7 +424,23 @@
      "h_en": "The street's only wooden house",
      "t_en": "Villa Ideborg at number 32, built in 1898, is the only wooden building on the street. The oldest is the 1870s Viktoria school, now home to the Hagabion cinema. Several old buildings were torn down in the early 1980s and replaced by postmodern ones of the same size."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad rann förr under Linnégatan?",
+    "a": [
+     "En bäck",
+     "En flod med krokodiler",
+     "En tunnelbana"
+    ],
+    "c": 0,
+    "q_en": "What used to flow under Linnégatan?",
+    "a_en": [
+     "A stream",
+     "A river with crocodiles",
+     "An underground train"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Järntorget",
@@ -326,6 +454,22 @@
    "kids": {
     "t": "Tillbaka vid fontänen! Kommer du ihåg hur många kvinnor den hade?",
     "t_en": "Back at the fountain! Do you remember how many women it had?"
+   },
+   "quiz": {
+    "q": "Vad heter fontänen här på Järntorget?",
+    "a": [
+     "De sju haven",
+     "De fem världsdelarna",
+     "De tre fiskarna"
+    ],
+    "c": 1,
+    "q_en": "What is the fountain here on Järntorget called?",
+    "a_en": [
+     "The Seven Seas",
+     "The Five Continents",
+     "The Three Fish"
+    ],
+    "how": "story"
    }
   }
  ],

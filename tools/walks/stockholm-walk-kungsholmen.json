@@ -89,7 +89,23 @@
      "h_en": "Justice called Copper Matte",
      "t_en": "Inside, on the second floor, stands Kopparmatte, 'Copper Matte', the symbol of everything that goes on in the courthouse. It's a copy of a 17th-century statue representing justice, meant as a warning against committing crimes."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilka bokstäver kan du hitta på rådhusets fasad?",
+    "a": [
+     "IKEA",
+     "ABBA",
+     "SSRS"
+    ],
+    "c": 2,
+    "q_en": "Which letters can you find on the courthouse front?",
+    "a_en": [
+     "IKEA",
+     "ABBA",
+     "SSRS"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Kungsholms kyrka",
@@ -125,7 +141,23 @@
      "h_en": "The king's portrait",
      "t_en": "The church owns a portrait of King Gustav II Adolf by Jacob Elbfas, given in 1684 and considered one of the finest likenesses of him. His church Bible, printed in 1618, lies on the pulpit."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad är kupolen på kyrktornet klädd med?",
+    "a": [
+     "Godispapper",
+     "Koppar",
+     "Glas"
+    ],
+    "c": 1,
+    "q_en": "What is the dome on the church tower covered with?",
+    "a_en": [
+     "Sweet wrappers",
+     "Copper",
+     "Glass"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Stockholms stadshus",
@@ -173,7 +205,23 @@
      "h_en": "The Jönsson Gang on the tower",
      "t_en": "In the 1984 film Jönssonligan får guldfeber, the gang clamber over the hands of a huge clock near the top of the tower's south side. That clock doesn't exist. The tower's real clock is on the north side, and it only has an hour hand."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad sitter högst upp på Stadshustornet?",
+    "a": [
+     "Tre gyllene kronor",
+     "En drake",
+     "En stor klocka"
+    ],
+    "c": 0,
+    "q_en": "What is at the very top of the City Hall tower?",
+    "a_en": [
+     "Three golden crowns",
+     "A dragon",
+     "A big clock"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Stadshusträdgården",
@@ -221,7 +269,23 @@
      "h_en": "Song and Dance",
      "t_en": "Down on the wall by the water stand Carl Eldh's bronze figures Song and Dance. By the colonnade facing the garden there's a relief portrait of Carl Larsson by Christian Eriksson, and in the western part of the garden stands a copy of Tore Strindberg's Crocus."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad är speciellt med Birger jarls gyllene kista?",
+    "a": [
+     "Den kan flyga",
+     "Den är gjord av choklad",
+     "Den är tom"
+    ],
+    "c": 2,
+    "q_en": "What is special about Birger Jarl's golden coffin?",
+    "a_en": [
+     "It can fly",
+     "It's made of chocolate",
+     "It's empty"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Norr Mälarstrand",
@@ -262,7 +326,23 @@
      "h_en": "Baths filled from the lake",
      "t_en": "Mälarbadet's water was pumped straight from Lake Mälaren and cleaned in three stages. There were hot-air baths with massage by 'self-rubbing brushes', and swimming events of the Nordic Games were held in the pool in 1908, 1913 and 1917."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad fanns förr i huset med nummer 12?",
+    "a": [
+     "Ett inomhusbad",
+     "En fyr",
+     "En cirkus"
+    ],
+    "c": 0,
+    "q_en": "What used to be in the building at number 12?",
+    "a_en": [
+     "An indoor swimming pool",
+     "A lighthouse",
+     "A circus"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Trappstegsgavlarna",
@@ -303,7 +383,23 @@
      "h_en": "Famous neighbours",
      "t_en": "More well-known names have lived along here. The actress Sickan Carlsson and the scientist Hugo Theorell both lived at number 38. Tove Jansson's uncle at number 26 was Dr Einar Hammarsten, and further west, at number 66, lived Sven Hedin."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur ser gavlarna på husen ut?",
+    "a": [
+     "Som runda bollar",
+     "Som trappsteg",
+     "Som glasstrutar"
+    ],
+    "c": 1,
+    "q_en": "What do the gables of the houses look like?",
+    "a_en": [
+     "Like round balls",
+     "Like steps",
+     "Like ice-cream cones"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Norr Mälarstrands strandpromenad",
@@ -344,7 +440,23 @@
      "h_en": "Glemme's pavilion",
      "t_en": "Erik Glemme also designed the Mälarpaviljongen pavilion along this park strip. The promenade is about 20 metres wide and was spruced up in 2002 to 2003. It's part of Kungsholmen's chain of parks, together with Rålambshovsparken and Fredhällsparken."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad tyckte Holger Blom att parker skulle vara till för?",
+    "a": [
+     "Lek och umgänge",
+     "Att parkera bilar",
+     "Bara för kungar"
+    ],
+    "c": 0,
+    "q_en": "What did Holger Blom think parks should be for?",
+    "a_en": [
+     "Play and being together",
+     "Parking cars",
+     "Only for kings"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Rålambshovsparken",
@@ -393,7 +505,23 @@
      "h_en": "Tobacco by the bridge",
      "t_en": "In the 1800s there were tobacco fields and drying barns at Västerbroplan, right by the park. The house tucked beside the bridge near Västerbroplan is called Stora Rålambshov. When the bridge opened in 1935, the spot became a busy junction."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken låt sjöng 70 000 människor här 1994?",
+    "a": [
+     "Bä bä vita lamm",
+     "När vi gräver guld i USA",
+     "Imse vimse spindel"
+    ],
+    "c": 1,
+    "q_en": "Which song did 70,000 people sing here in 1994?",
+    "a_en": [
+     "Baa Baa White Sheep",
+     "When We Dig for Gold in the USA",
+     "Incy Wincy Spider"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Västerbron",
@@ -441,7 +569,23 @@
      "h_en": "A novel about the builders",
      "t_en": "Josef Kjellgren's novel Människor kring en bro, People Around a Bridge, came out in 1935, the year the bridge opened. It tells the story of the construction and the workers who built it. In 1931 the city council set aside almost 15 million kronor in loans for the bridge."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilka två landskap möts här på bron?",
+    "a": [
+     "Skåne och Lappland",
+     "Gotland och Öland",
+     "Uppland och Södermanland"
+    ],
+    "c": 2,
+    "q_en": "Which two provinces meet here on the bridge?",
+    "a_en": [
+     "Skåne and Lapland",
+     "Gotland and Öland",
+     "Uppland and Södermanland"
+    ],
+    "how": "story"
+   }
   }
  ],
  "looks": [

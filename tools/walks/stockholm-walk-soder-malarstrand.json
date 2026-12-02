@@ -72,7 +72,23 @@
      "h_en": "Eleven days from demolition",
      "t_en": "In the 1970s the city's politicians decided the brewery should be torn down to make way for flats. More than 20,000 people protested, Astrid Lindgren and Evert Taube among them. The 1976 election saved the building, just eleven days before demolition was due to start. Today it's a conference and exhibition venue."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Huset ser ut som ett slott. Vad var det egentligen?",
+    "a": [
+     "En godisfabrik",
+     "Ett bryggeri",
+     "En skola"
+    ],
+    "c": 1,
+    "q_en": "The building looks like a castle. What was it really?",
+    "a_en": [
+     "A sweet factory",
+     "A brewery",
+     "A school"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Kajen vid Söder Mälarstrand",
@@ -104,7 +120,23 @@
      "h_en": "The street that never got grand",
      "t_en": "A map from the 1880s showed Söder Mälarstrand as a broad boulevard, almost like Norr Mälarstrand across the water. It never quite happened. A steep cliff rises on the south side of the street, so there are surprisingly few buildings here."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad ligger förtöjt längs kajen?",
+    "a": [
+     "Flygplan",
+     "Tåg",
+     "Båtar, även husbåtar"
+    ],
+    "c": 2,
+    "q_en": "What is moored along the quay?",
+    "a_en": [
+     "Aeroplanes",
+     "Trains",
+     "Boats, even houseboats"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Heleneborg",
@@ -136,7 +168,23 @@
      "h_en": "The man who chased gold",
      "t_en": "It was Adolph Christiernin who named the house Heleneborg, after his wife Helena. He was obsessed with finding gold in a mine in Bergslagen and squandered his entire fortune. In the end he lost the house and was put in a debtors' prison."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad hette minst tre av ägarnas fruar på Heleneborg?",
+    "a": [
+     "Helena",
+     "Greta",
+     "Pippi"
+    ],
+    "c": 0,
+    "q_en": "What were at least three of the Heleneborg owners' wives called?",
+    "a_en": [
+     "Helena",
+     "Greta",
+     "Pippi"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Pålsundet",
@@ -170,7 +218,23 @@
      "h_en": "Arches borrowed from another bridge",
      "t_en": "Pålsundsbron is a steel arch bridge from 1947. The arches that carry it had first been used when Kungsbron in the city centre was cast in 1942. The first bridge here was made of wood, from 1907, with a middle section that could be cranked open by hand."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad har Pålsundet fått sitt namn efter?",
+    "a": [
+     "Pålägg på smörgåsen",
+     "En man som hette Pål",
+     "Pålar i vattnet"
+    ],
+    "c": 2,
+    "q_en": "What is Pålsundet named after?",
+    "a_en": [
+     "Sandwich toppings",
+     "A man called Pål",
+     "Wooden posts in the water"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Mälarvarvet",
@@ -203,7 +267,23 @@
      "h_en": "Beams for Djurgårdsbron",
      "t_en": "In 1977 the yard took on an unusual job: making the reinforcing beams needed to renovate Djurgårdsbron. Right next to the yard today is the maritime upper secondary school, which trains future seafarers."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad har man gjort på Mälarvarvet sedan 1685?",
+    "a": [
+     "Tränat hästar",
+     "Byggt och lagat båtar",
+     "Bakat bullar"
+    ],
+    "c": 1,
+    "q_en": "What has been done at the shipyard since 1685?",
+    "a_en": [
+     "Training horses",
+     "Building and fixing boats",
+     "Baking buns"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Långholmens fängelse",
@@ -236,7 +316,23 @@
      "h_en": "The spinning house as a spectacle",
      "t_en": "In the 1700s the public was let in to look at the prisoners, as a kind of extended punishment. Sunday services in the spinning house's chapel were a popular outing. Among the visitors was the British prison reformer John Howard, who came here in 1781."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken färg har de gamla fängelsehusen?",
+    "a": [
+     "Gula",
+     "Svarta",
+     "Lila"
+    ],
+    "c": 0,
+    "q_en": "What colour are the old prison buildings?",
+    "a_en": [
+     "Yellow",
+     "Black",
+     "Purple"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "JAS-minnet",
@@ -269,7 +365,23 @@
      "h_en": "The tree that remembered",
      "t_en": "For many years a tree next to the crash site still bore the scars of the fire and heat. It wasn't taken down until 2011. The plane was one of the very first Gripens delivered to the Swedish Air Force."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad liknar skulpturen i blankt stål?",
+    "a": [
+     "En fisk",
+     "En cykel",
+     "Ett pappersflygplan"
+    ],
+    "c": 2,
+    "q_en": "What does the shiny steel sculpture look like?",
+    "a_en": [
+     "A fish",
+     "A bicycle",
+     "A paper aeroplane"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Västerbron",
@@ -302,7 +414,23 @@
      "h_en": "Skinny-dipping and swimsuit rules",
      "t_en": "In the summer of 1916 a newspaper reported on young men who had swum naked on Långholmen and upset ladies out for a stroll. The police banned all bathing. The year after, two bathing places opened, one for women and one for men, and swimsuits became compulsory. The rocky beach only reopened in 1975."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilket lopp springer man över bron varje år?",
+    "a": [
+     "Vasaloppet",
+     "Stockholm maraton",
+     "Tour de France"
+    ],
+    "c": 1,
+    "q_en": "Which race goes over the bridge every year?",
+    "a_en": [
+     "Vasaloppet ski race",
+     "The Stockholm Marathon",
+     "The Tour de France"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Skinnarviksberget",
@@ -334,7 +462,23 @@
      "h_en": "A name from the 1600s",
      "t_en": "The name Skinnarviksberget is recorded as early as 1636. The cove below, where Münchenbryggeriet stands today, was called Skinnarviken. A probate inventory from 1658 mentions one Jöran Marckusson-Skinnare on Skinnarviksgatan, the street now known as Ludvigsbergsgatan."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad var en skinnare?",
+    "a": [
+     "En garvare som jobbade med skinn",
+     "En som åkte skidor",
+     "En som skalade potatis"
+    ],
+    "c": 0,
+    "q_en": "What was a 'skinnare'?",
+    "a_en": [
+     "A tanner who worked with hides",
+     "Someone who went skiing",
+     "Someone who peeled potatoes"
+    ],
+    "how": "story"
+   }
   }
  ],
  "looks": [

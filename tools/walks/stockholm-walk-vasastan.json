@@ -73,7 +73,23 @@
      "h_en": "The organ and the organist",
      "t_en": "The church's great organ was built in 1906–1907 and has been enlarged several times. It has 76 stops and follows the style of the French organ builder Cavaillé-Coll throughout. Otto Olsson, organist here for 49 years, had a big say in how it turned out. Beneath the church lies Sweden's largest columbarium, with room for 35,000 urns."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur många kyrkklockor har Gustaf Vasa kyrka?",
+    "a": [
+     "En",
+     "Tjugo",
+     "Tre"
+    ],
+    "c": 2,
+    "q_en": "How many church bells does Gustaf Vasa Church have?",
+    "a_en": [
+     "One",
+     "Twenty",
+     "Three"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Stockholms stadsbibliotek",
@@ -106,7 +122,23 @@
      "h_en": "The windmill that burned",
      "t_en": "This ridge used to bristle with windmills. One of them, Spelbomskan, had stood on the northern slope of Observatory Hill since the 1600s. It ground grain into malt and flour, and burned down in 1868. The library later opened close to where the mill had been."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken färg har bibliotekets stora kub?",
+    "a": [
+     "Blå",
+     "Orange",
+     "Grön"
+    ],
+    "c": 1,
+    "q_en": "What colour is the library's big cube?",
+    "a_en": [
+     "Blue",
+     "Orange",
+     "Green"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Vanadislunden",
@@ -139,7 +171,23 @@
      "h_en": "The pool in the quarry",
      "t_en": "In the park is Vanadisbadet, an open-air pool that opened in 1938. Paul Hedqvist designed it in a crisp functionalist style, and the pool was set into an old quarry, sheltered from the wind. It was Stockholm's first electrically heated outdoor pool. After a renovation it reopened in 2014."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur många torn har den röda vattenborgen?",
+    "a": [
+     "Fyra",
+     "Tolv",
+     "Ett"
+    ],
+    "c": 0,
+    "q_en": "How many towers does the red water castle have?",
+    "a_en": [
+     "Four",
+     "Twelve",
+     "One"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Observatoriekullen",
@@ -172,7 +220,23 @@
      "h_en": "The centaur on the hill",
      "t_en": "On the north-east corner of the hill stands the bronze sculpture The Centaur from 1936, one of Sigrid Fridman's best-known works. Below, by Sveavägen, is a large pond from the 1930s and an artificial stream designed by Gunnar Asplund. In winter the pond has been used for skating."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad har man mätt här varje dag i över 250 år?",
+    "a": [
+     "Temperaturen",
+     "Hur många fåglar som flyger förbi",
+     "Hur långt gräset är"
+    ],
+    "c": 0,
+    "q_en": "What has been measured here every day for over 250 years?",
+    "a_en": [
+     "The temperature",
+     "How many birds fly past",
+     "How long the grass is"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Tegnérlunden",
@@ -205,7 +269,23 @@
      "h_en": "The mill hill and the poet",
      "t_en": "Until the late 1800s this was a mill hill with two windmills owned by the city orphanage, built in 1693 and 1724. The park was named in 1885 after the poet Esaias Tegnér, who never had anything to do with the place. At first it was called Tegnérslunden, with an s. The letter was dropped in 1932."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vem sitter i brons i parkens hörn och kramar ett barn?",
+    "a": [
+     "Kungen",
+     "Astrid Lindgren",
+     "August Strindberg"
+    ],
+    "c": 1,
+    "q_en": "Who sits in bronze in the corner of the park, hugging a child?",
+    "a_en": [
+     "The King",
+     "Astrid Lindgren",
+     "August Strindberg"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Sabbatsbergs kyrka",
@@ -238,7 +318,23 @@
      "h_en": "The hospital",
      "t_en": "Sabbatsberg Hospital opened in January 1879 with 340 beds in separate pavilions. In 1900 it became the first hospital in Stockholm with an X-ray machine. Olof Palme was brought here after he was shot on Sveavägen in 1986, and this is where he was pronounced dead. The emergency department closed in 1993–1994."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad är den lilla gula kyrkan byggd av?",
+    "a": [
+     "Glas",
+     "Trä",
+     "Sten"
+    ],
+    "c": 1,
+    "q_en": "What is the little yellow church built of?",
+    "a_en": [
+     "Glass",
+     "Wood",
+     "Stone"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Vasaparken",
@@ -270,7 +366,23 @@
      "h_en": "An award-winning park",
      "t_en": "The park was renovated from 2004, with terraces facing Odengatan and Dalagatan, an artificial pitch and the new playground. In 2007 Vasaparken won the Siena Prize for best landscape architecture. Towards Torsgatan are terraced gardens of rough granite from 1947, designed by Erik Glemme."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken färg har lekplatsens kullar?",
+    "a": [
+     "Orangeröda",
+     "Svarta",
+     "Blå"
+    ],
+    "c": 0,
+    "q_en": "What colour are the playground hills?",
+    "a_en": [
+     "Orange-red",
+     "Black",
+     "Blue"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Astrid Lindgrens terrass",
@@ -303,7 +415,23 @@
      "h_en": "Gustav Vasa's streets",
      "t_en": "Dalagatan links back to the church at Odenplan. Three parallel streets are named after Gustav Vasa's provinces: Upplandsgatan after Uppland, where he was born, Västmannagatan after Västmanland and the parliament at Västerås, and Dalagatan after Dalarna, where his war of liberation began. When Astrid Lindgren died, the pavement outside her door filled with flowers."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken av Astrid Lindgrens figurer hör hemma i Vasastan?",
+    "a": [
+     "Emil i Lönneberga",
+     "Ronja Rövardotter",
+     "Karlsson på taket"
+    ],
+    "c": 2,
+    "q_en": "Which Astrid Lindgren character belongs in Vasastan?",
+    "a_en": [
+     "Emil of Lönneberga",
+     "Ronia the Robber's Daughter",
+     "Karlsson-on-the-Roof"
+    ],
+    "how": "story"
+   }
   }
  ],
  "looks": [

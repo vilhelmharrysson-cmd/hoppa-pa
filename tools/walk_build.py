@@ -109,6 +109,7 @@ def build(w, cache):
         if p.get("story_en"): st["story_en"] = p["story_en"].strip()
         if p.get("kids"): st["kids"] = {"t": p["kids"].get("t", ""), "q": ""}
         if p.get("kids", {}).get("t_en"): st["kids"]["t_en"] = p["kids"]["t_en"]
+        if p.get("quiz"): st["quiz"] = p["quiz"]                                  # skattjakt-fråga
         imgs = []
         for t in p.get("src", []):
             for im in cache["images"].get(t, []):

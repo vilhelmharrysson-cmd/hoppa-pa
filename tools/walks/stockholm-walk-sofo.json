@@ -87,7 +87,23 @@
      "h_en": "Closed for thirteen years",
      "t_en": "In autumn 2010 the worn-out lift was shut down. During the rebuilding of Slussen it was replaced by a brand-new lift with one big car, which opened on 18 October 2023. The shaft was also deepened and given a new stop down at quay level."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad heter restaurangen som hänger under gångbron?",
+    "a": [
+     "Gondolen",
+     "Raketen",
+     "Ballongen"
+    ],
+    "c": 0,
+    "q_en": "What is the restaurant hanging under the footbridge called?",
+    "a_en": [
+     "The Gondola",
+     "The Rocket",
+     "The Balloon"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Mosebacke torg",
@@ -135,7 +151,23 @@
      "h_en": "The shelter under the lawn",
      "t_en": "In the park's south-west corner there's a hidden way down to the Katarinaberget air-raid shelter. All you can see is a ventilation pipe on the lawn, an air grille and the shelter sign on the wall facing Svartensgatan."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad finns i fontänen på Mosebacke torg?",
+    "a": [
+     "Två systrar i vit marmor",
+     "En stor fisk",
+     "En drake"
+    ],
+    "c": 0,
+    "q_en": "What is in the fountain on Mosebacke square?",
+    "a_en": [
+     "Two sisters in white marble",
+     "A big fish",
+     "A dragon"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Katarina kyrka",
@@ -183,7 +215,23 @@
      "h_en": "A copy in Poland",
      "t_en": "In 1709 a copy of Katarina Church was built in Jelenia Góra in Poland. It still has the tower shape this church had before the fire of 1723, so over there you can see how Katarina once looked."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken färg har Katarina kyrka?",
+    "a": [
+     "Svart",
+     "Gul",
+     "Grön"
+    ],
+    "c": 1,
+    "q_en": "What colour is Katarina Church?",
+    "a_en": [
+     "Black",
+     "Yellow",
+     "Green"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Mäster Mikaels gata",
@@ -223,7 +271,23 @@
      "h_en": "A street cut in two",
      "t_en": "This street was once part of Fjällgatan. When Renstiernas gata was blasted down into a deep cutting in the early 1900s, it was split in two. The eastern part kept the name Fjällgatan, and in 1939 the western part was renamed after the executioner."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Man fick inte bygga i trä. Hur fick man trähusen att se ut?",
+    "a": [
+     "Som slott",
+     "Som pepparkakshus",
+     "Som stenhus"
+    ],
+    "c": 2,
+    "q_en": "Wooden houses were forbidden. What were these made to look like?",
+    "a_en": [
+     "Castles",
+     "Gingerbread houses",
+     "Stone houses"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Fjällgatan",
@@ -272,7 +336,23 @@
      "h_en": "Europe's smallest theatre",
      "t_en": "In the wooden house at Fjällgatan 16, from the 1720s, is Teater Dur & Moll, Europe's smallest theatre. And in the 1950s the ceramicist Wilhelm Kåge lived in Schinkel's manor house at numbers 25 to 29, built in 1738."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken författare bodde högst upp i nummer 30?",
+    "a": [
+     "Harry Potter",
+     "Astrid Lindgren",
+     "Per Anders Fogelström"
+    ],
+    "c": 2,
+    "q_en": "Which author lived at the top of number 30?",
+    "a_en": [
+     "Harry Potter",
+     "Astrid Lindgren",
+     "Per Anders Fogelström"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Stigbergsgatan och Blockmakarens hus",
@@ -309,7 +389,23 @@
      "h_en": "Gallows Hill and the Toothpick",
      "t_en": "Stigberget's oldest name, Galgebærgith or Gallows Hill, is recorded as early as 1545. The city's gallows stood here until it was moved south of Skanstull in the late 1600s. In 1827 a lookout tower was put up on the hill, and locals jokingly called it the Toothpick of Söder."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad saknas i Blockmakarens hus?",
+    "a": [
+     "Tak",
+     "El och rinnande vatten",
+     "Dörrar"
+    ],
+    "c": 1,
+    "q_en": "What is missing in the Blockmaker's House?",
+    "a_en": [
+     "A roof",
+     "Electricity and running water",
+     "Doors"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "SoFo",
@@ -345,7 +441,23 @@
      "h_en": "Punk at the 44",
      "t_en": "Kafé 44 on Tjärhovsgatan, known locally as the 44, is a volunteer-run cultural club with a café, bookshop and stage. It opened in 1984 and has put on gigs since 1990. Bands who've played there include The Hives, Kent, Bob Hund and Joakim Thåström."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad betyder SoFo?",
+    "a": [
+     "Sova och fota",
+     "Sol och fotboll",
+     "Söder om Folkungagatan"
+    ],
+    "c": 2,
+    "q_en": "What does SoFo stand for?",
+    "a_en": [
+     "Sleep and photograph",
+     "Sun and football",
+     "South of Folkungagatan"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Nytorget",
@@ -385,7 +497,23 @@
      "h_en": "The vicar's windmill",
      "t_en": "The windmill that stood here in the 1600s was called Master Per's mill and belonged to Per Arenbechius, the vicar of Katarina. From the 1730s the north side of the square had a fire-engine house where firefighters filled up with water. It later became a market hall."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad stod på Nytorget förr i tiden?",
+    "a": [
+     "En fyr",
+     "En väderkvarn",
+     "Ett pariserhjul"
+    ],
+    "c": 1,
+    "q_en": "What stood on Nytorget long ago?",
+    "a_en": [
+     "A lighthouse",
+     "A windmill",
+     "A Ferris wheel"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Stugorna i Vita bergen",
@@ -433,7 +561,23 @@
      "h_en": "The road that never came",
      "t_en": "Late 19th-century plans would have run the Ringvägen ring road through the valley between Vita bergen's two hilltops, and ended Blekingegatan in a grand stone staircase up to the church. Public opinion, led by Anna Lindhagen, stopped the plans."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad är de små stugorna i Vita bergen byggda av?",
+    "a": [
+     "Trä",
+     "Glas",
+     "Is"
+    ],
+    "c": 0,
+    "q_en": "What are the little cottages in Vita bergen made of?",
+    "a_en": [
+     "Wood",
+     "Glass",
+     "Ice"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Sofia kyrka",
@@ -482,7 +626,23 @@
      "h_en": "The bandstand and the allotments",
      "t_en": "On the park's other summit stands a bandstand from 1907, shaped like a little temple and restored in 2008. In the northern part, since 1906, is one of Stockholm's oldest allotment gardens, started at Anna Lindhagen's initiative."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken form har Sofia kyrka?",
+    "a": [
+     "Ett plustecken",
+     "En cirkel",
+     "En stjärna"
+    ],
+    "c": 0,
+    "q_en": "What shape is Sofia Church?",
+    "a_en": [
+     "A plus sign",
+     "A circle",
+     "A star"
+    ],
+    "how": "story"
+   }
   }
  ],
  "looks": [

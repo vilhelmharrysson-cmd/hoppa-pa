@@ -90,7 +90,23 @@
      "h_en": "A red lantern for walkers",
      "t_en": "In 1893 someone proposed a red lantern at the end of the pier, shining in every direction to warn people walking out along it. Steamship captains had also been complaining endlessly about how hard it was to find their berths when they came in at night."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad står högst upp på den höga pelaren?",
+    "a": [
+     "Ett skepp",
+     "En fågel",
+     "En häst"
+    ],
+    "c": 0,
+    "q_en": "What is on top of the tall column?",
+    "a_en": [
+     "A ship",
+     "A bird",
+     "A horse"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Kronhuset",
@@ -138,7 +154,23 @@
      "h_en": "Brass in the great hall",
      "t_en": "The great hall was restored for a million kronor and reopened by King Gustaf VI Adolf on 17 May 1957. Between 1997 and 2020 it was home to the Göteborg Wind Orchestra, a professional wind band, and was used mainly as a concert hall."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad förvarades i Kronhuset förr?",
+    "a": [
+     "Glass",
+     "Leksaker",
+     "Kanoner och vapen"
+    ],
+    "c": 2,
+    "q_en": "What was stored in Kronhuset long ago?",
+    "a_en": [
+     "Ice cream",
+     "Toys",
+     "Cannons and weapons"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Ostindiska huset",
@@ -186,7 +218,23 @@
      "h_en": "From curiosities to city museum",
      "t_en": "In 1835 a natural history museum rented two rooms here. From 1861 the building was the Gothenburg Museum, with nature, art and history under one roof. Natural history moved to Slottsskogen park in 1923, art to Götaplatsen in 1925, and the City Museum opened here in 1993."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilket årtal står i texten under taket?",
+    "a": [
+     "1750",
+     "1950",
+     "2020"
+    ],
+    "c": 0,
+    "q_en": "Which year is written in the text under the roof?",
+    "a_en": [
+     "1750",
+     "1950",
+     "2020"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Gustaf Adolfs torg",
@@ -235,7 +283,23 @@
      "h_en": "The city's first parking meters",
      "t_en": "Gothenburg's first parking meters went up outside the Exchange in 1955, at 25 öre per half hour. On the east side of the square stand three 23-metre flagpoles from 1932, their bronze bases decorated with reliefs of city landmarks such as Kronhuset and Skansen Kronan."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad gör kungen med handen på statyn?",
+    "a": [
+     "Håller en glass",
+     "Vinkar hej",
+     "Pekar ner mot marken"
+    ],
+    "c": 2,
+    "q_en": "What is the king doing with his hand on the statue?",
+    "a_en": [
+     "Holding an ice cream",
+     "Waving hello",
+     "Pointing at the ground"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Kungsportsplatsen och Kopparmärra",
@@ -284,7 +348,23 @@
      "h_en": "As tall as the rider",
      "t_en": "The bronze weighs 6,659 kilos: 88 per cent copper and 12 per cent tin. The pedestal is 5.6 metres tall, exactly as tall as the rider. The statue was restored in 2018 for around 4.5 million kronor and waxed to keep its green colour."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Statyn kallas Kopparmärra. Vad är den egentligen gjord av?",
+    "a": [
+     "Brons",
+     "Trä",
+     "Is"
+    ],
+    "c": 0,
+    "q_en": "The statue is nicknamed the Copper Mare. What is it really made of?",
+    "a_en": [
+     "Bronze",
+     "Wood",
+     "Ice"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Stora Saluhallen",
@@ -329,7 +409,23 @@
      "h_en": "Over budget",
      "t_en": "The hall was first budgeted at 250,000 kronor, but another 60,000 had to be added. The Renström fund chipped in 75,000 kronor. It has been a listed state monument since 1985 and is owned by the property company Higab."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad kan man köpa i Saluhallen?",
+    "a": [
+     "Hästar",
+     "Ost, fisk och bröd",
+     "Bilar och båtar"
+    ],
+    "c": 1,
+    "q_en": "What can you buy in the market hall?",
+    "a_en": [
+     "Horses",
+     "Cheese, fish and bread",
+     "Cars and boats"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Stora Teatern",
@@ -377,7 +473,23 @@
      "h_en": "A theatre built on clay",
      "t_en": "The theatre sits on a layer of clay 20 to 30 metres thick, on wooden piles that don't reach solid ground. In the early 1900s it was found to be settling, and in 1944 the western part was shored up with eleven adjustable concrete piles."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken färg har Stora Teatern?",
+    "a": [
+     "Röd",
+     "Grön",
+     "Vit"
+    ],
+    "c": 2,
+    "q_en": "What colour is the Grand Theatre?",
+    "a_en": [
+     "Red",
+     "Green",
+     "White"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Avenyn vid Vasagatan",
@@ -417,7 +529,23 @@
      "h_en": "The Avenue in song and on TV",
      "t_en": "In the 1970s the newspaper GT ran a contest called Music on the Avenue. The rock band Häxfeber released a song called Avenyn in 1980, and in 1985 Ingvar Oldsberg made the TV show Avenyn upp och ner. A biography of the sixties band Tages is called From the Avenue to Abbey Road."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad var Avenyns breda trottoarer från början?",
+    "a": [
+     "Kanaler",
+     "Trädgårdar",
+     "Cykelbanor"
+    ],
+    "c": 1,
+    "q_en": "What were the Avenue's wide pavements at first?",
+    "a_en": [
+     "Canals",
+     "Front gardens",
+     "Cycle lanes"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Götaplatsen och Poseidon",
@@ -466,7 +594,23 @@
      "h_en": "Opened by Astrid Lindgren",
      "t_en": "The City Library on Götaplatsen, another yellow-brick building, was opened by Astrid Lindgren on 2 April 1967, and the first borrowers came in two days later. And on 15 June 1950 the very first Midnight Sun Rally, later the Swedish Rally, set off from this square."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad håller Poseidon i händerna?",
+    "a": [
+     "En glass och en ballong",
+     "En fisk och en snäcka",
+     "Ett svärd och en sköld"
+    ],
+    "c": 1,
+    "q_en": "What does Poseidon hold in his hands?",
+    "a_en": [
+     "An ice cream and a balloon",
+     "A fish and a shell",
+     "A sword and a shield"
+    ],
+    "how": "look"
+   }
   }
  ],
  "looks": [

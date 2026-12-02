@@ -83,7 +83,23 @@
      "h_en": "Evert Taube's sister",
      "t_en": "In the 1930s there were several villas on Kvarnberget and on the neighbouring hill, Strömsberget. One villa on Strömsberget belonged to the Parrow family. Mrs Parrow was an artist and the sister of the beloved songwriter Evert Taube. The painter Filip Wahlström owned Villa Gunninge on Flemingsgatan."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad finns kvar här uppe från den allra första staden?",
+    "a": [
+     "En kyrkoruin",
+     "En fyr",
+     "Ett slott"
+    ],
+    "c": 0,
+    "q_en": "What is still up here from the very first town?",
+    "a_en": [
+     "A church ruin",
+     "A lighthouse",
+     "A castle"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Eriksbergs bockkran",
@@ -132,7 +148,23 @@
      "h_en": "The dock from 1959",
      "t_en": "The crane was part of a big expansion of the building dock, in use since 1959. Assembly began in January 1969, the steel was in place by mid-May, and after the summer holidays in July the crane went into service alongside the cranes on either side of the dock."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken färg har den jättestora kranen?",
+    "a": [
+     "Orange",
+     "Blå",
+     "Lila"
+    ],
+    "c": 0,
+    "q_en": "What colour is the giant crane?",
+    "a_en": [
+     "Orange",
+     "Blue",
+     "Purple"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Eriksbergshallen",
@@ -170,7 +202,23 @@
      "h_en": "The Three Lions mill",
      "t_en": "On the hill behind the yard stood the Three Lions grain mill, now called Juvelkvarnen, the Jewel Mill. It started up in 1915 and was owned from 1925 by the Swedish co-op until it closed in 2001. The mill became flats, and in 2018 the silo came down, replaced by the 80-metre Kronjuvelen tower."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilket smeknamn hade Eriksbergs varv?",
+    "a": [
+     "Kojan",
+     "Torpet",
+     "Slottet"
+    ],
+    "c": 1,
+    "q_en": "What was Eriksberg shipyard's nickname?",
+    "a_en": [
+     "The Hut",
+     "The Cottage",
+     "The Castle"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Sörhallskajen",
@@ -210,7 +258,23 @@
      "h_en": "From mill to 200 homes",
      "t_en": "The builder JM bought the site in 2000. From 2004 the mill and the silo building Mjölner were converted into flats, and a new block called Tre Lejon went up next door. The mill got 59 flats and the old warehouse 108. In all, 200 new homes were created."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad kokades till tran här förr i tiden?",
+    "a": [
+     "Choklad",
+     "Potatis",
+     "Sill"
+    ],
+    "c": 2,
+    "q_en": "What was boiled down into oil here long ago?",
+    "a_en": [
+     "Chocolate",
+     "Potatoes",
+     "Herring"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Sannegårdshamnen",
@@ -251,7 +315,23 @@
      "h_en": "Not the same as Kvillebäcken",
      "t_en": "The channel around the islet was called the Kvillen, not to be confused with the Kvillebäcken stream just to the east. The channel survived, in whole or in part, until at least 1864. Sannegården harbour is what remains of it today."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilket träd har gett Lindholmen sitt namn?",
+    "a": [
+     "Lind",
+     "Gran",
+     "Björk"
+    ],
+    "c": 0,
+    "q_en": "Which tree gave Lindholmen its name?",
+    "a_en": [
+     "Lime (linden)",
+     "Spruce",
+     "Birch"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Slottsberget",
@@ -292,7 +372,23 @@
      "h_en": "Farmers got most of it",
      "t_en": "In 1844 the company that owned the Lindholmen manor went bankrupt, and the estate was bought at auction by the trading house Mattsson & Braunes. Almost all of it, 31 parts out of 32, went straight on to two big farmers who kept farming. The shipyard grew up on the small piece that was left."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad låg här uppe på berget för länge sedan?",
+    "a": [
+     "En flygplats",
+     "Ett tivoli",
+     "En kungaborg"
+    ],
+    "c": 2,
+    "q_en": "What stood up on this hill long ago?",
+    "a_en": [
+     "An airport",
+     "A funfair",
+     "A royal castle"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Aftonstjärnan",
@@ -332,7 +428,23 @@
      "h_en": "Listed since 1995",
      "t_en": "Together with the city housing company Bostadsbolaget, the society restored the building to how it first looked. On 20 March 1995 Aftonstjärnan became a listed building, and in the 2000s the halls were made accessible for disabled visitors."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Titta på huset! Vad är bostadsdelen byggd av upptill?",
+    "a": [
+     "Glas",
+     "Plåt",
+     "Trä"
+    ],
+    "c": 2,
+    "q_en": "Look at the house! What is the top part of the home section made of?",
+    "a_en": [
+     "Glass",
+     "Metal sheets",
+     "Wood"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Backa teater",
@@ -372,7 +484,23 @@
      "h_en": "From shipyard to campus",
      "t_en": "Around the theatre today is Lindholmen Science Park, with about 275 companies and 9,000 employees. Here Chalmers, the University of Gothenburg and the IT University work with companies such as Volvo Cars, Ericsson and SVT on mobile internet, vehicles and media."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad var Backa teaters hus förr?",
+    "a": [
+     "Ett bageri",
+     "En plåtverkstad",
+     "En djurpark"
+    ],
+    "c": 1,
+    "q_en": "What was the Backa Theatre building before?",
+    "a_en": [
+     "A bakery",
+     "A sheet-metal workshop",
+     "A zoo"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Lindholmspiren",
@@ -417,7 +545,23 @@
      "h_en": "Sweden's biggest train ferry",
      "t_en": "In 1910 Lindholmen delivered the train ferry Konung Gustaf V to the Swedish State Railways for the Trelleborg to Sassnitz route. The purpose-built 3,000-tonne ship was the largest yet built in Sweden."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad heter Sveriges högsta hus, som syns härifrån?",
+    "a": [
+     "Eiffeltornet",
+     "Karlatornet",
+     "Kaknästornet"
+    ],
+    "c": 1,
+    "q_en": "What is Sweden's tallest building, which you can see from here?",
+    "a_en": [
+     "The Eiffel Tower",
+     "Karlatornet",
+     "Kaknäs Tower"
+    ],
+    "how": "look"
+   }
   }
  ],
  "looks": [

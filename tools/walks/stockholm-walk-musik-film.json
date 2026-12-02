@@ -72,7 +72,23 @@
      "h_en": "The time capsule in the wall",
      "t_en": "During the renovation of Medborgarhuset, builders found a lead box dated 11 June 1938. Inside were a parchment, silver coins, stamps, every Stockholm newspaper from that day and a photo of a woman in a boat. When the building reopened in 2020, a new time capsule was laid down."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur många klockor har klockspelet på Medborgarhuset?",
+    "a": [
+     "Hundra",
+     "Sju",
+     "Två"
+    ],
+    "c": 1,
+    "q_en": "How many bells does the Medborgarhuset chime have?",
+    "a_en": [
+     "A hundred",
+     "Seven",
+     "Two"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Kvarnen",
@@ -104,7 +120,23 @@
      "h_en": "A book that began at a table",
      "t_en": "The journalist Gellert Tamas has said he got the idea for his book Lasermannen while sitting here at Kvarnen. The old mill that gave the place its name stood roughly where Hotel Malmen is today. It disappeared in 1863."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vem är guldstatyn inne på Kvarnen?",
+    "a": [
+     "Fotbollsspelaren Nacka Skoglund",
+     "En katt",
+     "Kungen"
+    ],
+    "c": 0,
+    "q_en": "Who is the golden statue inside Kvarnen?",
+    "a_en": [
+     "The footballer Nacka Skoglund",
+     "A cat",
+     "The King"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Göta Lejon",
@@ -137,7 +169,23 @@
      "h_en": "The cinema street",
      "t_en": "The first cinema on Götgatan was the silent-film house Casino, which opened in 1909. By 1947 there were seven cinemas along the street. Of those, only Victoria, a little further south, still shows films. The old Söderbio has become the Boulevard Theatre."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilket djur vaktar över entrén?",
+    "a": [
+     "Ett lejon",
+     "En björn",
+     "En örn"
+    ],
+    "c": 0,
+    "q_en": "Which animal guards the entrance?",
+    "a_en": [
+     "A lion",
+     "A bear",
+     "An eagle"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Blekingegatan 32",
@@ -170,7 +218,23 @@
      "h_en": "The name Garbo",
      "t_en": "The screenwriter Arthur Nordén is said to have persuaded Greta Gustafsson to change her name to Garbo, ahead of a film with the director Mauritz Stiller. The new name was officially approved on 4 December 1923. Around the same time she was studying at the Royal Dramatic Theatre's acting school."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken berömd filmstjärna växte upp här?",
+    "a": [
+     "Pippi Långstrump",
+     "Greta Garbo",
+     "Alfons Åberg"
+    ],
+    "c": 1,
+    "q_en": "Which famous film star grew up here?",
+    "a_en": [
+     "Pippi Longstocking",
+     "Greta Garbo",
+     "Alfie Atkins"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Greta Garbos torg",
@@ -204,7 +268,23 @@
      "h_en": "The school's other stars",
      "t_en": "Garbo isn't the only famous former pupil of Katarina Södra school. The footballer Nacka Skoglund, the one with the golden statue at Kvarnen, went here, and so did the jazz musician Arne Domnérus. The square also has a sculpture by Torsten Renqvist, Little Elephant Dreaming."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilket djur finns som skulptur på torget?",
+    "a": [
+     "En elefant",
+     "En giraff",
+     "En säl"
+    ],
+    "c": 0,
+    "q_en": "Which animal is there a sculpture of on the square?",
+    "a_en": [
+     "An elephant",
+     "A giraffe",
+     "A seal"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Fiskargatan 9",
@@ -238,7 +318,23 @@
      "h_en": "The success he never saw",
      "t_en": "Stieg Larsson died in November 2004 and never saw his novels in print. The first came out in August 2005, and by 2011 the series had sold 60 million copies. Michael Nyqvist, who played Blomkvist, died in 2017. He's buried in Katarina churchyard, a stone's throw from here."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad kallade stockholmarna huset förr?",
+    "a": [
+     "Godishuset",
+     "Skandalhuset",
+     "Spökhuset"
+    ],
+    "c": 1,
+    "q_en": "What did people in Stockholm call this building?",
+    "a_en": [
+     "The Candy House",
+     "The Scandal House",
+     "The Ghost House"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Götgatsbacken",
@@ -270,7 +366,23 @@
      "h_en": "The hill that was saved",
      "t_en": "In the 1960s a planning study called Söder 67 proposed tearing down several old blocks here. By 1970 there were plans for a pedestrian street lined with tall office blocks and department stores, rather like Sergelgatan in the city centre. Strong public opinion halted the plans, which is why the old buildings are still here."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad låg det många av på Götgatan förr?",
+    "a": [
+     "Djuraffärer",
+     "Simhallar",
+     "Biografer"
+    ],
+    "c": 2,
+    "q_en": "What were there lots of on Götgatan long ago?",
+    "a_en": [
+     "Pet shops",
+     "Swimming pools",
+     "Cinemas"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Folkoperan",
@@ -302,7 +414,23 @@
      "h_en": "The actor who staged Mozart",
      "t_en": "Over the years Folkoperan has staged everything from Carmen and Aida to opera for children. In 1996 the actor Peter Stormare directed Mozart's Don Giovanni here, and in 1994 the company staged Hemsöborna with music by Georg Riedel. Before moving here, Folkoperan was based at Roslagsgatan 14."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "På vilket språk sjunger man alltid på Folkoperan?",
+    "a": [
+     "Italienska",
+     "Kinesiska",
+     "Svenska"
+    ],
+    "c": 2,
+    "q_en": "Which language do they always sing in at Folkoperan?",
+    "a_en": [
+     "Italian",
+     "Chinese",
+     "Swedish"
+    ],
+    "how": "story"
+   }
   }
  ],
  "looks": [

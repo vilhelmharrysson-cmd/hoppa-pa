@@ -68,7 +68,23 @@
      "h_en": "The bridge that opened too often",
      "t_en": "Skansbron is named after a sconce, a fort from the 1640s. Every time the bridge opened for boats the traffic ground to a halt, so a high bridge was soon built next to it. It opened in 1949 and took the name Skanstullsbron. In 1984 yet another high bridge, Johanneshovsbron, was added. Now three bridges cross the lock."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilka två vatten möts vid slussen?",
+    "a": [
+     "Vänern och Vättern",
+     "Mälaren och Östersjön",
+     "Nilen och Amazonas"
+    ],
+    "c": 1,
+    "q_en": "Which two waters meet at the lock?",
+    "a_en": [
+     "Lakes Vänern and Vättern",
+     "Lake Mälaren and the Baltic Sea",
+     "The Nile and the Amazon"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Hammarbyverket",
@@ -101,7 +117,23 @@
      "h_en": "From oil to heat pumps",
      "t_en": "The plant was first planned as an oil-fired backup plant, working name Mårtensdalsverket. But in 1983 the politicians decided it should get heat pumps instead. Today there are seven heat pumps with a total output of 225 megawatts. Finally, the drop in the water's height even drives a small electricity turbine."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad gör Hammarbyverket värme av?",
+    "a": [
+     "Glass",
+     "Renat avloppsvatten",
+     "Månsken"
+    ],
+    "c": 1,
+    "q_en": "What does the Hammarby plant make heat from?",
+    "a_en": [
+     "Ice cream",
+     "Cleaned waste water",
+     "Moonlight"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Lumafabriken",
@@ -134,7 +166,23 @@
      "h_en": "The crane on the quay",
      "t_en": "On the quay stands the Luma crane, a large portal crane that has been preserved. At the peak, in 1950, Stockholm had 148 harbour cranes. The Luma factory made more than bulbs. From 1931 it built Hugin cash registers, and in 1959 it started assembling television sets too."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad finns högst upp på fabriken?",
+    "a": [
+     "Ett rum helt i glas",
+     "En pool",
+     "En helikopter"
+    ],
+    "c": 0,
+    "q_en": "What is at the very top of the factory?",
+    "a_en": [
+     "A room made all of glass",
+     "A swimming pool",
+     "A helicopter"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Vattentrappan",
@@ -167,7 +215,23 @@
      "h_en": "The Kasper Salin Prize",
      "t_en": "The Kasper Salin Prize is awarded by the Swedish Association of Architects and counts as one of the highest honours in Swedish architecture. In 2005 it went to Sickla Quay and Sickla Canal with Sjöstadsparterren. It's named after Kasper Salin, Stockholm's city architect in the early 1900s."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken färg har stenstegen som vattnet rinner nerför?",
+    "a": [
+     "Svarta",
+     "Blå",
+     "Röda"
+    ],
+    "c": 2,
+    "q_en": "What colour are the stone steps the water runs down?",
+    "a_en": [
+     "Black",
+     "Blue",
+     "Red"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Sjöstadsparterren",
@@ -200,7 +264,23 @@
      "h_en": "The critics",
      "t_en": "Not everyone is impressed. The researcher Josefin Wangel told Dagens Nyheter that energy use in Hammarby Sjöstad is far too high, and that calling it sustainable comes dangerously close to greenwashing. Still, out on the lake the birds have been given floating nesting rafts by a reed island, and more of them now breed here."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur många gröna rutor har vattenkonsten Fält?",
+    "a": [
+     "Hundra",
+     "Sexton",
+     "Tre"
+    ],
+    "c": 1,
+    "q_en": "How many green squares does the water artwork have?",
+    "a_en": [
+     "A hundred",
+     "Sixteen",
+     "Three"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Sickla kanal",
@@ -233,7 +313,23 @@
      "h_en": "Two kinds of shore",
      "t_en": "The canal runs for about 500 metres west of the lock, and the same distance east of it. Here in the west the banks are built up, with quays and decking. East of the lock the canal has natural shores. Since 1994 the boat M/S Ran has now and then followed the old route from Hammarby Lake to Nacka."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad behövdes när kanalen hamnade lägre än sjön?",
+    "a": [
+     "En sluss",
+     "En hiss för fiskar",
+     "En rutschkana"
+    ],
+    "c": 0,
+    "q_en": "What was needed when the canal ended up lower than the lake?",
+    "a_en": [
+     "A lock",
+     "A lift for fish",
+     "A slide"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Lugnet",
@@ -266,7 +362,23 @@
      "h_en": "Plans that never happened",
      "t_en": "Over the years there were many plans for Lugnet, including a coffee roastery for the Cooperative Union. None of them happened. The ground was hard to build on, since it was old lakebed. In the 1950s and 60s the area grew and swallowed the old Sickla park."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad var skjulen i Lugnet ofta byggda av?",
+    "a": [
+     "Guld",
+     "Is",
+     "Plåt"
+    ],
+    "c": 2,
+    "q_en": "What were the sheds in Lugnet often made of?",
+    "a_en": [
+     "Gold",
+     "Ice",
+     "Metal sheets"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Henriksdalshamnen",
@@ -299,7 +411,23 @@
      "h_en": "A hillfort on the hill",
      "t_en": "On top of Henriksdalsberget are the remains of an ancient hillfort, probably from the 400s or 500s. It may have helped guard the waterway into Lake Mälaren. Most of it was destroyed by quarrying and by building the wastewater plant, but a stretch of wall about 70 metres long survives. This is also the highest point in Stockholm's inner city, 57 metres above sea level."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilket skämtsamt öknamn har husen uppe på berget?",
+    "a": [
+     "Myrstacken",
+     "Glasskiosken",
+     "Dasslocket"
+    ],
+    "c": 2,
+    "q_en": "What funny nickname do the houses on the hill have?",
+    "a_en": [
+     "The Anthill",
+     "The Ice-Cream Kiosk",
+     "The Toilet Lid"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Danviksklippan",
@@ -331,7 +459,23 @@
      "h_en": "The cliff that was blasted",
      "t_en": "The western part of the cliff was blasted away when the Hammarby canal route was built. Where the mill once stood is now Hammarby Lake. The steep blasted rock face is popular with climbers today. The area belonged to Nacka until 1930 and was called Norra Hammarby right up until 1948."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad liknar de höga husen uppe på klippan?",
+    "a": [
+     "Blyertspennor",
+     "Bananer",
+     "Glasstrutar"
+    ],
+    "c": 0,
+    "q_en": "What do the tall houses on the cliff look like?",
+    "a_en": [
+     "Pencils",
+     "Bananas",
+     "Ice-cream cones"
+    ],
+    "how": "look"
+   }
   }
  ],
  "start": {

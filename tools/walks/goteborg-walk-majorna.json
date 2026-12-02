@@ -49,7 +49,23 @@
    "story_en": "Welcome to Stigbergstorget, the gateway to Majorna! From here we'll walk through the old seafaring districts all the way out to the river mouth at Klippan. The square got its name around 1850 from its spot at the top of the Stigberg slope, and the name Stigberget was already written down in 1593. On the south side there once stood the Scandal House, a five-storey stone building that earned its name by towering so far above its neighbour. It came down in 1938, and the modernist building that replaced it is now the Oceanen arts centre. On the north side, one of the buildings housed the Fyren cinema, and since 1986 it's been home to Bengans, the record shop. First, though, we're heading uphill to the church on the rock.",
    "src": [
     "Stigbergstorget"
-   ]
+   ],
+   "quiz": {
+    "q": "Varför kallades ett hus här Skandalhuset?",
+    "a": [
+     "Det hade inget tak",
+     "Det var mycket högre än grannen",
+     "Det var rosa med prickar"
+    ],
+    "c": 1,
+    "q_en": "Why was a house here called the Scandal House?",
+    "a_en": [
+     "It had no roof",
+     "It was much taller than its neighbour",
+     "It was pink with spots"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Masthuggskyrkan",
@@ -97,7 +113,23 @@
      "h_en": "The diocese's biggest organ",
      "t_en": "The organ was built in 1914 by Johannes Magnusson and has been rebuilt several times, most recently in 2017–2018. With 90 stops across four manuals it is the largest church organ in the whole Diocese of Gothenburg. The angels around it were carved by Henry Nilsson."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad sitter högst upp på kyrktornet och vrider sig i vinden?",
+    "a": [
+     "En tupp",
+     "En krona",
+     "En ängel"
+    ],
+    "c": 0,
+    "q_en": "What sits on top of the church tower and turns in the wind?",
+    "a_en": [
+     "A rooster",
+     "A crown",
+     "An angel"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Sjömanstornet",
@@ -146,7 +178,23 @@
      "h_en": "Not a bell tower",
      "t_en": "People sometimes call it the campanile, but that is wrong: a campanile is a bell tower. It was paid for by a national fund for victims of the war at sea, and the base says it honours the sailors of the perilous years 1914 to 1925. The city company Higab has owned it since 1991."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vem står allra överst på tornet?",
+    "a": [
+     "En pirat",
+     "En kvinna i brons",
+     "En sjöjungfru"
+    ],
+    "c": 1,
+    "q_en": "Who stands at the very top of the tower?",
+    "a_en": [
+     "A pirate",
+     "A bronze woman",
+     "A mermaid"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Gathenhielmska huset",
@@ -195,7 +243,23 @@
      "h_en": "The Golden Sow and Gilgal",
      "t_en": "The heritage area was saved with money from Charles Felix Lindberg's bequest, private donors and the city. Its houses have names like Gilgal, the oldest, from around 1700, and Big and Little Klämman. Along Allmänna vägen stood the inns Camelion and the Golden Sow."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Huset ser ut att vara av sten. Vad är det byggt av?",
+    "a": [
+     "Choklad",
+     "Glas",
+     "Trä"
+    ],
+    "c": 2,
+    "q_en": "The house looks like stone. What is it really built of?",
+    "a_en": [
+     "Chocolate",
+     "Glass",
+     "Wood"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Carl Johans kyrka",
@@ -240,7 +304,23 @@
      "h_en": "The king's gifts",
      "t_en": "On the facade is Charles XIV John's gilded monogram on a blue ground. The king also gave the church its silver, two chasubles and a red velvet vestment. Inside hangs a model of the barque Örnen of Gothenburg, given in 1950 by an association of old Majorna boys."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur många kanonskott sköts när grundstenen lades?",
+    "a": [
+     "64",
+     "1 000",
+     "6"
+    ],
+    "c": 0,
+    "q_en": "How many cannon shots were fired when the foundation stone was laid?",
+    "a_en": [
+     "64",
+     "1,000",
+     "6"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Kustens hus",
@@ -288,7 +368,23 @@
      "h_en": "A Carnegie behind the bar",
      "t_en": "From 1762 to 1770 the Klippan inn was run by the innkeeper James Carnegie. He then moved into town and opened a coffee house on Köpmansgatan beside the German Church. Much later, in 1856, David Carnegie the Younger bought the inn from the city."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilka djur bodde en gång i huset?",
+    "a": [
+     "Pingviner",
+     "Kameler",
+     "Höns"
+    ],
+    "c": 2,
+    "q_en": "Which animals once lived in this house?",
+    "a_en": [
+     "Penguins",
+     "Camels",
+     "Hens"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Klippan",
@@ -305,6 +401,22 @@
    "kids": {
     "t": "Kapellet uppe på klippan är byggt av rött tegel. Kan du hitta klockstapeln som står en bit bort från kyrkan?",
     "t_en": "The chapel up on the rock is made of red brick. Can you find the bell tower that stands on its own, a little way from the church?"
+   },
+   "quiz": {
+    "q": "Vad hängde i de stora krokarna i källaren?",
+    "a": [
+     "Lyktor",
+     "Kött som skulle ombord",
+     "Gungor för barn"
+    ],
+    "c": 1,
+    "q_en": "What hung from the big hooks in the cellar?",
+    "a_en": [
+     "Lanterns",
+     "Meat to take on board",
+     "Swings for children"
+    ],
+    "how": "story"
    }
   },
   {
@@ -354,7 +466,23 @@
      "h_en": "The royal farm became Majorna",
      "t_en": "The castle had a royal farm, Älvsborgs Kungsladugård, whose land took in what is now Majorna, Slottsskogen park and Änggården. Plots along Allmänna vägen were leased out for workshops and simple homes, and in 1868 the land became part of Gothenburg."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilka erövrade slottet två gånger?",
+    "a": [
+     "Pingvinerna",
+     "Romarna",
+     "Danskarna"
+    ],
+    "c": 2,
+    "q_en": "Who captured the castle twice?",
+    "a_en": [
+     "The penguins",
+     "The Romans",
+     "The Danes"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Röda Sten",
@@ -404,7 +532,23 @@
      "h_en": "The Cathedral and the Dragon",
      "t_en": "The graffiti artists who took over the boiler house left their mark, especially in the largest room, now known as the Cathedral. Since 2007 the art centre has run the Gothenburg International Biennial for Contemporary Art. Next to the building, Per Agelii's concrete sculpture the Dragon can be painted legally."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad heter betongskulpturen som man får måla graffiti på?",
+    "a": [
+     "Draken",
+     "Valen",
+     "Bilen"
+    ],
+    "c": 0,
+    "q_en": "What is the concrete sculpture you can paint graffiti on called?",
+    "a_en": [
+     "The Dragon",
+     "The Whale",
+     "The Car"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Vagnhallen Majorna",
@@ -414,7 +558,23 @@
    "story_en": "We stroll back along Klippan to Vagnhallen Majorna, where our walk ends. Just north of here, down in the heritage reserve, is the Anchor Forge. Anchors and chains for the East India Company's ships were forged there. The building is said to date from the 1770s, and its fieldstone walls are about eighty centimetres thick. In the 1880s convicts from the Nya Varvet prison worked there. Today it's a restaurant. You've walked all the way from the church on Stigberget to the mouth of the river. Thanks for your company, and do come back to Majorna!",
    "src": [
     "Ankarsmedjan"
-   ]
+   ],
+   "quiz": {
+    "q": "Hur tjocka är Ankarsmedjans väggar?",
+    "a": [
+     "Runt 80 centimeter",
+     "1 centimeter",
+     "10 meter"
+    ],
+    "c": 0,
+    "q_en": "How thick are the Anchor Smithy's walls?",
+    "a_en": [
+     "About 80 centimetres",
+     "1 centimetre",
+     "10 metres"
+    ],
+    "how": "story"
+   }
   }
  ],
  "looks": [

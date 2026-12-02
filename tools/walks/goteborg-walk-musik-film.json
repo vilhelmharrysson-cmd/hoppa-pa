@@ -72,7 +72,23 @@
      "h_en": "Named after a god",
      "t_en": "The name Ullevi roughly means Ull's sanctuary. Ull was the Norse god of games and sport. The stadium opened on 29 May 1958 in front of 49,493 spectators, and in 2012 it was reopened after a rebuild with two concerts by Bruce Springsteen."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Hur många höga pyloner bär upp arenans tak?",
+    "a": [
+     "Tio",
+     "Två",
+     "Fem"
+    ],
+    "c": 1,
+    "q_en": "How many tall pylons hold up the arena's roof?",
+    "a_en": [
+     "Ten",
+     "Two",
+     "Five"
+    ],
+    "how": "look"
+   }
   },
   {
    "name": "Scandinavium",
@@ -105,7 +121,23 @@
      "h_en": "Orange for thirty-five years",
      "t_en": "Even before building began in 1969, people argued about the money, the name and the orange colour. The arena cost 32 million kronor and stayed orange until summer 2006, when the façade was repainted silver-grey. The record concert crowd is 14,606."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken färg hade Scandinavium i många år?",
+    "a": [
+     "Rosa med prickar",
+     "Grön",
+     "Knallorange"
+    ],
+    "c": 2,
+    "q_en": "What colour was Scandinavium for many years?",
+    "a_en": [
+     "Pink with spots",
+     "Green",
+     "Bright orange"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Liseberg",
@@ -138,7 +170,23 @@
      "h_en": "Sweden's first television",
      "t_en": "In May 1950 Sweden's first television broadcasts were made from Liseberg's concert hall, in a trial run with Chalmers University. It cost one krona to get in and watch, and the young boxer Ingemar Johansson appeared in one of the programmes. The very first Liseberg Applause went to Povel Ramel in 1979."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad föreställer priset Lisebergsapplåden?",
+    "a": [
+     "En glad hare",
+     "Två händer som klappar",
+     "En karusell"
+    ],
+    "c": 1,
+    "q_en": "What does the Liseberg Applause prize look like?",
+    "a_en": [
+     "A happy rabbit",
+     "Two clapping hands",
+     "A merry-go-round"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Konserthuset",
@@ -171,7 +219,23 @@
      "h_en": "Dudamel in Gothenburg",
      "t_en": "The Gothenburg Symphony was founded in 1905 and named Sweden's national orchestra by the government in 1997. Under Neeme Järvi, its chief conductor for 22 years, it recorded for Deutsche Grammophon. From 2007 to 2012 it was led by the Venezuelan conductor Gustavo Dudamel."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad tyckte arkitekten att huset liknade?",
+    "a": [
+     "En krabba i en rektangel",
+     "En fisk i en cirkel",
+     "En orm i en låda"
+    ],
+    "c": 0,
+    "q_en": "What did the architect say the building looked like?",
+    "a_en": [
+     "A crab in a rectangle",
+     "A fish in a circle",
+     "A snake in a box"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Capitol vid Skanstorget",
@@ -203,7 +267,23 @@
      "h_en": "The old projectors are still there",
      "t_en": "When the new owners went digital in 2013, they kept the old 35-millimetre projectors. Since autumn 1999 the Swedish Film Institute's film club, Cinemateket, has screened films here, apart from a short break around 2013. Capitol has also been one of the film festival's cinemas."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken form har lamphållarna i biografens tak?",
+    "a": [
+     "Stjärnor",
+     "Hjärtan",
+     "Bananer"
+    ],
+    "c": 0,
+    "q_en": "What shape are the lamp holders in the cinema ceiling?",
+    "a_en": [
+     "Stars",
+     "Hearts",
+     "Bananas"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Hagabion",
@@ -235,7 +315,23 @@
      "h_en": "From 25,000 to 60,000",
      "t_en": "On Skolgatan about 25,000 people came each year. After the move to Linnégatan it rose to 60,000. In 1992 a third auditorium with just 18 seats was added. Today Hagabion has three auditoriums with about 200 seats in all, and it's often a festival cinema."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad var Hagabions hus förr?",
+    "a": [
+     "En brandstation",
+     "En simhall",
+     "En skola"
+    ],
+    "c": 2,
+    "q_en": "What was the Hagabion building before?",
+    "a_en": [
+     "A fire station",
+     "A swimming pool",
+     "A school"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Pustervik",
@@ -268,7 +364,23 @@
      "h_en": "Football, theatre and a bar",
      "t_en": "In the late 1970s the football club BK Häcken, Nationalteatern and the arts society Maneten teamed up to form a company, Pustervik Kultur. They bought a property in the Pustervik district and ran a theatre and a bar there for a few years."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vad fanns i Pusterviks hus fram till 1990?",
+    "a": [
+     "Ett sjukhus",
+     "En biograf",
+     "En bondgård"
+    ],
+    "c": 1,
+    "q_en": "What was in Pustervik's building until 1990?",
+    "a_en": [
+     "A hospital",
+     "A cinema",
+     "A farm"
+    ],
+    "how": "story"
+   }
   },
   {
    "name": "Draken och Folkets hus",
@@ -301,7 +413,23 @@
      "h_en": "The labour movement's house",
      "t_en": "Since the early 1900s Järntorget has been the centre of Gothenburg's labour movement. The People's House was built in yellow brick in stages and opened by Prime Minister Tage Erlander in February 1952. The cinema wing on the east side came last, in 1956. The building is also home to Folkteatern and a large mural by Nils Wedel."
     }
-   ]
+   ],
+   "quiz": {
+    "q": "Vilken stor festival har Draken varje vinter?",
+    "a": [
+     "Filmfestival",
+     "Snögubbsfestival",
+     "Glassfestival"
+    ],
+    "c": 0,
+    "q_en": "Which big festival does Draken host every winter?",
+    "a_en": [
+     "A film festival",
+     "A snowman festival",
+     "An ice-cream festival"
+    ],
+    "how": "story"
+   }
   }
  ],
  "looks": [

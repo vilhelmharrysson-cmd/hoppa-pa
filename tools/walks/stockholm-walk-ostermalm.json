@@ -428,5 +428,41 @@
     }
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "riddargatan",
+   "lat": 59.33318,
+   "lon": 18.0833,
+   "r": 60,
+   "text": "Här går du på Riddargatan. Gatan lades ut på 1640-talet, när Östermalm ännu hette Ladugårdslandet. Namnet syftar troligen på adelsmännen som ägde tomter här, som Per Brahe den yngre.",
+   "text_en": "You're now on Riddargatan, Knights' Street. It was laid out in the 1640s, when Östermalm was still called Ladugårdslandet. The name probably refers to the noblemen who owned plots here, such as Per Brahe the Younger.",
+   "src": [
+    "Riddargatan"
+   ]
+  },
+  {
+   "id": "artillerigarden",
+   "lat": 59.3342,
+   "lon": 18.08078,
+   "r": 60,
+   "text": "Till vänster ligger Artillerigården, som har gett gatan dess namn. Det stora huset byggdes 1763 till 1770 som tyghus, förråd och verkstad för artilleriet. I dag är det Armémuseum, och under gården finns skyddsrum från andra världskriget.",
+   "text_en": "On your left is Artillerigården, the artillery yard that gave this street its name. The big building went up in 1763–1770 as an arsenal, a store and workshop for the artillery. Today it's the Army Museum, and beneath the courtyard are air-raid shelters from the Second World War.",
+   "src": [
+    "Armémuseum",
+    "Artillerigatan"
+   ]
+  },
+  {
+   "id": "franska-reformerta-kyrkan",
+   "lat": 59.3365,
+   "lon": 18.0754,
+   "r": 60,
+   "text": "Till vänster ligger Franska reformerta kyrkan. Församlingen höll förr till på Stora Nygatan i Gamla stan, men sålde sin kyrka där 1879 och byggde den här. Titta efter hugenottkorset vid ingången.",
+   "text_en": "On your left is the French Reformed Church. The congregation used to worship on Stora Nygatan in Gamla stan, but sold its church there in 1879 and built this one. Look for the Huguenot cross by the entrance.",
+   "src": [
+    "Franska reformerta församlingen"
+   ]
+  }
  ]
 }

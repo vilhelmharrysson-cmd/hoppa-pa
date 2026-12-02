@@ -495,5 +495,51 @@
     }
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "birger-jarl",
+   "lat": 59.32511,
+   "lon": 18.06385,
+   "r": 60,
+   "text": "Till höger, på Birger jarls torg, står Birger jarl i brons med båda händerna på svärdet. Han räknas som Stockholms grundare. Statyn avtäcktes 1854 och betalades av stadens borgare genom en insamling.",
+   "text_en": "On your right, on Birger Jarls torg, Birger Jarl stands in bronze with both hands on his sword. He is regarded as the founder of Stockholm. The statue was unveiled in 1854, paid for by a collection among the city's burghers.",
+   "src": [
+    "Birger jarl (staty)"
+   ]
+  },
+  {
+   "id": "stampen",
+   "lat": 59.32528,
+   "lon": 18.06778,
+   "r": 60,
+   "text": "Titta upp på hörnhuset vid Stora Gråmunkegränd. Här ligger jazzklubben Stampen, som öppnade 1968 i en gammal pantbank. Stamp är slang för pantbank, och pantbankens flaggskylt sitter kvar på fasaden.",
+   "text_en": "Look up at the corner building by Stora Gråmunkegränd. This is the jazz club Stampen, opened in 1968 in an old pawnshop. 'Stampen' is Swedish slang for a pawnshop, and the pawnbroker's hanging sign is still on the facade.",
+   "src": [
+    "Stampen (klubb)"
+   ]
+  },
+  {
+   "id": "logarden",
+   "lat": 59.3272,
+   "lon": 18.07298,
+   "r": 60,
+   "text": "Till vänster, mellan slottets östra flyglar, ligger Logården. Namnet kan komma från vilda djur som hölls här, som lodjur och vargar. Men kanske kommer det från lod, kanonkulorna som förvarades vid gamla slottet Tre Kronor.",
+   "text_en": "On your left, between the palace's eastern wings, lies Logården. The name may come from the wild animals once kept here, such as lynx and wolves. Or perhaps from 'lod', the cannonballs stored by the old Tre Kronor castle.",
+   "src": [
+    "Logården"
+   ]
+  },
+  {
+   "id": "strombron",
+   "lat": 59.32875,
+   "lon": 18.073,
+   "r": 60,
+   "text": "Under dina fötter: Strömbron. Den öppnade 1946 som ett provisorium som bara skulle stå i ungefär tio år. Motståndarna såg till att träpålarna slutade ovanför vattnet, så att de skulle ruttna. Men bron står kvar än i dag.",
+   "text_en": "Under your feet: Strömbron. It opened in 1946 as a stopgap meant to last only about ten years. Its opponents made sure the wooden piles ended above the water, so they would rot. But the bridge is still standing today.",
+   "src": [
+    "Strömbron"
+   ]
+  }
  ]
 }

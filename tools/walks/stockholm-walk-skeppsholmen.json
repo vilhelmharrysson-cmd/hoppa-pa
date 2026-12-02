@@ -418,5 +418,51 @@
     }
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "lejonet-och-svinet",
+   "lat": 59.32446,
+   "lon": 18.083,
+   "r": 60,
+   "text": "Till höger, vid Konsthögskolans entré, står ett lejon och ett vildsvin i brons. Eleverna skämtar om att man kommer in som ett svin och går ut som ett lejon, eller tvärtom. Statyerna är kopior av berömda förebilder i Florens.",
+   "text_en": "On your right, by the entrance to the Royal Institute of Art, stand a lion and a wild boar in bronze. Students joke that you come in as a pig and leave as a lion, or the other way round. The statues are copies of famous originals in Florence.",
+   "src": [
+    "Kungliga Konsthögskolan Lejonet och svinet"
+   ]
+  },
+  {
+   "id": "langa-raden",
+   "lat": 59.32472,
+   "lon": 18.08667,
+   "r": 60,
+   "text": "Till vänster ligger Långa raden, två långa hus från omkring 1700, ritade av Nicodemus Tessin den yngre. Tillsammans är de ungefär 200 meter långa. Flottan hade kontor och verkstäder här, och sedan 2009 är husen hotell.",
+   "text_en": "On your left is Långa raden, the Long Row: two long buildings from around 1700, designed by Nicodemus Tessin the Younger. Together they're about 200 metres long. The navy had offices and workshops here, and since 2009 they've been a hotel.",
+   "src": [
+    "Östra och Västra boställshuset"
+   ]
+  },
+  {
+   "id": "skridskopaviljongen",
+   "lat": 59.32306,
+   "lon": 18.08833,
+   "r": 60,
+   "text": "Här står ett litet slott i rött tegel. Det är Skridskopaviljongen, byggd 1882 åt Kungliga Skridskoklubben, som Oscar II grundade samma år. Titta efter medaljongen med drottning Sofias monogram och ett par skridskor.",
+   "text_en": "Here is a little castle in red brick. It's the Skating Pavilion, built in 1882 for the Royal Skating Club, founded by Oscar II that same year. Look for the medallion with Queen Sofia's monogram and a pair of skates.",
+   "src": [
+    "Skridskopaviljongen"
+   ]
+  },
+  {
+   "id": "prastgarden",
+   "lat": 59.325,
+   "lon": 18.0844,
+   "r": 60,
+   "text": "Till vänster ligger Prästgården. Den byggdes 1738–39 som ett enkelt mathus för flottans arbetare och kallades Stenkrogen, troligen för sina stengolv. Senare blev den skola och bostad åt bataljonspredikanten.",
+   "text_en": "On your left is the Old Rectory. It was built in 1738–39 as a simple eating house for the navy's workers and was nicknamed the Stone Tavern, probably because of its stone floors. Later it became a school and home for the battalion chaplain.",
+   "src": [
+    "Prästgården, Skeppsholmen"
+   ]
+  }
  ]
 }

@@ -350,7 +350,7 @@
    "name": "Rålambshovsparken",
    "lat": 59.328,
    "lon": 18.027,
-   "story": "Välkommen till Rålis, som stockholmarna säger. Rålambshovsparken började anläggas 1936 efter ritningar av Erik Glemme och var en av stadens första parker i funktionalistisk stil. Namnet kommer från gården Rålambshov som låg här. Lite längre bort i parken ligger amfiteatern, byggd till Stockholms 700-årsjubileum 1953. Den rymmer 5 000 personer, och på somrarna spelar Parkteatern där. Och den 18 juli 1994 var det fullsatt här på riktigt. Fotbollslandslaget firade sitt VM-brons, och över 70 000 människor sjöng När vi gräver guld i USA. Ovanför oss går Västerbron. Dit ska vi nu.",
+   "story": "Välkommen till Rålis, som stockholmarna säger. Rålambshovsparken började anläggas 1936 efter ritningar av Erik Glemme och var en av stadens första parker i funktionalistisk stil. Namnet kommer från gården Rålambshov, vars gamla huvudbyggnad står kvar i parken. Lite längre bort i parken ligger amfiteatern, byggd till Stockholms 700-årsjubileum 1953. Den rymmer 5 000 personer, och på somrarna spelar Parkteatern där. Och den 18 juli 1994 var det fullsatt här på riktigt. Fotbollslandslaget firade sitt VM-brons, och över 70 000 människor sjöng När vi gräver guld i USA. Ovanför oss går Västerbron. Dit ska vi nu.",
    "story_en": "Welcome to Rålis, as Stockholmers call it. Rålambshovsparken was laid out from 1936 to designs by Erik Glemme, one of the city's first parks in the functionalist style, and named after the Rålambshov estate that stood here. A little further into the park is the amphitheatre, built for Stockholm's 700th anniversary in 1953. It holds 5,000 people, and the touring Park Theatre plays there in summer. On 18 July 1994 this place was truly packed. The Swedish football team celebrated their World Cup bronze, and over 70,000 people sang along to När vi gräver guld i USA. Above us runs Västerbron. That's where we're heading.",
    "src": [
     "Rålambshovsparken",
@@ -441,6 +441,75 @@
      "h_en": "A novel about the builders",
      "t_en": "Josef Kjellgren's novel Människor kring en bro, People Around a Bridge, came out in 1935, the year the bridge opened. It tells the story of the construction and the workers who built it. In 1931 the city council set aside almost 15 million kronor in loans for the bridge."
     }
+   ]
+  }
+ ],
+ "looks": [
+  {
+   "id": "hantverkargatan",
+   "lat": 59.32962,
+   "lon": 18.0462,
+   "r": 60,
+   "text": "Här går du på Hantverkargatan, troligen Kungsholmens äldsta gatunamn. Det nämns redan 1644, när östra Kungsholmen planerades som en stadsdel främst för hantverkare.",
+   "text_en": "You're walking along Hantverkargatan, Craftsmen's Street, probably the oldest street name on Kungsholmen. It is mentioned as early as 1644, when eastern Kungsholmen was laid out as a district mainly for craftsmen.",
+   "src": [
+    "Hantverkargatan"
+   ]
+  },
+  {
+   "id": "kungliga-myntet",
+   "lat": 59.32795,
+   "lon": 18.0503,
+   "r": 60,
+   "text": "Till höger, på Hantverkargatan 5, ligger Kungliga Myntet. Här präglades Sveriges mynt från 1850 ända till 1974. Sedan flyttade tillverkningen till Eskilstuna.",
+   "text_en": "On your right, at Hantverkargatan 5, is the Royal Mint. Sweden's coins were struck here from 1850 all the way until 1974. Then production moved to Eskilstuna.",
+   "src": [
+    "Kungliga Myntet"
+   ]
+  },
+  {
+   "id": "samuel-owens-gata",
+   "lat": 59.32685,
+   "lon": 18.05028,
+   "r": 60,
+   "text": "Till höger går Samuel Owens gata. Engelsmannen Samuel Owen startade 1809 en mekanisk verkstad här på tomten. År 1816 provkörde han en av Sveriges första ångbåtar ute på Riddarfjärden.",
+   "text_en": "On your right is Samuel Owens gata. The Englishman Samuel Owen opened an engineering works on this site in 1809. In 1816 he test-ran one of Sweden's first steamboats out on Riddarfjärden.",
+   "src": [
+    "Samuel Owens gata",
+    "Kungliga Myntet"
+   ]
+  },
+  {
+   "id": "skinnarviksberget",
+   "lat": 59.32663,
+   "lon": 18.04,
+   "r": 60,
+   "text": "Här ser du snett åt vänster över Riddarfjärden mot Södermalm. Den höga klippan där borta är Skinnarviksberget, 53 meter över havet. Namnet kommer från skinnare, alltså garvare, som arbetade vid stranden på 1600-talet.",
+   "text_en": "From here, look ahead and to the left across Riddarfjärden towards Södermalm. The high cliff over there is Skinnarviksberget, 53 metres above sea level. The name comes from the skinners, or tanners, who worked by the shore in the 1600s.",
+   "src": [
+    "Skinnarviksberget"
+   ]
+  },
+  {
+   "id": "fabeldjur",
+   "lat": 59.32778,
+   "lon": 18.03083,
+   "r": 60,
+   "text": "Till vänster står två fabeldjur i brons. Det ena har lång hals, och det andra, som liknar en hund, verkar hoppa upp på det. Skulpturen gjordes av Margot Hedeman 1975. Vad tycker du att de föreställer?",
+   "text_en": "On your left stand two fantastical creatures in bronze. One has a long neck, and the other, a bit like a dog, seems to be leaping up onto it. The sculpture was made by Margot Hedeman in 1975. What do you think they are?",
+   "src": [
+    "Fabeldjur (skulptur)"
+   ]
+  },
+  {
+   "id": "ralambshovs-gard",
+   "lat": 59.3269,
+   "lon": 18.02505,
+   "r": 60,
+   "text": "Till höger står Rålambshovs gård, trähuset från 1801 som gett parken dess namn. Översten Åke Rålamb arrenderade marken 1706 men kastades ut för obetald hyra. På 1930-talet skulle huset rivas för Västerbron, men det fick stå kvar.",
+   "text_en": "On your right is Rålambshov manor, the wooden house from 1801 that gave the park its name. Colonel Åke Rålamb leased the land in 1706 but was thrown out for unpaid rent. In the 1930s the house was to be torn down for Västerbron, but it was spared.",
+   "src": [
+    "Rålambshovs gård"
    ]
   }
  ]

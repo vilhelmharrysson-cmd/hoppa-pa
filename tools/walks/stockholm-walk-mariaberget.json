@@ -449,5 +449,51 @@
     }
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "zum-franziskaner",
+   "lat": 59.32235,
+   "lon": 18.07414,
+   "r": 60,
+   "text": "Här på Skeppsbron 44 ligger krogen Zum Franziskaner. Enligt sägnen fanns här en krog redan 1421, men det är nog en myt. Säkert är att ölhallen öppnade 1889, och mycket av jugendinredningen från 1910 finns kvar.",
+   "text_en": "Here at Skeppsbron 44 is the restaurant Zum Franziskaner. Legend says there was a tavern here as early as 1421, but that's probably a myth. What's certain is that the beer hall opened in 1889, and much of its 1910 Art Nouveau interior survives.",
+   "src": [
+    "Zum Franziskaner"
+   ]
+  },
+  {
+   "id": "besvarsbacken",
+   "lat": 59.32012,
+   "lon": 18.0669,
+   "r": 60,
+   "text": "Här på Brännkyrkagatan går du i Besvärsbacken, som räknas som Stockholms brantaste gata, med 22 procents lutning. I början av 1900-talet provkördes bilar här, och blivande bilförare fick göra bromsprov i backen.",
+   "text_en": "Here on Brännkyrkagatan you're on Besvärsbacken, said to be Stockholm's steepest street, with a 22 percent gradient. In the early 1900s cars were test-driven here, and would-be drivers had to pass a brake test on the slope.",
+   "src": [
+    "Brännkyrkagatan"
+   ]
+  },
+  {
+   "id": "dararnas-bat",
+   "lat": 59.31925,
+   "lon": 18.06514,
+   "r": 60,
+   "text": "Här på Hornsgatspuckeln står Dårarnas båt, av Sture Collin. Den bygger på en målning av Hieronymus Bosch. Båten är mänskligheten, som driver mot katastrof med en besättning av panikslagna dårar.",
+   "text_en": "Here on Hornsgatspuckeln stands The Ship of Fools, by Sture Collin. It's based on a painting by Hieronymus Bosch. The boat is humanity, drifting towards disaster with a crew of panic-stricken fools.",
+   "src": [
+    "Dårarnas båt"
+   ]
+  },
+  {
+   "id": "folkoperan",
+   "lat": 59.31846,
+   "lon": 18.05834,
+   "r": 60,
+   "text": "Till höger, på Hornsgatan 72, ligger Folkoperan. Huset byggdes 1928 som biografen Rio, med över tusen platser. Sedan 1984 spelar Folkoperan opera här, alltid sjungen på svenska och nära publiken.",
+   "text_en": "On your right, at Hornsgatan 72, is Folkoperan. The building opened in 1928 as the Rio cinema, with over a thousand seats. Since 1984 Folkoperan has staged opera here, always sung in Swedish and close to the audience.",
+   "src": [
+    "Folkoperan"
+   ]
+  }
  ]
 }

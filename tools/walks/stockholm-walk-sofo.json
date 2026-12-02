@@ -484,5 +484,51 @@
     }
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "stomatolskylten",
+   "lat": 59.319,
+   "lon": 18.072,
+   "r": 60,
+   "text": "Titta upp till höger. Där sitter Stomatolskylten, Sveriges äldsta rörliga ljusreklam. Den tändes första gången 1909 på gamla Katarinahissen och flyttade hit 1933. När det är mörkt rinner tandkrämen ut på borsten, med hjälp av 1 361 glödlampor.",
+   "text_en": "Look up to your right. That's the Stomatol sign, Sweden's oldest moving illuminated advertisement. It first lit up in 1909 on the old Katarina lift and moved here in 1933. After dark, 1,361 light bulbs make the toothpaste flow onto the brush.",
+   "src": [
+    "Stomatolskylten"
+   ]
+  },
+  {
+   "id": "stadsgardshissen",
+   "lat": 59.31778,
+   "lon": 18.08342,
+   "r": 60,
+   "text": "Till vänster står Stadsgårdshissen. Från 1907 lyfte den hamnarbetare från kajen upp på berget, för sju öre per tur. Hissen stängdes 1971, men båda stationerna och ståltornet mellan dem står kvar.",
+   "text_en": "On your left is the Stadsgården lift. From 1907 it carried dockworkers from the quay up the cliff, for seven öre a ride. It closed in 1971, but both stations and the steel tower between them are still standing.",
+   "src": [
+    "Stadsgårdshissen"
+   ]
+  },
+  {
+   "id": "ersta",
+   "lat": 59.31694,
+   "lon": 18.08889,
+   "r": 60,
+   "text": "Till vänster ligger Ersta sjukhus. Diakonissällskapet flyttade hit 1863, till den gamla malmgården Stora Ersta. Här utbildades kristna kvinnor att vårda sjuka och fattiga. Två av husen är från 1600-talet.",
+   "text_en": "On your left is Ersta Hospital. The deaconess society moved here in 1863, to the old Stora Ersta estate. Here Christian women were trained to care for the sick and the poor. Two of the buildings date from the 1600s.",
+   "src": [
+    "Ersta diakoni"
+   ]
+  },
+  {
+   "id": "tandpetaren",
+   "lat": 59.31667,
+   "lon": 18.08694,
+   "r": 60,
+   "text": "Här på höjden stod förr ett 18 meter högt utsiktstorn i trä, byggt 1827 av hovtandläkaren Jean Baptiste Dubost. Stockholmarna kallade det Tandpetaren. Träet ruttnade, och på 1870-talet revs tornet.",
+   "text_en": "Up here on the height there once stood an 18-metre wooden lookout tower, built in 1827 by the royal dentist Jean Baptiste Dubost. Stockholmers called it the Toothpick. The wood rotted, and the tower was torn down in the 1870s.",
+   "src": [
+    "Tandpetaren på Söder"
+   ]
+  }
  ]
 }

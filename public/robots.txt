@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hoppa-pa.vilhelm-harrysson.workers.dev/sitemap.xml

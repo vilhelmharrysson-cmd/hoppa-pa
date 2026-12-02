@@ -337,5 +337,74 @@
     }
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "karl-johansgatan",
+   "lat": 57.69057,
+   "lon": 11.91378,
+   "r": 60,
+   "text": "Här går du på Karl Johansgatan, som fick sitt namn 1882 efter kung Karl XIV Johan. Gatan är ungefär 2,6 kilometer lång. Längre norrut svackar den ner i en dalsänka mellan två höjder, och den biten kallas Hängmattan.",
+   "text_en": "You are walking along Karl Johansgatan, named in 1882 after King Charles XIV John. The street is about 2.6 kilometres long. Further north it dips into a hollow between two hills, and that stretch is known as the Hammock.",
+   "src": [
+    "Karl Johansgatan"
+   ]
+  },
+  {
+   "id": "silverkallan",
+   "lat": 57.68686,
+   "lon": 11.91767,
+   "r": 60,
+   "text": "Här korsar Silverkällegatan. Den har fått namn efter Silverkällan, en källa i närheten som var ett av Majornas bästa ställen att hämta vatten. Vattnet sägs ha varit nästan kristallklart, och vattumän bar hem det åt folk mot betalning.",
+   "text_en": "Silverkällegatan crosses here. It is named after Silverkällan, the Silver Spring, a nearby spring that was one of the best places in Majorna to fetch water. The water was said to be almost crystal clear, and water carriers brought it home to people for a fee.",
+   "src": [
+    "Kungsladugård, Göteborg"
+   ]
+  },
+  {
+   "id": "kungsladugardsgatan",
+   "lat": 57.6831,
+   "lon": 11.92706,
+   "r": 60,
+   "text": "Kungsladugårdsgatan är bred, men i Lilienbergs stadsplan från 1916 ritades den dubbelt så bred. Tanken var att lämna plats för en framtida järnväg mellan hamnen och staden. Järnvägen kom aldrig, men den breda gatan blev kvar.",
+   "text_en": "Kungsladugårdsgatan is wide, but in Lilienberg's 1916 town plan it was drawn twice as wide. The idea was to leave room for a future railway between the harbour and the city. The railway never came, but the broad street remained.",
+   "src": [
+    "Kungsladugårdsgatan"
+   ]
+  },
+  {
+   "id": "egnahem",
+   "lat": 57.6817,
+   "lon": 11.9275,
+   "r": 60,
+   "text": "Här i södra Kungsladugård byttes stenhusen mot radhus, parhus och villor med trädgård. Det är Kungsladugårds egnahem. I dag räknas området som en kulturmiljö av riksintresse.",
+   "text_en": "Here in southern Kungsladugård the stone apartment blocks give way to terraced houses, semi-detached houses and villas with gardens. This is the Kungsladugård owner-occupied housing area. Today it is a heritage environment of national interest.",
+   "src": [
+    "Kungsladugård, Göteborg"
+   ]
+  },
+  {
+   "id": "gatunamnen",
+   "lat": 57.6843,
+   "lon": 11.92845,
+   "r": 60,
+   "text": "Lägg märke till gatunamnen här omkring: Ståthållaregatan, Kålgårdsgatan, Oxhagsgatan och Fågelfängaregatan. De låter som en gammal storgård, och de påminner om tiden när all mark här hörde till kungens gård.",
+   "text_en": "Notice the street names around here: Ståthållaregatan, Kålgårdsgatan, Oxhagsgatan and Fågelfängaregatan, the governor's, cabbage garden, ox pasture and bird catcher's streets. They sound like a great estate and recall the time when all this land belonged to the king's farm.",
+   "src": [
+    "Kungsladugård, Göteborg"
+   ]
+  },
+  {
+   "id": "karl-xii-gava",
+   "lat": 57.68674,
+   "lon": 11.92628,
+   "r": 60,
+   "text": "Till höger börjar Slottsskogen. Både parken och kvarteren här hörde en gång till kungsladugården. År 1716 skänkte Karl XII gårdens ägor till Göteborg, mot att staden skaffade tre skepp och sextio kanoner. Slottsskogen fick staden först 1868.",
+   "text_en": "On your right, Slottsskogen park begins. Both the park and these blocks once belonged to the royal farm. In 1716 Charles XII gave the farm's lands to Gothenburg in return for the city providing three ships and sixty cannons. The city only got Slottsskogen in 1868.",
+   "src": [
+    "Kungsladugård, Göteborg",
+    "Slottsskogen"
+   ]
+  }
  ]
 }

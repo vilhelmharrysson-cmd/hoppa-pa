@@ -428,5 +428,86 @@
     "t_en": "Which animal was your favourite today? Draw it when you get home!"
    }
   }
+ ],
+ "looks": [
+  {
+   "id": "vegahusen",
+   "lat": 57.69043,
+   "lon": 11.94767,
+   "r": 60,
+   "text": "Till höger, i parkens kant mot Vegagatan, ligger Vegahusen, ett boende för äldre. Redan 1896 öppnade ett ålderdomshem ungefär här, med hela Slottsskogen som trädgård.",
+   "text_en": "On your right, at the edge of the park by Vegagatan, are the Vegahusen homes for older people. An old people's home opened roughly here as early as 1896, with all of Slottsskogen as its garden.",
+   "src": [
+    "Slottsskogen"
+   ]
+  },
+  {
+   "id": "halekarrsbacken",
+   "lat": 57.68951,
+   "lon": 11.94453,
+   "r": 60,
+   "text": "Här går du på Hålekärrsbacken, uppkallad efter den gamla egendomen Hålekärr väster om parken. På 1860-talet köptes den av orgelbyggaren Johan Nikolaus Söderling, den förste som föreslog att Slottsskogen skulle bli park.",
+   "text_en": "You are now on Hålekärrsbacken, named after the old Hålekärr estate west of the park. In the 1860s it was bought by the organ builder Johan Nikolaus Söderling, the first person to propose that Slottsskogen should become a park.",
+   "src": [
+    "Majvallen",
+    "Slottsskogen"
+   ]
+  },
+  {
+   "id": "gronstenen",
+   "lat": 57.69087,
+   "lon": 11.94148,
+   "r": 60,
+   "text": "Under dina fötter byter berget skepnad. Observatoriet står på röd, sprickig göteborgsgnejs. Men här, en bit västerut, tar Slottsskogsgrönstenen vid, en mörk bergart som en gång var smält magma.",
+   "text_en": "Under your feet, the bedrock changes. The observatory stands on red, fractured Gothenburg gneiss, but here, a little to the west, the dark Slottsskogen greenstone takes over, a rock that was once molten magma.",
+   "src": [
+    "Slottsskogen"
+   ]
+  },
+  {
+   "id": "ekarna",
+   "lat": 57.68947,
+   "lon": 11.9409,
+   "r": 60,
+   "text": "Håll utkik efter ekar längs stigen. År 1780 räknade man 7 268 ekar i Slottsskogen. Nästan 1 500 av dem dög som virke till flottans skepp, och skogvaktaren skulle skydda dem mot tjuvhuggning.",
+   "text_en": "Keep an eye out for oaks along the path. In 1780 someone counted 7,268 oaks in Slottsskogen. Almost 1,500 of them were fit to become timber for navy ships, and the forest warden had to guard them against illegal felling.",
+   "src": [
+    "Slottsskogen"
+   ]
+  },
+  {
+   "id": "azaleadalen",
+   "lat": 57.68779,
+   "lon": 11.93832,
+   "r": 60,
+   "text": "Här vid utsiktsplatsen sluttar berget ner mot Azaleadalen i väster. Den började anläggas 1966, när man röjde sluttningen och planterade rhododendron. Det var ett tydligt brott mot tanken på en svensk skogsbacke.",
+   "text_en": "Here at the viewpoint, the hill slopes down towards Azaleadalen, the Azalea Valley, to the west. Work on it began in 1966, when the slope was cleared and planted with rhododendrons, a clear break with the idea of a Swedish wooded hillside.",
+   "src": [
+    "Slottsskogen"
+   ]
+  },
+  {
+   "id": "scoutmonumentet",
+   "lat": 57.68424,
+   "lon": 11.94913,
+   "r": 60,
+   "text": "Till höger ligger ett stort stenblock på tre mindre stenar. Det är ett minnesmärke över Ebbe Lieberath, den svenska scoutrörelsens fader, från 1959. I röset runt omkring har ett hundratal scoutkårer skickat var sin sten.",
+   "text_en": "On your right, a large boulder rests on three smaller stones. It is a 1959 memorial to Ebbe Lieberath, the father of the Swedish scout movement. Around a hundred scout troops each sent an engraved stone for the cairn around it.",
+   "src": [
+    "Slottsskogen",
+    "Ebbe Lieberath"
+   ]
+  },
+  {
+   "id": "drottningeken",
+   "lat": 57.68808,
+   "lon": 11.94934,
+   "r": 60,
+   "text": "Till vänster står en ung ek med en liten skylt. Den planterades 2022 för att fira att drottning Elizabeth II hade regerat i sjuttio år. Om några hundra år kan den vara en av parkens jätteekar.",
+   "text_en": "On your left stands a young oak with a small plaque. It was planted in 2022 to mark Queen Elizabeth II's seventy years on the throne. In a few hundred years it could be one of the park's giant oaks.",
+   "src": [
+    "Elizabeth II"
+   ]
+  }
  ]
 }

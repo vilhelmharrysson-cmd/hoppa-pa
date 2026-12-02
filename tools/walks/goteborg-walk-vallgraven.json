@@ -468,5 +468,65 @@
     }
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "residenset",
+   "lat": 57.70608,
+   "lon": 11.9603,
+   "r": 60,
+   "text": "Till höger, på andra sidan kanalen, ligger Residenset, där landshövdingen bor. Det byggdes 1648 till 1650 åt greve Lennart Torstenson. Kung Karl X Gustav bodde här under riksdagarna 1658 och 1660.",
+   "text_en": "On your right, across the canal, is the Residence, home of the county governor. It was built in 1648–1650 for Count Lennart Torstenson, and King Charles X Gustav lived here during the parliaments of 1658 and 1660.",
+   "src": [
+    "Residenset i Göteborg"
+   ]
+  },
+  {
+   "id": "johanna",
+   "lat": 57.70675,
+   "lon": 11.96859,
+   "r": 60,
+   "text": "Till vänster, i Brunnsparken, står en kvinna i brons som sår. Hon heter egentligen Såningskvinnan och är gjord av Per Hasselberg. Statyn invigdes på Johannadagen 1883, och därför kallas hon Johanna i Brunnsparken.",
+   "text_en": "On your left, in Brunnsparken, a bronze woman is sowing seed. Her real name is The Sower, by Per Hasselberg. The statue was unveiled on Johanna's name day in 1883, so locals call her Johanna in Brunnsparken.",
+   "src": [
+    "Såningskvinnan",
+    "Brunnsparken, Göteborg"
+   ]
+  },
+  {
+   "id": "flickan-och-sjotrollen",
+   "lat": 57.70198,
+   "lon": 11.96691,
+   "r": 60,
+   "text": "Till höger, uppe på Floras kulle, står en naken flicka på en pelare mitt i ett brunnskar. Runt karet kryper tre sjötroll. Skulpturen heter Flickan och sjötrollen, är gjord av Ivar Johnsson och kom hit 1919.",
+   "text_en": "On your right, up on Flora's Hill, a naked girl stands on a pillar in the middle of a fountain basin, with three sea trolls crawling around its rim. The sculpture, The Girl and the Sea Trolls, is by Ivar Johnsson and was placed here in 1919.",
+   "src": [
+    "Flickan och sjötrollen"
+   ]
+  },
+  {
+   "id": "john-ericsson",
+   "lat": 57.70206,
+   "lon": 11.97214,
+   "r": 60,
+   "text": "Här står uppfinnaren John Ericsson i brons. Han konstruerade pansarskeppet Monitor åt nordstaterna i det amerikanska inbördeskriget och var med och utvecklade fartygspropellern. Statyn av Ingel Fallstedt invigdes 1899.",
+   "text_en": "Here stands the inventor John Ericsson in bronze. He designed the ironclad Monitor for the Union in the American Civil War and helped develop the ship's propeller. Ingel Fallstedt's statue was unveiled in 1899.",
+   "src": [
+    "John Ericsson (staty)",
+    "John Ericsson"
+   ]
+  },
+  {
+   "id": "park-avenue",
+   "lat": 57.69841,
+   "lon": 11.97831,
+   "r": 60,
+   "text": "Till vänster reser sig Park Avenue Hotel, tolv våningar högt. Det stod klart 1950 och ritades av Nils Einar Eriksson, samma arkitekt som ritade Konserthuset vid Götaplatsen, dit vi snart kommer.",
+   "text_en": "On your left rises the Park Avenue Hotel, twelve storeys high. It was completed in 1950 to designs by Nils Einar Eriksson, the same architect who designed the Concert Hall on Götaplatsen, where we will soon arrive.",
+   "src": [
+    "Elite Park Avenue Hotel",
+    "Göteborgs konserthus"
+   ]
+  }
  ]
 }

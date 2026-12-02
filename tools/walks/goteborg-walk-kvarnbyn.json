@@ -370,5 +370,62 @@
     }
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "royens-gata-namnet",
+   "lat": 57.65715,
+   "lon": 12.03372,
+   "r": 60,
+   "text": "Du är tillbaka på Royens gata. Namnet var omstritt. På 1920-talet ville namnkommittén att gatan skulle heta Klippgatan, men folket fortsatte att säga Royens gata. Först 1995 fastställdes det folkliga namnet.",
+   "text_en": "You are back on Royens gata. The name was disputed. In the 1920s the naming committee wanted to call it Klippgatan, but people kept saying Royens gata. Only in 1995 was the popular name made official.",
+   "src": [
+    "Royens gata"
+   ]
+  },
+  {
+   "id": "jarnvagsbron",
+   "lat": 57.6562,
+   "lon": 12.03766,
+   "r": 60,
+   "text": "Till höger går järnvägen på en bro. Banan mellan Göteborg och Borås öppnade 1894. Sedan dess har tågen dånat fram genom dalen, där kvarnarna en gång malde mjöl.",
+   "text_en": "On your right, the railway runs across a bridge. The line between Gothenburg and Borås opened in 1894, and ever since, trains have rumbled through the valley where the mills once ground flour.",
+   "src": [
+    "Mölndalsbro"
+   ]
+  },
+  {
+   "id": "el-och-vatten",
+   "lat": 57.65728,
+   "lon": 12.03147,
+   "r": 30,
+   "text": "Titta på de små husen längs backen. Här fanns länge varken el eller vatten inomhus. Elbelysningen kom först på 1910-talet, och samtidigt drogs en vattenledning från Södra Långevattnet, med vattenposter ute på gatorna.",
+   "text_en": "Look at the small houses along the slope. For a long time they had neither electricity nor running water. Electric light only arrived in the 1910s, when a water main was also laid from Södra Långevattnet lake, with standpipes out in the streets.",
+   "src": [
+    "Mölndals Kvarnby"
+   ]
+  },
+  {
+   "id": "molndals-by",
+   "lat": 57.65624,
+   "lon": 12.02364,
+   "r": 60,
+   "text": "Här, där Störtfjällsgatan svänger av till höger vid Papyrus gamla port, låg förr Mölndals by. Böndernas åkrar sträckte sig härifrån ner mot ån och bron, i ett brett stråk.",
+   "text_en": "Here, where Störtfjällsgatan turns off to the right by the old Papyrus gate, the village of Mölndal once stood. The farmers' fields stretched from here down towards the river and the bridge in a broad strip.",
+   "src": [
+    "Mölndalsbro"
+   ]
+  },
+  {
+   "id": "molndals-bro",
+   "lat": 57.65624,
+   "lon": 12.02181,
+   "r": 60,
+   "text": "Rakt fram ligger bron över Mölndalsån. Den har gett namn åt hela centrum, Mölndals bro, och namnet finns nedtecknat redan 1694. De stora vägarna gick på åns västra sida, så den som skulle upp till Kvarnbyn måste över ån just här.",
+   "text_en": "Straight ahead is the bridge over the Mölndal river. It gave its name to the whole town centre, Mölndals bro, a name recorded as early as 1694. The main roads ran on the west bank, so anyone heading up to Kvarnbyn had to cross the river right here.",
+   "src": [
+    "Mölndalsbro"
+   ]
+  }
  ]
 }

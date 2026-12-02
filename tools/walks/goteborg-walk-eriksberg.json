@@ -419,5 +419,84 @@
     }
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "klippan",
+   "lat": 57.69653,
+   "lon": 11.90775,
+   "r": 60,
+   "text": "Till höger, på andra sidan älven, ligger Klippan. Längre in än dit kom inte de stora skeppen förr, för älven var för grund. Vid Klippan hade Ostindiska kompaniet sin hamn för skeppen som kom hem från Kina.",
+   "text_en": "On your right, across the river, lies Klippan. In the old days big ships could sail no further upriver, because the water was too shallow. At Klippan the Swedish East India Company had its harbour for the ships returning from China.",
+   "src": [
+    "Klippan, Göteborg"
+   ]
+  },
+  {
+   "id": "ostindiefararen",
+   "lat": 57.69859,
+   "lon": 11.91055,
+   "r": 60,
+   "text": "Här går du på gatan Ostindiefararen, och namnet är ingen slump. Från 1995 byggdes en kopia av ostindiefararen Götheborg här på Eriksberg. Hon sjösattes 2003 och har sedan seglat ända till Kina.",
+   "text_en": "You are now walking along a street called Ostindiefararen, the East Indiaman, and the name is no coincidence. From 1995 a replica of the East Indiaman Götheborg was built here at Eriksberg. She was launched in 2003 and has since sailed all the way to China.",
+   "src": [
+    "Eriksberg, Göteborg"
+   ]
+  },
+  {
+   "id": "varvsgatorna",
+   "lat": 57.7003,
+   "lon": 11.91158,
+   "r": 60,
+   "text": "Lägg märke till gatunamnen här: Styrfarten, Styrgången, Manövergången och Maskingatan. Styrfart är den fart ett fartyg behöver för att gå att styra. Varvet byggde fartyg här i över hundra år, och nu lever det kvar på gatuskyltarna.",
+   "text_en": "Notice the street names here: Styrfarten, Styrgången, Manövergången and Maskingatan, all taken from ships and steering. Steerage way is the speed a ship needs to answer the helm. The yard built ships here for over a hundred years, and now it lives on in the street signs.",
+   "src": [
+    "Eriksberg, Göteborg"
+   ]
+  },
+  {
+   "id": "villan",
+   "lat": 57.70095,
+   "lon": 11.91534,
+   "r": 60,
+   "text": "Till vänster ligger Villan, varvets gamla disponentvilla från 1800-talet. Disponenten var chef för företaget. I dag rymmer villan hotell och kafé, och restaurangen intill heter passande nog Disponenten.",
+   "text_en": "On your left is Villan, the shipyard's old managing director's villa from the 1800s. Today it houses a hotel and a café, and the restaurant next door is fittingly called Disponenten, the managing director.",
+   "src": [
+    "Eriksberg, Göteborg"
+   ]
+  },
+  {
+   "id": "konserterna",
+   "lat": 57.70178,
+   "lon": 11.91905,
+   "r": 60,
+   "text": "Här, där husen står i dag, låg varvsområdet länge tomt. Åren 1986 till 1990 hölls stora konserter på Eriksberg: U2 och David Bowie 1987, Michael Jackson 1988, och Rolling Stones och Madonna 1990.",
+   "text_en": "Here, where the houses stand today, the old shipyard land lay empty for years. Between 1986 and 1990 Eriksberg hosted huge concerts: U2 and David Bowie in 1987, Michael Jackson in 1988, and the Rolling Stones and Madonna in 1990.",
+   "src": [
+    "Eriksberg, Göteborg"
+   ]
+  },
+  {
+   "id": "karlatornet",
+   "lat": 57.70311,
+   "lon": 11.92504,
+   "r": 60,
+   "text": "Titta upp, snett till höger framåt. Där sticker Karlatornet upp över Lindholmen. Med 73 våningar och 246 meter är det Nordens högsta byggnad, och det blev klart på utsidan 2024.",
+   "text_en": "Look up, ahead and to the right. There Karlatornet rises above Lindholmen. With 73 storeys and 246 metres, it is the tallest building in the Nordic countries, and its exterior was completed in 2024.",
+   "src": [
+    "Karlatornet"
+   ]
+  },
+  {
+   "id": "purpursnackan",
+   "lat": 57.70473,
+   "lon": 11.92784,
+   "r": 60,
+   "text": "Till höger, vid vattnet, ligger en jättelik lila snäcka. Den heter Purpursnäckan och är gjord av konstnärsduon Bigert och Bergström, i purpurfärgat, speglande stål. Den invigdes 2024 och ska få oss att tänka på havet som blir allt surare.",
+   "text_en": "On your right, by the water, lies a giant purple shell. Called Purple Shell, it was made by the artist duo Bigert & Bergström in purple, mirror-polished steel. It was unveiled in 2024 and is meant to make us think about the ocean growing ever more acidic.",
+   "src": [
+    "Purpursnäckan"
+   ]
+  }
  ]
 }

@@ -302,5 +302,74 @@
     }
    ]
   }
+ ],
+ "looks": [
+  {
+   "id": "vasterberget",
+   "lat": 57.67111,
+   "lon": 11.85496,
+   "r": 60,
+   "text": "Rakt fram reser sig Västerberget. Inne i berget ligger fortet som vi snart kommer till. Det räknades som stridsdugligt ända till 1955, togs helt ur bruk på 1970-talet och blev statligt byggnadsminne 2018.",
+   "text_en": "Straight ahead rises Västerberget. Inside the rock lies the fort we will soon reach. It was considered fit for battle until 1955, was taken completely out of use in the 1970s and became a listed state monument in 2018.",
+   "src": [
+    "Älvsborgs fästning"
+   ]
+  },
+  {
+   "id": "municipalsamhallet",
+   "lat": 57.67119,
+   "lon": 11.85168,
+   "r": 60,
+   "text": "Här bland villorna var Långedrag länge ett eget litet samhälle. År 1910 blev det ett municipalsamhälle med egen styrelse. Det gick 1922 upp i Älvsborgs municipalsamhälle, och först 1945 blev Långedrag en del av Göteborg.",
+   "text_en": "Here among the villas, Långedrag long had a life of its own. In 1910 it became a small self-governing township. In 1922 it merged into the township of Älvsborg, and only in 1945 did Långedrag become part of Gothenburg.",
+   "src": [
+    "Långedrag"
+   ]
+  },
+  {
+   "id": "talattagatan",
+   "lat": 57.66889,
+   "lon": 11.85025,
+   "r": 60,
+   "text": "Gatan här heter Talattagatan, och namnet låter grekiskt. Thalatta betyder hav. Thalatta, thalatta, ropade de grekiska soldaterna i Xenofons berättelse, när de äntligen fick se havet efter en lång marsch.",
+   "text_en": "This street is called Talattagatan, and the name sounds Greek. Thalatta means sea. \"Thalatta, thalatta!\" shouted the Greek soldiers in Xenophon's account when they finally caught sight of the sea after a long march.",
+   "src": [
+    "Anabasis"
+   ]
+  },
+  {
+   "id": "pejlingsgatan",
+   "lat": 57.66575,
+   "lon": 11.84916,
+   "r": 60,
+   "text": "Här går du på Pejlingsgatan, och strax kommer Styrbordsgatan. Gatunamnen låter som en lektion i navigation. Att pejla är att ta ut riktningen till ett känt märke, och styrbord är fartygets högra sida.",
+   "text_en": "You are on Pejlingsgatan, and Styrbordsgatan is coming up. The street names sound like a navigation lesson. To take a bearing, pejla in Swedish, is to fix the direction to a known landmark, and starboard, styrbord, is a ship's right-hand side.",
+   "src": [
+    "Pejling",
+    "Styrbord"
+   ]
+  },
+  {
+   "id": "langedragsjullen",
+   "lat": 57.66465,
+   "lon": 11.8499,
+   "r": 60,
+   "text": "Till vänster glittrar vattnet där Långedragsjullarna seglar. Jullen ritades av Hjalmar Olsson på Arendals båtvarv och byggdes från 1927 till början av 1970-talet. Storleken står i namnet: en J14 har fjorton kvadratmeter segel.",
+   "text_en": "On your left is the water where Långedrag dinghies sail. The design is by Hjalmar Olsson of the Arendal boatyard, and they were built from 1927 until the early 1970s. The size is in the name: a J14 carries fourteen square metres of sail.",
+   "src": [
+    "Långedragsjulle"
+   ]
+  },
+  {
+   "id": "batplatserna",
+   "lat": 57.66178,
+   "lon": 11.84772,
+   "r": 60,
+   "text": "Till höger ligger båthamnarna på Saltholmen. Här finns totalt över tusen båtplatser och vinterplatser på land för ett par hundra båtar. Hamnarna drivs av det kommunala bolaget Grefab.",
+   "text_en": "On your right are the Saltholmen marinas. Altogether there are more than a thousand berths here, plus winter storage ashore for a couple of hundred boats. The harbours are run by the municipal company Grefab.",
+   "src": [
+    "Saltholmen"
+   ]
+  }
  ]
 }

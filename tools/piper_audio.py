@@ -19,6 +19,8 @@ LANG = sys.argv[sys.argv.index("--lang") + 1] if "--lang" in sys.argv else "sv"
 SUB = "piper" if LANG == "sv" else "piper-" + LANG
 ADIR = os.path.join(ROOT, "public", "audio", SUB)
 LOOK = {"sv": "Titta ut. ", "en": "Look out. "}[LANG]
+WALK_LOOK = {"sv": "Se dig om. ", "en": "Look around. "}[LANG]  # promenader: inget fönster
+def pre(t): return WALK_LOOK if t.get("mode") == "walk" else LOOK
 SFX = "" if LANG == "sv" else "_" + LANG
 MODEL = sys.argv[1]
 VOICE_ID = os.path.basename(MODEL).replace(".onnx", "")
@@ -69,7 +71,7 @@ def main():
             if kids(L): jobs.setdefault(key(kids(L)), kids(L))
         if own(t):
             for L in t.get("looks", []):
-                if look(L): jobs.setdefault(key(LOOK + look(L)), LOOK + look(L))
+                if look(L): jobs.setdefault(key(pre(t) + look(L)), pre(t) + look(L))
     missing = [(k, v) for k, v in jobs.items() if not os.path.exists(os.path.join(ADIR, k + ".mp3"))]
     print(f"{len(jobs)} unika texter, {len(missing)} att spela in med {WORKERS} processer", flush=True)
     durs = {}
@@ -93,7 +95,7 @@ def main():
         if own(t):
             for L in t.get("looks", []):
                 if look(L):
-                    k = key(LOOK + look(L)); L["audio" + SFX] = f"audio/{SUB}/{k}.mp3"
+                    k = key(pre(t) + look(L)); L["audio" + SFX] = f"audio/{SUB}/{k}.mp3"
                     if k in cat: L["dur" + SFX] = cat[k]
             if LANG == "sv": t["tts"] = "Piper"
         json.dump(t, open(os.path.join(TOURS, f), "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))

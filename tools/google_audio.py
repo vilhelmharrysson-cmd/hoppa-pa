@@ -19,6 +19,8 @@ SUB = "google"
 ADIR = os.path.join(ROOT, "public", "audio", SUB)
 VOICE = "sv-SE-Chirp3-HD-Aoede"
 LOOK = "Titta ut. "
+WALK_LOOK = "Se dig om. "  # på promenader tittar man inte ut genom ett fönster
+def pre(t): return WALK_LOOK if t.get("mode") == "walk" else LOOK
 URL = "https://texttospeech.googleapis.com/v1/text:synthesize"
 KEY = os.environ.get("GOOGLE_TTS_KEY", "proxy")  # i molnsessionen lägger proxyn till nyckeln
 WORKERS = int(sys.argv[sys.argv.index("--workers") + 1]) if "--workers" in sys.argv else 6
@@ -78,7 +80,7 @@ def main():
             if kids(st): jobs.setdefault(key(kids(st)), kids(st))
         for L in t.get("looks", []):
             if kids(L): jobs.setdefault(key(kids(L)), kids(L))
-            if own(t) and L.get("text"): jobs.setdefault(key(LOOK + L["text"]), LOOK + L["text"])
+            if own(t) and L.get("text"): jobs.setdefault(key(pre(t) + L["text"]), pre(t) + L["text"])
     missing = [(k, v) for k, v in jobs.items() if not os.path.exists(os.path.join(ADIR, k + ".mp3"))]
     chars = sum(len(v) for _, v in missing)
     too_long = [k for k, v in missing if len(v.encode()) > 4900]
@@ -119,7 +121,7 @@ def main():
         for L in t.get("looks", []):
             if kids(L) and have(key(kids(L))): L["kids"]["audio"] = path(key(kids(L)))
             if own(t) and L.get("text"):
-                k = key(LOOK + L["text"])
+                k = key(pre(t) + L["text"])
                 if have(k):
                     L["audio"] = path(k)
                     if k in cat: L["dur"] = cat[k]

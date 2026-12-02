@@ -42,14 +42,14 @@
      "name": "Karlatornet",
      "lat": 57.7079,
      "lon": 11.9386,
-     "story": "Titta upp mot det smala tornet strax norrut. Det är Karlatornet, Nordens högsta byggnad. Det är 246 meter högt och har 74 våningar. Tornet reser sig i Karlastaden, en helt ny stadsdel här på Lindholmen, och de första invånarna flyttade in 2023. Jämför med kranen på Eriksberg, som är drygt 70 meter. Tornet är mer än tre gånger så högt. Så har älvstranden gått från varvskranar till bostäder uppe bland molnen.",
-     "story_en": "Look up at the slender tower just to the north. That's Karlatornet, the tallest building in the Nordic countries: 246 metres high, with 74 floors. It rises over Karlastaden, a brand-new neighbourhood here on Lindholmen, and the first residents moved in during 2023. Compare it with the crane at Eriksberg, which is just over 70 metres. The tower is more than three times as tall. That's how this riverside has gone from shipyard cranes to homes up among the clouds.",
+     "story": "Titta upp mot det smala tornet strax norrut. Det är Karlatornet, Nordens högsta byggnad. Det är 246 meter högt och har 73 våningar. Tornet reser sig i Karlastaden, en helt ny stadsdel här på Lindholmen, och de första invånarna flyttade in 2023. Jämför med kranen på Eriksberg, som är drygt 70 meter. Tornet är mer än tre gånger så högt. Så har älvstranden gått från varvskranar till bostäder uppe bland molnen.",
+     "story_en": "Look up at the slender tower just to the north. That's Karlatornet, the tallest building in the Nordic countries: 246 metres high, with 73 floors. It rises over Karlastaden, a brand-new neighbourhood here on Lindholmen, and the first residents moved in during 2023. Compare it with the crane at Eriksberg, which is just over 70 metres. The tower is more than three times as tall. That's how this riverside has gone from shipyard cranes to homes up among the clouds.",
      "src": [
       "Karlatornet"
      ],
      "kids": {
-      "t": "Karlatornet har 74 våningar. Om du gick uppför trapporna, hur lång tid tror du att det skulle ta?",
-      "t_en": "Karlatornet has 74 floors. If you climbed all the stairs, how long do you think it would take?"
+      "t": "Karlatornet har 73 våningar. Om du gick uppför trapporna, hur lång tid tror du att det skulle ta?",
+      "t_en": "Karlatornet has 73 floors. If you climbed all the stairs, how long do you think it would take?"
      }
     }
    ]
@@ -698,8 +698,8 @@
      "name": "Keillers park",
      "lat": 57.71614,
      "lon": 11.93015,
-     "story": "Nu går du in i Keillers park. Namnet kommer från en skotsk familj. Alexander Keiller kom till Göteborg 1825 och grundade verkstaden som blev Götaverken. Hans son James Keiller var direktör för Götaverken när han 1906 skänkte marken kring Ramberget till staden. Villkoret var att området skulle få förbli en naturpark. Därför har berget fått behålla sina klippor och sin skog, mitt i en tät stadsdel.",
-     "story_en": "Now you're entering Keillers park. The name comes from a Scottish family. Alexander Keiller came to Gothenburg in 1825 and founded the engineering works that became the Götaverken shipyard. His son James Keiller was head of Götaverken when, in 1906, he gave the land around Ramberget hill to the city. His condition was that it should remain a natural park. That's why the hill has kept its rocks and woods, right in the middle of a busy district.",
+     "story": "Nu går du in i Keillers park. Namnet kommer från en skotsk familj. Alexander Keiller kom till Göteborg 1825 och grundade verkstaden som blev Götaverken. Hans son James Keiller ledde verkstaden, som senare fick namnet Götaverken, när han 1906 sålde den och skänkte marken kring Ramberget till staden. Villkoret var att området skulle få förbli en naturpark. Därför har berget fått behålla sina klippor och sin skog, mitt i en tät stadsdel.",
+     "story_en": "Now you're entering Keillers park. The name comes from a Scottish family. Alexander Keiller came to Gothenburg in 1825 and founded the engineering works that became the Götaverken shipyard. His son James Keiller was running the works, later renamed Götaverken, when in 1906 he sold it and gave the land around Ramberget hill to the city. His condition was that it should remain a natural park. That's why the hill has kept its rocks and woods, right in the middle of a busy district.",
      "src": [
       "Keillers park",
       "Götaverken"

@@ -93,7 +93,7 @@ PLACES = {
     "story": "Lindholmen var länge ett av Göteborgs stora varv. Där fartyg byggdes förr ligger i dag Lindholmen Science Park och en del av Chalmers. Från kajen ser du rakt över älven mot centrum.",
     "tips": [["Promenad längs kajen", "3 min"], ["Färja tillbaka över älven", "6 min"]]},
   "Hjalmar Brantingsplatsen": {
-    "story": "Hjalmar Brantingsplatsen är Hisingens stora knutpunkt. Hisingen är Sveriges fjärde största ö, och här byggdes en gång både fartyg och bilar. Volvo grundades i Göteborg 1927, och huvudkontoret ligger fortfarande på Hisingen.",
+    "story": "Hjalmar Brantingsplatsen är Hisingens stora knutpunkt. Hisingen är Sveriges femte största ö, och här byggdes en gång både fartyg och bilar. Volvo grundades i Göteborg 1927, och huvudkontoret ligger fortfarande på Hisingen.",
     "tips": [["Backaplan, handel", "8 min"]]},
   "Rambergsvallen": {
     "story": "Ovanför oss reser sig Ramberget med Keillers park. Från toppen har du en av de bästa utsikterna över Göteborg och älven. Det är en brant men kort promenad upp.",
@@ -144,7 +144,7 @@ PLACES = {
     "story": "Vi är i Tynnered, där gatorna har fått namn efter ädelstenar: Opaltorget, Smaragdgatan och Briljantgatan. Härifrån är det nära till naturreservat och havsbad i Västra Frölunda.",
     "tips": [["Opaltorget", "1 min"]]},
   "Chapmans Torg": {
-    "story": "Chapmans torg är uppkallat efter Fredrik Henrik af Chapman, som föddes i Göteborg 1721 och blev en av sin tids främsta skeppsbyggare. Här i Majorna bodde förr många som arbetade på varven och i hamnen.",
+    "story": "Chapmans torg fick sitt namn 1939 efter den legendariska sjökaptenen Charles Chapman, som var verksam här i Majorna på 1700-talet. Här i Majorna bodde förr många som arbetade på varven och i hamnen.",
     "tips": [["Majornas kaféer och vintagebutiker", "2 min"]]},
   "Ostindiegatan": {
     "story": "Gatunamnet påminner om Svenska Ostindiska Kompaniet, som hade sitt säte i Göteborg mellan 1731 och 1813. Kompaniets skepp seglade till Kina och kom hem lastade med te, porslin och siden.",

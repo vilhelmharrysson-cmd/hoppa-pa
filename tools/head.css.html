@@ -788,4 +788,18 @@ body.tabs #walkSec .rec-card{order:-1}
 .fcard.wcard.jul::after{background:radial-gradient(circle at 12% 18%,rgba(255,255,255,.9) 0 1.5px,transparent 2.5px),radial-gradient(circle at 70% 10%,rgba(255,255,255,.8) 0 1.2px,transparent 2px),radial-gradient(circle at 40% 35%,rgba(255,255,255,.7) 0 1px,transparent 2px),radial-gradient(circle at 88% 42%,rgba(255,255,255,.8) 0 1.5px,transparent 2.5px),radial-gradient(circle at 22% 55%,rgba(255,255,255,.6) 0 1px,transparent 2px),linear-gradient(to top,rgba(90,10,14,.88),rgba(120,16,22,.25) 70%)}
 .fcard.wcard.jul .rkind{background:#b3262d;color:#fff}
 body.jul .walk-end h3 .ic{color:#b3262d}
+/* positionsprick med kägla, platsknapp och kompassnål (som i Google Maps) */
+.gl-gps-wrap{position:relative;width:22px;height:22px}
+.gl-gps-wrap .gl-gps{position:absolute;inset:0;box-sizing:border-box;width:22px;height:22px}
+.gl-cone{position:absolute;left:50%;bottom:50%;width:84px;height:70px;margin-left:-42px;transform-origin:50% 100%;pointer-events:none;
+  background:radial-gradient(ellipse 50% 100% at 50% 100%,rgba(47,125,225,.45),rgba(47,125,225,0) 100%);clip-path:polygon(50% 100%,12% 0,88% 0)}
+.gl-gps-wrap.nohead .gl-cone{display:none}
+.map-round{position:absolute;right:10px;z-index:2;width:44px;height:44px;border-radius:999px;border:0;display:grid;place-items:center;background:var(--surface);color:var(--muted);box-shadow:var(--shadow);cursor:pointer}
+.map-round[hidden]{display:none}
+.loc-btn{bottom:36px}
+.loc-btn .ic{width:22px;height:22px}
+.loc-btn.follow{color:#2f7de1}
+.loc-btn.heading{color:#fff;background:#2f7de1}
+.compass-btn{top:84px}
+.compass-btn svg{width:26px;height:26px;transition:transform .12s linear}
 </style>

@@ -146,6 +146,8 @@
         <div id="mapgl" role="region" aria-label="Karta över turen"></div>
         <button type="button" class="follow" id="followBtn" hidden><svg class="ic" aria-hidden="true"><use href="#i-locate"/></svg>Följ fordonet</button>
         <button type="button" class="follow nav3d" id="nav3dBtn" hidden aria-pressed="false" aria-label="Navigeringsvy i 3D">3D</button>
+        <button type="button" class="map-round compass-btn" id="compassBtn" hidden aria-label="Norr uppåt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 15 12H9z" fill="#e5484d"/><path d="M12 21 9 12h6z" fill="#b9c3c7"/></svg></button>
+        <button type="button" class="map-round loc-btn" id="locBtn" hidden aria-label="Visa var jag är"><svg class="ic" aria-hidden="true"><use href="#i-locate"/></svg></button>
       </div>
       <button type="button" class="snow-btn" id="snowBtn" hidden aria-pressed="true" aria-label="Snöfall"><svg class="ic" aria-hidden="true"><use href="#i-snowflake"/></svg></button>
     </section>
@@ -913,7 +915,7 @@
 
   // ---- Riktig karta: MapLibre med OpenFreeMap (gratis, ingen nyckel) ------------
   // Laddas om webbläsaren får hämta den. Annars (t.ex. i förhandsvisningen) visas SVG-kartan ovan.
-  const GL={map:null,ready:false,follow:true,vehicle:null,vehEl:null,gps:null,lastDone:0,lastPan:0,doneKey:""};
+  const GL={map:null,ready:false,follow:true,cam:"follow",hs:null,lastHead:0,vehicle:null,vehEl:null,gps:null,lastDone:0,lastPan:0,doneKey:""};
   const GL_VER="4.7.1";
   function loadGL(){
     return new Promise((res,rej)=>{
@@ -945,9 +947,10 @@
       svg.hidden=true; $("mapglWrap").hidden=false; map.resize();
       if(T) { glDrawTour(); glPosition(true); }
     });
-    map.on("dragstart",()=>{ GL.follow=false; label($("followBtn"),"locate", T && T.mode==="walk" ? tr("Visa var jag är") : tr("Följ fordonet")); $("followBtn").hidden=false; });
+    map.on("dragstart",()=>{ GL.follow=false; GL.cam="free"; locBtnUpdate(); label($("followBtn"),"locate", T && T.mode==="walk" ? tr("Visa var jag är") : tr("Följ fordonet")); $("followBtn").hidden=gpsLive(); });
+    map.on("rotate",compassUpdate); map.on("pitch",compassUpdate);
     map.on("zoomend",e=>{ if(GL.nav3d && e.originalEvent) GL.navZoom=map.getZoom(); });
-    $("followBtn").addEventListener("click",()=>{ GL.follow=true; $("followBtn").hidden=true; GL.lastPan=0; glPosition(true); });
+    $("followBtn").addEventListener("click",()=>{ GL.follow=true; GL.cam="follow"; $("followBtn").hidden=true; GL.lastPan=0; locBtnUpdate(); glPosition(true); });
     map.on("click","gl-major",e=>{ const f=e.features&&e.features[0]; if(f) jumpTo(f.properties.i); });
     map.on("mouseenter","gl-major",()=>map.getCanvas().style.cursor="pointer");
     map.on("mouseleave","gl-major",()=>map.getCanvas().style.cursor="");
@@ -988,10 +991,11 @@
     const v=document.createElement("div"); v.className="gl-vehicle"; putBadge(v,badgeOf(T));
     if(T.color){ v.style.background=T.color[0]; v.style.color=T.color[1]; v.style.borderColor=T.color[1]; }
     GL.vehEl=v; GL.vehicle=new maplibregl.Marker({element:v}).setLngLat([T.route[0][1],T.route[0][0]]).addTo(map);
-    if(!GL.gps){ const g=document.createElement("div"); g.className="gl-gps"; GL.gps=new maplibregl.Marker({element:g}).setLngLat([0,0]); }
+    if(!GL.gps){ const g=document.createElement("div"); g.className="gl-gps-wrap"; g.innerHTML='<div class="gl-cone"></div><div class="gl-gps"></div>'; GL.gpsEl=g;
+      GL.gps=new maplibregl.Marker({element:g,rotationAlignment:"map"}).setLngLat([0,0]); }
     const b=new maplibregl.LngLatBounds(); T.route.forEach(p=>b.extend([p[1],p[0]]));
     if(!GL.nav3d) map.fitBounds(b,{padding:40,duration:0});
-    GL.follow=true; $("followBtn").hidden=true; GL.doneKey=""; GL.brg=null;
+    GL.follow=true; GL.cam="follow"; $("followBtn").hidden=true; GL.doneKey=""; GL.brg=null; locBtnUpdate(); compassUpdate();
   }
   function glPosition(force){
     const map=GL.map; if(!map || !GL.vehicle) return;
@@ -999,6 +1003,7 @@
     GL.vehicle.setLngLat([p.lon,p.lat]);
     GL.vehEl.style.display = (S.mode==="gps" && !S.gpsSeen) ? "none" : "";
     if(S.mode==="gps" && S.gps){ GL.gps.setLngLat([S.gps.lon,S.gps.lat]).addTo(map); } else GL.gps.remove();
+    locBtnUpdate();
     const now=performance.now();
     if(force || now-GL.lastDone>300){
       GL.lastDone=now;
@@ -1012,6 +1017,7 @@
       if(GL.follow && (force || now-GL.lastPan>400)){ GL.lastPan=now; glNavCamera(S.mode==="gps" && S.gps && S.gpsSeen ? [S.gps.lon,S.gps.lat] : [p.lon,p.lat]); }
       return;
     }
+    if(GL.cam==="heading" && gpsLive()) return;   // kompassläget sköts av glHeadTick
     if(GL.follow && moving && (force || now-GL.lastPan>1000)){
       GL.lastPan=now;
       const c=S.mode==="gps" && S.gps ? [S.gps.lon,S.gps.lat] : [p.lon,p.lat];
@@ -1026,9 +1032,54 @@
     const b=$("nav3dBtn"); b.setAttribute("aria-pressed",GL.nav3d?"true":"false"); b.classList.toggle("on",GL.nav3d);
     const map=GL.map; if(!map || !GL.ready) return;
     glNavLayers();
-    if(GL.nav3d){ GL.follow=true; $("followBtn").hidden=true; GL.brg=null; GL.navZoom=null; GL.lastNav=0; glNavUpdate(true); glPosition(true); }
-    else { const p=pointAt(R,S.s); map.easeTo({center:[p.lon,p.lat],pitch:0,bearing:0,zoom:Math.min(map.getZoom(),16),padding:{top:0,bottom:0,left:0,right:0},duration:900}); GL.lastPan=performance.now(); }
+    if(GL.nav3d){ GL.follow=true; if(GL.cam==="free") GL.cam="follow"; $("followBtn").hidden=true; GL.brg=null; GL.navZoom=null; GL.lastNav=0; glNavUpdate(true); glPosition(true); }
+    else { const p=pointAt(R,S.s); if(GL.cam==="heading") GL.cam="follow"; locBtnUpdate(); map.easeTo({center:[p.lon,p.lat],pitch:0,bearing:0,zoom:Math.min(map.getZoom(),16),padding:{top:0,bottom:0,left:0,right:0},duration:900}); GL.lastPan=performance.now(); }
   }
+  // ---- Som i Google Maps: blå prick med ljuskägla åt det håll telefonen pekar, platsknapp (fri → följ → kompass)
+  // och kompassnål som visas när kartan är vriden (tryck = norr uppåt) ----
+  const gpsLive=()=>!!(T && S.mode==="gps" && S.gps);
+  const headFresh=()=>HEAD.deg!=null && Date.now()-HEAD.at<3000;
+  function locBtnUpdate(){
+    const b=$("locBtn"); if(!b) return;
+    const on=gpsLive() && GL.ready; b.hidden=!on; if(!on) return;
+    if(!$("followBtn").hidden) $("followBtn").hidden=true;
+    b.classList.toggle("follow",GL.cam!=="free"); b.classList.toggle("heading",GL.cam==="heading");
+    b.querySelector("use").setAttribute("href",GL.cam==="heading"?"#i-nav":"#i-locate");
+    b.setAttribute("aria-label",tr(GL.cam==="free"?"Visa var jag är":GL.cam==="follow"?"Vrid kartan efter telefonen":"Norr uppåt"));
+  }
+  function compassUpdate(){
+    const map=GL.map, b=$("compassBtn"); if(!map || !b) return;
+    const br=map.getBearing(), show=Math.abs(br)>0.5 || map.getPitch()>1;
+    b.hidden=!show; if(show) b.querySelector("svg").style.transform="rotate("+(-br)+"deg)";
+  }
+  function northUp(){
+    const map=GL.map; if(!map) return;
+    if(GL.nav3d) nav3d(false);
+    if(GL.cam==="heading") GL.cam="follow";
+    map.easeTo({bearing:0,pitch:0,duration:500}); locBtnUpdate();
+  }
+  $("compassBtn").addEventListener("click",northUp);
+  $("locBtn").addEventListener("click",()=>{
+    enableCompass();
+    if(GL.cam==="free"){ GL.cam="follow"; GL.follow=true; GL.lastPan=0; glPosition(true); }
+    else if(GL.cam==="follow"){ GL.cam="heading"; GL.follow=true; GL.hs=headFresh()?HEAD.deg:(GL.map?GL.map.getBearing():0); GL.lastHead=0;
+      if(!GL.nav3d && GL.map) GL.map.easeTo({center:[S.gps.lon,S.gps.lat],zoom:Math.max(GL.map.getZoom(),17),duration:500}); }
+    else { GL.cam="follow"; if(!GL.nav3d) northUp(); }
+    locBtnUpdate();
+  });
+  // jämnar ut kompassen, ritar käglan och vrider kartan i kompassläget (~8 gånger i sekunden)
+  setInterval(()=>{
+    const map=GL.map; if(!map || !GL.ready || !GL.gpsEl || document.hidden) return;
+    const fresh=headFresh();
+    if(fresh){ if(GL.hs==null) GL.hs=HEAD.deg; else { const d=angDiff(HEAD.deg,GL.hs); GL.hs=(GL.hs+d*(Math.abs(d)>40?0.5:0.25)+360)%360; } }
+    GL.gpsEl.classList.toggle("nohead",!fresh);
+    if(fresh) GL.gps.setRotation(GL.hs);
+    if(GL.cam!=="heading" || !gpsLive() || GL.nav3d) return;
+    const now=performance.now(), br=map.getBearing(), d=fresh?Math.abs(angDiff(GL.hs,br)):0;
+    if(now-GL.lastHead>1000 || d>3){ GL.lastHead=now; map.easeTo({center:[S.gps.lon,S.gps.lat],bearing:fresh?GL.hs:br,duration:180,easing:x=>x}); }
+  },125);
+  Object.assign(EN_UI,{"Visa var jag är":"Show my location","Vrid kartan efter telefonen":"Rotate the map with your phone","Norr uppåt":"North up"});
+  $("compassBtn").setAttribute("aria-label",tr("Norr uppåt"));
   $("nav3dBtn").addEventListener("click",()=>{ nav3d(!GL.nav3d); hit("nav3d",T?T.id:""); });
   function restLine(){
     const c=[]; const p=pointAt(R,S.s); c.push([p.lon,p.lat]);
@@ -1098,7 +1149,8 @@
   // kameran i 3D: centrerad på positionen (lite under mitten), riktad längs vägen, utjämnad
   function glNavCamera(c){
     const map=GL.map;
-    const tb=bearing(pointAt(R,Math.max(0,S.s-10)),pointAt(R,Math.min(R.len,S.s+35)));
+    let tb=bearing(pointAt(R,Math.max(0,S.s-10)),pointAt(R,Math.min(R.len,S.s+35)));
+    if(GL.cam==="heading" && headFresh() && GL.hs!=null) tb=GL.hs;
     if(GL.brg==null) GL.brg=tb; else { const d=angDiff(tb,GL.brg); if(Math.abs(d)>2) GL.brg=(GL.brg+d*0.35+360)%360; }
     const h=map.getContainer().clientHeight||300;
     map.easeTo({center:c,bearing:GL.brg,pitch:60,zoom:GL.navZoom||17.5,padding:{top:Math.round(h*0.38),bottom:0,left:0,right:0},duration:450,easing:x=>x});

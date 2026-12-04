@@ -806,6 +806,20 @@ body.tabs #walkSec .rec-card{order:-1}
 .fcard.wcard.jul::after{background:radial-gradient(circle at 12% 18%,rgba(255,255,255,.9) 0 1.5px,transparent 2.5px),radial-gradient(circle at 70% 10%,rgba(255,255,255,.8) 0 1.2px,transparent 2px),radial-gradient(circle at 40% 35%,rgba(255,255,255,.7) 0 1px,transparent 2px),radial-gradient(circle at 88% 42%,rgba(255,255,255,.8) 0 1.5px,transparent 2.5px),radial-gradient(circle at 22% 55%,rgba(255,255,255,.6) 0 1px,transparent 2px),linear-gradient(to top,rgba(90,10,14,.88),rgba(120,16,22,.25) 70%)}
 .fcard.wcard.jul .rkind{background:#b3262d;color:#fff}
 body.jul .walk-end h3 .ic{color:#b3262d}
+/* positionsprick med kägla, platsknapp och kompassnål (som i Google Maps) */
+.gl-gps-wrap{position:relative;width:22px;height:22px}
+.gl-gps-wrap .gl-gps{position:absolute;inset:0;box-sizing:border-box;width:22px;height:22px}
+.gl-cone{position:absolute;left:50%;bottom:50%;width:84px;height:70px;margin-left:-42px;transform-origin:50% 100%;pointer-events:none;
+  background:radial-gradient(ellipse 50% 100% at 50% 100%,rgba(47,125,225,.45),rgba(47,125,225,0) 100%);clip-path:polygon(50% 100%,12% 0,88% 0)}
+.gl-gps-wrap.nohead .gl-cone{display:none}
+.map-round{position:absolute;right:10px;z-index:2;width:44px;height:44px;border-radius:999px;border:0;display:grid;place-items:center;background:var(--surface);color:var(--muted);box-shadow:var(--shadow);cursor:pointer}
+.map-round[hidden]{display:none}
+.loc-btn{bottom:36px}
+.loc-btn .ic{width:22px;height:22px}
+.loc-btn.follow{color:#2f7de1}
+.loc-btn.heading{color:#fff;background:#2f7de1}
+.compass-btn{top:84px}
+.compass-btn svg{width:26px;height:26px;transition:transform .12s linear}
 </style>
 <script>try{var t=localStorage.getItem("hp_theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l10.6-6.8a.8.8 0 0 0 0-1.4L9.2 4.5A.8.8 0 0 0 8 5.2z" fill="currentColor" stroke="none"/></symbol><symbol id="i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="5" width="4" height="14" rx="1.2" fill="currentColor" stroke="none"/><rect x="13.5" y="5" width="4" height="14" rx="1.2" fill="currentColor" stroke="none"/></symbol><symbol id="i-stop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2.5" fill="currentColor" stroke="none"/></symbol><symbol id="i-rotate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 4.5v4h4"/></symbol><symbol id="i-volume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5.5 6.8 9H4v6h2.8l4.2 3.5z"/><path d="M15.3 9a4.5 4.5 0 0 1 0 6"/><path d="M18.2 6.2a8.5 8.5 0 0 1 0 11.6"/></symbol><symbol id="i-mute" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5.5 6.8 9H4v6h2.8l4.2 3.5z"/><path d="m15.5 9.5 5 5m0-5-5 5"/></symbol><symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.2 16.5V11a5.8 5.8 0 0 1 11.6 0v5.5l1.7 1.8h-15z"/><path d="M10 20.8a2.2 2.2 0 0 0 4 0"/></symbol><symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19.5h3.8L19 8.8a2.7 2.7 0 0 0-3.8-3.8L4.5 15.7z"/><path d="m13.8 6.4 3.8 3.8"/></symbol><symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9.3 4v16M14.7 4v16M4 9.3h16M4 14.7h16"/></symbol><symbol id="i-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18.80 10.34 L21.10 10.63 L21.10 13.37 L18.80 13.66 L17.98 15.63 L19.40 17.46 L17.46 19.40 L15.63 17.98 L13.66 18.80 L13.37 21.10 L10.63 21.10 L10.34 18.80 L8.37 17.98 L6.54 19.40 L4.60 17.46 L6.02 15.63 L5.20 13.66 L2.90 13.37 L2.90 10.63 L5.20 10.34 L6.02 8.37 L4.60 6.54 L6.54 4.60 L8.37 6.02 L10.34 5.20 L10.63 2.90 L13.37 2.90 L13.66 5.20 L15.63 6.02 L17.46 4.60 L19.40 6.54 L17.98 8.37Z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol><symbol id="i-back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5.5"/><path d="m11 6-6 6 6 6"/></symbol><symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h14"/><path d="m14.5 5 3.5 3.5-3.5 3.5"/><path d="M20 15.5H6"/><path d="m9.5 12-3.5 3.5L9.5 19"/></symbol><symbol id="i-locate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/></symbol><symbol id="i-radar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1.8" fill="currentColor"/><path d="M8.3 8.3a5.2 5.2 0 0 0 0 7.4M15.7 8.3a5.2 5.2 0 0 1 0 7.4"/><path d="M5.4 5.4a9.3 9.3 0 0 0 0 13.2M18.6 5.4a9.3 9.3 0 0 1 0 13.2"/></symbol><symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 0 1 13 0c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol><symbol id="i-headphones" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 15.5V12a7.5 7.5 0 0 1 15 0v3.5"/><rect x="3.5" y="13.5" width="4.5" height="7" rx="1.8"/><rect x="16" y="13.5" width="4.5" height="7" rx="1.8"/></symbol><symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.8C10 5.2 7 4.7 4 5.1v13.2c3-.4 6 .1 8 1.7 2-1.6 5-2.1 8-1.7V5.1c-3-.4-6 .1-8 1.7z"/><path d="M12 6.8V20"/></symbol><symbol id="i-battery" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7.5" width="16" height="9" rx="2.5"/><path d="M21.5 10.5v3"/><path d="M6.5 10.5v3M9.7 10.5v3"/></symbol><symbol id="i-smile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M8.7 14.2a4 4 0 0 0 6.6 0"/><path d="M9.3 9.8h.01M14.7 9.8h.01" stroke-width="2.6"/></symbol><symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15.5v-1.7l-7.5-4.8V4.6a1.5 1.5 0 0 0-3 0V9L3 13.8v1.7l7.5-2.3v4.7l-2.2 1.6v1.4l3.7-1 3.7 1v-1.4l-2.2-1.6v-4.7z" fill="currentColor" stroke="none"/></symbol><symbol id="i-train" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="3" width="13" height="13.5" rx="3.5"/><path d="M5.5 10h13"/><path d="M9 13.4h.01M15 13.4h.01" stroke-width="2.6"/><path d="m8.5 16.5-2.5 4.5M15.5 16.5l2.5 4.5"/></symbol><symbol id="i-walk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="4.3" r="1.9" fill="currentColor" stroke="none"/><path d="m10.5 21 2-5.5 2.5 2.4V21"/><path d="m12.5 15.5-.9-5.7 3.2 2.5 3 .7"/><path d="M11.6 9.8 8.2 11.5 7.5 15"/></symbol><symbol id="i-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5a2 2 0 0 1-2 2H9.5L5 20V6a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2z"/></symbol><symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></symbol><symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" fill="currentColor"/></symbol><symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 4.5 2.9 17.4A2 2 0 0 0 4.6 20.4h14.8a2 2 0 0 0 1.7-3L13.7 4.5a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4.5"/><path d="M12 17h.01" stroke-width="2.6"/></symbol><symbol id="i-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/></symbol><symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14.5V4"/><path d="m7.8 8 4.2-4.2L16.2 8"/><path d="M5 12.5V18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5.5"/></symbol><symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.8"/><path d="M12 11v5.3"/><path d="M12 7.8h.01" stroke-width="2.6"/></symbol><symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></symbol><symbol id="i-ghost" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 20.5V11a6.5 6.5 0 0 1 13 0v9.5l-2.2-1.7-2.1 1.7-2.2-1.7-2.2 1.7-2.1-1.7z"/><path d="M9.6 10.6h.01M14.4 10.6h.01" stroke-width="2.6"/></symbol><symbol id="i-live" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none"/></symbol></defs></svg>
@@ -955,6 +969,8 @@ body.jul .walk-end h3 .ic{color:#b3262d}
         <div id="mapgl" role="region" aria-label="Karta över turen"></div>
         <button type="button" class="follow" id="followBtn" hidden><svg class="ic" aria-hidden="true"><use href="#i-locate"/></svg>Följ fordonet</button>
         <button type="button" class="follow nav3d" id="nav3dBtn" hidden aria-pressed="false" aria-label="Navigeringsvy i 3D">3D</button>
+        <button type="button" class="map-round compass-btn" id="compassBtn" hidden aria-label="Norr uppåt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 15 12H9z" fill="#e5484d"/><path d="M12 21 9 12h6z" fill="#b9c3c7"/></svg></button>
+        <button type="button" class="map-round loc-btn" id="locBtn" hidden aria-label="Visa var jag är"><svg class="ic" aria-hidden="true"><use href="#i-locate"/></svg></button>
       </div>
       <button type="button" class="snow-btn" id="snowBtn" hidden aria-pressed="true" aria-label="Snöfall"><svg class="ic" aria-hidden="true"><use href="#i-snowflake"/></svg></button>
     </section>
@@ -1722,7 +1738,7 @@ body.jul .walk-end h3 .ic{color:#b3262d}
 
   // ---- Riktig karta: MapLibre med OpenFreeMap (gratis, ingen nyckel) ------------
   // Laddas om webbläsaren får hämta den. Annars (t.ex. i förhandsvisningen) visas SVG-kartan ovan.
-  const GL={map:null,ready:false,follow:true,vehicle:null,vehEl:null,gps:null,lastDone:0,lastPan:0,doneKey:""};
+  const GL={map:null,ready:false,follow:true,cam:"follow",hs:null,lastHead:0,vehicle:null,vehEl:null,gps:null,lastDone:0,lastPan:0,doneKey:""};
   const GL_VER="4.7.1";
   function loadGL(){
     return new Promise((res,rej)=>{
@@ -1754,9 +1770,10 @@ body.jul .walk-end h3 .ic{color:#b3262d}
       svg.hidden=true; $("mapglWrap").hidden=false; map.resize();
       if(T) { glDrawTour(); glPosition(true); }
     });
-    map.on("dragstart",()=>{ GL.follow=false; label($("followBtn"),"locate", T && T.mode==="walk" ? tr("Visa var jag är") : tr("Följ fordonet")); $("followBtn").hidden=false; });
+    map.on("dragstart",()=>{ GL.follow=false; GL.cam="free"; locBtnUpdate(); label($("followBtn"),"locate", T && T.mode==="walk" ? tr("Visa var jag är") : tr("Följ fordonet")); $("followBtn").hidden=gpsLive(); });
+    map.on("rotate",compassUpdate); map.on("pitch",compassUpdate);
     map.on("zoomend",e=>{ if(GL.nav3d && e.originalEvent) GL.navZoom=map.getZoom(); });
-    $("followBtn").addEventListener("click",()=>{ GL.follow=true; $("followBtn").hidden=true; GL.lastPan=0; glPosition(true); });
+    $("followBtn").addEventListener("click",()=>{ GL.follow=true; GL.cam="follow"; $("followBtn").hidden=true; GL.lastPan=0; locBtnUpdate(); glPosition(true); });
     map.on("click","gl-major",e=>{ const f=e.features&&e.features[0]; if(f) jumpTo(f.properties.i); });
     map.on("mouseenter","gl-major",()=>map.getCanvas().style.cursor="pointer");
     map.on("mouseleave","gl-major",()=>map.getCanvas().style.cursor="");
@@ -1797,10 +1814,11 @@ body.jul .walk-end h3 .ic{color:#b3262d}
     const v=document.createElement("div"); v.className="gl-vehicle"; putBadge(v,badgeOf(T));
     if(T.color){ v.style.background=T.color[0]; v.style.color=T.color[1]; v.style.borderColor=T.color[1]; }
     GL.vehEl=v; GL.vehicle=new maplibregl.Marker({element:v}).setLngLat([T.route[0][1],T.route[0][0]]).addTo(map);
-    if(!GL.gps){ const g=document.createElement("div"); g.className="gl-gps"; GL.gps=new maplibregl.Marker({element:g}).setLngLat([0,0]); }
+    if(!GL.gps){ const g=document.createElement("div"); g.className="gl-gps-wrap"; g.innerHTML='<div class="gl-cone"></div><div class="gl-gps"></div>'; GL.gpsEl=g;
+      GL.gps=new maplibregl.Marker({element:g,rotationAlignment:"map"}).setLngLat([0,0]); }
     const b=new maplibregl.LngLatBounds(); T.route.forEach(p=>b.extend([p[1],p[0]]));
     if(!GL.nav3d) map.fitBounds(b,{padding:40,duration:0});
-    GL.follow=true; $("followBtn").hidden=true; GL.doneKey=""; GL.brg=null;
+    GL.follow=true; GL.cam="follow"; $("followBtn").hidden=true; GL.doneKey=""; GL.brg=null; locBtnUpdate(); compassUpdate();
   }
   function glPosition(force){
     const map=GL.map; if(!map || !GL.vehicle) return;
@@ -1808,6 +1826,7 @@ body.jul .walk-end h3 .ic{color:#b3262d}
     GL.vehicle.setLngLat([p.lon,p.lat]);
     GL.vehEl.style.display = (S.mode==="gps" && !S.gpsSeen) ? "none" : "";
     if(S.mode==="gps" && S.gps){ GL.gps.setLngLat([S.gps.lon,S.gps.lat]).addTo(map); } else GL.gps.remove();
+    locBtnUpdate();
     const now=performance.now();
     if(force || now-GL.lastDone>300){
       GL.lastDone=now;
@@ -1821,6 +1840,7 @@ body.jul .walk-end h3 .ic{color:#b3262d}
       if(GL.follow && (force || now-GL.lastPan>400)){ GL.lastPan=now; glNavCamera(S.mode==="gps" && S.gps && S.gpsSeen ? [S.gps.lon,S.gps.lat] : [p.lon,p.lat]); }
       return;
     }
+    if(GL.cam==="heading" && gpsLive()) return;   // kompassläget sköts av glHeadTick
     if(GL.follow && moving && (force || now-GL.lastPan>1000)){
       GL.lastPan=now;
       const c=S.mode==="gps" && S.gps ? [S.gps.lon,S.gps.lat] : [p.lon,p.lat];
@@ -1835,9 +1855,54 @@ body.jul .walk-end h3 .ic{color:#b3262d}
     const b=$("nav3dBtn"); b.setAttribute("aria-pressed",GL.nav3d?"true":"false"); b.classList.toggle("on",GL.nav3d);
     const map=GL.map; if(!map || !GL.ready) return;
     glNavLayers();
-    if(GL.nav3d){ GL.follow=true; $("followBtn").hidden=true; GL.brg=null; GL.navZoom=null; GL.lastNav=0; glNavUpdate(true); glPosition(true); }
-    else { const p=pointAt(R,S.s); map.easeTo({center:[p.lon,p.lat],pitch:0,bearing:0,zoom:Math.min(map.getZoom(),16),padding:{top:0,bottom:0,left:0,right:0},duration:900}); GL.lastPan=performance.now(); }
+    if(GL.nav3d){ GL.follow=true; if(GL.cam==="free") GL.cam="follow"; $("followBtn").hidden=true; GL.brg=null; GL.navZoom=null; GL.lastNav=0; glNavUpdate(true); glPosition(true); }
+    else { const p=pointAt(R,S.s); if(GL.cam==="heading") GL.cam="follow"; locBtnUpdate(); map.easeTo({center:[p.lon,p.lat],pitch:0,bearing:0,zoom:Math.min(map.getZoom(),16),padding:{top:0,bottom:0,left:0,right:0},duration:900}); GL.lastPan=performance.now(); }
   }
+  // ---- Som i Google Maps: blå prick med ljuskägla åt det håll telefonen pekar, platsknapp (fri → följ → kompass)
+  // och kompassnål som visas när kartan är vriden (tryck = norr uppåt) ----
+  const gpsLive=()=>!!(T && S.mode==="gps" && S.gps);
+  const headFresh=()=>HEAD.deg!=null && Date.now()-HEAD.at<3000;
+  function locBtnUpdate(){
+    const b=$("locBtn"); if(!b) return;
+    const on=gpsLive() && GL.ready; b.hidden=!on; if(!on) return;
+    if(!$("followBtn").hidden) $("followBtn").hidden=true;
+    b.classList.toggle("follow",GL.cam!=="free"); b.classList.toggle("heading",GL.cam==="heading");
+    b.querySelector("use").setAttribute("href",GL.cam==="heading"?"#i-nav":"#i-locate");
+    b.setAttribute("aria-label",tr(GL.cam==="free"?"Visa var jag är":GL.cam==="follow"?"Vrid kartan efter telefonen":"Norr uppåt"));
+  }
+  function compassUpdate(){
+    const map=GL.map, b=$("compassBtn"); if(!map || !b) return;
+    const br=map.getBearing(), show=Math.abs(br)>0.5 || map.getPitch()>1;
+    b.hidden=!show; if(show) b.querySelector("svg").style.transform="rotate("+(-br)+"deg)";
+  }
+  function northUp(){
+    const map=GL.map; if(!map) return;
+    if(GL.nav3d) nav3d(false);
+    if(GL.cam==="heading") GL.cam="follow";
+    map.easeTo({bearing:0,pitch:0,duration:500}); locBtnUpdate();
+  }
+  $("compassBtn").addEventListener("click",northUp);
+  $("locBtn").addEventListener("click",()=>{
+    enableCompass();
+    if(GL.cam==="free"){ GL.cam="follow"; GL.follow=true; GL.lastPan=0; glPosition(true); }
+    else if(GL.cam==="follow"){ GL.cam="heading"; GL.follow=true; GL.hs=headFresh()?HEAD.deg:(GL.map?GL.map.getBearing():0); GL.lastHead=0;
+      if(!GL.nav3d && GL.map) GL.map.easeTo({center:[S.gps.lon,S.gps.lat],zoom:Math.max(GL.map.getZoom(),17),duration:500}); }
+    else { GL.cam="follow"; if(!GL.nav3d) northUp(); }
+    locBtnUpdate();
+  });
+  // jämnar ut kompassen, ritar käglan och vrider kartan i kompassläget (~8 gånger i sekunden)
+  setInterval(()=>{
+    const map=GL.map; if(!map || !GL.ready || !GL.gpsEl || document.hidden) return;
+    const fresh=headFresh();
+    if(fresh){ if(GL.hs==null) GL.hs=HEAD.deg; else { const d=angDiff(HEAD.deg,GL.hs); GL.hs=(GL.hs+d*(Math.abs(d)>40?0.5:0.25)+360)%360; } }
+    GL.gpsEl.classList.toggle("nohead",!fresh);
+    if(fresh) GL.gps.setRotation(GL.hs);
+    if(GL.cam!=="heading" || !gpsLive() || GL.nav3d) return;
+    const now=performance.now(), br=map.getBearing(), d=fresh?Math.abs(angDiff(GL.hs,br)):0;
+    if(now-GL.lastHead>1000 || d>3){ GL.lastHead=now; map.easeTo({center:[S.gps.lon,S.gps.lat],bearing:fresh?GL.hs:br,duration:180,easing:x=>x}); }
+  },125);
+  Object.assign(EN_UI,{"Visa var jag är":"Show my location","Vrid kartan efter telefonen":"Rotate the map with your phone","Norr uppåt":"North up"});
+  $("compassBtn").setAttribute("aria-label",tr("Norr uppåt"));
   $("nav3dBtn").addEventListener("click",()=>{ nav3d(!GL.nav3d); hit("nav3d",T?T.id:""); });
   function restLine(){
     const c=[]; const p=pointAt(R,S.s); c.push([p.lon,p.lat]);
@@ -1907,7 +1972,8 @@ body.jul .walk-end h3 .ic{color:#b3262d}
   // kameran i 3D: centrerad på positionen (lite under mitten), riktad längs vägen, utjämnad
   function glNavCamera(c){
     const map=GL.map;
-    const tb=bearing(pointAt(R,Math.max(0,S.s-10)),pointAt(R,Math.min(R.len,S.s+35)));
+    let tb=bearing(pointAt(R,Math.max(0,S.s-10)),pointAt(R,Math.min(R.len,S.s+35)));
+    if(GL.cam==="heading" && headFresh() && GL.hs!=null) tb=GL.hs;
     if(GL.brg==null) GL.brg=tb; else { const d=angDiff(tb,GL.brg); if(Math.abs(d)>2) GL.brg=(GL.brg+d*0.35+360)%360; }
     const h=map.getContainer().clientHeight||300;
     map.easeTo({center:c,bearing:GL.brg,pitch:60,zoom:GL.navZoom||17.5,padding:{top:Math.round(h*0.38),bottom:0,left:0,right:0},duration:450,easing:x=>x});

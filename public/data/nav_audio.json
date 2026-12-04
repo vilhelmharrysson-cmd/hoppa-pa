@@ -1,0 +1,14 @@
+{
+ "offroute": {
+  "text": "Du verkar ha gått av vägen.",
+  "text_en": "You seem to have left the route.",
+  "sv": "audio/google/dfddee4f7e583cd6.mp3",
+  "en": "audio/piper-en/13b14ef907c2b808.mp3"
+ },
+ "back": {
+  "text": "Nu är du på rätt väg igen.",
+  "text_en": "You're back on the route.",
+  "sv": "audio/google/ba4f652c0bc47a7b.mp3",
+  "en": "audio/piper-en/f97ac30fbc58592b.mp3"
+ }
+}

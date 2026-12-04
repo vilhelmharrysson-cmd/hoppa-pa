@@ -1,0 +1,522 @@
+{
+ "id": "stockholm-walk-jul",
+ "city": "Stockholm",
+ "season": "jul",
+ "title": "Julvandring i Stockholm",
+ "title_en": "A Christmas Walk in Stockholm",
+ "teaser": "Från julmarknaden på Stortorget förbi slottet och isbanan till NK:s julskyltning, med tomtar, glögg och Lucia på vägen.",
+ "teaser_en": "From the Christmas market on Stortorget past the palace and the ice rink to NK's Christmas windows, with tomtes, glögg and Lucia along the way.",
+ "pitch": "Gå från Gamla stans gränder, där julmarknaden har hållits sedan medeltiden, över Norrbro där Stockholms första gaslyktor tändes, till isbanan i Kungsträdgården och de berömda julfönstren på NK. På vägen får du veta varför tomten vill ha gröt, varför julottan började mitt i natten, vem som hängde den första julgranen och hur Lucia åkte fyrspänt genom stan 1928.",
+ "pitch_en": "Wander from the Old Town's lanes, where a Christmas market has been held since the Middle Ages, across the bridge where Stockholm's first gas lamps were lit, to the ice rink in Kungsträdgården and NK's famous Christmas windows. Along the way you'll learn why the tomte wants porridge, why the Christmas service started in the dead of night, where Sweden's first Christmas tree stood and how Lucia rode through town in a four-horse carriage in 1928.",
+ "highlights": [
+  "Julmarknaden på Stortorget",
+  "NK:s julskyltning",
+  "Isbanan i Kungsträdgården",
+  "Lucias genombrott 1928"
+ ],
+ "highlights_en": [
+  "The Christmas market on Stortorget",
+  "NK's Christmas windows",
+  "The ice rink in Kungsträdgården",
+  "Lucia's big breakthrough in 1928"
+ ],
+ "themes": [
+  "jul",
+  "historia"
+ ],
+ "tones": [
+  "rolig",
+  "barnvänlig",
+  "upplysande"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "En decemberkväll när ljusen är tända",
+ "best_time_en": "A December evening when the lights are on",
+ "start": {
+  "stop": "Slussen",
+  "note": "Buss 2, 3, 53, 55, 57, 76, 96, 190–195, båt 82. Tunnelbana till Slussen."
+ },
+ "end": {
+  "stop": "T-Centralen",
+  "note": "Buss 65, 69, 190–195, spårvagn 7. Tunnelbana och pendeltåg vid T-Centralen."
+ },
+ "access": {
+  "pram": "delvis",
+  "wheelchair": "delvis",
+  "hilly": false,
+  "note": "I Gamla stan är det mest kullersten, som skakar för barnvagn och är tungt med rullstol, och Slottsbacken är en ordentlig backe. Under julmarknaden kan det vara trångt på Stortorget. Från Norrbro och framåt är det slät stenläggning. Ner till Plattan på Sergels torg går trappor; vill du slippa dem kan du avsluta uppe vid Hamngatan. Is och snö kan göra kullerstenen hal i december.",
+  "note_en": "The Old Town is mostly cobblestones, bumpy for a pram and hard work in a wheelchair, and Slottsbacken is a proper slope. During the Christmas market Stortorget can be crowded. From Norrbro onwards the paving is smooth. There are steps down to Plattan on Sergels torg; to avoid them, finish up on Hamngatan instead. Ice and snow can make the cobbles slippery in December."
+ },
+ "looks": [
+  {
+   "id": "gyldene-freden",
+   "lat": 59.32313,
+   "lon": 18.0738,
+   "r": 60,
+   "text": "Här, på Österlånggatan 51, ligger krogen Den Gyldene Freden. Den har funnits på den här adressen sedan 1722 och är Stockholms äldsta bevarade stadskrog. Konstnären Anders Zorn köpte den 1919, och i dag ägs den av Svenska Akademien.",
+   "text_en": "Here at Österlånggatan 51 is the restaurant Den Gyldene Freden, the Golden Peace. It has been at this address since 1722 and is Stockholm's oldest surviving city tavern. The artist Anders Zorn bought it in 1919, and today it belongs to the Swedish Academy.",
+   "src": [
+    "Den gyldene freden"
+   ]
+  },
+  {
+   "id": "norrbrolejonen",
+   "lat": 59.32889,
+   "lon": 18.06889,
+   "r": 60,
+   "text": "Vid brons norra ände vaktar två lejon. De kom hit 1926 och är kopior av två egyptiska lejon vars original står i Vatikanmuseerna i Rom. Samma år fick bron sina nuvarande lyktor.",
+   "text_en": "At the north end of the bridge two lions stand guard. They arrived in 1926 and are copies of two Egyptian lions whose originals are in the Vatican Museums in Rome. The bridge got its present lamps the same year.",
+   "src": [
+    "Norrbro"
+   ]
+  },
+  {
+   "id": "karl-xii",
+   "lat": 59.3301,
+   "lon": 18.0718,
+   "r": 60,
+   "text": "I parkens södra ände står Karl XII:s staty. Den avtäcktes en mörk novemberdag, den 30 november 1868, på 150-årsdagen av kungens död vid Fredriksten.",
+   "text_en": "At the southern end of the park stands the statue of Karl XII. It was unveiled on a dark November day, 30 November 1868 – the 150th anniversary of the king's death at Fredriksten.",
+   "src": [
+    "Kungsträdgården"
+   ]
+  },
+  {
+   "id": "plattan-niva",
+   "lat": 59.33262,
+   "lon": 18.0666,
+   "r": 60,
+   "text": "Snart går det nedåt. Plattan på Sergels torg ligger ungefär tio meter under den gamla stadens marknivå, som låg i höjd med Malmskillnadsbron över Hamngatan.",
+   "text_en": "The ground is about to drop. Plattan on Sergels torg lies roughly ten metres below the old street level, which was on a level with the Malmskillnad bridge over Hamngatan.",
+   "src": [
+    "Sergels torg"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "name": "Järntorget",
+   "lat": 59.32263,
+   "lon": 18.07303,
+   "story": "God jul, eller i alla fall god december! Välkommen på julvandring, från Gamla stans gränder till skyltfönstren vid NK. Vi börjar på Järntorget, där stångjärn förr lagrades innan det skeppades vidare. År 1605 bestämde Karl IX att staden skulle få ett halvdussin värdshus, och fem av dem hamnade runt just det här torget. Och ordet jul? Det är urgammalt och fanns redan i urnordiskan. Ingen vet säkert vad det betydde, kanske helt enkelt fest. Förr talade man om att dricka jul. Ordet julbord dök upp i början av 1800-talet. Och köttbullarna? De blev vanliga på julbordet först på 1970-talet!",
+   "story_en": "Merry Christmas – or at least merry December! Welcome to a Christmas walk from the Old Town's alleys to the shop windows at NK. We start on Järntorget, the Iron Square, where bar iron was once stored before being shipped on. In 1605 King Karl IX decided the city needed half a dozen inns, and five of them ended up around this very square. And the word jul, Swedish for Christmas? It's ancient, found even in Proto-Norse. Nobody knows for sure what it first meant – perhaps simply 'feast'. People used to talk about 'drinking Yule'. The word julbord, the Christmas buffet, turned up in the early 1800s. And the meatballs? They only became a julbord regular in the 1970s!",
+   "src": [
+    "Järntorget, Stockholm",
+    "Jul",
+    "Julbord"
+   ],
+   "kids": {
+    "t": "Visste du att köttbullar inte fanns på julbordet förrän på 1970-talet? Fråga någon vuxen vad de helst äter på julafton.",
+    "t_en": "Did you know meatballs weren't on the Christmas table until the 1970s? Ask a grown-up what they like best to eat on Christmas Eve."
+   },
+   "more": [
+    {
+     "k": "Mat och fika",
+     "h": "Julbordets äldsta rätter",
+     "t": "Få rätter på dagens julbord är riktigt gamla. Till undantagen hör dopp i grytan, julkorv och lutfisk. Förr fick man inte äta kött under fastan i advent, och därför blev gröt och fisk, främst lutfisk, en del av julen. Risgrynsgröten dök upp på 1800-talet.",
+     "src": "Julbord",
+     "h_en": "The oldest dishes on the table",
+     "t_en": "Few of today's Christmas dishes are truly old. The exceptions include dopp i grytan – bread dipped in the ham broth – Christmas sausage and lutfisk. In the old days you weren't allowed meat during the Advent fast, which is how porridge and fish, above all lutfisk, became part of Christmas. Rice porridge only arrived in the 1800s."
+    }
+   ],
+   "quiz": {
+    "q": "När blev köttbullar vanliga på julbordet?",
+    "a": [
+     "På 1970-talet",
+     "På vikingatiden",
+     "På 1500-talet"
+    ],
+    "c": 0,
+    "q_en": "When did meatballs become a regular on the Christmas table?",
+    "a_en": [
+     "In the 1970s",
+     "In the Viking Age",
+     "In the 1500s"
+    ],
+    "how": "story"
+   }
+  },
+  {
+   "name": "Köpmantorget",
+   "lat": 59.32516,
+   "lon": 18.07356,
+   "story": "Här på Köpmantorget stod förr Köpmanporten, ett valv i den gamla stadsmuren, bara ungefär en och en halv meter brett. Nu ska vi prata om någon som är expert på att smyga: tomten! Den gamla gårdstomten var en liten gubbe i grå kläder och luva som vakade över djuren. Som tack ville han ha en skål gröt. År 1881 kom Viktor Rydbergs dikt Tomten, och Jenny Nyström ritade tomten med sin egen pappa som förebild. Hon tecknade sedan tomtar på miljontals julkort. Redan 1864 såldes jultidningen Jultomten i tobaksbutiker här i Stockholm, och 1874 bildades sällskapet Jultomtarne, som delade ut kläder till fattiga barn.",
+   "story_en": "Right here on Köpmantorget once stood the Merchants' Gate, an arch in the old city wall only about a metre and a half wide. Now let's talk about someone who is an expert at sneaking about: the tomte! The old farm tomte was a little old man in grey clothes and a pointed cap who watched over the animals. As thanks, he expected a bowl of porridge. In 1881 Viktor Rydberg published his poem Tomten, and Jenny Nyström drew the tomte using her own father as a model. She went on to draw tomtes for millions of Christmas cards. As early as 1864 a Christmas magazine called Jultomten was sold in tobacco shops here in Stockholm, and in 1874 a society called Jultomtarne was founded to hand out clothes to poor children.",
+   "src": [
+    "Köpmantorget",
+    "Tomte",
+    "Tomten (dikt)",
+    "Jultomten"
+   ],
+   "kids": {
+    "t": "Tomten ville ha gröt som tack för att han tog hand om djuren. Titta också på statyn här: en riddare som slåss mot en drake!",
+    "t_en": "The tomte wanted porridge as thanks for looking after the animals. And look at the statue here: a knight fighting a dragon!"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Julbocken och julklappen",
+     "t": "Julklappar började delas ut på 1600-talet. Givaren smög fram till dörren, klappade högljutt på, slängde in gåvan och sprang därifrån. Därav ordet julklapp! Under 1700-talet var det julbocken som delade ut klapparna. Först i slutet av 1800-talet tog jultomten över jobbet.",
+     "src": "Jul",
+     "h_en": "The Yule goat and the Christmas knock",
+     "t_en": "Christmas presents started being given in the 1600s. The giver crept up to the door, knocked loudly, tossed the gift inside and ran off – which is where the Swedish word julklapp, 'Christmas knock', comes from. In the 1700s it was the Yule goat that handed out the presents. Only at the end of the 1800s did the Christmas tomte take over the job."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Sankt Göran på torget",
+     "t": "Riddaren och draken på torget är en bronskopia från 1912 av skulpturen Sankt Göran och draken. Originalet står inne i Storkyrkan, som vi snart kommer till.",
+     "src": "Köpmantorget",
+     "h_en": "St George on the square",
+     "t_en": "The knight and dragon on the square are a 1912 bronze copy of the sculpture St George and the Dragon. The original stands inside Storkyrkan, the cathedral we'll reach shortly."
+    }
+   ],
+   "quiz": {
+    "q": "Vem använde Jenny Nyström som förebild när hon ritade tomten?",
+    "a": [
+     "Sin pappa",
+     "Kungen",
+     "Sin katt"
+    ],
+    "c": 0,
+    "q_en": "Who did Jenny Nyström use as a model when she drew the tomte?",
+    "a_en": [
+     "Her father",
+     "The king",
+     "Her cat"
+    ],
+    "how": "story"
+   }
+  },
+  {
+   "name": "Stortorget och julmarknaden",
+   "lat": 59.325,
+   "lon": 18.0706,
+   "story": "Nu står vi mitt i julens hjärta i Gamla stan. Redan på 1300-talet blev Stortorget stadens marknadsplats, och en av marknaderna hölls kring Tomasmässan, runt den 21 december. Det räknas som julmarknadens ursprung. Men det har inte alltid varit mysigt. I slutet av 1800-talet blev det så mycket bråk att marknaden förbjöds 1907. År 1915 startade Stockholms-Gillet den igen. De faluröda bodarna ritades av arkitekten Nils Tesch, och sedan 1961 ser marknaden ut ungefär som i dag. Den brukar pågå från ungefär en månad före jul till den 23 december, men kolla aktuella tider innan du går hit.",
+   "story_en": "Now we're standing in the very heart of Christmas in the Old Town. As early as the 1300s Stortorget became the city's marketplace, and one of its markets was held around St Thomas's Day, about 21 December. That is counted as the origin of the Christmas market. It hasn't always been cosy, though. By the late 1800s there was so much brawling that the market was banned in 1907. In 1915 the Stockholm Guild, Stockholms-Gillet, revived it. The Falu-red stalls were designed by the architect Nils Tesch, and since 1961 the market has looked much as it does today. It usually runs from about a month before Christmas until 23 December, but check this year's times before you come.",
+   "src": [
+    "Stortorgets julmarknad",
+    "Julmarknad"
+   ],
+   "kids": {
+    "t": "Kan du hitta brunnen mitt på torget? Leta efter lejonhuvudena som vatten sprutade ur förr.",
+    "t_en": "Can you find the well in the middle of the square? Look for the lion heads that water used to spout from."
+   },
+   "more": [
+    {
+     "k": "Mat och fika",
+     "h": "Glödgat vin",
+     "t": "Uttrycket glödgat vin dök upp första gången 1609. Ordet glögg kommer av glödga, att värma upp. Mot slutet av 1800-talet blev glöggen populär i Sverige, och vinhandlarna började sälja färdigblandad glögg med tomtenissar på etiketterna.",
+     "src": "Glögg",
+     "h_en": "Mulled wine",
+     "t_en": "The Swedish phrase for mulled wine, glödgat vin, first appeared in 1609. The word glögg comes from glödga, to heat up. Towards the end of the 1800s glögg became popular in Sweden, and wine merchants began selling it ready-mixed, with little tomtes on the labels."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Brunnen som flyttade",
+     "t": "Brunnen mitt på torget ritades av Erik Palmstedt 1778 och grävdes ungefär 14 meter djup. När den sinat flyttades den 1857 till Brunkebergstorg. Först 1953 kom den tillbaka hit. Under många år var den Stockholms nollpunkt, varifrån vägavstånden till huvudstaden mättes.",
+     "src": "Stortorgsbrunnen",
+     "h_en": "The well that moved",
+     "t_en": "The well in the middle of the square was designed by Erik Palmstedt in 1778 and dug about 14 metres deep. When it ran dry it was moved, in 1857, to Brunkebergstorg, and only came back here in 1953. For many years it was Stockholm's zero point, from which road distances to the capital were measured."
+    }
+   ],
+   "quiz": {
+    "q": "Vilket år förbjöds julmarknaden på Stortorget för att det var för mycket bråk?",
+    "a": [
+     "1907",
+     "1520",
+     "1990"
+    ],
+    "c": 0,
+    "q_en": "In which year was the Stortorget Christmas market banned because of too much brawling?",
+    "a_en": [
+     "1907",
+     "1520",
+     "1990"
+    ],
+    "how": "story"
+   }
+  },
+  {
+   "name": "Storkyrkan",
+   "lat": 59.32575,
+   "lon": 18.0701,
+   "story": "Bakom Stortorget reser sig Storkyrkan, Stockholms domkyrka. Kring jul går många i kyrkan som annars aldrig gör det. Den klassiska svenska julgudstjänsten är julottan, tidigt på juldagsmorgonen. Enligt 1686 års kyrkolag skulle den börja klockan sex, och på en del håll började den ännu tidigare, klockan fyra! Tänk dig att traska hit genom kolsvarta gränder med en lykta i handen. Sången som oftast inledde julottan var Var hälsad, sköna morgonstund. Men varför firar vi den 25 december? Det datumet fastställdes av påven Liberius år 354. Sedan 1970-talet har allt fler valt midnattsmässan på julnatten i stället.",
+   "story_en": "Behind Stortorget rises Storkyrkan, Stockholm's cathedral. At Christmas plenty of people go to church who never otherwise would. The classic Swedish Christmas service is julotta, held early on Christmas morning. Under the church law of 1686 it was to start at six o'clock, and in some places it began even earlier – at four! Picture yourself trudging here through pitch-black alleys, lantern in hand. The hymn that most often opened julotta was Var hälsad, sköna morgonstund, 'All hail, fair morning hour'. But why do we celebrate on 25 December at all? That date was fixed by Pope Liberius in the year 354. Since the 1970s more and more people have chosen midnight Mass on Christmas Eve instead.",
+   "src": [
+    "Storkyrkan",
+    "Julotta",
+    "Jul"
+   ],
+   "kids": {
+    "t": "Julottan var så tidig att det var mörkt ute. Skulle du orka gå upp klockan fyra på juldagsmorgonen?",
+    "t_en": "The early Christmas service was so early that it was still dark outside. Could you get up at four o'clock on Christmas morning?"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Domkyrka först 1942",
+     "t": "Storkyrkan har anor från 1200-talet, men domkyrka blev den först den 1 juli 1942. Då bildades Stockholms stift, och staden fick för första gången en egen biskop.",
+     "src": "Storkyrkan",
+     "h_en": "A cathedral only since 1942",
+     "t_en": "Storkyrkan dates back to the 1200s, but it only became a cathedral on 1 July 1942. That was when the Diocese of Stockholm was created and the city got its own bishop for the very first time."
+    }
+   ],
+   "quiz": {
+    "q": "Vilken tid skulle julottan börja enligt 1686 års kyrkolag?",
+    "a": [
+     "Klockan sex på morgonen",
+     "Klockan tolv på dagen",
+     "Klockan nio på kvällen"
+    ],
+    "c": 0,
+    "q_en": "What time did the 1686 church law say julotta should start?",
+    "a_en": [
+     "Six in the morning",
+     "Twelve noon",
+     "Nine in the evening"
+    ],
+    "how": "story"
+   }
+  },
+  {
+   "name": "Slottsbacken",
+   "lat": 59.3262,
+   "lon": 18.07279,
+   "story": "Här på Slottsbacken var det förr julmarknad! När Börshuset byggdes på Stortorget på 1770-talet flyttade marknaden in på slottets inre borggård. I början av 1800-talet fanns där över hundra marknadsstånd, och de fyllde hela Slottsbacken och spred sig ända ner till Skeppsbron. Först 1837 flyttade julmarknaden tillbaka till Stortorget. Slottet har fler julminnen. Efter branden 1697 bodde kungafamiljen i flera årtionden i Wrangelska palatset på Riddarholmen. In i det nya slottet flyttade de första advent 1754. Tänk dig att packa upp flyttlådorna i ett slott mitt i adventsstöket!",
+   "story_en": "Right here on Slottsbacken there used to be a Christmas market! When the Exchange building went up on Stortorget in the 1770s, the market moved into the palace's inner courtyard. By the early 1800s it had over a hundred stalls, filling all of Slottsbacken and spilling right down to Skeppsbron on the waterfront. Only in 1837 did the Christmas market return to Stortorget. The palace has other Christmas memories too. After the fire of 1697 the royal family lived for decades in the Wrangel Palace on Riddarholmen. They finally moved into the new palace on the first Sunday of Advent, 1754. Imagine unpacking your moving boxes in a palace in the middle of the Advent rush!",
+   "src": [
+    "Stortorgets julmarknad",
+    "Stockholms slott"
+   ],
+   "kids": {
+    "t": "Förr stod julmarknadens stånd i hela backen här, över hundra stycken! Hur många stånd tror du skulle få plats?",
+    "t_en": "The Christmas market stalls once filled this whole slope – more than a hundred of them! How many do you think would fit?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Den första julgranen",
+     "t": "Den första kända pyntade granen inomhus i Sverige stod 1741 på herrgården Stora Sundby i Södermanland. Ordet julgran dök upp i svenskan först på 1840-talet, och granen blev vanlig i svenska hem först i slutet av 1800-talet. Förr hängde man äpplen i den för att tynga ner grenarna så att ljusen satt rakt.",
+     "src": "Julgran",
+     "h_en": "The first Christmas tree",
+     "t_en": "The first known decorated indoor Christmas tree in Sweden stood in 1741 at Stora Sundby manor in Södermanland. The word julgran only appeared in Swedish in the 1840s, and the tree didn't become common in Swedish homes until the late 1800s. People used to hang apples in it to weigh the branches down so the candles stood straight."
+    },
+    {
+     "k": "Visste du?",
+     "h": "En slottskyrka till jul",
+     "t": "I det gamla slottet Tre Kronor invigdes en ny slottskyrka julen 1696. Bara några månader senare, den 7 maj 1697, brann slottet ner.",
+     "src": "Stockholms slott",
+     "h_en": "A palace chapel for Christmas",
+     "t_en": "In the old Tre Kronor castle a new royal chapel was consecrated at Christmas 1696. Only a few months later, on 7 May 1697, the castle burned down."
+    }
+   ],
+   "quiz": {
+    "q": "Hur långt sträckte sig julmarknaden i början av 1800-talet?",
+    "a": [
+     "Ända ner till Skeppsbron",
+     "Ända till Uppsala",
+     "Bara till brunnen på Stortorget"
+    ],
+    "c": 0,
+    "q_en": "How far did the Christmas market stretch in the early 1800s?",
+    "a_en": [
+     "All the way down to Skeppsbron",
+     "All the way to Uppsala",
+     "Only to the well on Stortorget"
+    ],
+    "how": "story"
+   }
+  },
+  {
+   "name": "Norrbro",
+   "lat": 59.32833,
+   "lon": 18.06986,
+   "story": "Nu går vi över Norrbro, Stockholms gamla paradbro som stod klar 1807. Här lyste 1853 Stockholms första gaslyktor, och här provades också den första elektriska belysningen. Ljus i mörkret, det är vad svensk jul handlar om. Under 1300-talet var lucianatten årets längsta natt, och man skulle helst hålla sig vaken. Adventsljusstaken är faktiskt en svensk tradition. På 1870-talet tände man på Ersta diakoni på Södermalm en adventsgran med 28 ljus, sju för varje adventssöndag. Ur den seden kom ljusstaken med fyra ljus, som blev vanlig i svenska hem på 1920- och 1930-talen. Titta ut över vattnet och räkna ljusen i fönstren!",
+   "story_en": "Now we cross Norrbro, Stockholm's grand old bridge, finished in 1807. In 1853 the city's very first gas lamps were lit here, and the first electric lighting was tried out here too. Light in the darkness is what a Swedish Christmas is all about. In the 1300s, St Lucy's night was the longest night of the year, and it was best to stay awake. The Advent candlestick is actually a Swedish tradition. In the 1870s the Ersta deaconess institution on Södermalm lit an Advent tree with 28 candles, seven for each Sunday in Advent. From that custom came the four-candle stick, which became common in Swedish homes in the 1920s and 1930s. Look out across the water and count the lights in the windows!",
+   "src": [
+    "Norrbro",
+    "Adventsljusstake",
+    "Lucia"
+   ],
+   "kids": {
+    "t": "Första advent tänder man ett ljus, andra advent två, och så vidare. Hur många ljus brinner på fjärde advent?",
+    "t_en": "On the first Sunday of Advent you light one candle, on the second two, and so on. How many are burning on the fourth Sunday?"
+   },
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "Stockholms första trottoarer",
+     "t": "Norrbro var hela 19 meter bred, ovanligt brett för sin tid, och fick Stockholms första trottoarer. Bron blev ett populärt promenadstråk med affärsbodar, Norrbrobasaren. När riksdagshuset började byggas på 1890-talet försvann basaren.",
+     "src": "Norrbro",
+     "h_en": "Stockholm's first pavements",
+     "t_en": "Norrbro was a full 19 metres wide, unusually broad for its day, and got Stockholm's first pavements. It became a favourite promenade lined with little shops, the Norrbro Bazaar. When the Parliament building started going up in the 1890s, the bazaar disappeared."
+    }
+   ],
+   "quiz": {
+    "q": "Hur många ljus hade adventsgranen på Ersta?",
+    "a": [
+     "28",
+     "4",
+     "100"
+    ],
+    "c": 0,
+    "q_en": "How many candles did the Advent tree at Ersta have?",
+    "a_en": [
+     "28",
+     "4",
+     "100"
+    ],
+    "how": "story"
+   }
+  },
+  {
+   "name": "Kungsträdgården",
+   "lat": 59.3309,
+   "lon": 18.0715,
+   "story": "Välkommen till Kungsträdgården, en gång kungens egen trädgård. Redan Erik av Pommern ska ha odlat kål här! I november 1962 fick parken sin konstfrusna isbana, och sedan dess brukar stockholmarna åka skridskor här mitt i stan på vintern. Kolla aktuella öppettider om du vill prova. Ett perfekt ställe att knapra pepparkakor på. På medeltiden bakades pepparkakor ofta av nunnor och såldes som medicin i klosterapotek, mot dålig mage. Unionskungen Hans sägs ha fått pepparkakor ordinerade av sin läkare mot sitt dåliga humör. Kanske är det därför man säger att man blir snäll av pepparkakor!",
+   "story_en": "Welcome to Kungsträdgården, the King's Garden, once the royal family's private garden. King Erik of Pomerania is even said to have grown cabbages here! In November 1962 the park got its artificially frozen ice rink, and ever since, Stockholmers have usually been able to skate right in the city centre in winter – check this season's opening times if you fancy a go. It's the perfect spot to nibble a gingerbread biscuit. In the Middle Ages gingerbread was often baked by nuns and sold as medicine in monastery pharmacies, for upset stomachs. King Hans, who ruled the Nordic union, is said to have been prescribed gingerbread by his doctor for his bad temper. Maybe that's why Swedes say gingerbread makes you kind!",
+   "src": [
+    "Kungsträdgården",
+    "Pepparkaka"
+   ],
+   "kids": {
+    "t": "Man säger att man blir snäll av pepparkakor. En kung fick till och med pepparkakor av sin doktor för att bli på bättre humör!",
+    "t_en": "Swedes say gingerbread makes you kind. One king was even given gingerbread by his doctor to cheer him up!"
+   },
+   "more": [
+    {
+     "k": "Mat och fika",
+     "h": "Pepparkakor i kokboken",
+     "t": "Pepparkaksrecept finns i svenska kokböcker först från 1700-talet, och då blev det allt vanligare att baka hemma. Under 1800-talet blev pepparkakan förknippad med julen. Klassiska former är hjärtan, grisar, stjärnor, julbockar och gubbar. Grisen är en gammal fruktbarhetssymbol.",
+     "src": "Pepparkaka",
+     "h_en": "Gingerbread in the cookbook",
+     "t_en": "Gingerbread recipes first appear in Swedish cookbooks in the 1700s, and home baking became more and more common. In the 1800s gingerbread became linked with Christmas. Classic shapes are hearts, pigs, stars, Yule goats and little men. The pig is an old symbol of fertility."
+    },
+    {
+     "k": "Konst",
+     "h": "Fontänen från utställningen",
+     "t": "Molins fontän visades först som gipsmodell på Stockholmsutställningen 1866, som hölls här i parken. Bronsfontänen avtäcktes den 25 september 1873, efter att Johan Peter Molin hade dött.",
+     "src": "Molins fontän",
+     "h_en": "The fountain from the exhibition",
+     "t_en": "Molin's Fountain was first shown as a plaster model at the Stockholm Exhibition of 1866, held right here in the park. The bronze fountain was unveiled on 25 September 1873, after its sculptor Johan Peter Molin had died."
+    }
+   ],
+   "quiz": {
+    "q": "Vad sägs kung Hans ha fått pepparkakor mot?",
+    "a": [
+     "Dåligt humör",
+     "Snuva",
+     "Tandvärk"
+    ],
+    "c": 0,
+    "q_en": "What is King Hans said to have been given gingerbread for?",
+    "a_en": [
+     "A bad temper",
+     "A cold",
+     "Toothache"
+    ],
+    "how": "story"
+   }
+  },
+  {
+   "name": "NK och julskyltningen",
+   "lat": 59.3329,
+   "lon": 18.0696,
+   "story": "Titta på skyltfönstren! Här vid Hamngatan ligger varuhuset NK, Nordiska Kompaniet. Det invigdes av kung Gustav V den 22 september 1915, och redan första dagen kom 35 000 besökare. Samma år började NK:s julskyltning, och den har blivit en av Stockholms mest älskade jultraditioner. Varje år har fönstren ett eget tema, som är en väl bevarad hemlighet ända till avtäckningen. Den brukar ske på skyltsöndagen, numera oftast en vecka före första advent. Ordet skyltsöndag finns i svenskan sedan 1895. Titta upp mot taket också. Där sitter NK-klockan, som flyttade hit efter att Telefontornet revs 1953.",
+   "story_en": "Look at the shop windows! Here on Hamngatan stands the NK department store, Nordiska Kompaniet. It was opened by King Gustav V on 22 September 1915, and 35,000 people came on the very first day. That same year NK's Christmas windows began, and they've become one of Stockholm's best-loved Christmas traditions. Every year the windows have their own theme, a closely guarded secret until the unveiling. That usually happens on 'shop-window Sunday', these days most often a week before the first Sunday of Advent. The Swedish word for it, skyltsöndag, dates back to 1895. Look up at the roof too: that's the NK clock, which moved here after the old Telephone Tower was demolished in 1953.",
+   "src": [
+    "Nordiska Kompaniet",
+    "Julskyltning"
+   ],
+   "kids": {
+    "t": "Gå långsamt längs fönstren. Vilket fönster gillar du bäst? Kan du hitta något som rör sig?",
+    "t_en": "Walk slowly along the windows. Which one do you like best? Can you spot something that moves?"
+   },
+   "more": [
+    {
+     "k": "Förr och nu",
+     "h": "Palatset som fick ge plats",
+     "t": "Där NK står låg förr Sparreska palatset, byggt på 1670-talet. Det revs 1913 för varuhuset, som ritades av Ferdinand Boberg. NK-huset fick senare Sveriges första rulltrappa.",
+     "src": "Nordiska Kompaniet",
+     "h_en": "The palace that made way",
+     "t_en": "Where NK now stands there was once the Sparre Palace, built in the 1670s. It was demolished in 1913 to make room for the store, designed by Ferdinand Boberg. The NK building later got Sweden's first escalator."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Fanny och Alexander i fönstret",
+     "t": "Teman har varierat genom åren. Till NK:s hundraårsjubileum 2015 var temat Stockholms historia, och 2017 hämtades temat från Ingmar Bergmans film Fanny och Alexander, som ju börjar med ett stort julfirande.",
+     "src": "Nordiska Kompaniet",
+     "h_en": "Fanny and Alexander in the window",
+     "t_en": "The themes have varied over the years. For NK's centenary in 2015 the theme was the history of Stockholm, and in 2017 it came from Ingmar Bergman's film Fanny and Alexander – which, of course, opens with a grand Christmas celebration."
+    }
+   ],
+   "quiz": {
+    "q": "Vilket år öppnade NK vid Hamngatan?",
+    "a": [
+     "1915",
+     "1815",
+     "1985"
+    ],
+    "c": 0,
+    "q_en": "In which year did NK open on Hamngatan?",
+    "a_en": [
+     "1915",
+     "1815",
+     "1985"
+    ],
+    "how": "story"
+   }
+  },
+  {
+   "name": "Sergels torg",
+   "lat": 59.33225,
+   "lon": 18.0642,
+   "story": "Vi avslutar på Sergels torg, Plattan, mitt i city. Det var här i Stockholm som Lucia fick sitt stora genombrott. År 1928 ordnade tidningen Stockholms Dagblad en luciatävling med ett offentligt luciatåg. Den första Stockholms Lucia hette Solveig Hedengran. Hon färdades genom staden i en fyrspänd vagn, med tärnor, stjärngossar, tomtar, fackelbärare och en orkester. Sedan spred sig seden snabbt över hela landet. Och lussekatterna? I Västsverige kallades de förr dövelskatter, och saffranet kom först i slutet av 1800-talet. Titta på glasobelisken, 37 meter hög. Tack för att du gick med, och god jul!",
+   "story_en": "We finish on Sergels torg – 'Plattan', the Slab – right in the city centre. It was here in Stockholm that Lucia had her big breakthrough. In 1928 the newspaper Stockholms Dagblad held a Lucia contest with a public procession. The first Stockholm Lucia was Solveig Hedengran, and she rode through the city in a carriage drawn by four horses, with attendants, star boys, tomtes, torchbearers and an orchestra. The custom then spread quickly across the country. And the saffron buns, lussekatter? In western Sweden they used to be called dövelskatter – roughly 'devil cats' – and the saffron was only added in the late 1800s. Look at the glass obelisk, 37 metres tall. Thanks for walking with us – and Merry Christmas!",
+   "src": [
+    "Lucia",
+    "Lussekatt",
+    "Sergels torg"
+   ],
+   "kids": {
+    "t": "Lucia har en krona med ljus på huvudet och ett rött band om midjan. Den första Stockholms Lucia åkte i en vagn med fyra hästar!",
+    "t_en": "Lucia wears a crown of candles on her head and a red sash round her waist. The first Stockholm Lucia rode in a carriage pulled by four horses!"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Evert Taube döpte torget",
+     "t": "Under planeringen kallades platsen Sveaplatsen, och namnberedningen ville helst ha Malmtorget. Men på förslag av Evert Taube beslöt stadsfullmäktige att torget skulle heta Sergels torg, efter bildhuggaren Johan Tobias Sergel.",
+     "src": "Sergels torg",
+     "h_en": "Named by Evert Taube",
+     "t_en": "During planning the square was called Sveaplatsen, and the naming committee wanted Malmtorget. But on Evert Taube's suggestion the city council decided to name it Sergels torg, after the sculptor Johan Tobias Sergel."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Julen dansas ut",
+     "t": "Julen i Sverige tar slut på tjugondag Knut, den 13 januari. Då brukar man ha julgransplundring: man dansar kring granen, äter upp godiset i den och bär sedan ut granen.",
+     "src": "Julgransplundring",
+     "h_en": "Dancing Christmas out",
+     "t_en": "Christmas in Sweden ends on St Knut's Day, 13 January. That's when people traditionally hold a julgransplundring, a 'tree plundering': they dance round the tree, eat the sweets hanging on it and then carry it out."
+    }
+   ],
+   "quiz": {
+    "q": "Hur färdades den första Stockholms Lucia genom staden 1928?",
+    "a": [
+     "I en vagn med fyra hästar",
+     "På skidor",
+     "I en luftballong"
+    ],
+    "c": 0,
+    "q_en": "How did the first Stockholm Lucia travel through the city in 1928?",
+    "a_en": [
+     "In a carriage drawn by four horses",
+     "On skis",
+     "In a hot-air balloon"
+    ],
+    "how": "story"
+   }
+  }
+ ]
+}

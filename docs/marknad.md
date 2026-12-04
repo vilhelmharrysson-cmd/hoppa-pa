@@ -11,4 +11,4 @@
 
 ## Namnförslag
 
-- **On Tour** (förslag från Vilhelm, december 2026). Att kolla innan ett eventuellt byte: lediga domäner, App Store/Google Play, varumärken i klass 9/39/41, och hur namnet fungerar på svenska och engelska.
+- **On Tour** (förslag december 2026). Att kolla innan ett eventuellt byte: lediga domäner, App Store/Google Play, varumärken i klass 9/39/41, och hur namnet fungerar på svenska och engelska.

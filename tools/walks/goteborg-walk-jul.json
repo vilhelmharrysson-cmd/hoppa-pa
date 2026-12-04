@@ -1,0 +1,501 @@
+{
+ "id": "goteborg-walk-jul",
+ "city": "Göteborg",
+ "season": "jul",
+ "title": "Julvandring i Göteborg",
+ "title_en": "A Christmas Walk in Gothenburg",
+ "teaser": "Julmarknader, ljushjärtat i Brunnsparken, huset där Tomten skrevs och julskyltning på vägen till Jul på Liseberg.",
+ "teaser_en": "Christmas markets, the heart of light in Brunnsparken, the house where Sweden's favourite Christmas poem was written and festive shop windows on the way to Christmas at Liseberg.",
+ "pitch": "Börja under ljushjärtat i Brunnsparken och gå genom gamla stan i juletid: torget där julbocken en gång stod fem meter hög, hörnet där Viktor Rydberg och Jenny Nyström gav oss jultomten, och Kronhusets gård där julmarknaden brukar hålla till. Höra om lucians västsvenska rötter vid Domkyrkan, få veta hur nytt julbordet egentligen är i Saluhallen och kika in i julskyltningen vid Kopparmärra. Sedan uppför Avenyn till Jul på Liseberg.",
+ "pitch_en": "Start beneath the heart of light in Brunnsparken and stroll through the old town at Christmas: the square where a five-metre Yule goat once stood, the corner where Viktor Rydberg and Jenny Nyström gave Sweden its Santa, and the Kronhuset courtyard where the Christmas market is usually held. Hear about Lucia's west Swedish roots at the cathedral, find out how new the Christmas buffet really is in the Market Hall, and peek at the festive shop windows by the Copper Mare. Then it's up the Avenue to Christmas at Liseberg.",
+ "highlights": [
+  "Ljushjärtat på Lejontrappan i Brunnsparken",
+  "Hörnet där dikten Tomten och jultomten hör hemma",
+  "Julmarknadsgården vid Kronhuset",
+  "Lucia och lussekatter vid Domkyrkan",
+  "Jul på Liseberg"
+ ],
+ "highlights_en": [
+  "The heart of light on the Lion Steps in Brunnsparken",
+  "The corner where the poem Tomten and the Swedish Santa belong",
+  "The Christmas market courtyard at Kronhuset",
+  "Lucia and saffron buns at the cathedral",
+  "Christmas at Liseberg"
+ ],
+ "themes": [
+  "jul",
+  "historia"
+ ],
+ "tones": [
+  "rolig",
+  "barnvänlig",
+  "upplysande"
+ ],
+ "ghost": false,
+ "kids": true,
+ "best_time": "En decemberkväll när ljusen är tända",
+ "best_time_en": "A December evening when the lights are lit",
+ "start": {
+  "stop": "Brunnsparken",
+  "note": "Spårvagn 1, 2, 3, 4, 5, 6, 7, 9, 10, 11. Buss 18, 25, 60, 114, X5"
+ },
+ "end": {
+  "stop": "Korsvägen",
+  "note": "Spårvagn 4, 5, 6, 8, 12, 13. Buss 18, 61, 63, 100, X4, X6"
+ },
+ "looks": [
+  {
+   "id": "nordstan-julrusch",
+   "lat": 57.708,
+   "lon": 11.967,
+   "r": 60,
+   "text": "Här bredvid ligger köpcentret Nordstan. I december blir det trångt. En dag under julruschen 2004 kom över 140 000 kunder, och parkeringshuset som brukar ta 2 700 bilar fick besök av 8 000. En del bilister fick köa i över en och en halv timme för att komma ut!",
+   "text_en": "Right next to you is the Nordstan shopping centre, and in December it gets packed. On one day in the 2004 Christmas rush more than 140,000 shoppers came, and the car park, built for 2,700 cars, had 8,000. Some drivers queued for over an hour and a half just to get out!",
+   "src": [
+    "Nordstan"
+   ]
+  },
+  {
+   "id": "tyska-kyrkan",
+   "lat": 57.7064,
+   "lon": 11.9638,
+   "r": 60,
+   "text": "Här vid Norra Hamngatan står Tyska kyrkan, eller Christinae kyrka, uppkallad efter Gustav II Adolfs dotter drottning Kristina. Tyskar och holländare bildade sin egen församling i staden redan 1623. Tornet har ett klockspel med 42 klockor. Både julgranen och julmarknaden kommer för övrigt från det tysktalande Europa.",
+   "text_en": "Here on Norra Hamngatan stands the German Church, Christinae kyrka, named after Gustav II Adolf's daughter, Queen Christina. Germans and Dutch settlers formed their own congregation in the city as early as 1623. The tower has a carillon of 42 bells. And by the way, both the Christmas tree and the Christmas market come from the German-speaking world.",
+   "src": [
+    "Tyska kyrkan, Göteborg",
+    "Julgran",
+    "Julmarknad"
+   ]
+  },
+  {
+   "id": "kungsportsbron",
+   "lat": 57.70372,
+   "lon": 11.97014,
+   "r": 60,
+   "text": "Nu går vi över vallgraven på Kungsportsbron. Bron ritades av Eugen Thorburn och invigdes av kung Oscar II 1901. På samma plats fanns förr broar av trä med vindbrygga, för Göteborg var en befäst stad.",
+   "text_en": "We're crossing the old moat on Kungsportsbron. The bridge was designed by Eugen Thorburn and opened by King Oscar II in 1901. Earlier bridges here were made of wood, with a drawbridge, because Gothenburg was a fortified city.",
+   "src": [
+    "Kungsportsbron"
+   ]
+  },
+  {
+   "id": "gotaplatsen-rydberg",
+   "lat": 57.6988,
+   "lon": 11.97695,
+   "r": 60,
+   "text": "Titta uppför Avenyn. Längst upp ligger Götaplatsen, som fick sitt namn 1914. Gatan som korsar platsen heter Viktor Rydbergsgatan, efter mannen som skrev Tomten. Här svänger vi av mot Liseberg.",
+   "text_en": "Look up the avenue. At the top is Götaplatsen, named in 1914. The street crossing it is Viktor Rydbergsgatan, after the man who wrote Tomten. This is where we turn off towards Liseberg.",
+   "src": [
+    "Götaplatsen"
+   ]
+  }
+ ],
+ "access": {
+  "pram": "ja",
+  "wheelchair": "ja",
+  "hilly": false,
+  "note": "Plant inom vallgraven, med gatsten på en del gator och torg, bland annat kring Kronhuset. Avenyn går svagt uppför. Under julmarknader och julhandel kan det vara mycket folk och trångt mellan bodarna. Liseberg kräver entré.",
+  "note_en": "Flat inside the old moat, with cobbles on some streets and squares, including around Kronhuset. Avenyn rises gently. During the Christmas markets and shopping season it can be very crowded and tight between the stalls. Liseberg itself requires an admission ticket."
+ },
+ "points": [
+  {
+   "name": "Brunnsparken och Lejontrappan",
+   "lat": 57.70672,
+   "lon": 11.96745,
+   "story": "God jul, eller i alla fall god advent! Välkommen till Brunnsparken, navet där nästan alla stadens spårvagnslinjer passerar. Härifrån går vi på julvandring genom gamla stan och hela vägen till Liseberg. Parken har fått sitt namn efter en hälsobrunn som fanns här mellan 1834 och 1858. Leta upp Lejontrappan ner mot kanalen. Under de mörka vintermånaderna brukar ett stort hjärta av ljus sitta där, fyra gånger sex meter. Det gjordes 2019 av Dennis Torstensson och är en del av stadens julbelysning. Brunnsparken har till och med kommit med i en julsång, Jul, som bland andra Thorleifs har spelat in. Nu går vi till torget med kungen.",
+   "story_en": "Merry Christmas, or at least happy Advent! Welcome to Brunnsparken, the hub that almost every tram line in the city passes through. From here we'll walk through the old town all the way to Liseberg. The park is named after a health spring, a 'brunn', that was here from 1834 to 1858. Look for Lejontrappan, the Lion Steps leading down to the canal. In the dark winter months a huge heart of light usually hangs there, four metres by six. It was made in 2019 by Dennis Torstensson and is part of the city's Christmas lights. Brunnsparken even features in a Christmas song, simply called Jul, recorded by Thorleifs among others. Right, on to the square with the king.",
+   "src": [
+    "Brunnsparken, Göteborg"
+   ],
+   "kids": {
+    "t": "Kan du hitta hjärtat av ljus vid Lejontrappan? Det är större än en bil! Räkna lejonen du ser på vägen.",
+    "t_en": "Can you find the heart of light by the Lion Steps? It's bigger than a car! Count the lions you spot on the way."
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "Brunnen som gav namnet",
+     "t": "Platsen var från början en holme i Stora Hamnkanalen, där stadens järnvåg låg. År 1822 planterades träd här, och 1834 byggde apotekaren Hans Jacob Cavallin ett brunnshus av sten. Hälsobrunnen var välbesökt fram till 1858, och en av gästerna var Esaias Tegnér, som drack brunn här 1837.",
+     "src": "Brunnsparken, Göteborg",
+     "h_en": "The spring behind the name",
+     "t_en": "This was once an islet in the Great Harbour Canal, home to the city's iron weighhouse. Trees were planted in 1822, and in 1834 the apothecary Hans Jacob Cavallin built a stone well house here. The health spring was popular until 1858, and one of its guests was the poet Esaias Tegnér, who took the waters here in 1837."
+    }
+   ]
+  },
+  {
+   "name": "Gustaf Adolfs torg",
+   "lat": 57.70712,
+   "lon": 11.9666,
+   "story": "Här är Gustaf Adolfs torg. Fram till 1854 hette det Stora torget, men det året fick stadens grundare Gustav II Adolf sin staty här. Förr var torget stadens salutorg, tills handeln flyttades till Kungstorget 1848. Men julhandeln kom tillbaka! Torgets första julmarknad öppnade den 16 december 1920. En julgran har ofta stått här, men 1958 stod det en julbock här, ungefär fem meter hög. Julgranen kommer från Tyskland. Den första pyntade inomhusgranen i Sverige som vi känner till stod 1741 på herrgården Stora Sundby i Södermanland. Ordet julgran dök upp i svenskan på 1840-talet, och först i slutet av 1800-talet blev granen vanlig i de flesta hem.",
+   "story_en": "This is Gustaf Adolfs torg. Until 1854 it was simply the Great Square, but that year the city's founder, King Gustav II Adolf, got his statue here. It was the town marketplace until trading moved to Kungstorget in 1848. But Christmas shopping came back! The square's first Christmas market opened on 16 December 1920. A Christmas tree has often stood here, but in 1958 there was a Yule goat, about five metres tall. The Christmas tree itself comes from Germany. The first decorated indoor tree we know of in Sweden stood at the manor of Stora Sundby in Södermanland in 1741. The word julgran appeared in Swedish in the 1840s, and only in the late 1800s did most homes have one.",
+   "src": [
+    "Gustaf Adolfs torg, Göteborg",
+    "Julgran"
+   ],
+   "kids": {
+    "t": "Tänk dig en julbock som är lika hög som tre vuxna på varandras axlar. En sådan stod här 1958!",
+    "t_en": "Imagine a Yule goat as tall as three grown-ups standing on each other's shoulders. One stood right here in 1958!"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Bocken som kom före tomten",
+     "t": "Förr gick ungdomar runt mellan gårdarna i juletid och sjöng eller spelade upp små skådespel, och en av dem kunde vara utklädd till bock, ibland med mask av halm. Under 1800-talet blev det i borgerliga hem en man utklädd till bock som delade ut julklapparna. Det var alltså julbocken som gjorde jobbet innan jultomten tog över.",
+     "src": "Jultomten",
+     "h_en": "The goat that came before Santa",
+     "t_en": "In the old days young people went from farm to farm at Christmas, singing or putting on little plays, and one of them might be dressed as a goat, sometimes with a straw mask. During the 1800s, in middle-class homes, it became a man dressed as a goat who handed out the presents. So the Yule goat did the job before the Swedish Santa, the jultomte, took over."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Granen som överraskning",
+     "t": "När julgranen slog igenom i Sverige under 1800-talets första hälft klädde de vuxna granen i hemlighet, som en överraskning och en present till barnen. Det passade tidens borgerliga fester, där överraskningar hörde till.",
+     "src": "Julgran",
+     "h_en": "The tree as a surprise",
+     "t_en": "When the Christmas tree caught on in Sweden in the first half of the 1800s, the grown-ups decorated it in secret, as a surprise and a present for the children. It suited the middle-class celebrations of the time, where surprises were part of the fun."
+    }
+   ],
+   "quiz": {
+    "q": "Vilket jättedjur stod på torget julen 1958?",
+    "a": [
+     "En julbock",
+     "En julgris",
+     "En ren"
+    ],
+    "c": 0,
+    "q_en": "What giant animal stood on the square at Christmas 1958?",
+    "a_en": [
+     "A Yule goat",
+     "A Christmas pig",
+     "A reindeer"
+    ],
+    "how": "story"
+   }
+  },
+  {
+   "name": "Handelstidningens hus, där Tomten föddes",
+   "lat": 57.70905,
+   "lon": 11.96735,
+   "story": "Här vid hörnet av Spannmålsgatan låg förr Handelstidningens hus. Göteborgs Handels- och Sjöfartstidning höll till här fram till 1876, och här bodde redaktören S. A. Hedlund. En av tidningens journalister hette Viktor Rydberg. Han arbetade på tidningen i över tjugo år och bodde från 1862 hos Hedlunds familj. Det var Rydberg som skrev dikten Tomten, den som börjar Midvinternattens köld är hård. Han skrev ner den under en promenad i Slottsskogen med Hedlund, med papperet lagt på vännens rygg! Dikten trycktes 1881 med bilder av Jenny Nyström, som använde sin pappa som modell för tomten. Dikten och bilderna hjälpte till att forma den svenska jultomten.",
+   "story_en": "On this corner of Spannmålsgatan stood the house of the newspaper Göteborgs Handels- och Sjöfartstidning. The paper was based here until 1876, and its editor, S. A. Hedlund, lived here too. One of the paper's journalists was Viktor Rydberg. He worked there for more than twenty years and from 1862 lived with the Hedlund family. Rydberg wrote the poem Tomten, the one that begins 'The midwinter night's cold is hard'. He is said to have jotted it down on a walk in Slottsskogen with Hedlund, using his friend's back as a desk! It was printed in 1881 with pictures by Jenny Nyström, who used her father as the model for the tomte. Together, poem and pictures helped shape the Swedish Santa.",
+   "src": [
+    "Östra Hamngatan",
+    "Viktor Rydberg",
+    "Tomten (dikt)"
+   ],
+   "kids": {
+    "t": "Tomten i dikten smyger runt på gården mitt i natten och tittar till djuren och barnen. Kan du gå tyst som en tomte en liten bit?",
+    "t_en": "The tomte in the poem tiptoes round the farm in the middle of the night, checking on the animals and the children. Can you walk as quietly as a tomte for a little while?"
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Lille Vigg och en 17-årig tecknare",
+     "t": "Redan 1871 stod Rydbergs berättelse Lille Viggs äfventyr på julafton i Handelstidningens julnummer. Den 17-åriga Jenny Nyström tyckte om den och gjorde åtta illustrationer. Teckningarna nådde chefredaktören, som visade dem för Rydberg, och 1875 kom berättelsen ut som bok med hennes bilder.",
+     "src": "Jenny Nyström",
+     "h_en": "Little Vigg and a 17-year-old illustrator",
+     "t_en": "As early as 1871, Rydberg's story Little Vigg's Adventure on Christmas Eve appeared in Handelstidningen's Christmas issue. The 17-year-old Jenny Nyström loved it and drew eight illustrations. Her drawings reached the editor, who showed them to Rydberg, and in 1875 the story came out as a book with her pictures."
+    },
+    {
+     "k": "Film, musik och kända personer",
+     "h": "Julafton hos Hedlunds",
+     "t": "Rydberg trivdes hos familjen Hedlund. Från Stockholm skrev han en gång till sin vän att han gladde sig åt att nästa julafton åter få vara i hans familj, den enda krets där han inte kände sig som en främling och en gäst på jorden.",
+     "src": "Viktor Rydberg",
+     "h_en": "Christmas Eve with the Hedlunds",
+     "t_en": "Rydberg felt at home with the Hedlund family. From Stockholm he once wrote to his friend that he was looking forward to spending next Christmas Eve with his family again, the only circle where he did not feel like a stranger and a guest on earth."
+    }
+   ],
+   "quiz": {
+    "q": "Vad använde Rydberg som skrivbord när han skrev ner Tomten?",
+    "a": [
+     "En tunna",
+     "Sin väns rygg",
+     "En sten"
+    ],
+    "c": 1,
+    "q_en": "What did Rydberg use as a desk when he wrote down Tomten?",
+    "a_en": [
+     "A barrel",
+     "His friend's back",
+     "A rock"
+    ],
+    "how": "story"
+   }
+  },
+  {
+   "name": "Kronhuset och Kronhusbodarna",
+   "lat": 57.7077,
+   "lon": 11.9641,
+   "story": "Det stora röda tegelhuset är Kronhuset, byggt mellan 1643 och 1654. Bara Residenset är äldre bland stadens hus som inte är kyrkor. Först var det tyghus, ett förråd för kanoner och vapen, men också för spannmål. I januari 1660 samlades rikets riksdag här, sammankallad av kung Karl X Gustav. Runt gården står de gula Kronhusbodarna från 1750- och 1760-talen. Där fanns förr smedja, hjulmakare och verkstad. I december brukar gården fyllas av julmarknad, så kolla gärna aktuella dagar och tider. Själva idén med julmarknader kommer från det tysktalande Europa och går tillbaka till senmedeltiden. I staden Bautzen i Tyskland nämns en julmarknad redan 1384!",
+   "story_en": "The big red-brick building is Kronhuset, the Crown House, built between 1643 and 1654. Apart from churches, only the Residence is older in this city. It began as an arsenal for cannons and weapons, and for grain too. In January 1660 the Swedish parliament gathered here, summoned by King Charles X Gustav. Around the courtyard stand the yellow Kronhusbodarna from the 1750s and 1760s, once home to a smithy and a wheelwright. In December the courtyard usually fills with a Christmas market, so check this year's dates and times. Christmas markets come from the German-speaking world and go back to the late Middle Ages. In the German town of Bautzen one is mentioned as early as 1384!",
+   "src": [
+    "Kronhuset",
+    "Julmarknad"
+   ],
+   "kids": {
+    "t": "Räkna de gula bodarna runt gården. Förr bankade smeder och hjulmakare här inne. Vad tror du att de tillverkade?",
+    "t_en": "Count the yellow huts around the courtyard. Blacksmiths and wheelwrights used to hammer away in here. What do you think they made?"
+   },
+   "more": [
+    {
+     "k": "Historia",
+     "h": "En riksdag och en kung som dog",
+     "t": "Under riksdagen 1660 fick Kronhuset fungera som rikssal, med bänkar och väggar klädda i svart tyg. Karl X Gustav dog hastigt under riksdagen, och hans fyraårige son utropades den 1 mars till Sveriges kung.",
+     "src": "Kronhuset",
+     "h_en": "A parliament and a king who died",
+     "t_en": "During the 1660 parliament, Kronhuset served as the hall of state, with benches and walls draped in black cloth. Charles X Gustav died suddenly while parliament was sitting, and on 1 March his four-year-old son was proclaimed King of Sweden."
+    },
+    {
+     "k": "Historia",
+     "h": "Huset som klarade bränderna",
+     "t": "Kronhusområdet brann både 1746 och 1758, och alla byggnader förstördes utom Kronhuset. Rikssalen på bottenvåningen saknar bärande pelare, och taket hänger i stället i takstolarna, ett holländskt byggsätt.",
+     "src": "Kronhuset",
+     "h_en": "The house that survived the fires",
+     "t_en": "The Kronhuset area burned in both 1746 and 1758, and every building was destroyed except Kronhuset itself. The great hall on the ground floor has no supporting pillars: its ceiling hangs from the roof trusses instead, a Dutch way of building."
+    }
+   ],
+   "quiz": {
+    "q": "Vad förvarades först i Kronhuset?",
+    "a": [
+     "Julgranar",
+     "Kanoner och vapen",
+     "Fisk"
+    ],
+    "c": 1,
+    "q_en": "What was Kronhuset first used to store?",
+    "a_en": [
+     "Christmas trees",
+     "Cannons and weapons",
+     "Fish"
+    ],
+    "how": "story"
+   }
+  },
+  {
+   "name": "Domkyrkan",
+   "lat": 57.7044,
+   "lon": 11.9647,
+   "story": "Det här är Domkyrkan, eller Gustavi domkyrka. Kyrkan du ser är den fjärde på platsen och invigdes 1815. Den förra brann ner den 20 december 1802, bara några dagar före jul, tillsammans med 179 bostadshus. Här i Västsverige har lucian djupa rötter. Den äldsta kända beskrivningen av något som liknar en lucia kommer från Västergötland 1764. En präst väcktes av sång, och in kom en vitklädd kvinna med tända ljus, och efter henne en till med ett litet dukat bord. Och lussekatten? Ordet lussekatt finns först belagt i Handelstidningen 1898, samma tidning som Rydberg skrev i. I Västsverige kallades bullarna förr dövelskatter.",
+   "story_en": "This is the cathedral, Gustavi domkyrka. The church you see is the fourth on this spot and was consecrated in 1815. The one before it burned down on 20 December 1802, just days before Christmas, along with 179 homes. Here in western Sweden, Lucia has deep roots. The oldest known description of something like a Lucia comes from Västergötland in 1764. A priest was woken by singing, and in walked a woman in white with lit candles, followed by another carrying a little laid table. And the saffron buns, the lussekatter? The word lussekatt first appears in print in Handelstidningen in 1898, the very paper Rydberg wrote for. In western Sweden the buns used to be called dövelskatter, devil's cats.",
+   "src": [
+    "Göteborgs domkyrka",
+    "Lucia",
+    "Lussekatt"
+   ],
+   "kids": {
+    "t": "Lucia bär ljus i håret. Om du fick gå i luciatåg, ville du vara lucia, tärna, stjärngosse eller tomte?",
+    "t_en": "Lucia wears candles in her hair. If you were in a Lucia procession, would you be Lucia, a handmaiden, a star boy or a tomte?"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Klockorna minns branden",
+     "t": "Klockorna som göts 1815 till den nya kyrkan bär inskriptioner om att Gustavi domkyrka brann den 20 december 1802. Den största klockan i tornet är däremot från 1925. Den väger 5 280 kilo och är Sveriges tredje största kyrkklocka.",
+     "src": "Göteborgs domkyrka",
+     "h_en": "The bells remember the fire",
+     "t_en": "The bells cast in 1815 for the new church carry inscriptions recalling that Gustavi cathedral burned on 20 December 1802. The biggest bell in the tower, though, dates from 1925. It weighs 5,280 kilos and is the third largest church bell in Sweden."
+    },
+    {
+     "k": "Visste du?",
+     "h": "Lucia blev stor kring 1900",
+     "t": "Luciafirandet var länge vanligast runt Vänern, i Bohuslän, Västergötland, Dalsland och Värmland. Vid mitten av 1800-talet spred det sig mer i de västsvenska landskapen, bland annat till Göteborg, och omkring sekelskiftet 1900 blev det en gemensam tradition i hela Sverige.",
+     "src": "Lucia",
+     "h_en": "Lucia went national around 1900",
+     "t_en": "For a long time Lucia was celebrated mostly around Lake Vänern, in Bohuslän, Västergötland, Dalsland and Värmland. By the mid-1800s it was spreading across western Sweden, Gothenburg included, and around 1900 it became a tradition shared by the whole country."
+    }
+   ],
+   "quiz": {
+    "q": "När brann den förra domkyrkan?",
+    "a": [
+     "På midsommar",
+     "Några dagar före jul",
+     "På påskafton"
+    ],
+    "c": 1,
+    "q_en": "When did the previous cathedral burn down?",
+    "a_en": [
+     "At Midsummer",
+     "A few days before Christmas",
+     "On Easter Eve"
+    ],
+    "how": "story"
+   }
+  },
+  {
+   "name": "Stora Saluhallen",
+   "lat": 57.7033,
+   "lon": 11.9679,
+   "story": "Välkommen till Kungstorget och Stora Saluhallen. Hit flyttade torghandeln från Gustaf Adolfs torg 1848, och saluhallen byggdes 1888 och 1889. Initiativet kom från ingen mindre än S. A. Hedlund, redaktören på Handelstidningen. Från början fanns här 89 salustånd. Inför jul brukar många komma hit och handla till julbordet. Men visste du att mycket av det vi tycker är urgammal julmat är ganska nytt? Julskinka, prinskorv och gravlax blev inte vanliga förrän under 1900-talet, och köttbullarna kom inte på julbordet förrän på 1970-talet. Dopp i grytan, julkorv och lutfisk hör däremot till de riktigt gamla rätterna.",
+   "story_en": "Welcome to Kungstorget and the Great Market Hall. Market trading moved here from Gustaf Adolfs torg in 1848, and the hall itself was built in 1888 and 1889. The idea came from none other than S. A. Hedlund, the Handelstidningen editor. At first there were 89 stalls. Before Christmas lots of people come here to shop for the julbord, the Swedish Christmas buffet. But did you know that much of what feels like ancient Christmas food is fairly new? Christmas ham, prinskorv sausages and gravlax only became common in the 1900s, and meatballs didn't reach the Christmas table until the 1970s. Dipping bread in the ham broth, Christmas sausage and lutfisk, on the other hand, really are old.",
+   "src": [
+    "Saluhallen, Göteborg",
+    "Julbord"
+   ],
+   "kids": {
+    "t": "Vad vill du helst ha på julbordet? Köttbullar, prinskorv eller kanske bara godis? Köttbullarna är faktiskt nyast av dem alla.",
+    "t_en": "What would you most like on the Christmas table? Meatballs, little sausages, or maybe just sweets? The meatballs are actually the newest of them all."
+   },
+   "more": [
+    {
+     "k": "Mat och fika",
+     "h": "Ett julbord var först ett dukat bord",
+     "t": "Ordet julbord finns i svenskan sedan början av 1800-talet. Då menade man ett festligt dukat bord, med till exempel grenljus och skådebröd, som ofta fick stå kvar uppdukat under hela julen. Först senare blev julbord ett slags smörgåsbord med julmat.",
+     "src": "Julbord",
+     "h_en": "A julbord was once just a laid table",
+     "t_en": "The word julbord has been in Swedish since the early 1800s. Back then it meant a festive table, laid with candelabras and decorative bread, that often stayed set up for the whole of Christmas. Only later did it come to mean a buffet of Christmas food."
+    }
+   ],
+   "quiz": {
+    "q": "Vilken julmat kom sist till julbordet?",
+    "a": [
+     "Lutfisk",
+     "Dopp i grytan",
+     "Köttbullar"
+    ],
+    "c": 2,
+    "q_en": "Which Christmas dish was the last to reach the table?",
+    "a_en": [
+     "Lutfisk",
+     "Dipping bread in broth",
+     "Meatballs"
+    ],
+    "how": "story"
+   }
+  },
+  {
+   "name": "Kungsportsplatsen och julskyltningen",
+   "lat": 57.70432,
+   "lon": 11.9699,
+   "story": "Här vid Kungsportsplatsen låg Kungsporten, stadens port mot söder, tills den revs på 1830-talet. Ryttaren mitt på platsen är kung Karl IX, men göteborgarna kallar statyn Kopparmärra. Titta längs Östra Hamngatan mot NK. Varuhuset växte ur Ferd. Lundquist & Co, som grundades 1864, och blev NK 1971. Att klä skyltfönstren inför julhandeln, julskyltning, har en lång historia i Sverige. Ordet skyltsöndag är belagt redan 1895. Förr skyltade man de två söndagarna före julafton, sedan främst på första advent, och numera oftast sista helgen i november. Ta en titt i fönstren längs gatan och se vad årets julskyltning bjuder på.",
+   "story_en": "Here stood the King's Gate, the city's southern gate, until it was pulled down in the 1830s. The rider in the middle is King Charles IX, but locals call the statue Kopparmärra, the Copper Mare. Look along Östra Hamngatan towards NK. The department store grew out of Ferd. Lundquist & Co, founded in 1864, and became NK in 1971. Dressing shop windows for Christmas, julskyltning, has a long history in Sweden. The word skyltsöndag, display Sunday, is recorded as early as 1895. Shops used to unveil their windows on the two Sundays before Christmas Eve, then mostly on the first Sunday of Advent, and now usually on the last weekend of November. Take a look in the windows along the street!",
+   "src": [
+    "Kungsportsplatsen",
+    "NK",
+    "Julskyltning"
+   ],
+   "kids": {
+    "t": "Göteborgarna kallar hästen Kopparmärra. Kan du hitta något i ett skyltfönster som har med jul att göra? En tomte, en gran eller kanske en pepparkaka?",
+    "t_en": "People here call the horse the Copper Mare. Can you spot something Christmassy in a shop window? A tomte, a tree or maybe a gingerbread biscuit?"
+   },
+   "more": [
+    {
+     "k": "Visste du?",
+     "h": "Julskyltning för barnen",
+     "t": "NK i Stockholm har julskyltat i sina fönster ända sedan varuhuset öppnade 1915. Skyltningen ska roa alla åldrar, men framför allt barnen, och varje år har den ett eget tema som hålls hemligt ända tills fönstren avtäcks.",
+     "src": "NK",
+     "h_en": "Window displays for children",
+     "t_en": "NK in Stockholm has dressed its windows for Christmas ever since the store opened in 1915. The displays are meant to delight all ages, but above all children, and each year has its own theme, kept secret until the windows are unveiled."
+    }
+   ],
+   "quiz": {
+    "q": "Vad kallar göteborgarna ryttarstatyn?",
+    "a": [
+     "Kopparmärra",
+     "Järnhästen",
+     "Guldgrisen"
+    ],
+    "c": 0,
+    "q_en": "What do locals call the equestrian statue?",
+    "a_en": [
+     "The Copper Mare",
+     "The Iron Horse",
+     "The Golden Pig"
+    ],
+    "how": "story"
+   }
+  },
+  {
+   "name": "Avenyn och Valandhuset",
+   "lat": 57.70035,
+   "lon": 11.9747,
+   "story": "Nu står vi mitt på Avenyn, Göteborgs paradgata. Den fick namnet Kungsportsavenyen redan 1867, men många tyckte att ordet aveny lät utländskt. 1882 beslöt man att byta till Kungsportsgatan, men husägarna längs gatan protesterade, bland annat för att de inte ville betala för nya adresser, och beslutet togs tillbaka. Huset på hörnet av Vasagatan är Valandhuset, invigt 1886. Hit flyttade samma år stadens konstskola, den som Jenny Nyström hade gått i. En av hennes lärare där, Fredrik Wohlfart, var känd för sina målningar av tomtenissar, och han inspirerade henne att börja måla tomtar. Senare blev Carl Larsson föreståndare för skolan här.",
+   "story_en": "We're halfway up Avenyn, Gothenburg's grand boulevard. It was named Kungsportsavenyen in 1867, but many thought 'avenue' sounded too foreign. In 1882 the city decided to rename it Kungsportsgatan, but the property owners along it protested, partly because they didn't want to pay for new addresses, and the decision was reversed. The building on the corner of Vasagatan is Valandhuset, opened in 1886. That same year the city's art school moved in here, the very school Jenny Nyström had attended. One of her teachers there, Fredrik Wohlfart, was known for his paintings of little Christmas elves, and he inspired her to start painting tomtar. Later on, Carl Larsson ran the school here.",
+   "src": [
+    "Kungsportsavenyen",
+    "Valandhuset",
+    "Konsthögskolan Valand",
+    "Jenny Nyström",
+    "Jultomten"
+   ],
+   "kids": {
+    "t": "Jenny Nyströms tomtar har hamnat på miljontals julkort. Hur skulle din tomte se ut? Lång eller kort, glad eller sur?",
+    "t_en": "Jenny Nyström's tomtar ended up on millions of Christmas cards. What would your tomte look like? Tall or short, cheerful or grumpy?"
+   },
+   "more": [
+    {
+     "k": "Mat och fika",
+     "h": "Glögg med tomtar på etiketten",
+     "t": "Ordet glögg kommer av det äldre glödg, av verbet glödga, värma upp. Uttrycket glödgat vin dök upp 1609. I slutet av 1800-talet började vinhandlare sälja färdigblandad glögg, och etiketterna pyntades med tomtenissar som kokade eller smakade på den rykande drycken.",
+     "src": "Glögg",
+     "h_en": "Mulled wine with elves on the label",
+     "t_en": "The word glögg comes from the older glödg, from the verb glödga, to heat up. The phrase 'glödgat vin', mulled wine, first appeared in 1609. In the late 1800s wine merchants began selling ready-mixed glögg, and the labels were decorated with little elves stirring or tasting the steaming drink."
+    }
+   ],
+   "quiz": {
+    "q": "Vad ville man döpa om Avenyn till 1882?",
+    "a": [
+     "Tomtegatan",
+     "Kungsportsgatan",
+     "Julgatan"
+    ],
+    "c": 1,
+    "q_en": "What did the city want to rename Avenyn in 1882?",
+    "a_en": [
+     "Tomte Street",
+     "Kungsportsgatan",
+     "Christmas Street"
+    ],
+    "how": "story"
+   }
+  },
+  {
+   "name": "Liseberg",
+   "lat": 57.69655,
+   "lon": 11.9877,
+   "story": "Framme vid Liseberg! Namnet kommer från 1750-talet, när köpmannen Johan Anders Lamberg döpte om området till Lisas berg, efter sin fru Elisabeth som han kallade Lisa. Nöjesparken invigdes 1923. Kring millennieskiftet fick Jul på Liseberg premiär. Det var tänkt som en engångsgrej, men det blev en sådan succé att det kommit tillbaka varje jul sedan dess, och i dag räknas det till Sveriges största julmarknader, med bodar och ljus. Jul på Liseberg brukar pågå från mitten av november fram till nyår, men kolla aktuella tider och biljetter innan du går in. Tack för att du följde med på julvandringen, och god jul!",
+   "story_en": "We've made it to Liseberg! The name goes back to the 1750s, when the merchant Johan Anders Lamberg renamed this area Lisa's Hill, after his wife Elisabeth, whom he called Lisa. The amusement park opened in 1923. Around the turn of the millennium, Christmas at Liseberg had its premiere. It was meant as a one-off, but it was such a hit that it has come back every Christmas since, and today it ranks among Sweden's biggest Christmas markets, full of stalls and lights. It usually runs from mid-November to New Year, but do check current opening times and tickets before you go in. Thanks for joining the Christmas walk, and merry Christmas!",
+   "src": [
+    "Liseberg",
+    "Julmarknad"
+   ],
+   "kids": {
+    "t": "Liseberg heter egentligen Lisas berg, efter en fru som hette Lisa. Om en park fick ditt namn, vad skulle den heta?",
+    "t_en": "Liseberg really means Lisa's Hill, after a woman called Lisa. If a park were named after you, what would it be called?"
+   },
+   "more": [
+    {
+     "k": "Film, musik och kända personer",
+     "h": "En julkalender på Liseberg",
+     "t": "1998 års julkalender i tv, När karusellerna sover, skrevs av Hasse Alfredson och spelades in på Liseberg om vintern.",
+     "src": "Liseberg",
+     "h_en": "A Christmas TV series at Liseberg",
+     "t_en": "The 1998 Swedish TV advent calendar series, När karusellerna sover (When the Carousels Sleep), was written by Hasse Alfredson and filmed at Liseberg in winter."
+    },
+    {
+     "k": "Mat och fika",
+     "h": "Blir man snäll av pepparkakor?",
+     "t": "Enligt en gammal myt blir man snäll av att äta pepparkakor. Ingen vet riktigt hur myten uppstod, men det sägs att unionskungen Hans fick pepparkakor ordinerade av sin läkare mot sitt dåliga humör.",
+     "src": "Pepparkaka",
+     "h_en": "Do gingerbread biscuits make you nice?",
+     "t_en": "An old Swedish myth says that eating gingerbread biscuits makes you kind. Nobody quite knows where it came from, but King Hans of the Nordic union is said to have been prescribed gingerbread by his doctor for his bad temper."
+    }
+   ],
+   "quiz": {
+    "q": "Vem fick Liseberg sitt namn efter?",
+    "a": [
+     "En drottning",
+     "En kanin",
+     "En fru som kallades Lisa"
+    ],
+    "c": 2,
+    "q_en": "Who was Liseberg named after?",
+    "a_en": [
+     "A queen",
+     "A rabbit",
+     "A woman called Lisa"
+    ],
+    "how": "story"
+   }
+  }
+ ]
+}

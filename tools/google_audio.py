@@ -11,6 +11,7 @@ Gratiskvoten för Chirp 3 HD är 1 miljon tecken per månad. --dry-run räknar b
 """
 import base64, hashlib, json, os, re, subprocess, sys, tempfile, time, urllib.error, urllib.request, wave
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from walk_turns import NAV, save_nav  # vägbeskrivningens allmänna klipp ("Du verkar ha gått av vägen.")
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -81,6 +82,9 @@ def main():
         for L in t.get("looks", []):
             if kids(L): jobs.setdefault(key(kids(L)), kids(L))
             if own(t) and L.get("text"): jobs.setdefault(key(pre(t) + L["text"]), pre(t) + L["text"])
+        for T in t.get("turns", []):  # promenadernas svängar (walk_turns.py), utan prefix
+            if own(t) and T.get("text"): jobs.setdefault(key(T["text"]), T["text"])
+    for v in NAV.values(): jobs.setdefault(key(v["sv"]), v["sv"])
     missing = [(k, v) for k, v in jobs.items() if not os.path.exists(os.path.join(ADIR, k + ".mp3"))]
     chars = sum(len(v) for _, v in missing)
     too_long = [k for k, v in missing if len(v.encode()) > 4900]
@@ -125,8 +129,11 @@ def main():
                 if have(k):
                     L["audio"] = path(k)
                     if k in cat: L["dur"] = cat[k]
+        for T in t.get("turns", []):
+            if own(t) and T.get("text") and have(key(T["text"])): T["audio"] = path(key(T["text"]))
         if own(t): t["tts"] = "Google"
         json.dump(t, open(os.path.join(TOURS, f), "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
+    save_nav("sv", lambda s: path(key(s)) if have(key(s)) else None)
     # städa bort klipp som inte används längre (bara när allt gick bra)
     removed = 0
     if not failed:

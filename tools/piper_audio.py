@@ -11,6 +11,7 @@ fälten audio_en/dur_en sätts, även för turer med inläst svensk röst. Barnv
 in på svenska.
 """
 import hashlib, json, multiprocessing as mp, os, re, subprocess, sys, tempfile, wave
+from walk_turns import NAV, save_nav  # vägbeskrivningens allmänna klipp ("Du verkar ha gått av vägen.")
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -59,6 +60,7 @@ def main():
     own = lambda t: LANG != "sv" or not t.get("guide")
     story = lambda st: st.get("story" + SFX)
     look = lambda L: L.get("text" + SFX)
+    turn = lambda T: T.get("text" + SFX)  # promenadernas svängar (walk_turns.py), utan prefix
     # barnversion: texten plus ett "spana"-uppdrag (gissa-frågor läses inte upp)
     spana = lambda q: q if q and not re.match(r"\s*(gissa|guess)\b", q, re.I) else ""
     kids = lambda st: (st["kids"]["t"] + " " + spana(st["kids"].get("q", ""))).strip() if LANG == "sv" and st.get("kids") else None
@@ -72,6 +74,10 @@ def main():
         if own(t):
             for L in t.get("looks", []):
                 if look(L): jobs.setdefault(key(pre(t) + look(L)), pre(t) + look(L))
+            for T in t.get("turns", []):
+                if turn(T): jobs.setdefault(key(turn(T)), turn(T))
+    for v in NAV.values():
+        if v.get(LANG): jobs.setdefault(key(v[LANG]), v[LANG])
     missing = [(k, v) for k, v in jobs.items() if not os.path.exists(os.path.join(ADIR, k + ".mp3"))]
     print(f"{len(jobs)} unika texter, {len(missing)} att spela in med {WORKERS} processer", flush=True)
     durs = {}
@@ -97,8 +103,11 @@ def main():
                 if look(L):
                     k = key(pre(t) + look(L)); L["audio" + SFX] = f"audio/{SUB}/{k}.mp3"
                     if k in cat: L["dur" + SFX] = cat[k]
+            for T in t.get("turns", []):
+                if turn(T): T["audio" + SFX] = f"audio/{SUB}/{key(turn(T))}.mp3"
             if LANG == "sv": t["tts"] = "Piper"
         json.dump(t, open(os.path.join(TOURS, f), "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
+    if LANG in ("sv", "en"): save_nav(LANG, lambda s: f"audio/{SUB}/{key(s)}.mp3")
     # städa bort klipp som inte används längre
     used = set(jobs)
     removed = 0

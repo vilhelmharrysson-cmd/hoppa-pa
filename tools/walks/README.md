@@ -33,3 +33,38 @@ En fil per promenad: `tools/walks/<id>.json`. `tools/walk_build.py` gör om dem 
   ]
 }
 ```
+
+## Vägbeskrivning sväng för sväng
+
+`tools/walk_turns.py` (körs efter `walk_practical.py` och `rounds_build.py`) lägger svängarna i varje tur med
+`mode: "walk"`, både promenaderna och rundornas minipromenader (`round-*`). OSRM:s råa svar sparas i
+`tools/walks/turns_cache.json` (nyckel `<id>|<hash av punkterna>`, och `_incline` = OSM-trappornas incline-tagg).
+
+```json
+"turns_v": 1,
+"turns": [
+  {"m": 994,                      // meter längs turens "route" där manövern görs (appen mäter själv hur långt man gått)
+   "lat": 57.698385, "lon": 11.958409,  // punkten på "route"
+   "type": "left",                // left right slight_left slight_right sharp_left sharp_right straight uturn
+                                  // stairs_up stairs_down stairs arrive
+   "turn": "left",                // bara på stairs_*: svängen precis före trappan ("Sväng vänster och ta trappan upp.")
+   "name": "Haga Nygata",         // gatans namn eller ""
+   "bearing_in": 272, "bearing_out": 184,   // kompassriktning in mot och ut från manövern
+   "text": "Sväng vänster in på Haga Nygata.", "text_en": "Turn left onto Haga Nygata.",  // utan avstånd
+   "near": "Vänster · Haga Nygata", "near_en": "Left · Haga Nygata",                     // kort, för en banner
+   "audio": "audio/google/….mp3", "audio_en": "audio/piper-en/….mp3"}                    // när klippet finns
+]
+```
+
+Listan är sorterad efter `m` och slutar alltid med `arrive` vid vägens slut. Avståndet ("Om 30 meter: …") lägger
+appen till själv. Trappor kommer från `practical.steps`; upp/ner bara när OSM-taggen `incline` finns och säger
+samma sak för hela trappan, annars `stairs`. Rundornas minipromenader har inga trappor (de saknar `practical`).
+
+Allmänna klipp för vägbeskrivningen finns i `public/data/nav_audio.json` (skrivs av `google_audio.py` och
+`piper_audio.py`):
+
+```json
+{"offroute": {"text": "Du verkar ha gått av vägen.", "text_en": "You seem to have left the route.",
+              "sv": "audio/google/….mp3", "en": "audio/piper-en/….mp3"},
+ "back":     {"text": "Nu är du på rätt väg igen.", "text_en": "You're back on the route.", "sv": "…", "en": "…"}}
+```

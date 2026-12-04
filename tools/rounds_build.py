@@ -76,6 +76,37 @@ def stop_ll(city, name, tours):
             if s["name"] == name: return (s["lat"], s["lon"])
     return None
 
+# omslagsbild per runda: en plats (stoppnamn) längs rundan. Saknas den väljs första bilden från rundans egna
+# utflyktsmål som ingen annan runda i staden redan har.
+COVER = {
+    "gbg-varv": "Eriksbergskranen", "gbg-industri": "Krokslätts fabriker", "gbg-fastning": "Skansen Kronan",
+    "gbg-scen": "Ullevi", "gbg-forort": "Rymdtorget", "gbg-natur": "Botaniska trädgårdens entré",
+    "gbg-dag-klassiker": "Haga Nygata och Café Husaren", "gbg-dag-familj": "Sjöfartsmuseet Akvariet",
+    "gbg-dag-hisingen": "Keillers park", "gbg-dag-skargard": "Brännö brygga i Husvik",
+    "sthlm-arkitektur": "Stadshustornet", "sthlm-musik-film": "Gamla Filmstaden", "sthlm-kungligt": "Koppartälten",
+    "sthlm-dag-djurgarden-barn": "Gröna Lund", "sthlm-dag-malarstrand": "Skinnarviksberget",
+    "sthlm-dag-drottningholm": "wiki:Drottningholms slott",   # wiki: = huvudbilden i den svenska Wikipedia-artikeln
+}
+
+def pick_covers(rounds, minis, images=None):
+    used = {}
+    for r in rounds:
+        taken = used.setdefault(r["city"], set())
+        cand = list(minis.get(r["id"], []))
+        for s in r["steps"]:
+            t = load_tour(s["tour"]) if s.get("tour") else None
+            if t: cand += [(x["name"], x["images"][0]["src"]) for x in t["stops"] if x.get("images")]
+        want = COVER.get(r["id"])
+        if want and want.startswith("wiki:") and images is not None:
+            title = want[5:]
+            try: images_for([title], images)
+            except Exception as e: print("Omslag:", title, e)
+            cand = [(want, im["src"]) for im in images.get(title, [])[:1]] + cand
+        pick = next((src for n, src in cand if n == want and src not in taken), None) if want else None
+        pick = pick or next((src for n, src in cand if src not in taken), None)
+        if pick: r["img"] = pick; taken.add(pick)
+        else: r.pop("img", None)
+
 def main():
     rp = os.path.join(DATA, "rounds.json")
     rounds = json.load(open(rp, encoding="utf8"))
@@ -93,6 +124,7 @@ def main():
     old = [f for f in os.listdir(os.path.join(DATA, "tours")) if f.startswith("round-")]
     for f in old: os.remove(os.path.join(DATA, "tours", f))
     n_w = n_mini = 0
+    minis = {}
     for r in rounds:
         steps = r["steps"]
         used = [load_tour(s["tour"]) for s in steps if s.get("tour")]
@@ -151,7 +183,7 @@ def main():
                 for x in p.get("src", []):
                     for im in cache["images"].get(x, []):
                         if im["src"] not in {y["src"] for y in imgs}: imgs.append(im)
-                if imgs: st["images"] = imgs[:2]
+                if imgs: st["images"] = imgs[:2]; minis.setdefault(r["id"], []).append((p["name"], imgs[0]["src"]))
                 if p.get("src"): st["src"] = p["src"]
                 if p.get("more"): st["more"] = p["more"]
                 stops.append(st)
@@ -173,6 +205,7 @@ def main():
             s["wid"] = wid; s["pts"] = [p["name"] for p in pts]
             n_mini += 1
     for e in walks: e.pop("_ll", None)
+    pick_covers(rounds, minis, cache["images"])
     json.dump(cache, open(CACHE, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
     json.dump(index, open(ip, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
     json.dump(rounds, open(rp, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))

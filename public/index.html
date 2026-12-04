@@ -3565,7 +3565,8 @@ body.jul .walk-end h3 .ic{color:#b3262d}
       if(rf(r,"pitch")){ const pp=document.createElement("span"); pp.className="pitch"; pp.textContent=rf(r,"pitch"); b.append(pp); }
       b.append(m); b.addEventListener("click",()=>openRound(r)); fb.appendChild(b);
       const st0=r.steps.find(x=>x.tour && byId[x.tour]);
-      if(st0) fetchTour(st0.tour).then(t=>{
+      if(r.img) b.style.backgroundImage="url(\""+r.img.replace(/"/g,"%22")+"\")";
+      else if(st0) fetchTour(st0.tour).then(t=>{
         const i=Math.max(0,t.stops.findIndex(x=>x.name===st0.from));
         const s=[...t.stops.slice(i),...t.stops].find(x=>x.images&&x.images.length);
         if(s) b.style.backgroundImage="url(\""+s.images[0].src.replace(/"/g,"%22")+"\")";

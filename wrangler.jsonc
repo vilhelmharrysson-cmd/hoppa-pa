@@ -13,5 +13,8 @@
   },
   // Resenärernas tips/felrapporter och anonym statistik. Databasen skapas automatiskt vid första deploy.
   // Granskningssidan /admin.html kräver hemligheten ADMIN_KEY (Settings → Variables and Secrets).
-  "d1_databases": [{ "binding": "DB", "database_name": "hoppa-pa" }]
+  "d1_databases": [{ "binding": "DB", "database_name": "hoppa-pa" }],
+  // Bilder till inspelade promenader ("Spela in en promenad") lagras i R2-hinken hoppa-pa-bilder.
+  // Saknas hinken svarar bilduppladdningen 503 och appen skickar promenaden utan bilder (de ligger kvar i telefonen).
+  "r2_buckets": [{ "binding": "IMG", "bucket_name": "hoppa-pa-bilder" }]
 }

@@ -28,6 +28,15 @@ td,th{padding:6px 10px;border-bottom:1px solid var(--line);text-align:left;font-
 td.n{text-align:right;font-variant-numeric:tabular-nums}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
 .muted{color:var(--muted)}
+.walk-map{width:100%;height:auto;max-height:320px;background:var(--bg);border:1px solid var(--line);border-radius:10px;display:block;margin:8px 0}
+.walk-pt{border-top:1px solid var(--line);padding:8px 0}
+.walk-pt b{display:block}
+.walk-ph{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.walk-ph a{display:block}
+.walk-ph img{width:140px;height:105px;object-fit:cover;border-radius:8px;background:var(--line)}
+.usage{display:inline-block;min-width:160px;height:8px;border-radius:99px;background:var(--line);overflow:hidden;vertical-align:middle;margin-left:6px}
+.usage i{display:block;height:100%;background:var(--ok)}
+.st{display:inline-block;border-radius:6px;padding:0 6px;font-size:12px;font-weight:700;background:var(--line)}
 </style>
 </head>
 <body>
@@ -42,6 +51,15 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}
     <span class="muted" id="msg"></span>
   </div>
   <div id="items"></div>
+  <h2>Promenader från användare</h2>
+  <p class="muted">Inspelade med "Spela in en promenad". Inget visas i appen: godkänn, ladda ner som promenad-JSON och lägg in den i tools/walks/. Avvisade promenader får sina bilder raderade.</p>
+  <div class="bar">
+    <select id="wStatus" aria-label="Visa promenader"><option value="new">Nya</option><option value="approved">Godkända</option><option value="rejected">Avvisade</option></select>
+    <button id="wLoad" type="button">Hämta promenader</button>
+    <span class="muted" id="wMsg"></span>
+  </div>
+  <p class="muted" id="wUsage"></p>
+  <div id="walks"></div>
   <h2>Statistik, senaste 30 dagarna</h2>
   <div class="grid" id="stats"></div>
   <h2>Lyssning, senaste 30 dagarna</h2>
@@ -142,6 +160,87 @@ async function renderListen(rows){
     cuts.textContent=r.cuts.length ? r.cuts.slice(0,3).map(x=>stopTxt(x.i)+": "+x.n).join(" · ") : "–";
   }
 }
+// ---- Promenader från användare (lib/walks_ugc.mjs). All text från användare sätts med textContent. ----
+const W_ST={new:"ny",approved:"godkänd",rejected:"avvisad"};
+async function wapi(path,opt={}){
+  const k=$("key").value; try{ localStorage.setItem("hp_admin",k); }catch(e){}
+  const r=await fetch(path,{...opt,headers:{"x-admin-key":k,"content-type":"application/json",...(opt.headers||{})}});
+  if(!r.ok){ const j=await r.json().catch(()=>({})); throw new Error(j.error||r.status); }
+  return r;
+}
+const mk=(tag,cls,txt)=>{ const e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e; };
+function trackSvg(track,points){
+  const NS="http://www.w3.org/2000/svg", W=600,H=340,pad=22;
+  const s=document.createElementNS(NS,"svg"); s.setAttribute("viewBox","0 0 "+W+" "+H); s.setAttribute("class","walk-map"); s.setAttribute("role","img"); s.setAttribute("aria-label","Sträckan");
+  const all=track.concat(points.map(p=>[p.lat,p.lon])); if(!all.length) return s;
+  const kx=Math.cos(all[0][0]*Math.PI/180); let x0=1/0,x1=-1/0,y0=1/0,y1=-1/0;
+  all.forEach(([a,b])=>{ const x=b*kx,y=-a; x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y); });
+  const sc=Math.min((W-2*pad)/Math.max(x1-x0,1e-6),(H-2*pad)/Math.max(y1-y0,1e-6)), cx=(x0+x1)/2, cy=(y0+y1)/2;
+  const P=(a,b)=>[(W/2+(b*kx-cx)*sc).toFixed(1),(H/2+(-a-cy)*sc).toFixed(1)];
+  const add=(tag,at,txt)=>{ const e=document.createElementNS(NS,tag); for(const k in at) e.setAttribute(k,at[k]); if(txt!=null) e.textContent=txt; s.appendChild(e); return e; };
+  if(track.length>1) add("polyline",{points:track.map(p=>P(p[0],p[1]).join(",")).join(" "),fill:"none",stroke:"#e5484d","stroke-width":3,"stroke-linejoin":"round"});
+  if(track.length){ const [x,y]=P(track[0][0],track[0][1]); add("circle",{cx:x,cy:y,r:5,fill:"#1d7a46"}); }
+  points.forEach((p,i)=>{ const [x,y]=P(p.lat,p.lon); add("circle",{cx:x,cy:y,r:10,fill:"#0d2a33",stroke:"#fff","stroke-width":2}); add("text",{x,y:(+y+4).toFixed(1),"text-anchor":"middle","font-size":11,"font-weight":700,fill:"#fff"},String(i+1)); });
+  return s;
+}
+const gb=b=>(b/1024**3).toFixed(b<1024**3?3:2).replace(".",",");
+async function loadWalks(){
+  $("wMsg").textContent="Hämtar…"; const box=$("walks"); box.textContent="";
+  try{
+    const j=await (await wapi("/api/admin/walks?status="+$("wStatus").value)).json();
+    $("wMsg").textContent=j.counts.map(c=>(W_ST[c.status]||c.status)+": "+c.n).join(" · ")||"Inga promenader ännu";
+    const u=j.usage||{bytes:0,cap:8*1024**3}, pct=Math.min(100,u.bytes/u.cap*100);
+    $("wUsage").textContent="Bildlagring (R2): "+gb(u.bytes)+" GB av "+gb(u.cap)+" GB"+(j.storage?"":" · R2 är inte kopplat (IMG saknas), bilder kan inte tas emot");
+    const bar=mk("span","usage"); const fill=mk("i"); fill.style.width=pct.toFixed(1)+"%"; if(pct>90) fill.style.background="var(--no)"; bar.append(fill); $("wUsage").append(bar);
+    if(!j.items.length) box.append(mk("p","muted","Inga promenader här."));
+    for(const it of j.items) box.append(walkCard(it));
+  }catch(e){ $("wMsg").textContent="Fel: "+e.message; }
+}
+function walkCard(it){
+  const c=mk("div","card");
+  const m=mk("div","meta"); m.append(mk("span","kind","Promenad"), mk("span","st",W_ST[it.status]||it.status),
+    document.createTextNode(" "+[it.city, it.km+" km", it.npts+" platser", it.nphotos+" bilder ("+(it.got?it.got.split(",").length:0)+" mottagna)", new Date(it.created).toLocaleString("sv-SE")].join(" · ")));
+  const h=mk("h3",null,it.title); h.style.margin="6px 0 0";
+  const body=mk("div"); const more=mk("button",null,"Visa sträcka, texter och bilder"); more.type="button";
+  more.onclick=async()=>{ more.disabled=true; try{ const d=await (await wapi("/api/admin/walk?id="+encodeURIComponent(it.id))).json(); more.remove(); body.append(...walkDetail(d)); }catch(e){ more.disabled=false; alert(e.message); } };
+  body.append(more);
+  const bar=mk("div","bar"); bar.style.marginTop="10px";
+  const act=(label,fn,cls)=>{ const b=mk("button",cls,label); b.type="button"; b.onclick=async()=>{ b.disabled=true; try{ await fn(); }catch(e){ alert(e.message); } b.disabled=false; }; bar.append(b); };
+  const setSt=st=>async()=>{ if(st==="rejected" && !confirm("Avvisa? Promenadens bilder raderas ur R2 och går inte att få tillbaka.")) return;
+    await wapi("/api/admin/walk",{method:"POST",body:JSON.stringify({id:it.id,status:st})}); c.remove(); };
+  if(it.status!=="approved") act("Godkänn",setSt("approved"),"ok");
+  if(it.status!=="rejected") act("Avvisa",setSt("rejected"),"no");
+  if(it.status!=="new") act("Tillbaka till nya",setSt("new"));
+  act("Ladda ner som promenad-JSON",async()=>{
+    const r=await wapi("/api/admin/walk/export?id="+encodeURIComponent(it.id)); const blob=await r.blob();
+    const name=((r.headers.get("content-disposition")||"").match(/filename="([^"]+)"/)||[])[1]||it.id+".json";
+    const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=name; document.body.append(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+  });
+  act("Radera",async()=>{ if(!confirm("Radera promenaden och alla dess bilder för gott?")) return;
+    await wapi("/api/admin/walk?id="+encodeURIComponent(it.id),{method:"DELETE"}); c.remove(); loadWalks(); },"no");
+  c.append(m,h,body,bar); return c;
+}
+function walkDetail(d){
+  const out=[];
+  if(d.desc) out.push(mk("div","text",d.desc));
+  const who=[d.credit?"Berättat av: "+d.credit:"", d.email?"E-post: "+d.email:"", "Språk: "+d.lang, d.secs?"Tid: "+Math.round(d.secs/60)+" min":""].filter(Boolean).join(" · ");
+  out.push(mk("div","meta",who));
+  out.push(trackSvg(d.track||[],d.points||[]));
+  const got=new Set(d.got||[]), key=encodeURIComponent($("key").value);
+  (d.points||[]).forEach((p,i)=>{
+    const e=mk("div","walk-pt"); e.append(mk("b",null,(i+1)+". "+p.name)); if(p.text) e.append(mk("div","text",p.text));
+    e.append(mk("div","meta",p.lat+", "+p.lon+(p.photos?" · "+p.photos+" bilder":"")));
+    if(p.photos){ const ph=mk("div","walk-ph");
+      for(let n=0;n<p.photos;n++){ if(!got.has(i+"-"+n)){ ph.append(mk("span","muted","(bild "+(n+1)+" inte mottagen)")); continue; }
+        const url="/api/walk/photo?id="+encodeURIComponent(d.id)+"&p="+i+"&n="+n+"&key="+key;
+        const a=document.createElement("a"); a.href=url; a.target="_blank"; a.rel="noopener"; const im=document.createElement("img"); im.src=url; im.alt="Bild "+(n+1)+" vid "+p.name; im.loading="lazy"; a.append(im); ph.append(a); }
+      e.append(ph); }
+    out.push(e);
+  });
+  return out;
+}
+$("wLoad").onclick=loadWalks; $("wStatus").onchange=loadWalks;
+if($("key").value) loadWalks();
 $("load").onclick=load; $("status").onchange=load;
 if($("key").value) load();
 </script>

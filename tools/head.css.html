@@ -556,4 +556,109 @@ button.sd-row{cursor:pointer;align-items:center}
 .stamp-share{display:flex;justify-content:flex-end;margin:-4px 0 14px}
 .pc-img{display:block;width:100%;height:auto;aspect-ratio:1080/1350;max-height:62vh;object-fit:contain;border-radius:14px;margin:4px 0 14px;background:var(--faint)}
 .pc-offer .btn .ic{margin-right:0}
+
+/* ---------- Spela in en promenad ---------- */
+body:not([data-view="rec"]) #recView{display:none}
+body[data-view="rec"] #home,body[data-view="rec"] #tourView{display:none}
+.vh{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip:rect(0 0 0 0);pointer-events:none}
+.linkbtn{border:0;background:none;padding:6px 0;color:var(--muted);font-size:13.5px;text-decoration:underline;align-self:flex-start}
+.rec-card{display:flex;align-items:center;gap:14px;width:100%;border:0;border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow);padding:14px 16px;text-align:left;color:var(--ink)}
+.rec-card:hover{outline:2px solid var(--accent)}
+.rec-ico{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--accent);color:var(--accent-ink)}
+.rec-ico .ic{margin:0;width:24px;height:24px}
+.rec-card-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.rec-card-t b{font-size:15.5px}
+.rec-card-t small{color:var(--muted);font-size:13px}
+.rec-card.pending .rec-ico{background:var(--sea);color:#fff}
+.rec-go{font-size:26px;line-height:1;color:var(--muted)}
+.rec-view{min-height:100dvh;display:flex;flex-direction:column;background:var(--bg);overflow-x:clip}
+.rec-top{display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));background:var(--surface);box-shadow:var(--shadow);position:sticky;top:0;z-index:5}
+.rec-title{flex:1;min-width:0;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#recState:empty{display:none}
+#recState.on{background:var(--danger);color:#fff}
+#recState.on::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#fff;margin-right:6px;vertical-align:1px;animation:recBlink 1.4s infinite}
+@keyframes recBlink{50%{opacity:.25}}
+.rec-record{flex:1;display:flex;flex-direction:column;min-height:0;height:calc(100dvh - 60px - env(safe-area-inset-top,0px))}
+.rec-map,.rec-rmap{position:relative;background:var(--faint);overflow:hidden}
+.rec-map{flex:1;min-height:170px}
+.rec-rmap{height:min(46vh,320px)}
+.rec-gl{position:absolute;inset:0}
+.rec-svg{position:absolute;inset:0;width:100%;height:100%}
+.rec-follow{bottom:12px}
+.rec-panel{background:var(--surface);box-shadow:var(--shadow-up);border-radius:var(--radius) var(--radius) 0 0;margin-top:-14px;position:relative;z-index:2;
+  padding:14px max(16px,env(safe-area-inset-right,0px)) calc(14px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:10px}
+.rec-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center}
+.rec-stats b{display:block;font-size:22px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.rec-stats small{color:var(--muted);font-size:12px;font-weight:600}
+.rec-gps{margin:0;font-size:13px;color:var(--muted);text-align:center;min-height:1.2em}
+.rec-gps.warn{color:var(--danger)}
+.rec-gps:empty{display:none}
+.rec-pts{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
+.rec-pts:empty{display:none}
+.rec-chip{flex:none;display:inline-flex;align-items:center;gap:6px;border:0;background:var(--faint);color:var(--ink);border-radius:999px;padding:6px 12px 6px 6px;font-weight:600;font-size:13px;max-width:180px}
+.rec-chip span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rec-n{flex:none;display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:50%;background:var(--brand);color:var(--bg);font-size:12px;font-weight:800}
+.rec-intro p,.rec-paused p{margin:0 0 6px;font-size:14.5px}
+.rec-paused{display:flex;flex-direction:column;align-items:center;text-align:center}
+.rec-paused .linkbtn{align-self:center}
+.rec-ctrl{display:flex;flex-direction:column;gap:10px}
+.rec-big{width:100%;min-height:64px;border:0;border-radius:20px;font-size:19px;font-weight:800;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:var(--shadow)}
+.rec-big .ic{margin:0;width:26px;height:26px}
+.rec-big.go{background:var(--danger);color:#fff}
+.rec-big.mark{background:var(--accent);color:var(--accent-ink);min-height:76px;font-size:21px}
+.rec-big[disabled]{opacity:.5}
+.rec-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rec-mid{min-height:52px;border:0;border-radius:16px;background:var(--faint);color:var(--ink);font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:center;gap:8px}
+.rec-mid .ic{margin:0;width:20px;height:20px}
+.rec-review{flex:1}
+.rec-form{max-width:640px;width:100%;margin:0 auto;padding:18px max(16px,env(safe-area-inset-right,0px)) calc(40px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:14px}
+.rec-form h2{font-size:21px}
+.rec-form #recSum{margin:-8px 0 0}
+.rec-form input,.rec-form textarea,.rec-pt input,.rec-pt textarea{font:inherit;font-size:16px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:inherit;width:100%}
+.rec-form select{font-size:16px;width:100%}
+.rec-form .field small{font-size:12.5px}
+.rec-form .btn{align-self:flex-start}
+.rec-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.rec-list li{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border-radius:14px;box-shadow:var(--shadow);padding:10px 12px}
+.rec-list .rec-n{margin-top:2px}
+.rec-li-t{flex:1;min-width:0}
+.rec-li-t b{display:block;overflow-wrap:anywhere}
+.rec-li-t p{margin:2px 0 0;color:var(--muted);font-size:13.5px;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.rec-li-ph{display:flex;gap:4px;margin-top:6px}
+.rec-li-ph img{width:48px;height:48px;object-fit:cover;border-radius:8px}
+.rec-list .btn{flex:none;padding:7px 12px;font-size:13px}
+.rec-send{display:flex;flex-direction:column;gap:10px}
+.rec-submit{min-height:54px;font-size:17px;justify-content:center;width:100%}
+.rec-form .rec-submit{align-self:stretch}
+.rec-prog{height:8px;border-radius:999px;background:var(--faint);overflow:hidden}
+.rec-prog i{display:block;height:100%;width:0;background:var(--sea);transition:width .3s}
+.rec-msg{margin:0;font-size:14px;font-weight:600}
+.rec-msg:empty{display:none}
+.rec-msg.err{color:var(--danger)}
+.rec-done{flex:1;max-width:560px;width:100%;margin:0 auto;padding:40px 16px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px}
+.rec-done h2{font-size:24px}
+.rec-done p{margin:0}
+.rec-done .rec-prog{width:100%}
+.rec-done .linkbtn{align-self:center}
+.rec-done-ico{display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:var(--ok);color:#fff}
+.rec-done-ico .ic{margin:0;width:38px;height:38px}
+.rec-pt{gap:14px}
+.rec-pt .rp-lbl{font-size:13px;font-weight:600;color:var(--muted)}
+.rp-mic{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.rp-mic small{flex:1;min-width:0;font-style:italic}
+#rpMic[aria-pressed="true"]{background:var(--danger);color:#fff}
+#rpMic[aria-pressed="true"] .ic{animation:recBlink 1.4s infinite}
+.rp-thumbs{display:flex;gap:8px;flex-wrap:wrap}
+.rp-thumbs:empty{display:none}
+.rp-th{position:relative;width:84px;height:84px;border-radius:12px;overflow:hidden;background:var(--faint)}
+.rp-th img{width:100%;height:100%;object-fit:cover;display:block}
+.rp-th button{position:absolute;top:4px;right:4px;width:28px;height:28px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;display:grid;place-items:center;padding:0}
+.rp-th button .ic{margin:0;width:16px;height:16px}
+.rp-add{display:flex;gap:8px;flex-wrap:wrap}
+.rp-add .btn{position:relative;cursor:pointer}
+.rp-add .btn:focus-within{outline:3px solid var(--accent);outline-offset:2px}
+.rp-actions{justify-content:space-between}
+.rp-del{color:var(--danger)}
+#recToast{bottom:calc(env(safe-area-inset-bottom,0px) + 24px)}
+.gl-me{width:18px;height:18px;border-radius:50%;background:#2a7de1;border:3px solid #fff;box-shadow:0 0 0 6px rgba(42,125,225,.25)}
 </style>

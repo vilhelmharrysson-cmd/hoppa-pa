@@ -21,6 +21,7 @@ UA = {"User-Agent": "hoppa-pa-promenader/1.0 (open source travel guide prototype
 SPEED_KMH = 4.2            # promenadtakt inklusive små stopp
 COLOR = ["#2f6b4f", "#ffffff"]
 GHOST_COLOR = ["#3b2f5c", "#ffffff"]
+JUL_COLOR = ["#b3262d", "#ffffff"]
 
 def slug(s):
     import unicodedata
@@ -129,11 +130,11 @@ def build(w, cache):
         imgs = [im for t_ in L.get("src", []) for im in cache["images"].get(t_, [])]
         if imgs: x["images"] = imgs[:1]
         looks.append(x)
-    color = GHOST_COLOR if w.get("ghost") else COLOR
+    color = JUL_COLOR if w.get("season") == "jul" else GHOST_COLOR if w.get("ghost") else COLOR
     # start och mål: en hållplats om promenaden börjar vid en, annars första och sista punkten
     start = w.get("start", {}).get("stop") or w.get("start", {}).get("name") or pts[0]["name"]
     end = w.get("end", {}).get("stop") or w.get("end", {}).get("name") or pts[-1]["name"]
-    t = {"id": w["id"], "group": w["id"], "city": w["city"], "mode": "walk", "line": "", "badge": "👻" if w.get("ghost") else "🚶",
+    t = {"id": w["id"], "group": w["id"], "city": w["city"], "mode": "walk", "line": "", "badge": "🎄" if w.get("season") == "jul" else "👻" if w.get("ghost") else "🚶", "season": w.get("season", ""),
          "label": w["title"], "title": w["title"], "title_en": w.get("title_en", w["title"]),
          "teaser": w.get("teaser", ""), "teaser_en": w.get("teaser_en", ""),
          "pitch": w.get("pitch", w.get("teaser", "")), "pitch_en": w.get("pitch_en", w.get("teaser_en", "")),
@@ -166,7 +167,7 @@ def main():
         img = next((s["images"][0]["src"] for s in t["stops"] if s.get("images")), "")
         index["tours"].append({k: t.get(k) for k in ("id", "group", "city", "mode", "line", "badge", "label", "title", "title_en", "teaser", "teaser_en", "pitch", "pitch_en",
                                                      "themes", "tones", "ghost", "kidsOk", "best_time", "best_time_en", "vehicleLong", "from", "to",
-                                                     "variant", "color", "tab", "guide", "operator", "km", "minutes", "startLines", "endLines", "access")}
+                                                     "variant", "color", "tab", "guide", "operator", "km", "minutes", "startLines", "endLines", "access", "season")}
                               | {"guided": len(t["stops"]), "img": img})
     json.dump(index, open(ip, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
     print("Promenader:", [(t["id"], len(t["stops"]), t["km"], t["minutes"]) for t in walks])

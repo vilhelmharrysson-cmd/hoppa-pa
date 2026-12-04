@@ -778,4 +778,14 @@ body.tabs #walkSec .rec-card{order:-1}
 .tabbar button.on{color:var(--ink)}
 .tabbar button.on .ic{background:var(--accent);color:var(--accent-ink)}
 @media (min-width:720px){.tabbar{left:50%;right:auto;transform:translateX(-50%);width:440px;bottom:14px;border:1px solid var(--line);border-radius:22px;padding:6px 8px}}
+/* jul */
+.snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:25}
+.snow[hidden]{display:none}
+.snow-btn{position:absolute;left:12px;top:12px;z-index:3;width:40px;height:40px;border-radius:999px;border:0;display:grid;place-items:center;background:var(--surface);color:var(--muted);box-shadow:var(--shadow)}
+.snow-btn[hidden]{display:none}
+.snow-btn.on{background:#b3262d;color:#fff}
+.fcard.wcard.jul{outline:2px solid #d4a53a;outline-offset:-2px}
+.fcard.wcard.jul::after{background:radial-gradient(circle at 12% 18%,rgba(255,255,255,.9) 0 1.5px,transparent 2.5px),radial-gradient(circle at 70% 10%,rgba(255,255,255,.8) 0 1.2px,transparent 2px),radial-gradient(circle at 40% 35%,rgba(255,255,255,.7) 0 1px,transparent 2px),radial-gradient(circle at 88% 42%,rgba(255,255,255,.8) 0 1.5px,transparent 2.5px),radial-gradient(circle at 22% 55%,rgba(255,255,255,.6) 0 1px,transparent 2px),linear-gradient(to top,rgba(90,10,14,.88),rgba(120,16,22,.25) 70%)}
+.fcard.wcard.jul .rkind{background:#b3262d;color:#fff}
+body.jul .walk-end h3 .ic{color:#b3262d}
 </style>

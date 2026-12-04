@@ -743,4 +743,39 @@ body[data-view="rec"] #home,body[data-view="rec"] #tourView{display:none}
 :root[data-theme="dark"] .re-li-warn,:root[data-theme="dark"] .re-out .ic{color:#f5b041}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .re-li-warn,:root:not([data-theme="light"]) .re-out .ic{color:#f5b041}}
 .gl-me{width:18px;height:18px;border-radius:50%;background:#2a7de1;border:3px solid #fff;box-shadow:0 0 0 6px rgba(42,125,225,.25)}
+/* test: startsida med flikar */
+.home-go,.me-sec{display:none}
+body.tabs .home-go{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:-8px}
+body.tabs .me-sec{display:flex}
+body.tabs[data-tab="home"] .home [data-tab]:not([data-tab~="home"]),
+body.tabs[data-tab="ride"] .home [data-tab]:not([data-tab~="ride"]),
+body.tabs[data-tab="walk"] .home [data-tab]:not([data-tab~="walk"]),
+body.tabs[data-tab="me"] .home [data-tab]:not([data-tab~="me"]){display:none!important}
+body.tabs .home{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+body.tabs[data-tab="walk"] .home .hero,body.tabs[data-tab="ride"] .home .hero{display:none}
+.go-card{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:20px;padding:16px;font:inherit;cursor:pointer;min-height:132px}
+.go-card .go-ic{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--accent);color:var(--accent-ink);margin-bottom:auto}
+.go-card .go-ic .ic{width:24px;height:24px}
+.go-card b{font-size:16.5px;line-height:1.25;margin-top:14px}
+.go-card small{color:var(--muted);font-size:13px;line-height:1.35}
+.go-card+.go-card .go-ic{background:var(--sea);color:#fff}
+.go-card:active{transform:scale(.98)}
+.me-list{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.me-row{display:grid;grid-template-columns:24px 1fr;grid-template-rows:auto auto;column-gap:14px;align-items:center;text-align:left;padding:13px 16px;border:0;border-top:1px solid var(--line);background:none;color:var(--ink);font:inherit;text-decoration:none;cursor:pointer}
+.me-row:first-child{border-top:0}
+.me-row .ic{grid-row:1/3;width:22px;height:22px;color:var(--muted)}
+.me-row span{font-weight:650;font-size:15.5px}
+.me-row small{color:var(--muted);font-size:13px}
+.me-row.me-old span{font-weight:500}
+body.tabs #walkFeat{grid-auto-flow:row;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));grid-auto-columns:auto;overflow:visible;scroll-snap-type:none}
+body.tabs #walkSec .sec-head{order:-3}
+body.tabs #walkSec #walkSub{order:-2}
+body.tabs #walkSec .rec-card{order:-1}
+.tabbar{position:fixed;z-index:40;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);background:color-mix(in srgb,var(--surface) 92%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px max(8px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px))}
+.tabbar[hidden],body:not([data-view="home"]) .tabbar{display:none}
+.tabbar button{display:flex;flex-direction:column;align-items:center;gap:3px;border:0;background:none;color:var(--muted);font:inherit;font-size:11.5px;font-weight:600;padding:6px 0 4px;cursor:pointer;min-height:52px}
+.tabbar button .ic{width:24px;height:24px;padding:2px 14px;box-sizing:content-box;border-radius:999px;transition:background .15s}
+.tabbar button.on{color:var(--ink)}
+.tabbar button.on .ic{background:var(--accent);color:var(--accent-ink)}
+@media (min-width:720px){.tabbar{left:50%;right:auto;transform:translateX(-50%);width:440px;bottom:14px;border:1px solid var(--line);border-radius:22px;padding:6px 8px}}
 </style>

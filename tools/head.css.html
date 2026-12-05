@@ -911,3 +911,31 @@ body.tabs.hem2[data-tab="ride"] .topbar,body.tabs.hem2[data-tab="walk"] .topbar{
 body.tabs.hem2[data-tab="ride"] .sec-head h2,body.tabs.hem2[data-tab="walk"] .sec-head h2{color:color-mix(in srgb,var(--tint) 70%,var(--ink))}
 body.tabs.hem2[data-tab="walk"] #walkSub{display:none}
 </style>
+
+<style>
+/* test: färgen som hel bakgrund på Åk/Gå */
+body.bgv.tabs.hem2[data-tab="ride"],body.bgv.tabs.hem2[data-tab="walk"]{--on:#fff}
+body.bgv.tabs.hem2[data-tab="ride"] .tab-hero,body.bgv.tabs.hem2[data-tab="walk"] .tab-hero{box-shadow:none}
+body.bgv.tabs.hem2[data-tab="ride"] .sec-head h2,body.bgv.tabs.hem2[data-tab="walk"] .sec-head h2,
+body.bgv.tabs.hem2[data-tab="ride"] .filters h2,body.bgv.tabs.hem2[data-tab="ride"] .sec>.muted,body.bgv.tabs.hem2[data-tab="walk"] .sec>.muted{color:#fff}
+body.bgv.tabs.hem2[data-tab="ride"] .topbar,body.bgv.tabs.hem2[data-tab="walk"] .topbar{background:color-mix(in srgb,var(--tint) 92%,transparent)}
+body.bgv.tabs.hem2[data-tab="ride"] .seg,body.bgv.tabs.hem2[data-tab="walk"] .seg{background:rgba(255,255,255,.22)}
+body.bgv.tabs.hem2[data-tab="ride"] .seg button,body.bgv.tabs.hem2[data-tab="walk"] .seg button{color:#fff}
+body.bgv.tabs.hem2[data-tab="ride"] .seg button[aria-pressed="true"],body.bgv.tabs.hem2[data-tab="walk"] .seg button[aria-pressed="true"]{color:var(--ink)}
+body.bgv.tabs.hem2[data-tab="ride"] .topbar .iconbtn,body.bgv.tabs.hem2[data-tab="walk"] .topbar .iconbtn{background:rgba(255,255,255,.22);color:#fff}
+/* 1: helfärg – rubrikrutan smälter ihop med bakgrunden */
+body.bgv-1.tabs.hem2[data-tab="ride"],body.bgv-1.tabs.hem2[data-tab="walk"]{background:var(--tint)}
+body.bgv-1.tabs.hem2 .tab-hero{border-radius:0;margin:-6px -14px 0;background:transparent}
+body.bgv-1.tabs.hem2 .tab-hero .go-anim>rect{display:none}
+/* 2: scen – landskapet fortsätter nedåt (kullar / spårslingor bakom innehållet) */
+body.bgv-2.tabs.hem2[data-tab="ride"]{background:#2f6bf2 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'%3E%3Cg fill='none' stroke='%23fff' stroke-opacity='.13' stroke-width='10'%3E%3Cpath d='M-20 120C60 40 140 200 220 110S360 20 420 90'/%3E%3Cpath d='M-20 330C80 250 160 390 260 300S380 240 420 290'/%3E%3C/g%3E%3Cg fill='none' stroke='%232f6bf2' stroke-width='5'%3E%3Cpath d='M-20 120C60 40 140 200 220 110S360 20 420 90'/%3E%3Cpath d='M-20 330C80 250 160 390 260 300S380 240 420 290'/%3E%3C/g%3E%3C/svg%3E") 0 0/400px 400px repeat}
+body.bgv-2.tabs.hem2[data-tab="walk"]{background:linear-gradient(#ff9a50 0,#ff7a59 260px,#d6336c 300px,#b8295c 900px,#8f1f4a 1800px)}
+body.bgv-2.tabs.hem2 .tab-hero{background:transparent;border-radius:0;margin:-6px -14px 0}
+body.bgv-2.tabs.hem2 .tab-hero[data-th="walk"] .go-anim>rect{display:none}
+body.bgv-2.tabs.hem2 .tab-hero[data-th="ride"] .go-anim>rect{display:none}
+/* 3: toning – full färg överst som mjuknar mot ljust längre ner */
+body.bgv-3.tabs.hem2[data-tab="ride"],body.bgv-3.tabs.hem2[data-tab="walk"]{background:linear-gradient(var(--tint) 0,var(--tint) 250px,color-mix(in srgb,var(--tint) 14%,var(--bg)) 345px) no-repeat,color-mix(in srgb,var(--tint) 14%,var(--bg))}
+body.bgv-3.tabs.hem2 .tab-hero{background:transparent;box-shadow:none}
+body.bgv-3.tabs.hem2 .tab-hero .go-anim>rect,body.bgv-3.tabs.hem2 .tab-hero .go-anim>path[fill="#d6336c"]{display:none}
+body.bgv-3.tabs.hem2[data-tab="ride"] .sec-head h2,body.bgv-3.tabs.hem2[data-tab="walk"] .sec-head h2,body.bgv-3.tabs.hem2[data-tab="ride"] .filters h2{color:color-mix(in srgb,var(--tint) 70%,var(--ink))}
+</style>

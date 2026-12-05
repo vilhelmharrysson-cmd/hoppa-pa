@@ -802,4 +802,22 @@ body.jul .walk-end h3 .ic{color:#b3262d}
 .loc-btn.heading{color:#fff;background:#2f7de1}
 .compass-btn{top:84px}
 .compass-btn svg{width:26px;height:26px;transition:transform .12s linear}
+/* minispelare */
+.mini{position:fixed;z-index:41;left:max(10px,env(safe-area-inset-left,0px));right:max(10px,env(safe-area-inset-right,0px));bottom:calc(10px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:4px;
+  background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 28px rgba(0,0,0,.18);padding:6px 6px 6px 8px;max-width:560px;margin:0 auto}
+.mini[hidden],body:not([data-view="home"]) .mini{display:none}
+body.tabs .mini{bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+@media (min-width:720px){body.tabs .mini{bottom:92px}}
+body.has-mini .home{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+body.tabs.has-mini .home{padding-bottom:calc(166px + env(safe-area-inset-bottom,0px))}
+.mini-open{flex:1;min-width:0;display:flex;align-items:center;gap:10px;border:0;background:none;color:var(--ink);font:inherit;text-align:left;padding:4px;cursor:pointer}
+.mini-badge{flex:none;min-width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-weight:800}
+.mini-badge .ic{width:20px;height:20px}
+.mini-t{min-width:0;display:flex;flex-direction:column;line-height:1.25}
+.mini-t b{font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini-t small{color:var(--muted);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini.live .mini-t small::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ok);margin-right:6px;vertical-align:1px}
+.mini-btn{flex:none;width:44px;height:44px;border-radius:999px;border:0;display:grid;place-items:center;background:none;color:var(--ink);cursor:pointer}
+.mini-btn.mini-play{background:var(--accent);color:var(--accent-ink)}
+.mini-btn .ic{width:22px;height:22px}
 </style>

@@ -83,7 +83,6 @@
       <button type="button" class="me-row" id="meRec"><svg class="ic" aria-hidden="true"><use href="#i-rec"/></svg><span data-tr>Spela in din promenad</span><small data-tr>Dela din bästa promenadsträcka</small></button>
       <button type="button" class="me-row" data-about><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span data-tr>Så fungerar guiden</span><small data-tr>GPS, ljud och offline</small></button>
       <a class="me-row" href="/bidra.html"><svg class="ic" aria-hidden="true"><use href="#i-pen"/></svg><span data-tr>Bli lokal berättare</span><small data-tr>Skriv om din stadsdel</small></a>
-      <button type="button" class="me-row me-old" id="meOld"><svg class="ic" aria-hidden="true"><use href="#i-rotate"/></svg><span data-tr>Gamla startsidan</span><small data-tr>Stäng av testet med flikar</small></button>
     </div>
   </section>
   <section class="sec" aria-labelledby="stampH" id="stampSec" data-tab="me">
@@ -105,6 +104,11 @@
   </section>
   <p class="foot" data-tab="me">Prototyp · <button type="button" data-about>Så fungerar guiden</button> · <a href="/bidra.html" id="footBidra">Bli lokal berättare</a></p>
 </main>
+<div class="mini" id="mini" hidden>
+  <button type="button" class="mini-open" id="miniOpen"><span class="badge mini-badge" id="miniBadge"></span><span class="mini-t"><b id="miniTitle"></b><small id="miniSub"></small></span></button>
+  <button type="button" class="mini-btn mini-play" id="miniPlay"><svg class="ic" aria-hidden="true"><use href="#i-pause"/></svg></button>
+  <button type="button" class="mini-btn" id="miniEnd" aria-label="Avsluta"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+</div>
 <nav class="tabbar" id="tabBar" aria-label="Huvudmeny" hidden>
   <button type="button" data-tabv="home"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg><span data-tr>Hem</span></button>
   <button type="button" data-tabv="ride"><svg class="ic" aria-hidden="true"><use href="#i-train"/></svg><span data-tr>Åk</span></button>
@@ -1828,6 +1832,9 @@
     if(!t || NAV.said.has(NAV.i) || NAV.busy || NAV.off) return;
     const ahead=t.s-S.s, end=S.s>=T.stops[T.stops.length-1].s-2;
     if(ahead < -4 && !(t.type==="arrive" && end)) return;   // redan förbi
+    // vid start: låt guidens välkomstberättelse tala klart, så länge man inte börjat gå (10 m)
+    const g0=guided[0], s0=g0!=null ? T.stops[g0].s : 0;
+    if(S.narr && !S.narr.done && S.narr.kind==="story" && S.narr.idx===g0 && S.s < s0+10) return;
     if(ahead<=navLead() || (t.type==="arrive" && end)){ NAV.said.add(NAV.i); navAnnounce(t,ahead); }
   }
   function navAnnounce(t,ahead){
@@ -3341,20 +3348,25 @@
   function route(){
     const key=location.hash.slice(1);
     if(key==="spela-in"){
+      MINI.keep=false; miniUpdate();
       if(S.playing){ S.playing=false; stopNarr(); }
       if(S.gpsOn) stopGps();
       if(DET.watch!==null) detStop();
       lsEnd(); setView("rec"); window.scrollTo(0,0); recOpen(); return;
     }
     recLeave();
-    if(key && byId[key]){ if(DET.watch!==null) detStop(); setView("tour"); window.scrollTo(0,0); if(!T || T.id!==key) loadTour(key);
+    if(key && byId[key]){ if(DET.watch!==null) detStop(); if(MINI.keep && T && T.id!==key) miniEnd(); MINI.keep=false; miniUpdate(); setView("tour"); window.scrollTo(0,0); if(!T || T.id!==key) loadTour(key);
       else{ applyLeg(); applyTo(); updateRoundBar(); if(pendingGps){ pendingGps=false; setMode("gps"); if(!S.gpsOn) startGps(); } } }
     else{
-      if(T && S.started) maybeAskRating();
-      if(S.playing){ S.playing=false; stopNarr(); }
-      if(S.gpsOn) stopGps();
-      lsEnd();
-      setView("home"); setTimeout(detAuto,300);
+      // en pågående tur fortsätter i bakgrunden, med en minispelare på startsidan
+      if(T && S.started && !miniFinished()){ MINI.keep=true; }
+      else{
+        if(T && S.started) maybeAskRating();
+        if(S.playing){ S.playing=false; stopNarr(); }
+        if(S.gpsOn) stopGps();
+        lsEnd(); MINI.keep=false;
+      }
+      setView("home"); miniUpdate(); setTimeout(()=>{ if(!MINI.keep) detAuto(); },300);
       if(!pick.city){ pick.city=savedCity() || DATA.tours[0].city; autoLocate(); }
       buildTabs();
     }
@@ -4744,6 +4756,34 @@
   document.querySelectorAll("[data-tr-aria]").forEach(e=>e.setAttribute("aria-label",tr(e.getAttribute("aria-label"))));
   document.querySelectorAll("[data-tr-ph]").forEach(e=>e.setAttribute("placeholder",tr(e.getAttribute("placeholder"))));
   recLoad().then(d=>{ if(!RD && d){ RD=d; } recCardUpdate(); }).catch(()=>{});
+  // ===== Minispelare: en pågående tur/promenad går att återuppta, pausa eller avsluta från startsidan =====
+  const MINI={keep:false};
+  function miniFinished(){ if(!T || !guided.length) return true; const last=guided[guided.length-1]; return S.s>=T.stops[T.stops.length-1].s-10 && S.played.has(last) && !S.narr; }
+  function miniUpdate(){
+    const box=$("mini"), on=!!(MINI.keep && T && document.body.dataset.view==="home");
+    box.hidden=!on; document.body.classList.toggle("has-mini",on); if(!on) return;
+    putBadge($("miniBadge"),badgeOf(T)); if(T.color){ $("miniBadge").style.background=T.color[0]; $("miniBadge").style.color=T.color[1]; }
+    $("miniTitle").textContent=T.mode==="walk" ? nameOf(T) : nameOf(T)+tr(" mot ")+dest(T);
+    const st=S.topic>=0 ? T.stops[S.topic] : null;
+    const state = S.mode==="gps" ? (S.gpsOn ? tr("GPS på") : tr("Pausad")) : (S.playing ? tr("Spelar") : tr("Pausad"));
+    $("miniSub").textContent=state+(st ? " · "+st.name : "");
+    // samma läge som turens stora knapp
+    const u=playBtn.querySelector("use"); if(u) $("miniPlay").querySelector("use").setAttribute("href",u.getAttribute("href"));
+    $("miniPlay").setAttribute("aria-label",playBtn.textContent.trim());
+    box.classList.toggle("live",S.mode==="gps" ? !!S.gpsOn : !!S.playing);
+  }
+  function miniEnd(){
+    if(S.gpsOn) stopGps();
+    if(S.playing){ S.playing=false; } stopNarr(); lsEnd();
+    if(T) resetRide();
+    MINI.keep=false; miniUpdate(); render();
+  }
+  $("miniOpen").addEventListener("click",()=>{ if(T) location.hash=T.id; });
+  $("miniPlay").addEventListener("click",()=>{ playBtn.click(); setTimeout(miniUpdate,50); });
+  $("miniEnd").addEventListener("click",()=>{ miniEnd(); setTimeout(detAuto,300); });
+  setInterval(()=>{ if(MINI.keep && document.body.dataset.view==="home"){ if(miniFinished() && !S.gpsOn && !S.playing){ MINI.keep=false; } miniUpdate(); } },1000);
+  Object.assign(EN_UI,{"GPS på":"GPS on","Pausad":"Paused","Spelar":"Playing","Avsluta":"End"});
+  $("miniEnd").setAttribute("aria-label",tr("Avsluta"));
   // ===== Jul: snöfall, bjällror och julvykort på julvandringarna =====
   const SNOW={on:true, raf:0, flakes:[], w:0, h:0, last:0};
   try{ const v=localStorage.getItem("hp_snow"); SNOW.on = v ? v==="1" : !(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches); }catch(e){}
@@ -4804,7 +4844,7 @@
     "God jul! Jag har gått hela":"Merry Christmas! I walked the whole","God jul – du är framme!":"Merry Christmas – you made it!","Snöfall":"Snowfall"});
   $("snowBtn").setAttribute("aria-label",tr("Snöfall"));
   julUpdate();
-  // ===== Test: startsida med flikar (Hem · Åk · Gå · Mina). Slås på med ?flikar, av med ?flikar=0 =====
+  // ===== Startsidan med flikar (Hem · Åk · Gå · Mina). ?flikar=0 visar den gamla långa sidan (nödutgång) =====
   function setTab(t,scroll){
     if(!["home","ride","walk","me"].includes(t)) t="home";
     document.body.dataset.tab=t;
@@ -4823,13 +4863,12 @@
     try{
       const q=new URLSearchParams(location.search);
       if(q.has("flikar")){ localStorage.setItem("hp_tabs",q.get("flikar")==="0"?"0":"1"); history.replaceState(null,"",location.pathname+location.hash); }
-      on=localStorage.getItem("hp_tabs")==="1";
-    }catch(e){}
+      on=localStorage.getItem("hp_tabs")!=="0";
+    }catch(e){ on=true; }
     document.querySelectorAll("#tabBar [data-tabv]").forEach(b=>b.addEventListener("click",()=>{ if(b.classList.contains("on")) window.scrollTo({top:0,behavior:"smooth"}); else setTab(b.dataset.tabv); }));
     document.querySelectorAll(".go-card[data-go]").forEach(b=>b.addEventListener("click",()=>setTab(b.dataset.go)));
     $("meSettings").addEventListener("click",openSettings);
     $("meRec").addEventListener("click",()=>$("recCard").click());
-    $("meOld").addEventListener("click",()=>{ try{ localStorage.setItem("hp_tabs","0"); }catch(e){} setTabsOn(false); window.scrollTo(0,0); });
     setTabsOn(on);
   })();
   Object.assign(EN_UI,{"Åk med guide":"Ride with the guide","Spårvagn, buss och båt":"Tram, bus and boat","Gå en promenad":"Take a walk","Guidat i din egen takt":"Guided, at your own pace",

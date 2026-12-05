@@ -4861,16 +4861,20 @@
     $("progRow").hidden=false;
   }
   $("progRow").addEventListener("click",()=>setTab("me"));
+  const WXC={};
   async function h2Build(){
     if(!H2 || !DATA || !pick.city) return;
     h2Prog(); h2Daily();
-    const w=await loadWx(pick.city); h2Hero(w);
+    const city=pick.city; h2Hero(WXC[city]||null);
+    const w=await loadWx(city); if(pick.city===city){ WXC[city]=w; h2Hero(w); }
   }
   if(H2){
     document.body.classList.add("hem2");
     const go=()=>{ if(document.body.dataset.view==="home") h2Build(); };
     window.addEventListener("hashchange",()=>setTimeout(go,50));
-    document.addEventListener("click",e=>{ if(e.target.closest && e.target.closest("#cityPick button")) setTimeout(()=>{ DAILY.key=""; go(); },80); });
+    // stadsbyte (knapparna, positionen eller en öppnad tur) bygger om allt via buildTabs – Hem följer med direkt
+    const bt0=buildTabs; let h2City=pick.city;
+    buildTabs=function(){ const r=bt0.apply(this,arguments); if(pick.city!==h2City){ h2City=pick.city; setTimeout(go,0); } return r; };
     setInterval(go,60000); setTimeout(go,600); setTimeout(go,2500);
   }
   Object.assign(EN_UI,{"Dagens berättelse":"Today's story","Lyssna":"Listen","God natt":"Good night","God morgon":"Good morning","God dag":"Hello","God eftermiddag":"Good afternoon","God kväll":"Good evening",

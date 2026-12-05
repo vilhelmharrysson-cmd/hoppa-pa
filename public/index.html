@@ -850,6 +850,7 @@ body.hem2.tabs[data-tab="home"] .prog-row:not([hidden]){display:flex}
 .hero2 p{margin:4px 0 0;font-size:16px;opacity:.92}
 .hero2-wx{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.18);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:999px;padding:3px 10px;font-size:13px;font-weight:650;margin-bottom:8px}
 .hero2-wx:empty{display:none}
+.hero2-credit{position:absolute;right:12px;bottom:8px;max-width:55%;font-size:10px;color:rgba(255,255,255,.7);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hero2-wx .ic{width:15px;height:15px}
 .hero2.jul::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 10% 15%,#fff 0 1.5px,transparent 2.5px),radial-gradient(circle at 30% 40%,rgba(255,255,255,.8) 0 1px,transparent 2px),radial-gradient(circle at 55% 12%,#fff 0 1.8px,transparent 2.8px),radial-gradient(circle at 78% 30%,rgba(255,255,255,.85) 0 1.2px,transparent 2.2px),radial-gradient(circle at 90% 8%,#fff 0 1.4px,transparent 2.4px),radial-gradient(circle at 66% 52%,rgba(255,255,255,.7) 0 1px,transparent 2px);background-size:180px 160px;animation:h2snow 9s linear infinite}
 @keyframes h2snow{from{background-position:0 0}to{background-position:30px 160px}}
@@ -914,7 +915,7 @@ body.hem2 .go-card:active{transform:scale(.97)}
     <p>En guide som berättar om det du åker förbi – på vanliga spårvagnar, bussar och båtar. Hoppa av där det låter spännande.</p>
   </div>
   <div class="hero2" id="hero2" data-tab="home">
-    <div class="hero2-txt"><small class="hero2-wx" id="hero2Wx"></small><h1 id="hero2H"></h1><p id="hero2P"></p></div>
+    <div class="hero2-txt"><small class="hero2-wx" id="hero2Wx"></small><h1 id="hero2H"></h1><p id="hero2P"></p></div><a class="hero2-credit" id="hero2Credit" target="_blank" rel="noopener" hidden></a>
   </div>
   <div class="home-go" data-tab="home">
     <button type="button" class="go-card" data-go="ride"><span class="go-ic"><svg class="ic" aria-hidden="true"><use href="#i-train"/></svg></span><b data-tr>Åk med guide</b><small data-tr>Spårvagn, buss och båt</small><span class="go-meta" id="goRideMeta"></span><span class="go-arrow" aria-hidden="true">›</span></button>
@@ -5680,6 +5681,8 @@ body.hem2 .go-card:active{transform:scale(.97)}
     const id=s.r ? (s.r.steps.find(x=>x.tour)||{}).tour : s.e.id; if(!id) return;
     fetchTour(id).then(t=>{ const st=t.stops.find(x=>x.images && x.images.length); if(st && b.isConnected) b.style.backgroundImage=cssUrl(st.images[0].src); }).catch(()=>{});
   }
+  // julbild i "God dag"-rutan under julsäsongen (Wikimedia Commons, fotograf och licens visas)
+  const JUL_HERO={"Göteborg": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Christmas_in_Gothenburg_2009_-HDR_-photog.jpg/1280px-Christmas_in_Gothenburg_2009_-HDR_-photog.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Erik Söderström from Gothenburg, Sweden / CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Christmas_in_Gothenburg_2009_-HDR_-photog.jpg"}, "Stockholm": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Julmarknad_p%C3%A5_Stortorget%2C_Gamla_stan%2C_Stockholm%2C_2017b.jpg/1280px-Julmarknad_p%C3%A5_Stortorget%2C_Gamla_stan%2C_Stockholm%2C_2017b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Bysmon / CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Julmarknad_p%C3%A5_Stortorget%2C_Gamla_stan%2C_Stockholm%2C_2017b.jpg"}};
   function h2Hero(w){
     const city=pick.city; if(!city) return;
     const now=new Date(), h=now.getHours(), m=now.getMonth();
@@ -5693,7 +5696,10 @@ body.hem2 .go-card:active{transform:scale(.97)}
     const walks=walksIn(city).filter(e=>e.img), jul=walks.find(e=>e.season==="jul");
     const pickW = JUL_ON && jul ? jul : walks.filter(e=>!e.season)[doyNow()%Math.max(1,walks.filter(e=>!e.season).length)];
     h2Go(city, pickW);
-    if(pickW) $("hero2").style.backgroundImage="linear-gradient(to top,rgba(5,14,18,.82),rgba(5,14,18,.15) 60%,rgba(5,14,18,.35))," + cssUrl(pickW.img);
+    const jh=JUL_ON && JUL_HERO[city], cr=$("hero2Credit");
+    const heroImg = jh ? jh.src : pickW && pickW.img;
+    if(heroImg) $("hero2").style.backgroundImage="linear-gradient(to top,rgba(5,14,18,.82),rgba(5,14,18,.15) 60%,rgba(5,14,18,.35))," + cssUrl(heroImg);
+    cr.hidden=!jh; if(jh){ cr.textContent=tr("Foto: ")+jh.by; cr.href=jh.url; }
     $("hero2").classList.toggle("jul",!!JUL_ON);
   }
   const GOIMG={key:""};

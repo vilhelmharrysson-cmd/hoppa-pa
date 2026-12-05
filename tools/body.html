@@ -95,6 +95,7 @@
     <div class="sec-head"><h2 id="meH" data-tr>Mina sidor</h2></div>
     <div class="me-list">
       <button type="button" class="me-row" id="meSettings"><svg class="ic" aria-hidden="true"><use href="#i-settings"/></svg><span data-tr>Inställningar</span><small data-tr>Röst, språk, barnläge och tema</small></button>
+      <button type="button" class="me-row" id="meAnim"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span data-tr>Animerade kort på Hem</span><small id="meAnimS"></small></button>
       <button type="button" class="me-row" id="meRec"><svg class="ic" aria-hidden="true"><use href="#i-rec"/></svg><span data-tr>Spela in din promenad</span><small data-tr>Dela din bästa promenadsträcka</small></button>
       <button type="button" class="me-row" data-about><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span data-tr>Så fungerar guiden</span><small data-tr>GPS, ljud och offline</small></button>
       <a class="me-row" href="/bidra.html"><svg class="ic" aria-hidden="true"><use href="#i-pen"/></svg><span data-tr>Bli lokal berättare</span><small data-tr>Skriv om din stadsdel</small></a>
@@ -4828,6 +4829,41 @@
     if(list && !HR.t) HR.t=setInterval(heroNext,7000);
     $("hero2").classList.toggle("jul",!!JUL_ON);
   }
+  // ===== Test: enkla animerade loopar (vitt mot svart) i stället för foton på Åk/Gå =====
+  const GOANIM={on:(()=>{ try{ const q=new URLSearchParams(location.search); if(q.has("anim")) localStorage.setItem("hp_goanim",q.get("anim")==="0"?"0":"1"); return localStorage.getItem("hp_goanim")!=="0"; }catch(e){ return true; } })()};
+  const ANIM_RIDE=`<svg class="go-anim" viewBox="0 0 200 200" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+    <defs><path id="trk" d="M51 14H129A24 24 0 0 1 129 62H51A24 24 0 0 1 51 14Z"/></defs>
+    <use href="#trk" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="15" stroke-dasharray="1.6 5.5"/>
+    <use href="#trk" fill="none" stroke="#fff" stroke-width="8"/><use href="#trk" fill="none" stroke="#000" stroke-width="5.2"/>
+    <g><rect x="-21" y="-4.5" width="42" height="9" rx="3.6" fill="#fff"/><path d="M-7-4.5v9M7-4.5v9" stroke="#000" stroke-width="1.3"/><rect x="16.5" y="-3" width="2.2" height="6" rx=".8" fill="#000"/>
+      <animateMotion dur="6s" repeatCount="indefinite" rotate="auto"><mpath href="#trk"/></animateMotion></g></svg>`;
+  const ANIM_WALK=`<svg class="go-anim" viewBox="0 0 200 200" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+    <defs><path id="ter" d="M-30 64C-10 59 10 54 35 57S70 67 95 64 135 50 160 53 200 62 230 58"/></defs>
+    <circle cx="128" cy="20" r="7" fill="none" stroke="#fff" stroke-width="2"/>
+    <path d="M28 57l5-11 5 11M140 52l5-12 5 12" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" opacity=".55"/>
+    <use href="#ter" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+    <g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round">
+      <animateMotion dur="9s" repeatCount="indefinite"><mpath href="#ter"/></animateMotion>
+      <g transform="scale(.72)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.4;0 0" dur=".7s" repeatCount="indefinite"/>
+        <circle cx="0" cy="-33" r="4.4"/><path d="M0-28.5V-15"/>
+        <path d="M0-25l0 10"><animateTransform attributeName="transform" type="rotate" values="30 0 -25;-30 0 -25;30 0 -25" dur="1.4s" repeatCount="indefinite"/></path>
+        <path d="M0-25l0 10"><animateTransform attributeName="transform" type="rotate" values="-30 0 -25;30 0 -25;-30 0 -25" dur="1.4s" repeatCount="indefinite"/></path>
+        <path d="M0-15l0 14"><animateTransform attributeName="transform" type="rotate" values="-28 0 -15;28 0 -15;-28 0 -15" dur="1.4s" repeatCount="indefinite"/></path>
+        <path d="M0-15l0 14"><animateTransform attributeName="transform" type="rotate" values="28 0 -15;-28 0 -15;28 0 -15" dur="1.4s" repeatCount="indefinite"/></path></g></g></g></svg>`;
+  function goAnimApply(){
+    const on=GOANIM.on;
+    document.body.classList.toggle("go-anim-on",on);
+    const stillMotion = SAVE.on || (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
+    [["ride",ANIM_RIDE],["walk",ANIM_WALK]].forEach(([k,svg])=>{
+      const card=document.querySelector('.go-card[data-go="'+k+'"]'); if(!card) return;
+      let a=card.querySelector(".go-anim");
+      if(on && !a){ card.insertAdjacentHTML("afterbegin",svg); a=card.querySelector(".go-anim"); }
+      if(!on && a){ a.remove(); a=null; }
+      if(a){ try{ stillMotion ? a.pauseAnimations() : a.unpauseAnimations(); }catch(e){} }
+    });
+    const ms=$("meAnimS"); if(ms) ms.textContent=tr(on ? "På · tryck för foton" : "Av · tryck för att testa");
+  }
+  $("meAnim").addEventListener("click",()=>{ GOANIM.on=!GOANIM.on; try{ localStorage.setItem("hp_goanim",GOANIM.on?"1":"0"); }catch(e){} goAnimApply(); });
   const GOIMG={key:""};
   // fasta foton för korten: kollektivtrafik på Åk, folk som promenerar på Gå (Wikimedia Commons)
   const GO_PH={"ride": {"Göteborg": [{"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/M32_and_bus_-_Brunnsparken.jpg/1280px-M32_and_bus_-_Brunnsparken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Wikigabriel11", "lic": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:M32_and_bus_-_Brunnsparken.jpg"}, {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Gothenburg_tram_on_line_14.jpg/1280px-Gothenburg_tram_on_line_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "JIP", "lic": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Gothenburg_tram_on_line_14.jpg"}, {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Goteborg_tramwaj_804.jpg/1280px-Goteborg_tramwaj_804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Andrzej Otrębski", "lic": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Goteborg_tramwaj_804.jpg"}], "Stockholm": [{"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Sp%C3%A5rvagn_Djurg%C3%A5rdsv%C3%A4gen_January_2013.jpg/1280px-Sp%C3%A5rvagn_Djurg%C3%A5rdsv%C3%A4gen_January_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Arild Vågen", "lic": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Sp%C3%A5rvagn_Djurg%C3%A5rdsv%C3%A4gen_January_2013.jpg"}, {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Tram_in_front_of_Kvarteret_Bodarna%2C_Stockholm.jpg/1280px-Tram_in_front_of_Kvarteret_Bodarna%2C_Stockholm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Liberaler Humanist", "lic": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Tram_in_front_of_Kvarteret_Bodarna%2C_Stockholm.jpg"}, {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/SL_A32%2C_Sp%C3%A5rv%C3%A4g_City_-_20260106_-_11.jpg/1280px-SL_A32%2C_Sp%C3%A5rv%C3%A4g_City_-_20260106_-_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "AleWi", "lic": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:SL_A32%2C_Sp%C3%A5rv%C3%A4g_City_-_20260106_-_11.jpg"}]}, "walk": {"Göteborg": [{"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Haga_Ambience_-_panoramio.jpg/1280px-Haga_Ambience_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "tonyfurrer", "lic": "CC BY 3.0", "url": "https://commons.wikimedia.org/wiki/File:Haga_Ambience_-_panoramio.jpg"}, {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Looking_down_Haga_Nygata%2C_G%C3%B6teborg%2C_2006.jpg/1280px-Looking_down_Haga_Nygata%2C_G%C3%B6teborg%2C_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "DimiTalen", "lic": "CC0", "url": "https://commons.wikimedia.org/wiki/File:Looking_down_Haga_Nygata%2C_G%C3%B6teborg%2C_2006.jpg"}, {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Haga_Nygata%2C_ca_2010.jpg/1280px-Haga_Nygata%2C_ca_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Andersreilund", "lic": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Haga_Nygata%2C_ca_2010.jpg"}], "Stockholm": [{"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Gamla_Stan_Tourists.jpg/1280px-Gamla_Stan_Tourists.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Mars3", "lic": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Gamla_Stan_Tourists.jpg"}, {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Peatonal-Estocolmo.jpg/1280px-Peatonal-Estocolmo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Ezarate", "lic": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Peatonal-Estocolmo.jpg"}, {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Stockholm%2C_Sweden_%28April_7%2C_2014%29_-_Pedestrians.jpg/1280px-Stockholm%2C_Sweden_%28April_7%2C_2014%29_-_Pedestrians.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Sharon Hahn Darlin", "lic": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Stockholm%2C_Sweden_%28April_7%2C_2014%29_-_Pedestrians.jpg"}]}};
@@ -4848,6 +4884,7 @@
     const pw=GO_PH.walk[city], pr=GO_PH.ride[city], d=doyNow();
     if(pw) goPhoto(gw,pw[d%pw.length],shade);
     if(pr) goPhoto(gr,pr[d%pr.length],shade);
+    goAnimApply();
   }
   const DAILY={audio:null, e:null, i:-1, key:""};
   async function h2Daily(){
@@ -4912,7 +4949,7 @@
   Object.assign(EN_UI,{"Dagens berättelse":"Today's story","Lyssna":"Listen","God natt":"Good night","God morgon":"Good morning","God dag":"Hello","God eftermiddag":"Good afternoon","God kväll":"Good evening",
     "Mörkt och juligt i ":"Dark and festive in ","Juletid i ":"Christmas time in ","Kvällsljus i ":"Evening light in ","Sommar i ":"Summer in ","Upptäck ":"Discover ",
     "Gå hela promenaden: ":"Take the whole walk: ","linjer":"lines","med inläst guide":"with a recorded guide","ny julvandring":"new Christmas walk","Åk hela turen: ":"Ride the whole tour: "," promenader":" walks","Samla stämplar":"Collect stamps","Fortsätt samla i stämpelhäftet":"Keep collecting in your stamp book",
-    "Gå en promenad eller åk en linje med GPS":"Take a walk or ride a line with GPS","Testläge: ny Hem":"Test: new Home","Tryck för att stänga av":"Tap to turn off"});
+    "Gå en promenad eller åk en linje med GPS":"Take a walk or ride a line with GPS","Animerade kort på Hem":"Animated cards on Home","På · tryck för foton":"On · tap for photos","Av · tryck för att testa":"Off · tap to try","Testläge: ny Hem":"Test: new Home","Tryck för att stänga av":"Tap to turn off"});
   document.querySelectorAll("#dailySec [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
   // ===== Minispelare: en pågående tur/promenad går att återuppta, pausa eller avsluta från startsidan =====
   const MINI={keep:false};

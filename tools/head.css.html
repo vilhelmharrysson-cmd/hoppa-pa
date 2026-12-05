@@ -881,3 +881,12 @@ body.hem2 .go-meta:empty{display:none}
 body.hem2 .go-arrow{display:grid;place-items:center;position:absolute;top:14px;right:14px;width:30px;height:30px;border-radius:999px;background:rgba(255,255,255,.2);font-size:20px;line-height:1;font-weight:700;padding-bottom:2px}
 body.hem2 .go-card:active{transform:scale(.97)}
 </style>
+
+<style>
+/* test: animerade loopar på Åk/Gå (vitt mot svart) */
+body.hem2.go-anim-on .go-card{background:#000 !important}
+body.hem2.go-anim-on .go-card .go-ic,body.hem2.go-anim-on .go-card .go-cr{display:none}
+.go-anim{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
+body.hem2.go-anim-on .go-card b{margin-top:auto}
+body.hem2.go-anim-on .go-card b,body.hem2.go-anim-on .go-card small,body.hem2.go-anim-on .go-card .go-meta{position:relative;z-index:1}
+</style>

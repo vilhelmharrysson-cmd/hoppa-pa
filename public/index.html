@@ -5803,22 +5803,43 @@ body.bgv-3.tabs.hem2[data-tab="ride"] .sec-head h2,body.bgv-3.tabs.hem2[data-tab
     <g transform="translate(6 4) scale(.86)">
     <use href="#trk" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="13" stroke-dasharray="2 5"/>
     <use href="#trk" fill="none" stroke="#fff" stroke-width="7.6"/><use href="#trk" fill="none" style="stroke:var(--rail,#3cc3e8)" stroke-width="4.6"/>
-    <g><rect x="-21" y="-4.8" width="42" height="9.6" rx="4" fill="#ffd23f"/><path d="M-7-4.8v9.6M7-4.8v9.6" style="stroke:var(--rail,#3cc3e8)" stroke-width="1.4"/>
-      <animateMotion dur="7s" repeatCount="indefinite" rotate="auto"><mpath href="#trk"/></animateMotion></g></g></svg>`;
+    <g class="mover" data-path="trk" data-dur="7" data-rot="1"><rect x="-21" y="-4.8" width="42" height="9.6" rx="4" fill="#ffd23f"/><path d="M-7-4.8v9.6M7-4.8v9.6" style="stroke:var(--rail,#3cc3e8)" stroke-width="1.4"/>
+</g></g></svg>`;
   const ANIM_WALK=`<svg class="go-anim" viewBox="0 0 200 200" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
     <defs><path id="ter" d="M-30 64C-10 59 10 54 35 57S70 67 95 64 135 50 160 53 200 62 230 58"/>
       <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset=".4" stop-color="#ff7a59"/></linearGradient></defs>
     <rect width="200" height="200" fill="url(#sky)"/>
     <circle cx="128" cy="22" r="10" fill="#fff3b0"/>
     <path d="M-30 64C-10 59 10 54 35 57S70 67 95 64 135 50 160 53 200 62 230 58V200H-30Z" fill="#d6336c"/>
-    <g fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round">
-      <animateMotion dur="9s" repeatCount="indefinite"><mpath href="#ter"/></animateMotion>
+    <g class="mover" data-path="ter" data-dur="9" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round">
       <g transform="scale(.72)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.4;0 0" dur=".7s" repeatCount="indefinite"/>
         <circle cx="0" cy="-33" r="4.4"/><path d="M0-28.5V-15"/>
         <path d="M0-25l0 10"><animateTransform attributeName="transform" type="rotate" values="30 0 -25;-30 0 -25;30 0 -25" dur="1.4s" repeatCount="indefinite"/></path>
         <path d="M0-25l0 10"><animateTransform attributeName="transform" type="rotate" values="-30 0 -25;30 0 -25;-30 0 -25" dur="1.4s" repeatCount="indefinite"/></path>
         <path d="M0-15l0 14"><animateTransform attributeName="transform" type="rotate" values="-28 0 -15;28 0 -15;-28 0 -15" dur="1.4s" repeatCount="indefinite"/></path>
         <path d="M0-15l0 14"><animateTransform attributeName="transform" type="rotate" values="28 0 -15;-28 0 -15;28 0 -15" dur="1.4s" repeatCount="indefinite"/></path></g></g></g></svg>`;
+  // rörelsen längs banan/terrängen drivs här (SMIL:s animateMotion startade ojämnt i mobilen)
+  const MOVE={raf:0};
+  function moveTick(now){
+    MOVE.raf=0;
+    if(document.hidden || SAVE.on || (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) return;
+    let any=false;
+    document.querySelectorAll(".go-anim .mover").forEach(g=>{
+      const svg=g.ownerSVGElement; if(!svg || !svg.getClientRects().length) return;
+      any=true;
+      const p=g._p || (g._p=svg.querySelector('path[id^="'+g.dataset.path+'"]')); if(!p) return;
+      const L=g._L || (g._L=p.getTotalLength()), dur=+g.dataset.dur*1000;
+      const d=(now%dur)/dur*L, a=p.getPointAtLength(d);
+      let tf="translate("+a.x.toFixed(2)+" "+a.y.toFixed(2)+")";
+      if(g.dataset.rot){ const b=p.getPointAtLength((d+1)%L); tf+=" rotate("+(Math.atan2(b.y-a.y,b.x-a.x)*180/Math.PI).toFixed(1)+")"; }
+      g.setAttribute("transform",tf);
+    });
+    if(any) MOVE.raf=requestAnimationFrame(moveTick);
+  }
+  function moveStart(){ if(!MOVE.raf) MOVE.raf=requestAnimationFrame(moveTick); }
+  document.addEventListener("visibilitychange",moveStart);
+  window.addEventListener("hashchange",()=>setTimeout(moveStart,60));
+  document.addEventListener("click",()=>setTimeout(moveStart,60));
   function goAnimApply(){
     const on=GOANIM.on;
     document.body.classList.toggle("go-anim-on",on);
@@ -5835,6 +5856,7 @@ body.bgv-3.tabs.hem2[data-tab="ride"] .sec-head h2,body.bgv-3.tabs.hem2[data-tab
       if(!a){ h.insertAdjacentHTML("afterbegin",(h.dataset.th==="ride"?ANIM_RIDE:ANIM_WALK).replace(/id="(\w+)"/g,'id="$1-th"').replace(/#(trk|ter|sky)\b/g,"#$1-th")); a=h.querySelector(".go-anim"); }
       try{ stillMotion ? a.pauseAnimations() : a.unpauseAnimations(); }catch(e){}
     });
+    moveStart();
     const ms=$("meAnimS"); if(ms) ms.textContent=tr(on ? "På · tryck för foton" : "Av · tryck för att testa");
   }
   $("meAnim").addEventListener("click",()=>{ GOANIM.on=!GOANIM.on; try{ localStorage.setItem("hp_goanim",GOANIM.on?"1":"0"); }catch(e){} goAnimApply(); });

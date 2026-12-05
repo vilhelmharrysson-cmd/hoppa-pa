@@ -4785,7 +4785,29 @@
     fetchTour(id).then(t=>{ const st=t.stops.find(x=>x.images && x.images.length); if(st && b.isConnected) b.style.backgroundImage=cssUrl(st.images[0].src); }).catch(()=>{});
   }
   // julbild i "God dag"-rutan under julsäsongen (Wikimedia Commons, fotograf och licens visas)
-  const JUL_HERO={"Göteborg": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Christmas_in_Gothenburg_2009_-HDR_-photog.jpg/1280px-Christmas_in_Gothenburg_2009_-HDR_-photog.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Erik Söderström from Gothenburg, Sweden / CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Christmas_in_Gothenburg_2009_-HDR_-photog.jpg"}, "Stockholm": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Julmarknad_p%C3%A5_Stortorget%2C_Gamla_stan%2C_Stockholm%2C_2017b.jpg/1280px-Julmarknad_p%C3%A5_Stortorget%2C_Gamla_stan%2C_Stockholm%2C_2017b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Bysmon / CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Julmarknad_p%C3%A5_Stortorget%2C_Gamla_stan%2C_Stockholm%2C_2017b.jpg"}};
+  const JUL_HERO={"Göteborg": [{"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Christmas_in_Gothenburg_2009_-HDR_-photog.jpg/1280px-Christmas_in_Gothenburg_2009_-HDR_-photog.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Erik Söderström from Gothenburg, Sweden / CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Christmas_in_Gothenburg_2009_-HDR_-photog.jpg"}, {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/G%C3%B6teborg_-_Liseberg_winter_decoration_at_night.jpg/1280px-G%C3%B6teborg_-_Liseberg_winter_decoration_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Martin from Tyrol / CC BY-SA 2.0", "url": "https://commons.wikimedia.org/wiki/File:G%C3%B6teborg_-_Liseberg_winter_decoration_at_night.jpg"}, {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Christmas_at_Lisebergs_hamn.jpg/1280px-Christmas_at_Lisebergs_hamn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Mattias Agar / CC BY-SA 2.0", "url": "https://commons.wikimedia.org/wiki/File:Christmas_at_Lisebergs_hamn.jpg"}, {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Liseberg_lights_2013-12-19.jpg/1280px-Liseberg_lights_2013-12-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Nahid Vafaie from Göteborg, Sweden / CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Liseberg_lights_2013-12-19.jpg"}, {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Jul_p%C3%A5_Liseberg%2C_2010-11-13.jpg/1280px-Jul_p%C3%A5_Liseberg%2C_2010-11-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Guillaume Baviere / CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Jul_p%C3%A5_Liseberg%2C_2010-11-13.jpg"}, {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Liseberg_tower_Gbg_as_Xmas_tree.jpg/1280px-Liseberg_tower_Gbg_as_Xmas_tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Rolf Broberg (Rolf B) / CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Liseberg_tower_Gbg_as_Xmas_tree.jpg"}], "Stockholm": [{"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Julmarknad_p%C3%A5_Stortorget%2C_Gamla_stan%2C_Stockholm%2C_2017b.jpg/1280px-Julmarknad_p%C3%A5_Stortorget%2C_Gamla_stan%2C_Stockholm%2C_2017b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Bysmon / CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Julmarknad_p%C3%A5_Stortorget%2C_Gamla_stan%2C_Stockholm%2C_2017b.jpg"}, {"src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Stockholm_Sergels_Torg_julmarknad_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled", "by": "Gumisza / CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Stockholm_Sergels_Torg_julmarknad_2009.jpg"}, {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Julmarknad_p%C3%A5_Stortorget%2C_Gamla_stan%2C_Stockholm%2C_2017e.jpg/1280px-Julmarknad_p%C3%A5_Stortorget%2C_Gamla_stan%2C_Stockholm%2C_2017e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Bysmon / CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Julmarknad_p%C3%A5_Stortorget%2C_Gamla_stan%2C_Stockholm%2C_2017e.jpg"}, {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Stockholm_by_night_2008b.jpg/1280px-Stockholm_by_night_2008b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Holger.Ellgaard / CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Stockholm_by_night_2008b.jpg"}, {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Julmarknad_p%C3%A5_Stortorget%2C_Gamla_stan%2C_Stockholm%2C_2017k.jpg/1280px-Julmarknad_p%C3%A5_Stortorget%2C_Gamla_stan%2C_Stockholm%2C_2017k.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Bysmon / CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Julmarknad_p%C3%A5_Stortorget%2C_Gamla_stan%2C_Stockholm%2C_2017k.jpg"}, {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Sthlm-11_%2815447766944%29.jpg/1280px-Sthlm-11_%2815447766944%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "by": "Magnus Johansson / CC BY-SA 2.0", "url": "https://commons.wikimedia.org/wiki/File:Sthlm-11_%2815447766944%29.jpg"}]};
+  // bilderna tonar över i varandra (två lager); nästa bild laddas klart innan den visas
+  const HR={city:"",i:0,list:null,t:null,layer:0,fail:0};
+  function heroLayers(){
+    const h=$("hero2"); let L=h.querySelectorAll(".hero2-bg");
+    if(!L.length){ for(let k=0;k<2;k++){ const d=document.createElement("div"); d.className="hero2-bg"; h.prepend(d); } L=h.querySelectorAll(".hero2-bg"); }
+    return L;
+  }
+  function heroShow(x){
+    const L=heroLayers(), cur=L[HR.layer], cr=$("hero2Credit");
+    const credit=()=>{ cr.hidden=!x.by; if(x.by){ cr.textContent=tr("Foto: ")+x.by; cr.href=x.url; } };
+    if(cur.dataset.src===x.src){ credit(); return; }
+    const im=new Image();
+    im.onload=()=>{ const nx=L[1-HR.layer]; nx.style.backgroundImage="linear-gradient(to top,rgba(5,14,18,.82),rgba(5,14,18,.15) 60%,rgba(5,14,18,.35)),"+cssUrl(x.src);
+      nx.dataset.src=x.src; nx.classList.add("on"); cur.classList.remove("on"); HR.layer=1-HR.layer; HR.fail=0; credit(); };
+    im.onerror=()=>{ if(HR.list && HR.list.length>1 && HR.list.includes(x) && ++HR.fail<HR.list.length) setTimeout(heroNext,0); };
+    im.src=x.src;
+  }
+  function heroNext(){
+    if(!HR.list || HR.list.length<2 || document.hidden || document.body.dataset.view!=="home") return;
+    if(SAVE.on || (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) return;
+    HR.i=(HR.i+1)%HR.list.length; heroShow(HR.list[HR.i]);
+  }
   function h2Hero(w){
     const city=pick.city; if(!city) return;
     const now=new Date(), h=now.getHours(), m=now.getMonth();
@@ -4799,10 +4821,11 @@
     const walks=walksIn(city).filter(e=>e.img), jul=walks.find(e=>e.season==="jul");
     const pickW = JUL_ON && jul ? jul : walks.filter(e=>!e.season)[doyNow()%Math.max(1,walks.filter(e=>!e.season).length)];
     h2Go(city, pickW);
-    const jh=JUL_ON && JUL_HERO[city], cr=$("hero2Credit");
-    const heroImg = jh ? jh.src : pickW && pickW.img;
-    if(heroImg) $("hero2").style.backgroundImage="linear-gradient(to top,rgba(5,14,18,.82),rgba(5,14,18,.15) 60%,rgba(5,14,18,.35))," + cssUrl(heroImg);
-    cr.hidden=!jh; if(jh){ cr.textContent=tr("Foto: ")+jh.by; cr.href=jh.url; }
+    const list=JUL_ON && JUL_HERO[city];
+    if(HR.city!==city){ HR.city=city; HR.i=list ? doyNow()%list.length : 0; }
+    HR.list=list||null;
+    if(list) heroShow(list[HR.i%list.length]); else if(pickW) heroShow({src:pickW.img});
+    if(list && !HR.t) HR.t=setInterval(heroNext,7000);
     $("hero2").classList.toggle("jul",!!JUL_ON);
   }
   const GOIMG={key:""};

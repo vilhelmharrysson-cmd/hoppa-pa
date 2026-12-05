@@ -827,16 +827,19 @@ body.hem2.tabs[data-tab="home"] .hero2{display:flex}
 body.hem2.tabs[data-tab="home"] .daily-sec:not([hidden]){display:flex}
 body.hem2.tabs[data-tab="home"] .prog-row:not([hidden]){display:flex}
 .hero2{position:relative;min-height:230px;border-radius:24px;overflow:hidden;align-items:flex-end;background:#0d2a33 center/cover no-repeat;color:#fff;margin-top:-6px;box-shadow:var(--shadow)}
-.hero2-txt{padding:18px 18px 20px;display:flex;flex-direction:column;gap:2px}
+.hero2-bg{position:absolute;inset:0;background:center/cover no-repeat;opacity:0;transition:opacity 1.4s ease;transform:scale(1.04)}
+.hero2-bg.on{opacity:1;animation:h2kb 9s ease-out both}
+@keyframes h2kb{from{transform:scale(1.1)}to{transform:scale(1.02)}}
+.hero2-txt{position:relative;z-index:2;padding:18px 18px 20px;display:flex;flex-direction:column;gap:2px}
 .hero2 h1{margin:0;font-size:clamp(30px,8.5vw,40px);font-weight:800;letter-spacing:-.03em;line-height:1.05}
 .hero2 p{margin:4px 0 0;font-size:16px;opacity:.92}
 .hero2-wx{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.18);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:999px;padding:3px 10px;font-size:13px;font-weight:650;margin-bottom:8px}
 .hero2-wx:empty{display:none}
-.hero2-credit{position:absolute;right:12px;bottom:8px;max-width:55%;font-size:10px;color:rgba(255,255,255,.7);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hero2-credit{position:absolute;z-index:2;right:12px;bottom:8px;max-width:55%;font-size:10px;color:rgba(255,255,255,.7);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hero2-wx .ic{width:15px;height:15px}
-.hero2.jul::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 10% 15%,#fff 0 1.5px,transparent 2.5px),radial-gradient(circle at 30% 40%,rgba(255,255,255,.8) 0 1px,transparent 2px),radial-gradient(circle at 55% 12%,#fff 0 1.8px,transparent 2.8px),radial-gradient(circle at 78% 30%,rgba(255,255,255,.85) 0 1.2px,transparent 2.2px),radial-gradient(circle at 90% 8%,#fff 0 1.4px,transparent 2.4px),radial-gradient(circle at 66% 52%,rgba(255,255,255,.7) 0 1px,transparent 2px);background-size:180px 160px;animation:h2snow 9s linear infinite}
+.hero2.jul::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(circle at 10% 15%,#fff 0 1.5px,transparent 2.5px),radial-gradient(circle at 30% 40%,rgba(255,255,255,.8) 0 1px,transparent 2px),radial-gradient(circle at 55% 12%,#fff 0 1.8px,transparent 2.8px),radial-gradient(circle at 78% 30%,rgba(255,255,255,.85) 0 1.2px,transparent 2.2px),radial-gradient(circle at 90% 8%,#fff 0 1.4px,transparent 2.4px),radial-gradient(circle at 66% 52%,rgba(255,255,255,.7) 0 1px,transparent 2px);background-size:180px 160px;animation:h2snow 9s linear infinite}
 @keyframes h2snow{from{background-position:0 0}to{background-position:30px 160px}}
-@media (prefers-reduced-motion:reduce){.hero2.jul::before{animation:none}}
+@media (prefers-reduced-motion:reduce){.hero2.jul::before,.hero2-bg.on{animation:none}.hero2-bg{transition:none}}
 .daily{display:flex;flex-direction:column;background:var(--surface);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);width:100%}
 .daily-img{position:relative;height:150px;background:var(--faint) center/cover no-repeat}
 .daily-play{position:absolute;right:14px;bottom:-24px;width:56px;height:56px;border-radius:999px;border:0;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer}

@@ -4862,8 +4862,9 @@
     let on=false;
     try{
       const q=new URLSearchParams(location.search);
-      if(q.has("flikar")){ localStorage.setItem("hp_tabs",q.get("flikar")==="0"?"0":"1"); history.replaceState(null,"",location.pathname+location.hash); }
-      on=localStorage.getItem("hp_tabs")!=="0";
+      localStorage.removeItem("hp_tabs");   // val sparade under testperioden gäller inte längre
+      if(q.has("flikar")){ sessionStorage.setItem("hp_tabs",q.get("flikar")==="0"?"0":"1"); history.replaceState(null,"",location.pathname+location.hash); }
+      on=sessionStorage.getItem("hp_tabs")!=="0";
     }catch(e){ on=true; }
     document.querySelectorAll("#tabBar [data-tabv]").forEach(b=>b.addEventListener("click",()=>{ if(b.classList.contains("on")) window.scrollTo({top:0,behavior:"smooth"}); else setTab(b.dataset.tabv); }));
     document.querySelectorAll(".go-card[data-go]").forEach(b=>b.addEventListener("click",()=>setTab(b.dataset.go)));

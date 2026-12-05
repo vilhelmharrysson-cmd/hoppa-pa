@@ -25,6 +25,8 @@
     <button type="button" class="go-card" data-go="walk"><span class="go-ic"><svg class="ic" aria-hidden="true"><use href="#i-walk"/></svg></span><b data-tr>Gå en promenad</b><small data-tr>Guidat i din egen takt</small><span class="go-meta" id="goWalkMeta"></span><span class="go-arrow" aria-hidden="true">›</span></button>
   </div>
 
+  <div class="tab-hero" data-tab="ride" data-th="ride"><div class="th-txt"><h1 data-tr>Åk med guide</h1><p data-tr>Spårvagn, buss och båt – med berättelser om det du åker förbi</p></div></div>
+  <div class="tab-hero" data-tab="walk" data-th="walk"><div class="th-txt"><h1 data-tr>Gå en promenad</h1><p data-tr>Guidade promenader i din egen takt</p></div></div>
   <section class="sec daily-sec" data-tab="home" id="dailySec" hidden aria-labelledby="dailyK">
     <div class="daily" id="daily">
       <div class="daily-img" id="dailyImg"><button type="button" class="daily-play" id="dailyPlay" aria-label="Lyssna"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg></button></div>
@@ -4864,6 +4866,11 @@
       if(!on && a){ a.remove(); a=null; }
       if(a){ try{ stillMotion ? a.pauseAnimations() : a.unpauseAnimations(); }catch(e){} }
     });
+    document.querySelectorAll(".tab-hero").forEach(h=>{
+      let a=h.querySelector(".go-anim");
+      if(!a){ h.insertAdjacentHTML("afterbegin",(h.dataset.th==="ride"?ANIM_RIDE:ANIM_WALK).replace(/id="(\w+)"/g,'id="$1-th"').replace(/#(trk|ter|sky)\b/g,"#$1-th")); a=h.querySelector(".go-anim"); }
+      try{ stillMotion ? a.pauseAnimations() : a.unpauseAnimations(); }catch(e){}
+    });
     const ms=$("meAnimS"); if(ms) ms.textContent=tr(on ? "På · tryck för foton" : "Av · tryck för att testa");
   }
   $("meAnim").addEventListener("click",()=>{ GOANIM.on=!GOANIM.on; try{ localStorage.setItem("hp_goanim",GOANIM.on?"1":"0"); }catch(e){} goAnimApply(); });
@@ -4952,7 +4959,7 @@
   Object.assign(EN_UI,{"Dagens berättelse":"Today's story","Lyssna":"Listen","God natt":"Good night","God morgon":"Good morning","God dag":"Hello","God eftermiddag":"Good afternoon","God kväll":"Good evening",
     "Mörkt och juligt i ":"Dark and festive in ","Juletid i ":"Christmas time in ","Kvällsljus i ":"Evening light in ","Sommar i ":"Summer in ","Upptäck ":"Discover ",
     "Gå hela promenaden: ":"Take the whole walk: ","linjer":"lines","med inläst guide":"with a recorded guide","ny julvandring":"new Christmas walk","Åk hela turen: ":"Ride the whole tour: "," promenader":" walks","Samla stämplar":"Collect stamps","Fortsätt samla i stämpelhäftet":"Keep collecting in your stamp book",
-    "Gå en promenad eller åk en linje med GPS":"Take a walk or ride a line with GPS","Animerade kort på Hem":"Animated cards on Home","På · tryck för foton":"On · tap for photos","Av · tryck för att testa":"Off · tap to try","Testläge: ny Hem":"Test: new Home","Tryck för att stänga av":"Tap to turn off"});
+    "Gå en promenad eller åk en linje med GPS":"Take a walk or ride a line with GPS","Animerade kort på Hem":"Animated cards on Home","Spårvagn, buss och båt – med berättelser om det du åker förbi":"Tram, bus and boat – with stories about what you pass","Guidade promenader i din egen takt":"Guided walks at your own pace","På · tryck för foton":"On · tap for photos","Av · tryck för att testa":"Off · tap to try","Testläge: ny Hem":"Test: new Home","Tryck för att stänga av":"Tap to turn off"});
   document.querySelectorAll("#dailySec [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
   // ===== Minispelare: en pågående tur/promenad går att återuppta, pausa eller avsluta från startsidan =====
   const MINI={keep:false};

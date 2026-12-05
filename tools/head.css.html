@@ -892,3 +892,22 @@ body.hem2.go-anim-on .go-card b{margin-top:auto}
 body.hem2.go-anim-on .go-card b,body.hem2.go-anim-on .go-card small,body.hem2.go-anim-on .go-card .go-meta{position:relative;z-index:1;text-shadow:0 1px 4px rgba(0,0,0,.25)}
 body.hem2.go-anim-on .go-card .go-meta{background:rgba(255,255,255,.22)}
 </style>
+
+<style>
+/* Åk/Gå: färgerna från korten bär sidan – rubrikruta med animation och tonad bakgrund */
+.tab-hero{display:none}
+body.tabs.hem2[data-tab="ride"] .tab-hero[data-th="ride"],body.tabs.hem2[data-tab="walk"] .tab-hero[data-th="walk"]{display:flex}
+.tab-hero{position:relative;overflow:hidden;min-height:clamp(220px,64vw,300px);border-radius:24px;align-items:flex-end;color:#fff;box-shadow:var(--shadow);margin-top:-6px}
+.tab-hero[data-th="ride"]{background:#2f6bf2}
+.tab-hero[data-th="walk"]{background:#d6336c}
+.tab-hero .go-anim{position:absolute;left:0;top:0;width:100%;height:100%}
+.th-txt{position:relative;z-index:1;padding:16px 18px 18px;text-shadow:0 1px 4px rgba(0,0,0,.25)}
+.th-txt h1{margin:0;font-size:clamp(28px,8vw,36px);font-weight:800;letter-spacing:-.03em;line-height:1.05}
+.th-txt p{margin:4px 0 0;font-size:15px;opacity:.95}
+body.tabs.hem2[data-tab="ride"]{--tint:#2f6bf2}
+body.tabs.hem2[data-tab="walk"]{--tint:#d6336c}
+body.tabs.hem2[data-tab="ride"],body.tabs.hem2[data-tab="walk"]{background:color-mix(in srgb,var(--tint) 9%,var(--bg))}
+body.tabs.hem2[data-tab="ride"] .topbar,body.tabs.hem2[data-tab="walk"] .topbar{background:color-mix(in srgb,color-mix(in srgb,var(--tint) 9%,var(--bg)) 88%,transparent)}
+body.tabs.hem2[data-tab="ride"] .sec-head h2,body.tabs.hem2[data-tab="walk"] .sec-head h2{color:color-mix(in srgb,var(--tint) 70%,var(--ink))}
+body.tabs.hem2[data-tab="walk"] #walkSub{display:none}
+</style>

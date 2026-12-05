@@ -164,7 +164,8 @@ def main():
     index["tours"] = [e for e in index["tours"] if e.get("mode") != "walk"]
     for t in walks:
         json.dump(t, open(os.path.join(DATA, "tours", t["id"] + ".json"), "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
-        img = next((s["images"][0]["src"] for s in t["stops"] if s.get("images")), "")
+        src = next((json.load(open(os.path.join(WALKS, f), encoding="utf8")) for f in os.listdir(WALKS) if f == t["id"] + ".json"), {})
+        img = src.get("cover") or next((s["images"][0]["src"] for s in t["stops"] if s.get("images")), "")   # eget omslag går före första bilden
         index["tours"].append({k: t.get(k) for k in ("id", "group", "city", "mode", "line", "badge", "label", "title", "title_en", "teaser", "teaser_en", "pitch", "pitch_en",
                                                      "themes", "tones", "ghost", "kidsOk", "best_time", "best_time_en", "vehicleLong", "from", "to",
                                                      "variant", "color", "tab", "guide", "operator", "km", "minutes", "startLines", "endLines", "access", "season")}

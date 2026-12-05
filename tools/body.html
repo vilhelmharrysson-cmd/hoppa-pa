@@ -21,8 +21,8 @@
     <div class="hero2-txt"><small class="hero2-wx" id="hero2Wx"></small><h1 id="hero2H"></h1><p id="hero2P"></p></div>
   </div>
   <div class="home-go" data-tab="home">
-    <button type="button" class="go-card" data-go="ride"><span class="go-ic"><svg class="ic" aria-hidden="true"><use href="#i-train"/></svg></span><b data-tr>Åk med guide</b><small data-tr>Spårvagn, buss och båt</small></button>
-    <button type="button" class="go-card" data-go="walk"><span class="go-ic"><svg class="ic" aria-hidden="true"><use href="#i-walk"/></svg></span><b data-tr>Gå en promenad</b><small data-tr>Guidat i din egen takt</small></button>
+    <button type="button" class="go-card" data-go="ride"><span class="go-ic"><svg class="ic" aria-hidden="true"><use href="#i-train"/></svg></span><b data-tr>Åk med guide</b><small data-tr>Spårvagn, buss och båt</small><span class="go-meta" id="goRideMeta"></span><span class="go-arrow" aria-hidden="true">›</span></button>
+    <button type="button" class="go-card" data-go="walk"><span class="go-ic"><svg class="ic" aria-hidden="true"><use href="#i-walk"/></svg></span><b data-tr>Gå en promenad</b><small data-tr>Guidat i din egen takt</small><span class="go-meta" id="goWalkMeta"></span><span class="go-arrow" aria-hidden="true">›</span></button>
   </div>
 
   <section class="sec daily-sec" data-tab="home" id="dailySec" hidden aria-labelledby="dailyK">
@@ -97,7 +97,6 @@
       <button type="button" class="me-row" id="meSettings"><svg class="ic" aria-hidden="true"><use href="#i-settings"/></svg><span data-tr>Inställningar</span><small data-tr>Röst, språk, barnläge och tema</small></button>
       <button type="button" class="me-row" id="meRec"><svg class="ic" aria-hidden="true"><use href="#i-rec"/></svg><span data-tr>Spela in din promenad</span><small data-tr>Dela din bästa promenadsträcka</small></button>
       <button type="button" class="me-row" data-about><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span data-tr>Så fungerar guiden</span><small data-tr>GPS, ljud och offline</small></button>
-      <button type="button" class="me-row" id="meHem2" hidden><svg class="ic" aria-hidden="true"><use href="#i-rotate"/></svg><span data-tr>Testläge: ny Hem</span><small data-tr>Tryck för att stänga av</small></button>
       <a class="me-row" href="/bidra.html"><svg class="ic" aria-hidden="true"><use href="#i-pen"/></svg><span data-tr>Bli lokal berättare</span><small data-tr>Skriv om din stadsdel</small></a>
     </div>
   </section>
@@ -4773,8 +4772,8 @@
   document.querySelectorAll("[data-tr-aria]").forEach(e=>e.setAttribute("aria-label",tr(e.getAttribute("aria-label"))));
   document.querySelectorAll("[data-tr-ph]").forEach(e=>e.setAttribute("placeholder",tr(e.getAttribute("placeholder"))));
   recLoad().then(d=>{ if(!RD && d){ RD=d; } recCardUpdate(); }).catch(()=>{});
-  // ===== Test: livligare Hem (bild med hälsning, dagens berättelse, förslag som fotokort, dina stämplar). ?hem2 slår på, ?hem2=0 av =====
-  const H2=(()=>{ try{ const q=new URLSearchParams(location.search); if(q.has("hem2")){ localStorage.setItem("hp_hem2",q.get("hem2")==="0"?"0":"1"); history.replaceState(null,"",location.pathname+location.hash); } return localStorage.getItem("hp_hem2")==="1"; }catch(e){ return false; } })();
+  // ===== Hem: bild med hälsning, dagens berättelse, förslag som fotokort, dina stämplar. ?hem2=0 visar den enklare varianten (gäller fliken) =====
+  const H2=(()=>{ try{ localStorage.removeItem("hp_hem2"); const q=new URLSearchParams(location.search); if(q.has("hem2")){ sessionStorage.setItem("hp_hem2",q.get("hem2")==="0"?"0":"1"); history.replaceState(null,"",location.pathname+location.hash); } return sessionStorage.getItem("hp_hem2")!=="0"; }catch(e){ return true; } })();
   const cssUrl=u=>"url(\""+String(u).replace(/"/g,"%22")+"\")";
   const doyNow=()=>{ const n=new Date(); return Math.floor((n-new Date(n.getFullYear(),0,0))/864e5); };
   function h2Photo(b,s){
@@ -4797,8 +4796,26 @@
     if(w) label(wx,WX_ICO[k],String(Math.round(w.t)).replace("-","−")+"° · "+tr(WX_SV[k]));
     const walks=walksIn(city).filter(e=>e.img), jul=walks.find(e=>e.season==="jul");
     const pickW = JUL_ON && jul ? jul : walks.filter(e=>!e.season)[doyNow()%Math.max(1,walks.filter(e=>!e.season).length)];
+    h2Go(city, pickW);
     if(pickW) $("hero2").style.backgroundImage="linear-gradient(to top,rgba(5,14,18,.82),rgba(5,14,18,.15) 60%,rgba(5,14,18,.35))," + cssUrl(pickW.img);
     $("hero2").classList.toggle("jul",!!JUL_ON);
+  }
+  const GOIMG={key:""};
+  function h2Go(city, heroW){
+    const inC=DATA.tours.filter(e=>e.city===city && !e.round);
+    const lines=new Set(inC.filter(e=>e.mode!=="walk").map(e=>e.group)).size;
+    const walks=walksIn(city);
+    $("goRideMeta").textContent=(lines>100 ? Math.floor(lines/50)*50+"+" : lines)+" "+tr("linjer");
+    $("goWalkMeta").textContent=walks.length+" "+tr("promenader");
+    const key=city+"|"+(heroW?heroW.id:""); if(GOIMG.key===key) return; GOIMG.key=key;
+    const shade="linear-gradient(to top,rgba(5,14,18,.86),rgba(5,14,18,.25) 65%,rgba(5,14,18,.4)),";
+    const w2=walks.filter(e=>e.img && (!heroW || e.id!==heroW.id) && !e.season);
+    const ww=w2[(doyNow()+3)%Math.max(1,w2.length)];
+    const gw=document.querySelector('.go-card[data-go="walk"]'), gr=document.querySelector('.go-card[data-go="ride"]');
+    if(ww){ gw.style.backgroundImage=shade+cssUrl(ww.img); gw.classList.add("photo"); }
+    const rt=inC.find(e=>e.guide && e.mode==="tram") || inC.find(e=>e.guide) || inC.find(e=>e.mode==="boat");
+    if(rt) fetchTour(rt.id).then(t=>{ const ims=t.stops.filter(x=>x.images && x.images.length); const st=ims[doyNow()%Math.max(1,ims.length)];
+      if(st && GOIMG.key===key){ gr.style.backgroundImage=shade+cssUrl(st.images[0].src); gr.classList.add("photo"); } }).catch(()=>{});
   }
   const DAILY={audio:null, e:null, i:-1, key:""};
   async function h2Daily(){
@@ -4844,14 +4861,13 @@
     $("progRow").hidden=false;
   }
   $("progRow").addEventListener("click",()=>setTab("me"));
-  $("meHem2").addEventListener("click",()=>{ try{ localStorage.setItem("hp_hem2","0"); }catch(e){} location.reload(); });
   async function h2Build(){
     if(!H2 || !DATA || !pick.city) return;
     h2Prog(); h2Daily();
     const w=await loadWx(pick.city); h2Hero(w);
   }
   if(H2){
-    document.body.classList.add("hem2"); $("meHem2").hidden=false;
+    document.body.classList.add("hem2");
     const go=()=>{ if(document.body.dataset.view==="home") h2Build(); };
     window.addEventListener("hashchange",()=>setTimeout(go,50));
     document.addEventListener("click",e=>{ if(e.target.closest && e.target.closest("#cityPick button")) setTimeout(()=>{ DAILY.key=""; go(); },80); });
@@ -4859,9 +4875,9 @@
   }
   Object.assign(EN_UI,{"Dagens berättelse":"Today's story","Lyssna":"Listen","God natt":"Good night","God morgon":"Good morning","God dag":"Hello","God eftermiddag":"Good afternoon","God kväll":"Good evening",
     "Mörkt och juligt i ":"Dark and festive in ","Juletid i ":"Christmas time in ","Kvällsljus i ":"Evening light in ","Sommar i ":"Summer in ","Upptäck ":"Discover ",
-    "Gå hela promenaden: ":"Take the whole walk: ","Åk hela turen: ":"Ride the whole tour: "," promenader":" walks","Samla stämplar":"Collect stamps","Fortsätt samla i stämpelhäftet":"Keep collecting in your stamp book",
+    "Gå hela promenaden: ":"Take the whole walk: ","linjer":"lines","med inläst guide":"with a recorded guide","ny julvandring":"new Christmas walk","Åk hela turen: ":"Ride the whole tour: "," promenader":" walks","Samla stämplar":"Collect stamps","Fortsätt samla i stämpelhäftet":"Keep collecting in your stamp book",
     "Gå en promenad eller åk en linje med GPS":"Take a walk or ride a line with GPS","Testläge: ny Hem":"Test: new Home","Tryck för att stänga av":"Tap to turn off"});
-  document.querySelectorAll("#dailySec [data-tr],#meHem2 [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
+  document.querySelectorAll("#dailySec [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
   // ===== Minispelare: en pågående tur/promenad går att återuppta, pausa eller avsluta från startsidan =====
   const MINI={keep:false};
   function miniFinished(){ if(!T || !guided.length) return true; const last=guided[guided.length-1]; return S.s>=T.stops[T.stops.length-1].s-10 && S.played.has(last) && !S.narr; }

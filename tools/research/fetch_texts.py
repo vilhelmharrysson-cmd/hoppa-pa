@@ -10,6 +10,6 @@ for t in json.load(open("tools/research/teaser_want.json")):
         except Exception as e:
             print(t, e, flush=True); time.sleep(10 * (a + 1)); p = {}
     out[t] = {"title": p.get("title", t), "text": p.get("extract", "")}
-    time.sleep(0.5)
+    time.sleep(0.4)
 json.dump(out, open("teaser_texts.json", "w"), ensure_ascii=False)
 print(len(out), sum(1 for v in out.values() if v["text"]))

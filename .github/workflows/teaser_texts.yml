@@ -3,11 +3,18 @@ on:
   push:
     branches: [claude/teasers]
     paths: [tools/research/teaser_want.json, tools/research/fetch_texts.py]
+permissions:
+  contents: write
 jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: python3 tools/research/fetch_texts.py
-      - uses: actions/upload-artifact@v4
-        with: { name: teaser-texts, path: teaser_texts.json }
+      - run: |
+          mv teaser_texts.json tools/research/teaser_texts.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/research/teaser_texts.json
+          git commit -m "Wikipedia-texter för rubriker (underlag)"
+          git push

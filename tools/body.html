@@ -291,12 +291,36 @@
         <h2 id="expName"></h2>
         <p class="exp-text" id="expText"></p>
         <div class="exp-btns"><button class="btn primary" type="button" id="expPlay"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span></span></button><a class="btn" id="expWay" target="_blank" rel="noopener"></a></div>
+        <button type="button" class="exp-more" id="expMore"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><span data-tr>Mer om platsen – bilder och historia</span> ›</button>
         <button type="button" class="exp-from" id="expFrom"></button>
       </div>
     </article>
     <h3 class="exp-lh" id="expLH" hidden data-tr>I närheten</h3>
     <div class="exp-list" id="expList"></div>
   </div>
+</div>
+<!-- Mer om platsen: Wikipedia, bilder och historiska foton (hämtas när man öppnar) -->
+<div class="pl-view" id="plView" hidden role="dialog" aria-modal="true" aria-labelledby="plName">
+  <header class="pl-top">
+    <button class="iconbtn" type="button" id="plClose" aria-label="Tillbaka" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg></button>
+    <div class="pl-h"><small data-tr>Mer om platsen</small><b id="plName"></b></div>
+  </header>
+  <div class="pl-body">
+    <div class="pl-hero" id="plHero" hidden><img id="plHeroImg" alt=""></div>
+    <p class="pl-intro" id="plIntro"></p>
+    <section class="pl-sec" id="plOldSec" hidden><h3 data-tr>Förr</h3><div class="pl-strip" id="plOld"></div></section>
+    <section class="pl-sec" id="plPicSec" hidden><h3 data-tr>Bilder</h3><div class="pl-strip" id="plPics"></div></section>
+    <p class="pl-note" id="plPicNote" hidden data-tr>Tryck på en bild för att se den större, med fotograf och licens.</p>
+    <section class="pl-sec" id="plCardSec" hidden><h3 data-tr>Visste du?</h3><div class="pl-cards" id="plCards"></div></section>
+    <section class="pl-sec" id="plWikiSec" hidden><h3 data-tr>Fördjupning</h3><div id="plWiki"></div><a class="srclink" id="plWikiSrc" target="_blank" rel="noopener"></a></section>
+    <p class="pl-status" id="plStatus"></p>
+  </div>
+</div>
+<div class="pl-lb" id="plLb" hidden role="dialog" aria-modal="true">
+  <button class="iconbtn pl-lb-x" type="button" id="plLbClose" aria-label="Stäng" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+  <button class="iconbtn pl-lb-nav pl-lb-prev" type="button" id="plLbPrev" aria-label="Föregående" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg></button>
+  <button class="iconbtn pl-lb-nav pl-lb-next" type="button" id="plLbNext" aria-label="Nästa" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg></button>
+  <figure><img id="plLbImg" alt=""><figcaption><b id="plLbYear"></b><span id="plLbDesc"></span><a id="plLbCredit" target="_blank" rel="noopener"></a></figcaption></figure>
 </div>
 
 <!-- ================= Spela in en promenad ================= -->
@@ -1489,7 +1513,10 @@
     const mst = MI>=0 ? T.stops[MI] : {name:"",more:[]};
     const mp=$("morePanel"), mk=T.id+"|"+MI;
     if(mp.dataset.k!==mk){ mp.dataset.k=mk; mp.open=false; const box=$("moreList"); box.textContent="";
-      const st=mst, loc=MI>=0 ? localOf(st) : []; mp.hidden=!((st.more&&st.more.length) || loc.length);
+      const st=mst, loc=MI>=0 ? localOf(st) : []; mp.hidden=MI<0;
+      if(MI>=0){ const b=document.createElement("button"); b.type="button"; b.className="more-place";
+        b.innerHTML='<svg class="ic" aria-hidden="true"><use href="#i-image"/></svg>'; const sp=document.createElement("span"); sp.textContent=tr("Bilder, historia och Wikipedia om ")+st.name; b.append(sp," ›");
+        b.addEventListener("click",()=>openPlace({name:st.name, lat:st.lat, lon:st.lon, st, tour:T.id})); box.appendChild(b); }
       $("moreTitle").textContent=tr("Läs mer om ")+st.name;
       { const c0=(st.more||[])[0], n=(st.more||[]).length;
         const l0=loc[0], nn=n+loc.length, h0 = l0 ? l0.h : c0 ? ((LANG==="en"&&c0.h_en?c0.h_en:c0.h)||"") : "";
@@ -5187,6 +5214,227 @@
     "Laddar platserna…":"Loading places…","Inga berättelser inom två kilometer härifrån.":"No stories within two kilometres of here."," platser med berättelser inom 2 km":" places with stories within 2 km",
     "Du är här":"You are here"," bort":" away","hörd":"heard","Ingår i promenaden ":"Part of the walk ","Berättas på ":"Told on ","I närheten":"Nearby","Tillbaka":"Back"});
   document.querySelectorAll("#expView [data-tr], #expCard [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
+  // ===== Mer om platsen: Wikipedia-text, bildgalleri och historiska bilder, hämtas först när man öppnar =====
+  const PL={cache:new Map(), cur:null, imgs:[], lb:-1, depth:0};
+  const PL_SKIP=/^(referenser|källor|noter|fotnoter|externa länkar|se även|vidare läsning|litteratur|galleri|bildgalleri|bilder|references|notes|sources|external links|see also|further reading|bibliography|gallery)$/i;
+  const PL_BADNAME=/(\bmap\b|karta|kartan|logo|logga|coat[_ ]of[_ ]arms|vapen|flag|flagga|icon|ikon|symbol|signature|signatur|diagram|plan[_ ]över|\.svg$|\.gif$|commons-logo|wiki)/i;
+  const PL_OLDCAT=/(histor|\bold\b|äldre|gamla|förr|1[5-9]\d0s|\b1[5-9]\d\d\b)/i;
+  function plText(html){ try{ return (new DOMParser().parseFromString(String(html||""),"text/html").body.textContent||"").replace(/\s+/g," ").trim(); }catch(e){ return ""; } }
+  async function plApi(host,params){
+    const u=new URL("https://"+host+"/w/api.php"); Object.entries({format:"json",formatversion:"2",origin:"*",...params}).forEach(([k,v])=>u.searchParams.set(k,v));
+    for(let i=0;;i++){ const r=await fetch(u); if(r.ok) return r.json();
+      if(r.status!==429 || i>=2) throw new Error(r.status); await new Promise(z=>setTimeout(z,1200*(i+1))); }
+  }
+  function plKm(a,b,c,d){ return distM({lat:a,lon:b},{lat:c,lon:d},a)/1000; }
+  // välj Wikipedia-artikel: turens källor först, sedan platsens namn (bara om artikeln ligger nära)
+  async function plFindTitle(o){
+    const cand=[], seen=new Set(), add=(t,near)=>{ t=String(t||"").trim(); if(!t || /^https?:/.test(t) || seen.has(t)) return; seen.add(t); cand.push({t,near}); };
+    if(o.title) add(o.title,false);
+    const src=[...((o.st&&o.st.src)||[]), ...((o.st&&o.st.more)||[]).map(c=>c.src)];
+    if(o.explore){ add(o.name,true); src.forEach(t=>add(t,true)); } else { src.forEach(t=>add(t,false)); add(o.name,true); }
+    add(String(o.name||"").replace(/\s*[(,–-].*$/,""),true);
+    if(!cand.length) return null;
+    const j=await plApi("sv.wikipedia.org",{action:"query",titles:cand.map(c=>c.t).slice(0,20).join("|"),redirects:"1",prop:"pageprops|coordinates",ppprop:"disambiguation|wikibase_item"});
+    const q=j.query||{}, map={}; (q.normalized||[]).concat(q.redirects||[]).forEach(n=>{ map[n.from]=n.to; });
+    const pages={}; (q.pages||[]).forEach(p=>{ pages[p.title]=p; });
+    for(const c of cand){
+      let t=c.t; for(let i=0;i<3 && map[t];i++) t=map[t];
+      const p=pages[t]; if(!p || p.missing || p.invalid || (p.pageprops&&"disambiguation" in p.pageprops)) continue;
+      const co=(p.coordinates||[])[0];
+      if(co && o.lat && plKm(o.lat,o.lon,co.lat,co.lon)>6) continue;
+      if(c.near && !co) continue;
+      return {title:p.title, qid:p.pageprops&&p.pageprops.wikibase_item};
+    }
+    return null;
+  }
+  function plSections(txt){
+    const parts=String(txt||"").split(/\n*(={2,4}) *(.+?) *\1\n*/);
+    const intro=parts[0].trim(), secs=[];
+    let skip=false;
+    for(let i=1;i<parts.length;i+=3){
+      const lvl=parts[i].length, h=parts[i+1].trim(), body=(parts[i+2]||"").trim();
+      if(lvl===2){ skip=PL_SKIP.test(h); if(!skip) secs.push({h,body,sub:[]}); }
+      else if(!skip && secs.length && !PL_SKIP.test(h)) secs[secs.length-1].sub.push({h,body});
+    }
+    return {intro, secs:secs.filter(s=>s.body || s.sub.some(x=>x.body))};
+  }
+  async function plWiki(title){
+    let host="sv.wikipedia.org", t=title;
+    if(LANG==="en"){ try{ const j=await plApi(host,{action:"query",titles:title,prop:"langlinks",lllang:"en"}); const l=((j.query.pages||[])[0].langlinks||[])[0]; if(l){ host="en.wikipedia.org"; t=l.title; } }catch(e){} }
+    const get=async(h,tt)=>{ const j=await plApi(h,{action:"query",titles:tt,prop:"extracts",explaintext:"1",exsectionformat:"wiki",redirects:"1"});
+      const p=(j.query.pages||[])[0]||{}; if(!p.extract) throw new Error("tom"); return {host:h, title:p.title||tt, ...plSections(p.extract)}; };
+    if(host!=="sv.wikipedia.org"){ try{ return await get(host,t); }catch(e){} }   // engelska saknas eller går inte att nå → svenska
+    return get("sv.wikipedia.org",title);
+  }
+  function plYear(s){ const m=String(s||"").match(/\b(1[5-9]\d\d|20[0-2]\d)\b/); return m?+m[1]:null; }
+  function plInfo(p,tag){
+    const ii=(p.imageinfo||[])[0]; if(!ii) return null;
+    if(!/^image\/(jpeg|png|tiff|webp)$/.test(ii.mime||"") || (ii.width||0)<400 || PL_BADNAME.test(p.title)) return null;
+    const m=ii.extmetadata||{}, v=k=>m[k]&&m[k].value, lic=plText(v("LicenseShortName"));
+    if(/non-free|fair use/i.test(lic)) return null;
+    const clean=t=>t.replace(/^.*?(denna sida|this page)\s*\.\s*/i,"").replace(/\s*(Kategori|Nyckelord|Motiv|Category|Keywords?):.*$/i,"")
+      .replace(/\s+-\s+(KMB|Nordiska museet|Stockholms stadsmuseum|Göteborgs stadsmuseum|Tekniska museet|SMVK)\b.*$/i,"").trim();
+    const name=clean(plText(v("ObjectName"))) || clean(p.title.replace(/^[^:]+:/,"").replace(/\.\w+$/,"").replace(/_/g," "));
+    let desc=clean(plText(v("ImageDescription"))).slice(0,260); if(desc===name) desc="";
+    if(/\b(karta|kartan|map of|plan över|ritning)\b/i.test(name+" "+desc)) return null;
+    const yr=plYear(plText(v("DateTimeOriginal"))) || plYear(p.title) || plYear(name+" "+desc);
+    const big=ii.thumburl||ii.url, small=/\/1280px-/.test(big)?big.replace("/1280px-","/500px-"):big;
+    return {key:p.title.replace(/^[^:]+:/,"").replace(/_/g," ").toLowerCase(), small, big, title:name,
+      desc, year:yr, credit:(c=>/^(okänd|unknown|anonym|anonymous|upphovsperson okänd)/i.test(c)?"":c)(plText(v("Artist"))).slice(0,120), license:lic, page:ii.descriptionurl, old:yr ? yr<1960 : tag==="old"};
+  }
+  const PL_II={prop:"imageinfo",iiprop:"url|extmetadata|mime|size",iiurlwidth:"1280",iiextmetadatafilter:"DateTimeOriginal|Artist|LicenseShortName|ImageDescription|ObjectName"};
+  async function plImages(title,qid){
+    const out=[];
+    const art=plApi("sv.wikipedia.org",{action:"query",titles:title,generator:"images",gimlimit:"50",...PL_II}).then(j=>((j.query||{}).pages||[]).forEach(p=>{ const x=plInfo(p); if(x){ x.src="art"; out.push(x); } })).catch(()=>{});
+    let cat="Category:"+title;
+    if(qid){ try{ const j=await fetch("https://www.wikidata.org/w/api.php?action=wbgetclaims&format=json&origin=*&property=P373&entity="+encodeURIComponent(qid)).then(r=>r.json());
+      const c=(((j.claims||{}).P373||[])[0]||{}).mainsnak; if(c && c.datavalue) cat="Category:"+c.datavalue.value; }catch(e){} }
+    const files=(t,tag,n)=>plApi("commons.wikimedia.org",{action:"query",generator:"categorymembers",gcmtitle:t,gcmtype:"file",gcmlimit:String(n),...PL_II})
+      .then(j=>((j.query||{}).pages||[]).forEach(p=>{ const x=plInfo(p,tag); if(x){ x.src="cat"; out.push(x); } })).catch(()=>{});
+    const subs=plApi("commons.wikimedia.org",{action:"query",list:"categorymembers",cmtitle:cat,cmtype:"subcat",cmlimit:"50"})
+      .then(j=>Promise.all(((j.query||{}).categorymembers||[]).filter(c=>PL_OLDCAT.test(c.title)).slice(0,3).map(c=>files(c.title,"old",40)))).catch(()=>{});
+    await Promise.all([art, files(cat,"",80), subs]);
+    return out;
+  }
+  async function plLoad(o){
+    const key=(o.title||"")+"|"+o.name+"|"+LANG;
+    if(PL.cache.has(key)) return PL.cache.get(key);
+    const pr=(async()=>{
+      const hit=await plFindTitle(o);
+      if(!hit) return {wiki:null, imgs:[]};
+      const [wiki,imgs]=await Promise.all([plWiki(hit.title).catch(()=>null), plImages(hit.title,hit.qid).catch(()=>[])]);
+      return {wiki, imgs, title:hit.title};
+    })();
+    PL.cache.set(key,pr); pr.catch(()=>PL.cache.delete(key));
+    return pr;
+  }
+  function plTile(im,i){
+    const b=document.createElement("button"); b.type="button"; b.className="pl-tile";
+    b.setAttribute("aria-label",(im.year?im.year+": ":"")+(im.title||im.desc));
+    const img=document.createElement("img"); img.loading="lazy"; img.decoding="async"; img.alt=""; img.src=im.small;
+    img.addEventListener("error",()=>{ b.remove(); });
+    b.appendChild(img);
+    if(im.old && im.year){ const y=document.createElement("span"); y.className="yr"; y.textContent=im.year; b.appendChild(y); }
+    b.addEventListener("click",()=>plLbOpen(i));
+    return b;
+  }
+  function plRender(o,res){
+    const imgs=[], keys=new Set(), same={}, push=x=>{ if(!x || !x.small || keys.has(x.key)) return; keys.add(x.key);
+      const t=(x.title||"").toLowerCase(); if(t && (same[t]=(same[t]||0)+1)>2) return; imgs.push(x); };
+    ((o.st&&o.st.images)||[]).forEach(im=>push({key:String(im.page||im.src).replace(/^.*\/(File:)?/,"").replace(/_/g," ").toLowerCase(), small:im.src, big:im.src,
+      title:im.title||"", desc:im.title||"", year:im.year||null, credit:im.credit||"", license:im.license||"", page:im.page||"", old:!!im.old}));
+    // nycklar från commons-titlar: "File:Heleneborg Stockholm.JPG" → "heleneborg stockholm.jpg"
+    imgs.forEach(x=>{ try{ x.key=decodeURIComponent(x.key); }catch(e){} });
+    imgs.forEach(x=>keys.add(x.key));
+    const ext=(res&&res.imgs)||[];
+    ext.filter(x=>x.src==="art").forEach(push); ext.filter(x=>x.src!=="art").forEach(push);
+    const old=imgs.filter(x=>x.old).sort((a,b)=>(a.year||9999)-(b.year||9999)).slice(0,24);
+    const now=imgs.filter(x=>!x.old).slice(0,30);
+    PL.imgs=[...old,...now];
+    const hero=now[0]||old[0];
+    $("plHero").hidden=!hero; if(hero){ $("plHeroImg").src=hero.big; $("plHero").onclick=()=>plLbOpen(PL.imgs.indexOf(hero)); }
+    const fill=(box,list,off)=>{ box.textContent=""; list.forEach((x,i)=>box.appendChild(plTile(x,off+i))); };
+    fill($("plOld"),old,0); $("plOldSec").hidden=!old.length;
+    const rest=now.filter(x=>x!==hero);
+    fill($("plPics"),rest,old.length+1); $("plPicSec").hidden=!rest.length;
+    // tile-index: now[0] är hjälten → rest börjar på old.length+1
+    $("plPicNote").hidden=!PL.imgs.length;
+    const w=res&&res.wiki;
+    const so=o.st ? (o.explore?freeOf(o.st):storyOf(o.st)) : null;
+    $("plIntro").textContent = w && w.intro ? w.intro.split(/\n+/)[0] : (so&&so.text)||"";
+    const box=$("plWiki"); box.textContent="";
+    if(w){
+      w.intro.split(/\n+/).slice(1).forEach(t=>{ if(t.trim()){ const p=document.createElement("p"); p.textContent=t; box.appendChild(p); } });
+      w.secs.forEach(s=>{
+        const d=document.createElement("details"), sm=document.createElement("summary"); sm.textContent=s.h; d.appendChild(sm);
+        const para=t=>String(t||"").split(/\n+/).forEach(x=>{ if(x.trim()){ const p=document.createElement("p"); p.textContent=x; d.appendChild(p); } });
+        para(s.body); s.sub.forEach(x=>{ if(!x.body) return; const h=document.createElement("h5"); h.textContent=x.h; d.appendChild(h); para(x.body); });
+        box.appendChild(d);
+      });
+      const a=$("plWikiSrc"); a.href="https://"+w.host+"/wiki/"+encodeURIComponent(w.title.replace(/ /g,"_"));
+      a.textContent=tr("Hela artikeln på Wikipedia (text CC BY-SA 4.0) ↗");
+    }
+    $("plWikiSec").hidden=!(w && (box.childElementCount));
+  }
+  function plCards(o){
+    const box=$("plCards"); box.textContent="";
+    ((o.st&&o.st.more)||[]).forEach(c=>{
+      const en=LANG==="en" && c.t_en;
+      const card=document.createElement("article"); card.className="more-card";
+      const k=document.createElement("span"); k.className="kicker"; k.textContent=(en && {"Visste du?":"Did you know?","Historia":"History","Mat och fika":"Food and fika","Film, musik och kända personer":"Film, music and famous faces","Förr och nu":"Then and now","Arkitektur":"Architecture","Natur":"Nature"}[c.k])||c.k||"";
+      const h=document.createElement("h4"); h.textContent=(en?c.h_en:c.h)||"";
+      const p=document.createElement("p"); p.textContent=en?c.t_en:c.t;
+      card.append(k); if(h.textContent) card.append(h); card.append(p);
+      if(c.src && /^https:\/\//.test(c.src)){ const a=document.createElement("a"); a.className="srclink"; a.target="_blank"; a.rel="noopener"; a.href=c.src;
+        try{ a.textContent=tr("Läs mer hos ")+new URL(c.src).hostname.replace(/^www\./,"")+" ↗"; }catch(e){} card.append(a); }
+      box.appendChild(card);
+    });
+    $("plCardSec").hidden=!box.childElementCount;
+  }
+  async function openPlace(o){
+    PL.cur=o; const v=$("plView");
+    $("plName").textContent=o.name;
+    ["plHero","plOldSec","plPicSec","plPicNote","plWikiSec"].forEach(id=>$(id).hidden=true);
+    $("plIntro").textContent=""; $("plWiki").textContent="";
+    plCards(o);
+    plRender(o,null);
+    $("plStatus").textContent=tr("Hämtar bilder och fakta…");
+    if(v.hidden){ v.hidden=false; v.scrollTop=0; document.documentElement.classList.add("pl-open"); try{ history.pushState({pl:1},""); PL.depth=1; }catch(e){ PL.depth=0; } }
+    try{ hit("place",o.tour||""); }catch(e){}
+    try{
+      const res=await plLoad(o); if(PL.cur!==o) return;
+      plRender(o,res);
+      $("plStatus").textContent = res.wiki||res.imgs.length ? "" : tr("Hittade ingen mer information om platsen.");
+    }catch(e){ if(PL.cur===o) $("plStatus").textContent=tr("Kunde inte hämta mer just nu. Kontrollera uppkopplingen."); }
+  }
+  function plClose(){ $("plView").hidden=true; plLbHide(); PL.cur=null; document.documentElement.classList.remove("pl-open"); }
+  function plLbOpen(i){
+    if(i<0 || !PL.imgs[i]) return;
+    const first=$("plLb").hidden; PL.lb=i; plLbShow();
+    if(first){ $("plLb").hidden=false; try{ history.pushState({pl:2},""); PL.depth=2; }catch(e){} }
+  }
+  function plLbShow(){
+    const im=PL.imgs[PL.lb]; if(!im) return;
+    $("plLbImg").src=im.big; $("plLbImg").alt=im.desc||im.title||"";
+    $("plLbYear").textContent=im.year ? (im.old?tr("Förr")+" · ":"")+im.year : "";
+    $("plLbDesc").textContent=[im.title, im.desc].filter(Boolean).join(" – ");
+    const a=$("plLbCredit"); a.textContent=tr("Foto: ")+(im.credit||tr("okänd"))+(im.license?" · "+im.license:"")+(im.page?" ↗":"");
+    if(im.page) a.href=im.page; else a.removeAttribute("href");
+    $("plLbPrev").hidden=PL.lb<=0; $("plLbNext").hidden=PL.lb>=PL.imgs.length-1;
+  }
+  function plLbHide(){ $("plLb").hidden=true; $("plLbImg").removeAttribute("src"); }
+  function plLbStep(d){ const n=PL.lb+d; if(n>=0 && n<PL.imgs.length){ PL.lb=n; plLbShow(); } }
+  function plBack(){ if(PL.depth>0) history.back(); else if(!$("plLb").hidden) plLbHide(); else plClose(); }
+  window.addEventListener("popstate",()=>{
+    if(!$("plLb").hidden){ plLbHide(); PL.depth=1; return; }
+    if(!$("plView").hidden){ plClose(); PL.depth=0; }
+  });
+  $("plClose").addEventListener("click",plBack);
+  $("plLbClose").addEventListener("click",plBack);
+  $("plLbPrev").addEventListener("click",()=>plLbStep(-1));
+  $("plLbNext").addEventListener("click",()=>plLbStep(1));
+  $("plLb").addEventListener("click",e=>{ if(e.target.id==="plLb") plBack(); });
+  { let x0=null; const lb=$("plLb");
+    lb.addEventListener("touchstart",e=>{ x0=e.touches[0].clientX; },{passive:true});
+    lb.addEventListener("touchend",e=>{ if(x0===null) return; const dx=e.changedTouches[0].clientX-x0; x0=null; if(Math.abs(dx)>50) plLbStep(dx<0?1:-1); }); }
+  document.addEventListener("keydown",e=>{
+    if($("plView").hidden) return;
+    if(e.key==="Escape"){ e.preventDefault(); plBack(); }
+    else if(!$("plLb").hidden && e.key==="ArrowRight") plLbStep(1);
+    else if(!$("plLb").hidden && e.key==="ArrowLeft") plLbStep(-1);
+  });
+  $("expMore").addEventListener("click",async()=>{ const p=$("expNow")._p; if(!p) return; let st=null; try{ st=(await expStory(p)).st; }catch(e){}
+    openPlace({name:p[0], lat:p[1], lon:p[2], st, explore:true, title:p[7]||"", tour:p[3]}); });
+  Object.assign(EN_UI,{"Mer om platsen":"More about this place","Mer om platsen – bilder och historia":"More about this place – photos and history",
+    "Bilder":"Photos","Visste du?":"Did you know?","Fördjupning":"In depth","Hämtar bilder och fakta…":"Fetching photos and facts…",
+    "Tryck på en bild för att se den större, med fotograf och licens.":"Tap a photo to see it larger, with photographer and licence.",
+    "Hela artikeln på Wikipedia (text CC BY-SA 4.0) ↗":"Full article on Wikipedia (text CC BY-SA 4.0) ↗",
+    "Hittade ingen mer information om platsen.":"Couldn't find more information about this place.",
+    "Kunde inte hämta mer just nu. Kontrollera uppkopplingen.":"Couldn't fetch more right now. Check your connection.",
+    "Föregående":"Previous","Nästa":"Next","Stäng":"Close","Läs mer hos ":"Read more at ",
+    "Bilder, historia och Wikipedia om ":"Photos, history and Wikipedia about "});
+  document.querySelectorAll("#plView [data-tr], #expMore [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
+  document.querySelectorAll("#plView [data-tr-aria], #plLb [data-tr-aria]").forEach(e=>e.setAttribute("aria-label",tr(e.getAttribute("aria-label"))));
   // ===== Minispelare: en pågående tur/promenad går att återuppta, pausa eller avsluta från startsidan =====
   const MINI={keep:false};
   function miniFinished(){ if(!T || !guided.length) return true; const last=guided[guided.length-1]; return S.s>=T.stops[T.stops.length-1].s-10 && S.played.has(last) && !S.narr; }

@@ -1002,6 +1002,60 @@ body[data-view="explore"] #home,body[data-view="explore"] #tourView,body[data-vi
 .exp-arrow .ic{width:15px;height:15px;margin:0}
 .exp-k .exp-arrow{width:22px;height:22px}
 .exp-play{flex:none;background:#d6336c;color:#fff}
+
+/* ---- Mer om platsen ---- */
+.pl-view{position:fixed;inset:0;z-index:60;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.pl-view[hidden],.pl-lb[hidden]{display:none}
+.pl-top{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:12px;padding:calc(10px + env(safe-area-inset-top)) 16px 10px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.pl-h{display:flex;flex-direction:column;min-width:0}
+.pl-h small{font-size:12px;color:var(--muted);font-weight:600}
+.pl-h b{font-size:18px;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pl-body{max-width:720px;margin:0 auto;padding:0 16px calc(32px + env(safe-area-inset-bottom))}
+.pl-hero{margin:14px 0 0;border-radius:var(--radius);overflow:hidden;background:var(--faint);aspect-ratio:16/10;cursor:zoom-in}
+.pl-hero img{width:100%;height:100%;object-fit:cover;display:block}
+.pl-intro{font-size:16.5px;line-height:1.55;margin:14px 0 4px}
+.pl-intro:empty{display:none}
+.pl-sec{margin-top:22px}
+.pl-sec h3{margin:0 0 10px;font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--sea)}
+.pl-strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;margin:0 -16px;padding:0 16px 6px;scrollbar-width:none}
+.pl-strip::-webkit-scrollbar{display:none}
+.pl-tile{flex:0 0 auto;position:relative;height:150px;border-radius:12px;overflow:hidden;background:var(--faint);border:0;padding:0;scroll-snap-align:start;cursor:zoom-in}
+.pl-tile img{height:100%;width:auto;min-width:100px;max-width:260px;object-fit:cover;display:block}
+.pl-tile .yr{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.66);color:#fff;font-size:12.5px;font-weight:700;padding:3px 8px;border-radius:99px}
+#plOld .pl-tile img{filter:sepia(.12)}
+.pl-note{font-size:12.5px;color:var(--muted);margin:6px 0 0}
+.pl-cards{display:flex;flex-direction:column;gap:10px}
+.pl-cards .more-card{background:var(--surface);box-shadow:var(--shadow)}
+#plWiki p{font-size:15.5px;line-height:1.6;margin:0 0 12px}
+#plWiki details{border-top:1px solid var(--line)}
+#plWiki details:last-child{border-bottom:1px solid var(--line)}
+#plWiki summary{cursor:pointer;padding:13px 0;font-weight:700;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+#plWiki summary::-webkit-details-marker{display:none}
+#plWiki summary::after{content:"+";color:var(--muted);font-weight:500}
+#plWiki details[open] summary::after{content:"–"}
+#plWiki h5{margin:6px 0 6px;font-size:14.5px}
+#plWikiSrc{display:inline-block;margin-top:12px}
+.pl-status{color:var(--muted);font-size:14px;margin:18px 0}
+.pl-status:empty{display:none}
+.exp-more{display:flex;align-items:center;gap:8px;width:100%;margin-top:12px;padding:12px 14px;border:0;border-radius:12px;background:color-mix(in srgb,#d6336c 9%,var(--surface));color:var(--ink);font:inherit;font-weight:650;text-align:left;cursor:pointer}
+.exp-more .ic{color:#d6336c}
+.exp-more span{flex:1}
+.more-place{display:flex;align-items:center;gap:8px;width:100%;padding:12px 14px;border:0;border-radius:12px;background:var(--bg);color:var(--ink);font:inherit;font-weight:650;text-align:left;cursor:pointer}
+.more-place span{flex:1}
+.pl-lb{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.94);display:flex;align-items:center;justify-content:center}
+.pl-lb figure{margin:0;max-width:100%;max-height:100%;display:flex;flex-direction:column;align-items:center;padding:56px 0 calc(16px + env(safe-area-inset-bottom))}
+.pl-lb img{max-width:100vw;max-height:calc(100dvh - 190px);object-fit:contain;display:block}
+.pl-lb figcaption{color:#e9eef0;font-size:13.5px;line-height:1.45;padding:12px 16px 0;max-width:640px;display:flex;flex-direction:column;gap:4px}
+.pl-lb figcaption b{font-size:15px}
+.pl-lb figcaption b:empty{display:none}
+.pl-lb figcaption a{color:#9fd3e2;font-size:12.5px}
+.pl-lb .iconbtn{position:absolute;background:rgba(255,255,255,.14);color:#fff}
+.pl-lb-x{top:calc(10px + env(safe-area-inset-top));right:12px}
+.pl-lb-nav{top:50%;transform:translateY(-50%)}
+.pl-lb-prev{left:8px}
+.pl-lb-next{right:8px}
+.pl-lb-next .ic{transform:scaleX(-1)}
+.pl-lb-nav[hidden]{display:none}
 </style>
 <script>try{var t=localStorage.getItem("hp_theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l10.6-6.8a.8.8 0 0 0 0-1.4L9.2 4.5A.8.8 0 0 0 8 5.2z" fill="currentColor" stroke="none"/></symbol><symbol id="i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="5" width="4" height="14" rx="1.2" fill="currentColor" stroke="none"/><rect x="13.5" y="5" width="4" height="14" rx="1.2" fill="currentColor" stroke="none"/></symbol><symbol id="i-stop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2.5" fill="currentColor" stroke="none"/></symbol><symbol id="i-rotate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 4.5v4h4"/></symbol><symbol id="i-volume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5.5 6.8 9H4v6h2.8l4.2 3.5z"/><path d="M15.3 9a4.5 4.5 0 0 1 0 6"/><path d="M18.2 6.2a8.5 8.5 0 0 1 0 11.6"/></symbol><symbol id="i-mute" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5.5 6.8 9H4v6h2.8l4.2 3.5z"/><path d="m15.5 9.5 5 5m0-5-5 5"/></symbol><symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.2 16.5V11a5.8 5.8 0 0 1 11.6 0v5.5l1.7 1.8h-15z"/><path d="M10 20.8a2.2 2.2 0 0 0 4 0"/></symbol><symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19.5h3.8L19 8.8a2.7 2.7 0 0 0-3.8-3.8L4.5 15.7z"/><path d="m13.8 6.4 3.8 3.8"/></symbol><symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9.3 4v16M14.7 4v16M4 9.3h16M4 14.7h16"/></symbol><symbol id="i-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18.80 10.34 L21.10 10.63 L21.10 13.37 L18.80 13.66 L17.98 15.63 L19.40 17.46 L17.46 19.40 L15.63 17.98 L13.66 18.80 L13.37 21.10 L10.63 21.10 L10.34 18.80 L8.37 17.98 L6.54 19.40 L4.60 17.46 L6.02 15.63 L5.20 13.66 L2.90 13.37 L2.90 10.63 L5.20 10.34 L6.02 8.37 L4.60 6.54 L6.54 4.60 L8.37 6.02 L10.34 5.20 L10.63 2.90 L13.37 2.90 L13.66 5.20 L15.63 6.02 L17.46 4.60 L19.40 6.54 L17.98 8.37Z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol><symbol id="i-back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5.5"/><path d="m11 6-6 6 6 6"/></symbol><symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h14"/><path d="m14.5 5 3.5 3.5-3.5 3.5"/><path d="M20 15.5H6"/><path d="m9.5 12-3.5 3.5L9.5 19"/></symbol><symbol id="i-locate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/></symbol><symbol id="i-radar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1.8" fill="currentColor"/><path d="M8.3 8.3a5.2 5.2 0 0 0 0 7.4M15.7 8.3a5.2 5.2 0 0 1 0 7.4"/><path d="M5.4 5.4a9.3 9.3 0 0 0 0 13.2M18.6 5.4a9.3 9.3 0 0 1 0 13.2"/></symbol><symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 0 1 13 0c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol><symbol id="i-headphones" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 15.5V12a7.5 7.5 0 0 1 15 0v3.5"/><rect x="3.5" y="13.5" width="4.5" height="7" rx="1.8"/><rect x="16" y="13.5" width="4.5" height="7" rx="1.8"/></symbol><symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.8C10 5.2 7 4.7 4 5.1v13.2c3-.4 6 .1 8 1.7 2-1.6 5-2.1 8-1.7V5.1c-3-.4-6 .1-8 1.7z"/><path d="M12 6.8V20"/></symbol><symbol id="i-battery" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7.5" width="16" height="9" rx="2.5"/><path d="M21.5 10.5v3"/><path d="M6.5 10.5v3M9.7 10.5v3"/></symbol><symbol id="i-smile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M8.7 14.2a4 4 0 0 0 6.6 0"/><path d="M9.3 9.8h.01M14.7 9.8h.01" stroke-width="2.6"/></symbol><symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15.5v-1.7l-7.5-4.8V4.6a1.5 1.5 0 0 0-3 0V9L3 13.8v1.7l7.5-2.3v4.7l-2.2 1.6v1.4l3.7-1 3.7 1v-1.4l-2.2-1.6v-4.7z" fill="currentColor" stroke="none"/></symbol><symbol id="i-train" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="3" width="13" height="13.5" rx="3.5"/><path d="M5.5 10h13"/><path d="M9 13.4h.01M15 13.4h.01" stroke-width="2.6"/><path d="m8.5 16.5-2.5 4.5M15.5 16.5l2.5 4.5"/></symbol><symbol id="i-walk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="4.3" r="1.9" fill="currentColor" stroke="none"/><path d="m10.5 21 2-5.5 2.5 2.4V21"/><path d="m12.5 15.5-.9-5.7 3.2 2.5 3 .7"/><path d="M11.6 9.8 8.2 11.5 7.5 15"/></symbol><symbol id="i-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5a2 2 0 0 1-2 2H9.5L5 20V6a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2z"/></symbol><symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></symbol><symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" fill="currentColor"/></symbol><symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 4.5 2.9 17.4A2 2 0 0 0 4.6 20.4h14.8a2 2 0 0 0 1.7-3L13.7 4.5a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4.5"/><path d="M12 17h.01" stroke-width="2.6"/></symbol><symbol id="i-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/></symbol><symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14.5V4"/><path d="m7.8 8 4.2-4.2L16.2 8"/><path d="M5 12.5V18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5.5"/></symbol><symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.8"/><path d="M12 11v5.3"/><path d="M12 7.8h.01" stroke-width="2.6"/></symbol><symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></symbol><symbol id="i-ghost" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 20.5V11a6.5 6.5 0 0 1 13 0v9.5l-2.2-1.7-2.1 1.7-2.2-1.7-2.2 1.7-2.1-1.7z"/><path d="M9.6 10.6h.01M14.4 10.6h.01" stroke-width="2.6"/></symbol><symbol id="i-live" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none"/></symbol></defs></svg>
@@ -1296,12 +1350,36 @@ body[data-view="explore"] #home,body[data-view="explore"] #tourView,body[data-vi
         <h2 id="expName"></h2>
         <p class="exp-text" id="expText"></p>
         <div class="exp-btns"><button class="btn primary" type="button" id="expPlay"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span></span></button><a class="btn" id="expWay" target="_blank" rel="noopener"></a></div>
+        <button type="button" class="exp-more" id="expMore"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><span data-tr>Mer om platsen – bilder och historia</span> ›</button>
         <button type="button" class="exp-from" id="expFrom"></button>
       </div>
     </article>
     <h3 class="exp-lh" id="expLH" hidden data-tr>I närheten</h3>
     <div class="exp-list" id="expList"></div>
   </div>
+</div>
+<!-- Mer om platsen: Wikipedia, bilder och historiska foton (hämtas när man öppnar) -->
+<div class="pl-view" id="plView" hidden role="dialog" aria-modal="true" aria-labelledby="plName">
+  <header class="pl-top">
+    <button class="iconbtn" type="button" id="plClose" aria-label="Tillbaka" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg></button>
+    <div class="pl-h"><small data-tr>Mer om platsen</small><b id="plName"></b></div>
+  </header>
+  <div class="pl-body">
+    <div class="pl-hero" id="plHero" hidden><img id="plHeroImg" alt=""></div>
+    <p class="pl-intro" id="plIntro"></p>
+    <section class="pl-sec" id="plOldSec" hidden><h3 data-tr>Förr</h3><div class="pl-strip" id="plOld"></div></section>
+    <section class="pl-sec" id="plPicSec" hidden><h3 data-tr>Bilder</h3><div class="pl-strip" id="plPics"></div></section>
+    <p class="pl-note" id="plPicNote" hidden data-tr>Tryck på en bild för att se den större, med fotograf och licens.</p>
+    <section class="pl-sec" id="plCardSec" hidden><h3 data-tr>Visste du?</h3><div class="pl-cards" id="plCards"></div></section>
+    <section class="pl-sec" id="plWikiSec" hidden><h3 data-tr>Fördjupning</h3><div id="plWiki"></div><a class="srclink" id="plWikiSrc" target="_blank" rel="noopener"></a></section>
+    <p class="pl-status" id="plStatus"></p>
+  </div>
+</div>
+<div class="pl-lb" id="plLb" hidden role="dialog" aria-modal="true">
+  <button class="iconbtn pl-lb-x" type="button" id="plLbClose" aria-label="Stäng" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+  <button class="iconbtn pl-lb-nav pl-lb-prev" type="button" id="plLbPrev" aria-label="Föregående" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg></button>
+  <button class="iconbtn pl-lb-nav pl-lb-next" type="button" id="plLbNext" aria-label="Nästa" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg></button>
+  <figure><img id="plLbImg" alt=""><figcaption><b id="plLbYear"></b><span id="plLbDesc"></span><a id="plLbCredit" target="_blank" rel="noopener"></a></figcaption></figure>
 </div>
 
 <!-- ================= Spela in en promenad ================= -->
@@ -2494,7 +2572,10 @@ body[data-view="explore"] #home,body[data-view="explore"] #tourView,body[data-vi
     const mst = MI>=0 ? T.stops[MI] : {name:"",more:[]};
     const mp=$("morePanel"), mk=T.id+"|"+MI;
     if(mp.dataset.k!==mk){ mp.dataset.k=mk; mp.open=false; const box=$("moreList"); box.textContent="";
-      const st=mst, loc=MI>=0 ? localOf(st) : []; mp.hidden=!((st.more&&st.more.length) || loc.length);
+      const st=mst, loc=MI>=0 ? localOf(st) : []; mp.hidden=MI<0;
+      if(MI>=0){ const b=document.createElement("button"); b.type="button"; b.className="more-place";
+        b.innerHTML='<svg class="ic" aria-hidden="true"><use href="#i-image"/></svg>'; const sp=document.createElement("span"); sp.textContent=tr("Bilder, historia och Wikipedia om ")+st.name; b.append(sp," ›");
+        b.addEventListener("click",()=>openPlace({name:st.name, lat:st.lat, lon:st.lon, st, tour:T.id})); box.appendChild(b); }
       $("moreTitle").textContent=tr("Läs mer om ")+st.name;
       { const c0=(st.more||[])[0], n=(st.more||[]).length;
         const l0=loc[0], nn=n+loc.length, h0 = l0 ? l0.h : c0 ? ((LANG==="en"&&c0.h_en?c0.h_en:c0.h)||"") : "";
@@ -6192,6 +6273,227 @@ body[data-view="explore"] #home,body[data-view="explore"] #tourView,body[data-vi
     "Laddar platserna…":"Loading places…","Inga berättelser inom två kilometer härifrån.":"No stories within two kilometres of here."," platser med berättelser inom 2 km":" places with stories within 2 km",
     "Du är här":"You are here"," bort":" away","hörd":"heard","Ingår i promenaden ":"Part of the walk ","Berättas på ":"Told on ","I närheten":"Nearby","Tillbaka":"Back"});
   document.querySelectorAll("#expView [data-tr], #expCard [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
+  // ===== Mer om platsen: Wikipedia-text, bildgalleri och historiska bilder, hämtas först när man öppnar =====
+  const PL={cache:new Map(), cur:null, imgs:[], lb:-1, depth:0};
+  const PL_SKIP=/^(referenser|källor|noter|fotnoter|externa länkar|se även|vidare läsning|litteratur|galleri|bildgalleri|bilder|references|notes|sources|external links|see also|further reading|bibliography|gallery)$/i;
+  const PL_BADNAME=/(\bmap\b|karta|kartan|logo|logga|coat[_ ]of[_ ]arms|vapen|flag|flagga|icon|ikon|symbol|signature|signatur|diagram|plan[_ ]över|\.svg$|\.gif$|commons-logo|wiki)/i;
+  const PL_OLDCAT=/(histor|\bold\b|äldre|gamla|förr|1[5-9]\d0s|\b1[5-9]\d\d\b)/i;
+  function plText(html){ try{ return (new DOMParser().parseFromString(String(html||""),"text/html").body.textContent||"").replace(/\s+/g," ").trim(); }catch(e){ return ""; } }
+  async function plApi(host,params){
+    const u=new URL("https://"+host+"/w/api.php"); Object.entries({format:"json",formatversion:"2",origin:"*",...params}).forEach(([k,v])=>u.searchParams.set(k,v));
+    for(let i=0;;i++){ const r=await fetch(u); if(r.ok) return r.json();
+      if(r.status!==429 || i>=2) throw new Error(r.status); await new Promise(z=>setTimeout(z,1200*(i+1))); }
+  }
+  function plKm(a,b,c,d){ return distM({lat:a,lon:b},{lat:c,lon:d},a)/1000; }
+  // välj Wikipedia-artikel: turens källor först, sedan platsens namn (bara om artikeln ligger nära)
+  async function plFindTitle(o){
+    const cand=[], seen=new Set(), add=(t,near)=>{ t=String(t||"").trim(); if(!t || /^https?:/.test(t) || seen.has(t)) return; seen.add(t); cand.push({t,near}); };
+    if(o.title) add(o.title,false);
+    const src=[...((o.st&&o.st.src)||[]), ...((o.st&&o.st.more)||[]).map(c=>c.src)];
+    if(o.explore){ add(o.name,true); src.forEach(t=>add(t,true)); } else { src.forEach(t=>add(t,false)); add(o.name,true); }
+    add(String(o.name||"").replace(/\s*[(,–-].*$/,""),true);
+    if(!cand.length) return null;
+    const j=await plApi("sv.wikipedia.org",{action:"query",titles:cand.map(c=>c.t).slice(0,20).join("|"),redirects:"1",prop:"pageprops|coordinates",ppprop:"disambiguation|wikibase_item"});
+    const q=j.query||{}, map={}; (q.normalized||[]).concat(q.redirects||[]).forEach(n=>{ map[n.from]=n.to; });
+    const pages={}; (q.pages||[]).forEach(p=>{ pages[p.title]=p; });
+    for(const c of cand){
+      let t=c.t; for(let i=0;i<3 && map[t];i++) t=map[t];
+      const p=pages[t]; if(!p || p.missing || p.invalid || (p.pageprops&&"disambiguation" in p.pageprops)) continue;
+      const co=(p.coordinates||[])[0];
+      if(co && o.lat && plKm(o.lat,o.lon,co.lat,co.lon)>6) continue;
+      if(c.near && !co) continue;
+      return {title:p.title, qid:p.pageprops&&p.pageprops.wikibase_item};
+    }
+    return null;
+  }
+  function plSections(txt){
+    const parts=String(txt||"").split(/\n*(={2,4}) *(.+?) *\1\n*/);
+    const intro=parts[0].trim(), secs=[];
+    let skip=false;
+    for(let i=1;i<parts.length;i+=3){
+      const lvl=parts[i].length, h=parts[i+1].trim(), body=(parts[i+2]||"").trim();
+      if(lvl===2){ skip=PL_SKIP.test(h); if(!skip) secs.push({h,body,sub:[]}); }
+      else if(!skip && secs.length && !PL_SKIP.test(h)) secs[secs.length-1].sub.push({h,body});
+    }
+    return {intro, secs:secs.filter(s=>s.body || s.sub.some(x=>x.body))};
+  }
+  async function plWiki(title){
+    let host="sv.wikipedia.org", t=title;
+    if(LANG==="en"){ try{ const j=await plApi(host,{action:"query",titles:title,prop:"langlinks",lllang:"en"}); const l=((j.query.pages||[])[0].langlinks||[])[0]; if(l){ host="en.wikipedia.org"; t=l.title; } }catch(e){} }
+    const get=async(h,tt)=>{ const j=await plApi(h,{action:"query",titles:tt,prop:"extracts",explaintext:"1",exsectionformat:"wiki",redirects:"1"});
+      const p=(j.query.pages||[])[0]||{}; if(!p.extract) throw new Error("tom"); return {host:h, title:p.title||tt, ...plSections(p.extract)}; };
+    if(host!=="sv.wikipedia.org"){ try{ return await get(host,t); }catch(e){} }   // engelska saknas eller går inte att nå → svenska
+    return get("sv.wikipedia.org",title);
+  }
+  function plYear(s){ const m=String(s||"").match(/\b(1[5-9]\d\d|20[0-2]\d)\b/); return m?+m[1]:null; }
+  function plInfo(p,tag){
+    const ii=(p.imageinfo||[])[0]; if(!ii) return null;
+    if(!/^image\/(jpeg|png|tiff|webp)$/.test(ii.mime||"") || (ii.width||0)<400 || PL_BADNAME.test(p.title)) return null;
+    const m=ii.extmetadata||{}, v=k=>m[k]&&m[k].value, lic=plText(v("LicenseShortName"));
+    if(/non-free|fair use/i.test(lic)) return null;
+    const clean=t=>t.replace(/^.*?(denna sida|this page)\s*\.\s*/i,"").replace(/\s*(Kategori|Nyckelord|Motiv|Category|Keywords?):.*$/i,"")
+      .replace(/\s+-\s+(KMB|Nordiska museet|Stockholms stadsmuseum|Göteborgs stadsmuseum|Tekniska museet|SMVK)\b.*$/i,"").trim();
+    const name=clean(plText(v("ObjectName"))) || clean(p.title.replace(/^[^:]+:/,"").replace(/\.\w+$/,"").replace(/_/g," "));
+    let desc=clean(plText(v("ImageDescription"))).slice(0,260); if(desc===name) desc="";
+    if(/\b(karta|kartan|map of|plan över|ritning)\b/i.test(name+" "+desc)) return null;
+    const yr=plYear(plText(v("DateTimeOriginal"))) || plYear(p.title) || plYear(name+" "+desc);
+    const big=ii.thumburl||ii.url, small=/\/1280px-/.test(big)?big.replace("/1280px-","/500px-"):big;
+    return {key:p.title.replace(/^[^:]+:/,"").replace(/_/g," ").toLowerCase(), small, big, title:name,
+      desc, year:yr, credit:(c=>/^(okänd|unknown|anonym|anonymous|upphovsperson okänd)/i.test(c)?"":c)(plText(v("Artist"))).slice(0,120), license:lic, page:ii.descriptionurl, old:yr ? yr<1960 : tag==="old"};
+  }
+  const PL_II={prop:"imageinfo",iiprop:"url|extmetadata|mime|size",iiurlwidth:"1280",iiextmetadatafilter:"DateTimeOriginal|Artist|LicenseShortName|ImageDescription|ObjectName"};
+  async function plImages(title,qid){
+    const out=[];
+    const art=plApi("sv.wikipedia.org",{action:"query",titles:title,generator:"images",gimlimit:"50",...PL_II}).then(j=>((j.query||{}).pages||[]).forEach(p=>{ const x=plInfo(p); if(x){ x.src="art"; out.push(x); } })).catch(()=>{});
+    let cat="Category:"+title;
+    if(qid){ try{ const j=await fetch("https://www.wikidata.org/w/api.php?action=wbgetclaims&format=json&origin=*&property=P373&entity="+encodeURIComponent(qid)).then(r=>r.json());
+      const c=(((j.claims||{}).P373||[])[0]||{}).mainsnak; if(c && c.datavalue) cat="Category:"+c.datavalue.value; }catch(e){} }
+    const files=(t,tag,n)=>plApi("commons.wikimedia.org",{action:"query",generator:"categorymembers",gcmtitle:t,gcmtype:"file",gcmlimit:String(n),...PL_II})
+      .then(j=>((j.query||{}).pages||[]).forEach(p=>{ const x=plInfo(p,tag); if(x){ x.src="cat"; out.push(x); } })).catch(()=>{});
+    const subs=plApi("commons.wikimedia.org",{action:"query",list:"categorymembers",cmtitle:cat,cmtype:"subcat",cmlimit:"50"})
+      .then(j=>Promise.all(((j.query||{}).categorymembers||[]).filter(c=>PL_OLDCAT.test(c.title)).slice(0,3).map(c=>files(c.title,"old",40)))).catch(()=>{});
+    await Promise.all([art, files(cat,"",80), subs]);
+    return out;
+  }
+  async function plLoad(o){
+    const key=(o.title||"")+"|"+o.name+"|"+LANG;
+    if(PL.cache.has(key)) return PL.cache.get(key);
+    const pr=(async()=>{
+      const hit=await plFindTitle(o);
+      if(!hit) return {wiki:null, imgs:[]};
+      const [wiki,imgs]=await Promise.all([plWiki(hit.title).catch(()=>null), plImages(hit.title,hit.qid).catch(()=>[])]);
+      return {wiki, imgs, title:hit.title};
+    })();
+    PL.cache.set(key,pr); pr.catch(()=>PL.cache.delete(key));
+    return pr;
+  }
+  function plTile(im,i){
+    const b=document.createElement("button"); b.type="button"; b.className="pl-tile";
+    b.setAttribute("aria-label",(im.year?im.year+": ":"")+(im.title||im.desc));
+    const img=document.createElement("img"); img.loading="lazy"; img.decoding="async"; img.alt=""; img.src=im.small;
+    img.addEventListener("error",()=>{ b.remove(); });
+    b.appendChild(img);
+    if(im.old && im.year){ const y=document.createElement("span"); y.className="yr"; y.textContent=im.year; b.appendChild(y); }
+    b.addEventListener("click",()=>plLbOpen(i));
+    return b;
+  }
+  function plRender(o,res){
+    const imgs=[], keys=new Set(), same={}, push=x=>{ if(!x || !x.small || keys.has(x.key)) return; keys.add(x.key);
+      const t=(x.title||"").toLowerCase(); if(t && (same[t]=(same[t]||0)+1)>2) return; imgs.push(x); };
+    ((o.st&&o.st.images)||[]).forEach(im=>push({key:String(im.page||im.src).replace(/^.*\/(File:)?/,"").replace(/_/g," ").toLowerCase(), small:im.src, big:im.src,
+      title:im.title||"", desc:im.title||"", year:im.year||null, credit:im.credit||"", license:im.license||"", page:im.page||"", old:!!im.old}));
+    // nycklar från commons-titlar: "File:Heleneborg Stockholm.JPG" → "heleneborg stockholm.jpg"
+    imgs.forEach(x=>{ try{ x.key=decodeURIComponent(x.key); }catch(e){} });
+    imgs.forEach(x=>keys.add(x.key));
+    const ext=(res&&res.imgs)||[];
+    ext.filter(x=>x.src==="art").forEach(push); ext.filter(x=>x.src!=="art").forEach(push);
+    const old=imgs.filter(x=>x.old).sort((a,b)=>(a.year||9999)-(b.year||9999)).slice(0,24);
+    const now=imgs.filter(x=>!x.old).slice(0,30);
+    PL.imgs=[...old,...now];
+    const hero=now[0]||old[0];
+    $("plHero").hidden=!hero; if(hero){ $("plHeroImg").src=hero.big; $("plHero").onclick=()=>plLbOpen(PL.imgs.indexOf(hero)); }
+    const fill=(box,list,off)=>{ box.textContent=""; list.forEach((x,i)=>box.appendChild(plTile(x,off+i))); };
+    fill($("plOld"),old,0); $("plOldSec").hidden=!old.length;
+    const rest=now.filter(x=>x!==hero);
+    fill($("plPics"),rest,old.length+1); $("plPicSec").hidden=!rest.length;
+    // tile-index: now[0] är hjälten → rest börjar på old.length+1
+    $("plPicNote").hidden=!PL.imgs.length;
+    const w=res&&res.wiki;
+    const so=o.st ? (o.explore?freeOf(o.st):storyOf(o.st)) : null;
+    $("plIntro").textContent = w && w.intro ? w.intro.split(/\n+/)[0] : (so&&so.text)||"";
+    const box=$("plWiki"); box.textContent="";
+    if(w){
+      w.intro.split(/\n+/).slice(1).forEach(t=>{ if(t.trim()){ const p=document.createElement("p"); p.textContent=t; box.appendChild(p); } });
+      w.secs.forEach(s=>{
+        const d=document.createElement("details"), sm=document.createElement("summary"); sm.textContent=s.h; d.appendChild(sm);
+        const para=t=>String(t||"").split(/\n+/).forEach(x=>{ if(x.trim()){ const p=document.createElement("p"); p.textContent=x; d.appendChild(p); } });
+        para(s.body); s.sub.forEach(x=>{ if(!x.body) return; const h=document.createElement("h5"); h.textContent=x.h; d.appendChild(h); para(x.body); });
+        box.appendChild(d);
+      });
+      const a=$("plWikiSrc"); a.href="https://"+w.host+"/wiki/"+encodeURIComponent(w.title.replace(/ /g,"_"));
+      a.textContent=tr("Hela artikeln på Wikipedia (text CC BY-SA 4.0) ↗");
+    }
+    $("plWikiSec").hidden=!(w && (box.childElementCount));
+  }
+  function plCards(o){
+    const box=$("plCards"); box.textContent="";
+    ((o.st&&o.st.more)||[]).forEach(c=>{
+      const en=LANG==="en" && c.t_en;
+      const card=document.createElement("article"); card.className="more-card";
+      const k=document.createElement("span"); k.className="kicker"; k.textContent=(en && {"Visste du?":"Did you know?","Historia":"History","Mat och fika":"Food and fika","Film, musik och kända personer":"Film, music and famous faces","Förr och nu":"Then and now","Arkitektur":"Architecture","Natur":"Nature"}[c.k])||c.k||"";
+      const h=document.createElement("h4"); h.textContent=(en?c.h_en:c.h)||"";
+      const p=document.createElement("p"); p.textContent=en?c.t_en:c.t;
+      card.append(k); if(h.textContent) card.append(h); card.append(p);
+      if(c.src && /^https:\/\//.test(c.src)){ const a=document.createElement("a"); a.className="srclink"; a.target="_blank"; a.rel="noopener"; a.href=c.src;
+        try{ a.textContent=tr("Läs mer hos ")+new URL(c.src).hostname.replace(/^www\./,"")+" ↗"; }catch(e){} card.append(a); }
+      box.appendChild(card);
+    });
+    $("plCardSec").hidden=!box.childElementCount;
+  }
+  async function openPlace(o){
+    PL.cur=o; const v=$("plView");
+    $("plName").textContent=o.name;
+    ["plHero","plOldSec","plPicSec","plPicNote","plWikiSec"].forEach(id=>$(id).hidden=true);
+    $("plIntro").textContent=""; $("plWiki").textContent="";
+    plCards(o);
+    plRender(o,null);
+    $("plStatus").textContent=tr("Hämtar bilder och fakta…");
+    if(v.hidden){ v.hidden=false; v.scrollTop=0; document.documentElement.classList.add("pl-open"); try{ history.pushState({pl:1},""); PL.depth=1; }catch(e){ PL.depth=0; } }
+    try{ hit("place",o.tour||""); }catch(e){}
+    try{
+      const res=await plLoad(o); if(PL.cur!==o) return;
+      plRender(o,res);
+      $("plStatus").textContent = res.wiki||res.imgs.length ? "" : tr("Hittade ingen mer information om platsen.");
+    }catch(e){ if(PL.cur===o) $("plStatus").textContent=tr("Kunde inte hämta mer just nu. Kontrollera uppkopplingen."); }
+  }
+  function plClose(){ $("plView").hidden=true; plLbHide(); PL.cur=null; document.documentElement.classList.remove("pl-open"); }
+  function plLbOpen(i){
+    if(i<0 || !PL.imgs[i]) return;
+    const first=$("plLb").hidden; PL.lb=i; plLbShow();
+    if(first){ $("plLb").hidden=false; try{ history.pushState({pl:2},""); PL.depth=2; }catch(e){} }
+  }
+  function plLbShow(){
+    const im=PL.imgs[PL.lb]; if(!im) return;
+    $("plLbImg").src=im.big; $("plLbImg").alt=im.desc||im.title||"";
+    $("plLbYear").textContent=im.year ? (im.old?tr("Förr")+" · ":"")+im.year : "";
+    $("plLbDesc").textContent=[im.title, im.desc].filter(Boolean).join(" – ");
+    const a=$("plLbCredit"); a.textContent=tr("Foto: ")+(im.credit||tr("okänd"))+(im.license?" · "+im.license:"")+(im.page?" ↗":"");
+    if(im.page) a.href=im.page; else a.removeAttribute("href");
+    $("plLbPrev").hidden=PL.lb<=0; $("plLbNext").hidden=PL.lb>=PL.imgs.length-1;
+  }
+  function plLbHide(){ $("plLb").hidden=true; $("plLbImg").removeAttribute("src"); }
+  function plLbStep(d){ const n=PL.lb+d; if(n>=0 && n<PL.imgs.length){ PL.lb=n; plLbShow(); } }
+  function plBack(){ if(PL.depth>0) history.back(); else if(!$("plLb").hidden) plLbHide(); else plClose(); }
+  window.addEventListener("popstate",()=>{
+    if(!$("plLb").hidden){ plLbHide(); PL.depth=1; return; }
+    if(!$("plView").hidden){ plClose(); PL.depth=0; }
+  });
+  $("plClose").addEventListener("click",plBack);
+  $("plLbClose").addEventListener("click",plBack);
+  $("plLbPrev").addEventListener("click",()=>plLbStep(-1));
+  $("plLbNext").addEventListener("click",()=>plLbStep(1));
+  $("plLb").addEventListener("click",e=>{ if(e.target.id==="plLb") plBack(); });
+  { let x0=null; const lb=$("plLb");
+    lb.addEventListener("touchstart",e=>{ x0=e.touches[0].clientX; },{passive:true});
+    lb.addEventListener("touchend",e=>{ if(x0===null) return; const dx=e.changedTouches[0].clientX-x0; x0=null; if(Math.abs(dx)>50) plLbStep(dx<0?1:-1); }); }
+  document.addEventListener("keydown",e=>{
+    if($("plView").hidden) return;
+    if(e.key==="Escape"){ e.preventDefault(); plBack(); }
+    else if(!$("plLb").hidden && e.key==="ArrowRight") plLbStep(1);
+    else if(!$("plLb").hidden && e.key==="ArrowLeft") plLbStep(-1);
+  });
+  $("expMore").addEventListener("click",async()=>{ const p=$("expNow")._p; if(!p) return; let st=null; try{ st=(await expStory(p)).st; }catch(e){}
+    openPlace({name:p[0], lat:p[1], lon:p[2], st, explore:true, title:p[7]||"", tour:p[3]}); });
+  Object.assign(EN_UI,{"Mer om platsen":"More about this place","Mer om platsen – bilder och historia":"More about this place – photos and history",
+    "Bilder":"Photos","Visste du?":"Did you know?","Fördjupning":"In depth","Hämtar bilder och fakta…":"Fetching photos and facts…",
+    "Tryck på en bild för att se den större, med fotograf och licens.":"Tap a photo to see it larger, with photographer and licence.",
+    "Hela artikeln på Wikipedia (text CC BY-SA 4.0) ↗":"Full article on Wikipedia (text CC BY-SA 4.0) ↗",
+    "Hittade ingen mer information om platsen.":"Couldn't find more information about this place.",
+    "Kunde inte hämta mer just nu. Kontrollera uppkopplingen.":"Couldn't fetch more right now. Check your connection.",
+    "Föregående":"Previous","Nästa":"Next","Stäng":"Close","Läs mer hos ":"Read more at ",
+    "Bilder, historia och Wikipedia om ":"Photos, history and Wikipedia about "});
+  document.querySelectorAll("#plView [data-tr], #expMore [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
+  document.querySelectorAll("#plView [data-tr-aria], #plLb [data-tr-aria]").forEach(e=>e.setAttribute("aria-label",tr(e.getAttribute("aria-label"))));
   // ===== Minispelare: en pågående tur/promenad går att återuppta, pausa eller avsluta från startsidan =====
   const MINI={keep:false};
   function miniFinished(){ if(!T || !guided.length) return true; const last=guided[guided.length-1]; return S.s>=T.stops[T.stops.length-1].s-10 && S.played.has(last) && !S.narr; }

@@ -682,6 +682,118 @@
    "lon": 11.9925,
    "r": 280,
    "text": "{side} ligger nöjesparken Liseberg."
+  },
+  {
+   "id": "operan",
+   "lat": 57.71111,
+   "lon": 11.96417,
+   "r": 260,
+   "text": "{side}, vid älven, ligger Göteborgsoperan som invigdes 1994. Huset ska påminna om ett fartyg vid kaj."
+  },
+  {
+   "id": "barkenviking",
+   "lat": 57.71281,
+   "lon": 11.96539,
+   "r": 240,
+   "text": "{side} ligger Barken Viking, en fyrmastad bark från 1906 och det största segelfartyg som byggts i Norden. I dag är hon hotell."
+  },
+  {
+   "id": "hisingsbron",
+   "lat": 57.71453,
+   "lon": 11.96695,
+   "r": 90,
+   "text": "Vi åker över Hisingsbron, som öppnade 2021. Mittdelen är en lyftbro som kan höjas när stora fartyg ska passera."
+  },
+  {
+   "id": "eriksbergskranen",
+   "lat": 57.6975,
+   "lon": 11.90889,
+   "r": 450,
+   "text": "{side}, på Hisingssidan, står Eriksbergskranen. Den drygt 70 meter höga kranen från 1969 är ett minne från tiden då Göteborg var en av världens stora varvsstäder."
+  },
+  {
+   "id": "alvsborgsbron",
+   "lat": 57.69083,
+   "lon": 11.90139,
+   "r": 500,
+   "text": "{side} spänner Älvsborgsbron över hamninloppet. När den invigdes 1966 hade den landets längsta spann."
+  },
+  {
+   "id": "karlatornet",
+   "lat": 57.7098,
+   "lon": 11.9393,
+   "r": 700,
+   "text": "{side} reser sig Karlatornet på Lindholmen. Med sina 246 meter är det Nordens högsta byggnad."
+  },
+  {
+   "id": "kuggen",
+   "lat": 57.70679,
+   "lon": 11.93891,
+   "r": 200,
+   "text": "{side} ligger Kuggen, det runda huset i röda och orange toner på Lindholmen, där forskare och företag arbetar tillsammans."
+  },
+  {
+   "id": "poseidon",
+   "lat": 57.6972,
+   "lon": 11.97959,
+   "r": 200,
+   "text": "{side}, uppe på Götaplatsen, står Carl Milles staty Poseidon från 1931 framför Konstmuseet."
+  },
+  {
+   "id": "universeum",
+   "lat": 57.69555,
+   "lon": 11.98918,
+   "r": 200,
+   "text": "{side} ligger Universeum, ett vetenskapscentrum med regnskog och hav under samma tak. Det öppnade 2001."
+  },
+  {
+   "id": "gamlaullevi",
+   "lat": 57.70611,
+   "lon": 11.98056,
+   "r": 200,
+   "text": "{side} ligger Gamla Ullevi från 2009, hemmaplan för IFK Göteborg, Gais och Örgryte."
+  },
+  {
+   "id": "oscarfredrik",
+   "lat": 57.69667,
+   "lon": 11.9475,
+   "r": 280,
+   "text": "{side} syns Oscar Fredriks kyrka med sitt höga torn. Kyrkan har fått sitt namn efter kung Oscar II, som besökte den 1898."
+  },
+  {
+   "id": "sjomanstornet",
+   "lat": 57.6995,
+   "lon": 11.93248,
+   "r": 260,
+   "text": "{side}, uppe på höjden, står Sjömanstornet med en staty av en sjömanshustru som spanar ut över havet. Tornet är ett minnesmärke över sjömän som omkommit till sjöss."
+  },
+  {
+   "id": "palmhuset",
+   "lat": 57.70556,
+   "lon": 11.97556,
+   "r": 220,
+   "text": "{side} skymtar Palmhuset i Trädgårdsföreningen, ett växthus av glas och gjutjärn från 1878."
+  },
+  {
+   "id": "slottsskogen",
+   "lat": 57.686,
+   "lon": 11.943,
+   "r": 600,
+   "text": "{side} ligger Slottsskogen, den stora stadsparken. Skogen hörde en gång till det kungliga Älvsborgs slott, och därav namnet."
+  },
+  {
+   "id": "chalmers",
+   "lat": 57.68833,
+   "lon": 11.97667,
+   "r": 300,
+   "text": "{side} ligger Chalmers tekniska högskola, som grundades 1829."
+  },
+  {
+   "id": "ramberget",
+   "lat": 57.71472,
+   "lon": 11.93806,
+   "r": 450,
+   "text": "{side} reser sig Ramberget i Keillers park. Från toppen, 87 meter över havet, ser man ut över hela staden."
   }
  ]
 }

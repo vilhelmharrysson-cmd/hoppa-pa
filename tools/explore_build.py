@@ -14,7 +14,7 @@ Högalidskyrkan"). I fritt läge ska platsen heta det texten handlar om och ligg
 väljs det ställe som nämns först bland hållplatsens tips, tools/tip_places.json och svenska Wikipedia-artiklar med
 koordinater inom 3 km (geosökningen sparas i tools/explore_geo.json). Hittas inget tas platsen inte med.
 """
-import hashlib, json, math, os, re, sys, time, urllib.parse, urllib.request
+import hashlib, json, math, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from free_text import free
 
@@ -34,25 +34,44 @@ def dist(a, b):
 
 NEAR = {}
 USED = set()
+WANT = set()
+def _geosearch(cell):
+    lat, lon = (float(x) for x in cell.split(","))
+    url = "https://sv.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
+        {"action": "query", "list": "geosearch", "gscoord": f"{lat:.3f}|{lon:.3f}", "gsradius": 4000, "gslimit": 500, "format": "json"})
+    for n in range(5):
+        try:
+            j = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30))
+            time.sleep(1)                                   # en fråga i taget, Wikimedias riktlinjer för API-anrop
+            return cell, [[g["title"], round(g["lat"], 5), round(g["lon"], 5)] for g in j["query"]["geosearch"]]
+        except urllib.error.HTTPError as e:
+            if e.code != 429: time.sleep(3 * (n + 1)); continue
+            time.sleep(min(120, int(e.headers.get("Retry-After") or 30)))
+        except Exception:
+            time.sleep(3 * (n + 1))
+    return cell, None
+
+def cell_of(lat, lon):
+    return f"{round(lat * 100) / 100:.2f},{round(lon * 50) / 50:.2f}"     # ~1 km-rutor; sökradien 4 km täcker 3 km från hållplatsen
+
+def wiki_prefetch(cells):
+    """Svenska Wikipedia-artiklar med koordinater runt varje ruta, en fråga i taget (högst 20 minuter per körning)."""
+    todo = sorted(set(cells) - set(NEAR))
+    if not todo: return
+    print("  Wikipedia: slår upp", len(todo), "rutor", flush=True)
+    t0, fails = time.time(), 0
+    for cell in todo:
+        if time.time() - t0 > 1200 or fails >= 10: break      # resten tas nästa natt (platserna väntar så länge)
+        NEAR[cell] = _geosearch(cell)[1]
+        fails = fails + 1 if NEAR[cell] is None else 0
+
 def wiki_near(lat, lon):
-    """Svenska Wikipedia-artiklar med koordinater inom 3 km: [[titel, lat, lon], …] (per ~100 m-ruta och körning)."""
-    k = f"{lat:.3f},{lon:.3f}"; cache = NEAR
-    if k not in cache:
-        url = "https://sv.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
-            {"action": "query", "list": "geosearch", "gscoord": f"{lat:.4f}|{lon:.4f}", "gsradius": 3000, "gslimit": 500, "format": "json"})
-        for n in range(4):
-            try:
-                j = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30))
-                cache[k] = [[g["title"], round(g["lat"], 5), round(g["lon"], 5)] for g in j["query"]["geosearch"]]
-                time.sleep(0.1); break
-            except Exception as e:
-                time.sleep(3 * (n + 1))
-    return cache.get(k)          # None = uppslagningen misslyckades
+    return NEAR.get(cell_of(lat, lon))          # None = uppslagningen misslyckades eller är inte gjord
 
 def mention(name, text):
     """Var i texten namnet nämns (som egennamn, hela ordet), annars -1."""
     n = re.sub(r"\s*\(.*?\)", "", name.split(",")[0]).strip()
-    if len(n) < 4: return -1
+    if len(n) < 4 or n not in text: return -1        # snabb koll först; regexen bara när namnet finns i texten
     m = re.search(r"(?<![\wåäöÅÄÖé])" + re.escape(n) + r"(?![\wåäöé])", text)
     return m.start() if m else -1
 
@@ -60,7 +79,7 @@ def own_name(name, text):
     ws = [w for w in re.findall(r"[A-Za-zÅÄÖåäöéÉü]+", re.sub(r"\(.*?\)", "", name)) if len(w) >= 4]
     return any(re.search(r"(?<![\wåäö])" + re.escape(w) + r"(?![\wåäö])", text, re.I) for w in ws)
 
-def subject(s, city, text, cache):
+def subject(s, city, text, cache, wiki=True):
     """(namn, lat, lon) för det texten handlar om; hållplatsen själv om den nämns, None om inget hittas."""
     here = (s["lat"], s["lon"])
     if own_name(s["name"], text): return s["name"], s["lat"], s["lon"]
@@ -77,10 +96,13 @@ def subject(s, city, text, cache):
             clean = re.sub(r"\s*\(.*?\)", "", n.split(",")[0]).strip()
             if best is None or i < best[0] or (i == best[0] and len(clean) > len(best[1])): best = (i, clean, la, lo)
         return best
-    best, near = pick(cand), []      # tips och kända platser först; Wikipedia bara när de inte räcker
-    if not best:
+    # tips och kända platser först; nämns ingen av dem redan i första meningen frågas även Wikipedia (tidigast nämnt vinner)
+    best, near = pick(cand), []
+    first = len(re.split(r"(?<=[.!?])\s", text, 1)[0])
+    if not best or best[0] >= first:
+        if not wiki: WANT.add(cell_of(s["lat"], s["lon"])); return "?"
         near = wiki_near(s["lat"], s["lon"])
-        best = pick([tuple(x) for x in near or []])
+        best = pick(cand + [tuple(x) for x in near or []])
     res = best and (best[1], round(best[2], 5), round(best[3], 5))
     if near is not None: cache[key] = res and list(res); USED.add(key)   # sparas bara när Wikipedia svarade
     return res
@@ -89,6 +111,7 @@ def main():
     cache = json.load(open(GEO_CACHE, encoding="utf8")) if os.path.exists(GEO_CACHE) else {}
     index = json.load(open(os.path.join(DATA, "index.json"), encoding="utf8"))
     per = {c: [] for c in SLUG}
+    items = []
     for e in index["tours"]:
         city = e.get("city")
         if city not in per or e.get("mode") == "flyg": continue
@@ -110,18 +133,25 @@ def main():
             if not s.get("free"): s.pop("free_audio", None)
             if not s.get("free_en"): s.pop("free_audio_en", None)
             if not (fs and s.get("lat") and s.get("lon")): continue
-            if e.get("mode") == "walk":
-                name, la, lo = s["name"], round(s["lat"], 5), round(s["lon"], 5)
-            else:
-                sub = subject(s, city, fs, cache)
-                if not sub: continue
-                name, la, lo = sub
-            # bilden ska föreställa platsen: hållplatsens bild bara om den heter som platsen (eller platsen är hållplatsen)
-            imgs = s.get("images") or []
-            img = next((im.get("src", "") for im in imgs if name == s["name"] or own_name(name, im.get("title", "") + " " + im.get("page", ""))), "")
-            per[city].append((rank, name, round(la, 5), round(lo, 5), e["id"], i, e.get("mode"), img))
+            st = {k: s.get(k) for k in ("name", "lat", "lon", "tips", "images")}
+            items.append((city, rank, e["id"], i, e.get("mode"), st, fs))
         if changed:
             json.dump(t, open(fp, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
+    # vad handlar texten om? först utan Wikipedia, sedan slås de rutor upp som behövs, och sist resten
+    for it in items:
+        if it[4] != "walk": subject(it[5], it[0], it[6], cache, wiki=False)
+    wiki_prefetch(WANT)
+    for city, rank, tid, i, mode, s, fs in items:
+        if mode == "walk":
+            name, la, lo = s["name"], round(s["lat"], 5), round(s["lon"], 5)
+        else:
+            sub = subject(s, city, fs, cache)
+            if not sub: continue
+            name, la, lo = sub
+        # bilden ska föreställa platsen: hållplatsens bild bara om den heter som platsen (eller platsen är hållplatsen)
+        imgs = s.get("images") or []
+        img = next((im.get("src", "") for im in imgs if name == s["name"] or own_name(name, im.get("title", "") + " " + im.get("page", ""))), "")
+        per[city].append((rank, name, round(la, 5), round(lo, 5), tid, i, mode, img))
     for city, pts in per.items():
         pts.sort(key=lambda p: (p[0], p[4], p[5]))
         keep, byname = [], {}

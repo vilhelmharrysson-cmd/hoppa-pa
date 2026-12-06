@@ -20,7 +20,7 @@ img{max-width:100%}
 <body>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Caveat:wght@700&display=swap">
 <style>
 /* Hoppa på – två lägen: startsidan (välj linje) och turen (karta + guide). */
 :root{
@@ -1004,11 +1004,21 @@ body[data-view="explore"] #home,body[data-view="explore"] #tourView,body[data-vi
 .exp-play{flex:none;background:#d6336c;color:#fff}
 
 /* ---- Mer om platsen ---- */
-.hl-entry{position:relative;overflow:hidden;display:flex;align-items:flex-end;width:100%;min-height:156px;box-sizing:border-box;margin:18px 0 4px;padding:16px;border:0;border-radius:20px;background:#6b4fbb;color:#fff;text-align:left;font:inherit;cursor:pointer;box-shadow:var(--shadow)}
+.hl-entry-wrap{position:relative;margin:54px 0 4px}
+.hl-entry-wrap[hidden]{display:none}
+.hl-cta{position:absolute;right:46px;top:-50px;z-index:2;display:flex;align-items:flex-start;gap:0;color:#6b4fbb;pointer-events:none;transform:rotate(-5deg)}
+.hl-cta-t{font:700 25px/1 Caveat,"Segoe Print","Bradley Hand","Comic Sans MS",cursive;white-space:nowrap;padding:0 2px}
+.hl-cta-arrow{width:40px;height:40px;margin:8px 0 0 0;animation:hlnudge 2.4s ease-in-out infinite}
+@keyframes hlnudge{0%,100%{transform:none}50%{transform:translate(2px,4px)}}
+@media (prefers-reduced-motion:reduce){.hl-cta-arrow{animation:none}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hl-cta{color:#b9a6f2}}
+:root[data-theme="dark"] .hl-cta{color:#b9a6f2}
+.hl-entry{position:relative;overflow:hidden;display:flex;align-items:flex-end;width:100%;min-height:156px;box-sizing:border-box;margin:0;padding:16px;border:0;border-radius:20px;background:#6b4fbb;color:#fff;text-align:left;font:inherit;cursor:pointer;box-shadow:var(--shadow)}
 .hl-entry[hidden]{display:none}
 .hl-entry:active{transform:scale(.98)}
 .hl-art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .hl-entry-t{position:relative;z-index:1;display:flex;flex-direction:column;gap:2px;max-width:62%;text-shadow:0 1px 4px rgba(0,0,0,.2)}
+.hl-entry-k{font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.75)}
 .hl-entry-t b{font-size:20px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
 .hl-entry-t small{font-size:13px;line-height:1.35;color:rgba(255,255,255,.85)}
 .hl-entry-meta{align-self:flex-start;margin-top:8px;font-size:11.5px;font-weight:700;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 9px;line-height:1.5}
@@ -1199,7 +1209,7 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
       </div>
     </div>
   </section>
-  <button type="button" class="hl-entry" id="hlEntry" data-tab="home" hidden><svg class="hl-art" viewBox="0 0 320 156" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><circle cx="290" cy="8" r="74" fill="#fff" fill-opacity=".08"/><circle cx="196" cy="150" r="46" fill="#fff" fill-opacity=".06"/><path d="M168 112H318" stroke="#fff" stroke-opacity=".45" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 9"/><g fill="#fff"><rect x="178" y="82" width="38" height="26" rx="6"/><rect x="274" y="82" width="38" height="26" rx="6"/><rect class="hl-slot" x="226" y="82" width="38" height="26" rx="6" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.6" stroke-dasharray="3 3"/><g class="hl-drop" style="transform-box:fill-box;transform-origin:center"><rect x="226" y="82" width="38" height="26" rx="6" fill="#ffd23f"/><rect x="232" y="89" width="18" height="3.5" rx="1.7" fill="#6b4fbb"/><rect x="232" y="96" width="26" height="3" rx="1.5" fill="#6b4fbb" fill-opacity=".45"/></g><rect x="184" y="89" width="18" height="3.5" rx="1.7" fill="#6b4fbb"/><rect x="184" y="96" width="26" height="3" rx="1.5" fill="#6b4fbb" fill-opacity=".35"/><rect x="280" y="89" width="18" height="3.5" rx="1.7" fill="#6b4fbb"/><rect x="280" y="96" width="26" height="3" rx="1.5" fill="#6b4fbb" fill-opacity=".35"/><circle cx="197" cy="120" r="3"/><circle cx="245" cy="120" r="3"/><circle cx="293" cy="120" r="3"/></g></svg><span class="hl-entry-t"><b>Headlines</b><small data-tr>Lägg stadens historia i rätt ordning</small><span class="hl-entry-meta" id="hlEntryMeta" data-tr>Dagens tidslinje</span></span><span class="go-arrow" aria-hidden="true">›</span></button>
+  <div class="hl-entry-wrap" id="hlEntryWrap" data-tab="home" hidden><span class="hl-cta" aria-hidden="true"><span class="hl-cta-t" data-tr>Spela ett spel!</span><svg class="hl-cta-arrow" viewBox="0 0 40 40"><path d="M3 6C17 3 30 9 31 21C31.5 27 30 31 28 35" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M22 30.5 28 36.5 33.5 30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><button type="button" class="hl-entry" id="hlEntry"><svg class="hl-art" viewBox="0 0 320 156" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><circle cx="290" cy="8" r="74" fill="#fff" fill-opacity=".08"/><circle cx="196" cy="150" r="46" fill="#fff" fill-opacity=".06"/><path d="M168 112H318" stroke="#fff" stroke-opacity=".45" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 9"/><g fill="#fff"><rect x="178" y="82" width="38" height="26" rx="6"/><rect x="274" y="82" width="38" height="26" rx="6"/><rect class="hl-slot" x="226" y="82" width="38" height="26" rx="6" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.6" stroke-dasharray="3 3"/><g class="hl-drop" style="transform-box:fill-box;transform-origin:center"><rect x="226" y="82" width="38" height="26" rx="6" fill="#ffd23f"/><rect x="232" y="89" width="18" height="3.5" rx="1.7" fill="#6b4fbb"/><rect x="232" y="96" width="26" height="3" rx="1.5" fill="#6b4fbb" fill-opacity=".45"/></g><rect x="184" y="89" width="18" height="3.5" rx="1.7" fill="#6b4fbb"/><rect x="184" y="96" width="26" height="3" rx="1.5" fill="#6b4fbb" fill-opacity=".35"/><rect x="280" y="89" width="18" height="3.5" rx="1.7" fill="#6b4fbb"/><rect x="280" y="96" width="26" height="3" rx="1.5" fill="#6b4fbb" fill-opacity=".35"/><circle cx="197" cy="120" r="3"/><circle cx="245" cy="120" r="3"/><circle cx="293" cy="120" r="3"/></g></svg><span class="hl-entry-t"><span class="hl-entry-k">Headlines</span><b data-tr>Hur väl känner du din stad?</b><small data-tr>Lägg historien i rätt ordning</small><span class="hl-entry-meta" id="hlEntryMeta" data-tr>Dagens tidslinje</span></span><span class="go-arrow" aria-hidden="true">›</span></button></div>
   <section class="sec sugg-sec" aria-labelledby="suggH" id="suggSec" data-tab="home" hidden>
     <div class="sec-head"><h2 id="suggH">Förslag just nu</h2><small class="sugg-wx" id="suggWx"></small></div>
     <div class="near-card"><div class="near-list" id="suggList"></div></div>
@@ -6910,7 +6920,7 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
   $("hlEntry").addEventListener("click",()=>openHeadlines());
   document.addEventListener("keydown",e=>{ if(!$("hlView").hidden && $("plView").hidden && e.key==="Escape"){ e.preventDefault(); hlBack(); } });
   function hlEntryMeta(){ const s=hlLS("hp_hl_day"); $("hlEntryMeta").textContent = s && s.day===hlToday() && s.city===pick.city && s.res ? tr("Dagens tidslinje: ")+s.res.filter(Boolean).length+"/"+s.res.length+" "+tr("rätt") : tr("Dagens tidslinje")+" · "+HL_DAY_N+" "+tr("brickor"); }
-  hlData().then(d=>{ $("hlEntry").hidden=!d.length; hlEntryMeta(); });
+  hlData().then(d=>{ $("hlEntryWrap").hidden=!d.length; hlEntryMeta(); });
   // delad länk: /#headlines öppnar dagens tidslinje
   if(location.hash==="#headlines"){ try{ history.replaceState(null,"",location.pathname+location.search); }catch(e){} setTimeout(()=>openHeadlines("day"),400); }
   Object.assign(EN_UI,{"Lägg stadens historia i rätt ordning – dagens tidslinje":"Put the city's history in the right order – today's timeline",
@@ -6920,8 +6930,8 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
     "Spela fritt":"Free play","Slut på liv":"Out of lives","Slut på brickor":"Out of tiles","bricka":"tile","brickor":"tiles","Nytt rekord!":"New record!",
     "Ditt rekord: ":"Your record: ","Spela igen":"Play again","Före ":"Before ","Efter ":"After ","Lägg brickan här: ":"Place the tile here: ",
     "Läs mer om platsen":"More about this place","Lägg stadens historia i rätt ordning":"Put the city's history in the right order",
-    "Dagens tidslinje: ":"Today's timeline: ","Bricka ":"Tile "});
-  document.querySelectorAll("#hlView [data-tr], #hlEntry [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
+    "Dagens tidslinje: ":"Today's timeline: ","Spela ett spel!":"Play a game!","Hur väl känner du din stad?":"How well do you know your city?","Lägg historien i rätt ordning":"Put history in the right order","Bricka ":"Tile "});
+  document.querySelectorAll("#hlView [data-tr], #hlEntryWrap [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
   document.querySelectorAll("#hlView [data-tr-aria]").forEach(e=>e.setAttribute("aria-label",tr(e.getAttribute("aria-label"))));
 
   // ===== Minispelare: en pågående tur/promenad går att återuppta, pausa eller avsluta från startsidan =====

@@ -232,7 +232,8 @@
      "Santa Claus"
     ],
     "how": "story"
-   }
+   },
+   "via": false
   },
   {
    "name": "Domkyrkan",
@@ -330,7 +331,8 @@
      "Feathers"
     ],
     "how": "story"
-   }
+   },
+   "via": false
   },
   {
    "name": "Nyckelhålshuset",

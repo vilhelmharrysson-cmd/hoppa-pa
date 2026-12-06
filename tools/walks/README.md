@@ -34,6 +34,22 @@ En fil per promenad: `tools/walks/<id>.json`. `tools/walk_build.py` gör om dem 
 }
 ```
 
+### Gångvägen: via och through
+
+Vägen räknas fram genom punkterna (OSRM, fotgängare), men `walk_build.py` undviker onödiga "fram och tillbaka"-stumpar:
+en punkt som vägen ändå passerar inom 80 meter släpps som vägpunkt när det sparar minst 40 meter (guiden berättar ändå
+när man är närmast). Punkter där texten säger att man ska gå dit ("Gå in på …", "ställ dig", "Nu står du …") eller vars
+namn är en gata, ett torg, en bro, ett berg osv. är alltid vägpunkter. Det går att styra per punkt:
+
+```json
+{"name": "Kronhuset", "via": false, …}                         // syns från gatan: gå förbi, inte in på gården
+{"name": "Värtaverket", "via": true, …}                        // gå alltid ända fram
+{"name": "Linnéplatsen", "through": [[57.69185, 11.9545]], …}  // gå via de här gatupunkterna på väg hit
+```
+
+`through` används när den kortaste vägen till nästa punkt är samma väg som man just kom, så att promenaden blir en slinga.
+Vägpunkterna som faktiskt användes sparas i turen som `wps`; `walk_turns.py` räknar svängarna genom samma punkter.
+
 ## Vägbeskrivning sväng för sväng
 
 `tools/walk_turns.py` (körs efter `walk_practical.py` och `rounds_build.py`) lägger svängarna i varje tur med

@@ -376,7 +376,13 @@
      "A castle"
     ],
     "how": "story"
-   }
+   },
+   "through": [
+    [
+     57.69185,
+     11.9545
+    ]
+   ]
   },
   {
    "name": "Linnégatan",

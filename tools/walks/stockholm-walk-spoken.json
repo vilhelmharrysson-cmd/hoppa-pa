@@ -191,7 +191,13 @@
      "Lions"
     ],
     "how": "look"
-   }
+   },
+   "through": [
+    [
+     59.32615,
+     18.0725
+    ]
+   ]
   },
   {
    "name": "Kungliga Operan",

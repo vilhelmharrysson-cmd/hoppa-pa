@@ -6874,7 +6874,7 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
     const ol=$("hlLine"); ol.textContent="";
     const gap=pos=>{ const li=hlEl("li","hl-gapli"), b=hlEl("button","hl-gap"); b.type="button";
       const lo=g.line[pos-1], hi=g.line[pos];
-      b.textContent = !lo ? tr("Före ")+hi.y : !hi ? tr("Efter ")+lo.y : hi.y+" – "+lo.y;
+      b.textContent = !lo ? tr("Före ")+hi.y : !hi ? tr("Efter ")+lo.y : lo.y+" – "+hi.y;
       b.setAttribute("aria-label",tr("Lägg brickan här: ")+b.textContent); b.dataset.pos=pos; b.addEventListener("click",()=>hlPlace(pos)); li.append(b); ol.append(li); };
     if(g.cur && !HL.busy) gap(g.line.length);
     g.line.slice().reverse().forEach((x,r)=>{

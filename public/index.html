@@ -1071,6 +1071,9 @@ body[data-view="explore"] #home,body[data-view="explore"] #tourView,body[data-vi
 .pl-tz.tz1{--tz:#1c7c8c}.pl-tz.tz2{--tz:#d98a00}.pl-tz.tz3{--tz:#6b4fbb}
 .pl-tz small{font-size:11.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--tz)}
 .pl-tz .fig{font-size:30px;line-height:1.05;font-weight:850;color:var(--tz);letter-spacing:-.01em}
+.pl-tz .hd{font-size:18.5px;line-height:1.25;font-weight:800}
+.pl-tz .fig+.hd{margin-top:-2px}
+.pl-tz .fig.long{font-size:23px;overflow-wrap:anywhere}
 .pl-tz .tx{font-size:15px;line-height:1.45;flex:1}
 .pl-tz .go{font-size:13.5px;font-weight:750;color:var(--tz);margin-top:4px}
 .pl-tz:active{transform:scale(.985)}
@@ -6378,14 +6381,17 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
     await Promise.all([art, files(cat,"",80), subs]);
     return out;
   }
+  // handskrivna rubriker per Wikipedia-artikel (public/teasers.json), hämtas en gång när vyn öppnas första gången
+  let plCur=null;
+  function plCurated(){ return plCur || (plCur=fetch("/teasers.json").then(r=>r.ok?r.json():{}).catch(()=>{ plCur=null; return {}; })); }
   async function plLoad(o){
     const key=(o.title||"")+"|"+o.name+"|"+LANG;
     if(PL.cache.has(key)) return PL.cache.get(key);
     const pr=(async()=>{
       const hit=await plFindTitle(o);
       if(!hit) return {wiki:null, imgs:[]};
-      const [wiki,imgs]=await Promise.all([plWiki(hit.title).catch(()=>null), plImages(hit.title,hit.qid).catch(()=>[])]);
-      return {wiki, imgs, title:hit.title};
+      const [wiki,imgs,cur]=await Promise.all([plWiki(hit.title).catch(()=>null), plImages(hit.title,hit.qid).catch(()=>[]), plCurated().then(d=>d[hit.title]||null)]);
+      return {wiki, imgs, title:hit.title, cur};
     })();
     PL.cache.set(key,pr); pr.catch(()=>PL.cache.delete(key));
     return pr;
@@ -6412,7 +6418,7 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
   };
   function plSentences(t){ return String(t||"").replace(/\s+/g," ").split(/(?<=[.!?])\s+(?=[A-ZÅÄÖ0-9"“])/).map(s=>s.trim()).filter(Boolean); }
   function plShort(s,n){ if(s.length<=n) return s; const cut=s.slice(0,n); const i=Math.max(cut.lastIndexOf(", "),cut.lastIndexOf(" – "),cut.lastIndexOf(" och "),cut.lastIndexOf(" and ")); return (i>n*0.55?cut.slice(0,i):cut.slice(0,cut.lastIndexOf(" ")))+" …"; }
-  function plFacts(w){
+  function plFacts(w,cur){
     const tiles=[], all=w.intro+"\n"+w.secs.map(s=>s.body+"\n"+s.sub.map(x=>x.body).join("\n")).join("\n"), flat=all.replace(/\s+/g," ");
     const add=(fig,label,ref)=>{ if(fig && !tiles.some(t=>t.label===label) && tiles.length<4) tiles.push({fig:String(fig).trim(),label,ref}); };
     const sentOf=i=>{ const a=flat.lastIndexOf(". ",i)+2, b=flat.indexOf(". ",i); return flat.slice(a<2?0:a, b<0?flat.length:b+1).trim(); };
@@ -6438,6 +6444,22 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
     const parts=[{h:LANG==="en"?"In short":"Kort om platsen", sec:-1, text:w.intro.split(/\n+/).slice(1).join("\n")}];
     w.secs.forEach((s,i)=>{ parts.push({h:s.h, sec:i, text:s.body}); s.sub.forEach(x=>parts.push({h:x.h, sec:i, text:x.body})); });
     const used=new Set(tiles.map(t=>t.ref)), teasers=[];
+    if(cur && cur.length){
+      const en=w.host!=="sv.wikipedia.org", norm=x=>x.replace(/\s+/g," ").trim(), ws=t=>new Set(t.toLowerCase().match(/[\wåäöé]{3,}/g)||[]);
+      cur.forEach(c=>{
+        let at=null;
+        if(!en){ const q=norm(c.q||""), qa=ws(q); let bs=0;
+          parts.concat([{h:"",sec:-2,text:w.intro.split(/\n+/)[0]}]).forEach(p=>plSentences(p.text).forEach(x=>{
+            if(at && at.exact) return;
+            if(x===q || x.includes(q)) { at={p,s:x===q?x:q,exact:true}; return; }
+            const b=ws(x); let n=0; qa.forEach(y=>b.has(y)&&n++); const sc=n/Math.max(1,qa.size); if(sc>0.6 && sc>bs){ bs=sc; at={p,s:x}; } })); }
+        const hd=en ? (c.h_en||c.h) : c.h, tx=en ? (c.t_en||"") : (at?at.s:c.q);
+        if(!hd || !tx) return;
+        teasers.push({h:at&&at.p.h ? at.p.h.replace(/["”“]/g,"") : "", sec:at?at.p.sec:-1, s:at?at.s:null, fig:c.fig||"", head:hd, text:tx});
+        if(at) used.add(at.s);
+      });
+      return {tiles, teasers};
+    }
     parts.forEach(p=>{
       let best=null;
       plSentences(p.text).forEach(s=>{
@@ -6496,7 +6518,7 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
     const so=o.st ? (o.explore?freeOf(o.st):storyOf(o.st)) : null;
     $("plIntro").textContent = w && w.intro ? w.intro.split(/\n+/)[0] : (so&&so.text)||"";
     const box=$("plWiki"); box.textContent="";
-    const F=w ? plFacts(w) : {tiles:[],teasers:[]}, marks=[];
+    const F=w ? plFacts(w,res.cur) : {tiles:[],teasers:[]}, marks=[];
     F.tiles.concat(F.teasers.map(t=>({ref:t.s, tz:t}))).forEach((x,i)=>{ x.id="plm"+i; marks.push({s:x.ref, id:x.id}); });
     // stycke med markerade meningar (de som fakta och kort pekar på)
     const para=(t,into)=>String(t||"").split(/\n+/).forEach(x=>{ x=x.trim(); if(!x) return; const p=document.createElement("p");
@@ -6529,11 +6551,12 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
     F.teasers.forEach((t,i)=>{ const id="plm"+(F.tiles.length+i);
       const c=document.createElement("button"); c.type="button"; c.className="pl-tz tz"+(i%4);
       const k=document.createElement("small"); k.textContent=t.h;
-      const f=document.createElement("b"); f.className="fig"; f.textContent=t.fig||"";
-      const p=document.createElement("span"); p.className="tx"; p.textContent=plShort(t.s,150);
-      const go=document.createElement("span"); go.className="go"; go.textContent=(t.sec<0?tr("Läs vidare"):tr("Läs vidare i ")+t.h)+" ›";
-      if(f.textContent) c.append(k,f,p,go); else c.append(k,p,go);
-      c.addEventListener("click",()=>plJump(id)); tb.appendChild(c); });
+      const f=document.createElement("b"); f.className="fig"+((t.fig||"").length>11?" long":""); f.textContent=t.fig||"";
+      const hd=document.createElement("b"); hd.className="hd"; hd.textContent=t.head||"";
+      const p=document.createElement("span"); p.className="tx"; p.textContent=plShort(t.text||t.s,t.head?130:150);
+      const go=document.createElement("span"); go.className="go"; go.textContent=(t.h && t.sec>=0 ? tr("Läs vidare i ")+t.h : tr("Läs vidare"))+" ›";
+      [k.textContent&&k, f.textContent&&f, t.head&&hd, p, go].forEach(e=>e&&c.append(e));
+      c.addEventListener("click",()=>{ if(t.s) plJump(id); else { $("plWikiSec").hidden=false; $("plWikiSec").scrollIntoView({behavior:"smooth",block:"start"}); } }); tb.appendChild(c); });
     $("plTzSec").hidden=!F.teasers.length;
     $("plWikiSec").hidden=!(w && (box.childElementCount));
   }

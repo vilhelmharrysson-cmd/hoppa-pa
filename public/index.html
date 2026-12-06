@@ -6093,7 +6093,13 @@ body[data-view="explore"] #home,body[data-view="explore"] #tourView,body[data-vi
     document.querySelectorAll("#expList .exp-play").forEach(b=>expPlayIcon(b,b.dataset.k===k));
     const n=$("expNow")._p; if(n){ const on=k===expKey(n); expPlayIcon($("expPlay"),on); $("expPlay").querySelector("span").textContent=tr(on?"Paus":"Lyssna"); }
   }
-  async function expStory(p){ const t=await fetchTour(p[3]); const st=t.stops[p[4]]; return {st, so:st?storyOf(st):null}; }
+  // fritt läge: den fristående versionen av texten (explore_build.py) – utan "strax kör vi …" och "till vänster"
+  function freeOf(st){
+    const so=storyOf(st); if(so.kids) return so;
+    if(LANG==="en" && st.story_en) return st.free_en ? {text:st.free_en, audio:st.free_audio_en||null} : so;
+    return st.free ? {text:st.free, audio:LANG==="en"?null:(st.free_audio||null)} : so;
+  }
+  async function expStory(p){ const t=await fetchTour(p[3]); const st=t.stops[p[4]]; return {st, so:st?freeOf(st):null}; }
   async function expPlay(p){
     const k=expKey(p);
     if(EXP.playing===k && !EXP.audio.paused){ EXP.audio.pause(); expSyncBtns(); return; }

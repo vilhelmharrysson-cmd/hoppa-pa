@@ -1,0 +1,438 @@
+{
+ "Göteborg": [
+  {
+   "name": "Allmänna bastun",
+   "lat": 57.71718,
+   "lon": 11.95969,
+   "story": "Väggarna i omklädningsrummen är byggda av 12 000 återvunna glasflaskor, och fasaden av gammal plåt. Allmänna bastun står fyra meter över vattnet i hamnbassängen och nås via en kort bro. Den öppnade 2015 som en del av stadens 400-årsjubileum, och i en namntävling döptes den folkligt till Svettekörka.",
+   "story_en": "The changing-room walls are built from 12,000 recycled glass bottles, and the façade from reused sheet metal. Allmänna bastun, the Public Sauna, stands four metres above the water in the harbour basin, reached by a short bridge. It opened in 2015 as part of the city's 400th anniversary, and a naming contest gave it the local nickname Svettekörka, roughly the Sweat Church.",
+   "src": "Allmänna bastun"
+  },
+  {
+   "name": "Barken Viking",
+   "lat": 57.71281,
+   "lon": 11.96539,
+   "story": "Det största segelfartyg som någonsin byggts i Norden ligger förtöjt här vid kajen. Barken Viking byggdes 1906 i Köpenhamn som skolskepp och seglade senare under finsk flagg för en åländsk redare. Sedan 1951 har hon legat i Göteborgs hamn, och i dag kan man både äta och sova ombord, eftersom fyrmastaren numera är restaurang och hotell.",
+   "story_en": "The largest sailing ship ever built in the Nordic countries is moored right here. The barque Viking was built in Copenhagen in 1906 as a training ship and later sailed under the Finnish flag for a shipowner from Åland. She has been in Gothenburg harbour since 1951, and today you can eat and even sleep on board, because the four-master is now a restaurant and hotel.",
+   "src": "Barken Viking"
+  },
+  {
+   "name": "Danska sjömanskyrkan",
+   "lat": 57.68153,
+   "lon": 11.94968,
+   "story": "Den här kyrkan ser inte alls ut som en kyrka. Danska sjömanskyrkan huserar i en funkisvilla i Änggården som byggdes 1938. Den danska folkkyrkans församling i Göteborg köpte villan 1984. Kyrkan hör alltså till Danmarks egen folkkyrka, mitt i en svensk villaträdgård.",
+   "story_en": "This church doesn't look like a church at all. The Danish Seamen's Church is housed in a 1938 functionalist villa in Änggården. The Gothenburg congregation of the Danish national church bought the villa in 1984, so this is a corner of Denmark's own national church tucked inside a Swedish villa.",
+   "src": "Danska sjömanskyrkan, Göteborg"
+  },
+  {
+   "name": "Delsjön",
+   "lat": 57.68472,
+   "lon": 12.04583,
+   "story": "Delsjön är egentligen två sjöar som hänger ihop, Stora och Lilla Delsjön, i östra Göteborg. Tillsammans med sina grannar bildar de Delsjöbäckenet, ett helt system av hela 13 sjöar. Stora Delsjön har en populär badplats i den nordvästra delen, dit många göteborgare söker sig när det är varmt.",
+   "story_en": "Delsjön is actually two connected lakes, Stora and Lilla Delsjön, the Big and Little Delsjö lakes, in eastern Gothenburg. Together with their neighbours they form the Delsjö basin, a whole system of no fewer than 13 lakes. Stora Delsjön has a popular swimming spot in its northwestern corner, where plenty of locals head on warm days.",
+   "src": "Delsjön"
+  },
+  {
+   "name": "Evert Taube-statyn",
+   "lat": 57.7117,
+   "lon": 11.9639,
+   "story": "Evert Taube står här i naturlig storlek, 168 centimeter hög i brons, och blickar ut mot väster. Visdiktaren föddes i Göteborg, och statyn av Eino Hanski avtäcktes 1996. Varje år på hans födelsedag den 12 mars samlas folk här och hyllar honom med blommor, sång och musik.",
+   "story_en": "Evert Taube stands here life-size, 168 centimetres of bronze, gazing out to the west. The beloved songwriter was born in Gothenburg, and this statue by Eino Hanski was unveiled in 1996. Every year on his birthday, 12 March, people gather here to honour him with flowers, song and music.",
+   "src": "Evert Taube (staty, 1996)"
+  },
+  {
+   "name": "Fiskebäcks museum",
+   "lat": 57.64622,
+   "lon": 11.85944,
+   "story": "Fisket har präglat Fiskebäck, och nere i hamnen finns ett eget litet fiskemuseum med café. Det invigdes i maj 1999 och drivs i nära samarbete med ortens egen hembygds- och kulturförening. Så här kan man kombinera en fika med en titt på fiskets historia i hamnen.",
+   "story_en": "Fishing has shaped Fiskebäck, and down in the harbour there's a small fishing museum with a café. It opened in May 1999 and is run in close cooperation with the local heritage and culture association. So you can combine a coffee break with a look at the harbour's fishing history.",
+   "src": "Fiskebäcks museum"
+  },
+  {
+   "name": "Gamla Ullevi",
+   "lat": 57.70611,
+   "lon": 11.98056,
+   "story": "Tre klassiska Göteborgsklubbar delar hemmaplan här: IFK Göteborg, Gais och Örgryte. Gamla Ullevi invigdes 2009 och tar drygt 18 000 åskådare. Arenan står på samma plats som den gamla Ullevi från 1916, och varje år avgörs de flesta finalerna i Gothia Cup här, världens största ungdomsturnering i fotboll.",
+   "story_en": "Three classic Gothenburg football clubs share this ground: IFK Göteborg, Gais and Örgryte. Gamla Ullevi opened in 2009 and holds just over 18,000 spectators. It stands on the same spot as the old Ullevi from 1916, and every year most of the finals of the Gothia Cup, the world's largest youth football tournament, are played here.",
+   "src": "Gamla Ullevi"
+  },
+  {
+   "name": "Gasklockan",
+   "lat": 57.7178,
+   "lon": 11.9817,
+   "story": "Här reste sig en gång Gasklockan, en 86 meter hög rund jätte som syntes från stora delar av Göteborg. Den togs ur drift 1993, men rivningen drog ut på tiden, bland annat för att fredade pilgrimsfalkar hade sitt bo i den. Först i början av 2017 kunde den rivas. Klockan rymde en gång 100 000 kubikmeter stadsgas.",
+   "story_en": "This was once the site of Gasklockan, the gasholder, an 86-metre-tall round giant visible from much of Gothenburg. It was taken out of service in 1993, but demolition was delayed, partly because protected peregrine falcons were nesting in it. It was finally torn down in early 2017. In its day it held 100,000 cubic metres of town gas.",
+   "src": "Gasklockan, Göteborg"
+  },
+  {
+   "name": "Göteborgs Tändsticksfabrik",
+   "lat": 57.68306,
+   "lon": 12.00306,
+   "story": "Här tillverkades en gång tändstickor för export, och under första världskriget arbetade 400 personer i fabriken. Den flyttades hit från Södertälje kring 1907 och blev 1913 en del av Ivar Kreugers tändsticksimperium. Fabriken lades ned 1931 och revs i början av 2000-talet, men minnet lever kvar i namnet Kvarteret Tändstickan.",
+   "story_en": "Matches for export were once made here, and during the First World War the factory employed 400 people. Production moved here from Södertälje around 1907, and in 1913 it became part of Ivar Kreuger's match empire. The factory closed in 1931 and was demolished in the early 2000s, but its memory lives on in the name of the block, Kvarteret Tändstickan, the Matchstick Block.",
+   "src": "Göteborgs Tändsticksfabrik"
+  },
+  {
+   "name": "Göteborgs moské",
+   "lat": 57.71482,
+   "lon": 11.94415,
+   "story": "Intill Ramberget på Hisingen ligger Göteborgs moské. Den ritades av arkitekten Björn Sahlqvist, bygget startade i april 2010 och moskén invigdes i juni 2011. Byggnaden är hela 2 000 kvadratmeter stor och kostade 67 miljoner kronor att uppföra. Moskén drivs av Sveriges Muslimska Stiftelse.",
+   "story_en": "Next to Ramberget hill on Hisingen stands the Gothenburg Mosque. It was designed by architect Björn Sahlqvist; construction began in April 2010 and the mosque opened in June 2011. The building covers a full 2,000 square metres and cost 67 million kronor to build. It is run by the Swedish Muslim Foundation.",
+   "src": "Göteborgs moské"
+  },
+  {
+   "name": "Göteborgs slakthus",
+   "lat": 57.72972,
+   "lon": 12.00194,
+   "story": "Göteborgs slakthus var det första kommunala slakthuset i hela Sverige, och det fick till och med ett eget järnvägsspår. De äldsta delarna byggdes 1905. Hallarna hade stålstommar och löpande band, och på området fanns både slakt och en marknad där djuren hölls innan de såldes.",
+   "story_en": "Göteborgs slakthus, the Gothenburg slaughterhouse, was the very first municipal slaughterhouse in Sweden, and it even had its own railway track. The oldest parts were built in 1905. The halls had steel frames and conveyor belts, and the site included both the slaughtering itself and a market where livestock was kept before sale.",
+   "src": "Göteborgs slakthus"
+  },
+  {
+   "name": "Havre och betong",
+   "lat": 57.67898,
+   "lon": 11.97379,
+   "story": "När konstnären skulle välja plats för sin trähäst fick han hjälp av en förbipasserande polis till häst, som fick stå modell på gatan. Skulpturen Havre och betong, i folkmun bara Hästen, kom hit 1956. Den är två meter hög, gjord av limmad teak och byggd ungefär som en träbåt av Ivar Lindekrantz och hans bror Erik.",
+   "story_en": "When the artist was choosing a spot for his wooden horse, a passing mounted policeman helped out by posing with his own horse in the street. The sculpture Havre och betong, Oats and Concrete, known locally simply as the Horse, arrived here in 1956. It's two metres tall, made of glued teak and built much like a wooden boat by Ivar Lindekrantz and his brother Erik.",
+   "src": "Havre och betong"
+  },
+  {
+   "name": "Konstepidemin",
+   "lat": 57.6903,
+   "lon": 11.95721,
+   "story": "Namnet är en blinkning, för husen var en gång stadens epidemisjukhus. Sedan 1987 har konstnärer tagit över, och i dag finns här ett hundratal ateljéer. Här arbetar författare, bildkonstnärer, musiker, fotografer och filmare sida vid sida, och det finns också gallerier och en restaurang.",
+   "story_en": "The name, the Art Epidemic, is a wink: these buildings were once the city's epidemic hospital. Since 1987 artists have taken over, and today there are around a hundred studios here. Writers, visual artists, musicians, photographers and filmmakers work side by side, and there are galleries and a restaurant too.",
+   "src": "Konstepidemin"
+  },
+  {
+   "name": "Krigsseglarnas minnesmärke",
+   "lat": 57.71261,
+   "lon": 11.96577,
+   "story": "Under andra världskriget befann sig svenska sjömän mitt i striderna, ofta i de livsviktiga konvojerna över Atlanten. Omkring 2 000 av dem fick sätta livet till. Det här minnesmärket i järn, betong och trä av Lars Kleen invigdes 1997 inför över 800 krigsseglare, och sedan 2015 står det framför Barken Viking.",
+   "story_en": "During the Second World War, Swedish seamen found themselves in the thick of the fighting, often in the vital Atlantic convoys. Around 2,000 of them lost their lives. This memorial in iron, concrete and wood by Lars Kleen was unveiled in 1997 before more than 800 wartime sailors, and since 2015 it has stood in front of the barque Viking.",
+   "src": "Krigsseglarnas minnesmärke"
+  },
+  {
+   "name": "Kung Rings grav",
+   "lat": 57.68384,
+   "lon": 12.02178,
+   "story": "Kung Rings grav är en hällkista vid Delsjön som är omkring 4 000 år gammal, från tiden mellan 2400 och 1800 före Kristus. Namnet kommer från Laurentius Böker, som trodde att kung Ragnvald Knaphövde begravts här. Tack vare honom vet vi också att takhällarna togs bort mellan 1682 och 1692.",
+   "story_en": "Kung Rings grav, King Ring's Grave, is a Stone Age cist by Delsjön lake, roughly 4,000 years old, dating from between 2400 and 1800 BC. The name comes from Laurentius Böker, who believed King Ragnvald Knaphövde lay here. Thanks to him we also know the roof slabs were removed between 1682 and 1692.",
+   "src": "Kung Rings grav"
+  },
+  {
+   "name": "Kungsladugårds mangårdsbyggnad",
+   "lat": 57.69011,
+   "lon": 11.9104,
+   "story": "Det här huset har varit allt från prästbostad till bondgård. Mangårdsbyggnaden uppfördes 1863 efter ritningar av stadsarkitekten Hans Jacob Strömberg. Först bodde Sankta Birgittas kapells predikant här, sedan höll lantbrukare djur på gården ända in på 1920-talet. Sedan 1975 ingår huset i Klippans kulturreservat.",
+   "story_en": "This house has been everything from a preacher's home to a working farm. The manor house was built in 1863 to designs by city architect Hans Jacob Strömberg. First the preacher of Sankta Birgitta's chapel lived here, then farmers kept animals on the property into the 1920s. Since 1975 it has been part of the Klippan cultural reserve.",
+   "src": "Kungsladugårds mangårdsbyggnad"
+  },
+  {
+   "name": "Masterna",
+   "lat": 57.69889,
+   "lon": 11.94306,
+   "story": "Sju höga master av tjärad furu reser sig mitt på torget, sex runt en i mitten, varje en nästan 14 meter hög. Konstnären Erling Torkelsen arbetade i tre år med verket, som stod klart 1971. Masterna påminner om den masthandel som en gång gav Masthugget dess namn, och på en av dem står det att masthuggare arbetade här i 200 år.",
+   "story_en": "Seven tall masts of tarred pine rise in the middle of the square, six around one in the centre, each almost 14 metres high. Artist Erling Torkelsen spent three years on the work, which was completed in 1971. The masts recall the mast trade that once gave the Masthugget district its name, and one of them is inscribed with the words that mast-cutters worked here for 200 years.",
+   "src": "Masterna (skulptur)"
+  },
+  {
+   "name": "Nya Älvsborg",
+   "lat": 57.68609,
+   "lon": 11.83836,
+   "story": "Fästningen ute på Kyrkogårdsholmen har varit belägrad, men aldrig erövrad. Bygget började 1653, sedan den danska flottan försökt stänga Göteborg från sjösidan. Nya Älvsborg vaktar inloppet vid Göta älvs mynning, och än i dag skjuts officiell salut härifrån på högtidsdagar som nationaldagen.",
+   "story_en": "The fortress out on Kyrkogårdsholmen island has been besieged, but never captured. Construction began in 1653, after the Danish fleet had tried to cut Gothenburg off from the sea. Nya Älvsborg guards the entrance at the mouth of the Göta älv river, and to this day official gun salutes are fired from here on occasions such as Sweden's National Day.",
+   "src": "Nya Älvsborg"
+  },
+  {
+   "name": "Universeum",
+   "lat": 57.69555,
+   "lon": 11.98918,
+   "story": "Universeum är Göteborgs stora vetenskapscentrum, och det öppnade sina dörrar i juni 2001. Bakom det stod bland andra Chalmers, Göteborgs universitet och Västsvenska handelskammaren. Byggnaden ritades av arkitekten Gert Wingårdh, och 2021 fick den en ny granne i form av en visualiseringsdom byggd i trä, ritad av samma arkitektkontor.",
+   "story_en": "Universeum is Gothenburg's big science centre, and it opened its doors in June 2001. Among its founders were Chalmers University of Technology, the University of Gothenburg and the West Sweden Chamber of Commerce. The building was designed by architect Gert Wingårdh, and in 2021 it gained a wooden visualisation dome, drawn by the same architecture firm.",
+   "src": "Universeum"
+  },
+  {
+   "name": "Utsiktstornet i Slottsskogen",
+   "lat": 57.69239,
+   "lon": 11.94383,
+   "story": "Göteborgarna kallar det Kikar'n, men tornet var från början en del av stadens vattenförsörjning. Det står på Slottsskogens högsta punkt, 80 meter över havet, och vilar på ett jättelikt vattenmagasin som rymde 780 000 liter. Tornet byggdes 1899 av murad natursten, när staden började hämta sitt dricksvatten från Göta älv.",
+   "story_en": "Locals call it Kikar'n, the Lookout, but the tower was originally part of the city's water supply. It stands on the highest point of Slottsskogen park, 80 metres above sea level, on top of a huge reservoir that held 780,000 litres. The tower was built of solid natural stone in 1899, when the city began drawing its drinking water from the Göta älv river.",
+   "src": "Utsiktstornet i Slottsskogen"
+  },
+  {
+   "name": "Viktor Rydbergsmonumentet",
+   "lat": 57.69622,
+   "lon": 11.97677,
+   "story": "En naken ung man knäböjer på en hög sockel, med ett stort svärd i ena handen och andra armen sträckt mot himlen. Skulptören Ninnan Santesson ville gestalta striden för ideal, rätt och sanning, och själv kallade hon verket Genius. Monumentet restes på valborgsmässoafton 1930 till minne av författaren Viktor Rydberg.",
+   "story_en": "A naked young man kneels on a tall pedestal, a large sword in one hand and his other arm raised towards the sky. Sculptor Ninnan Santesson wanted to portray the struggle for ideals, justice and truth, and she called the work Genius. The monument was unveiled on Walpurgis Eve in 1930 in memory of the author Viktor Rydberg.",
+   "src": "Viktor Rydbergsmonumentet"
+  },
+  {
+   "name": "Världskulturmuseet",
+   "lat": 57.69472,
+   "lon": 11.98916,
+   "story": "Världskulturmuseet är en av de yngsta byggnaderna som svenska staten äger, och det öppnade i december 2004. Här visas gamla samlingar från hela världen i ett globalt perspektiv, och det finns även en utställning för yngre barn om hur vi människor kan leva tillsammans. Museet bjuder också på dans, musik, hantverk och festivaler, och 2009 utsågs det till Årets museum.",
+   "story_en": "Världskulturmuseet, the Museum of World Culture, is one of the newest buildings owned by the Swedish state, opening in December 2004. Its historic collections from around the world are shown from a global perspective, and there's also an exhibition for young children about how people can live together. The museum hosts dance, music, craft workshops and festivals, and in 2009 it was named Museum of the Year.",
+   "src": "Världskulturmuseet"
+  },
+  {
+   "name": "World of Volvo",
+   "lat": 57.68996,
+   "lon": 11.99727,
+   "story": "Volvo är kanske Göteborgs mest kända exportvara, och här berättas varumärkets historia. World of Volvo är ett bilmuseum och upplevelsecenter som ägs gemensamt av Volvo Cars och Volvo Group. Det öppnade i april 2024 och tog över efter det gamla Volvomuseet, som stängde i december året innan.",
+   "story_en": "Volvo is perhaps Gothenburg's best-known export, and this is where the brand tells its story. World of Volvo is a car museum and experience centre jointly owned by Volvo Cars and Volvo Group. It opened in April 2024, taking over from the old Volvo Museum, which closed in December the year before.",
+   "src": "World of Volvo"
+  },
+  {
+   "name": "Östra kyrkogården",
+   "lat": 57.71528,
+   "lon": 12.01389,
+   "story": "Karin Boye, Viktor Rydberg och konstnären Ivar Arosenius vilar alla här, bland många av de handelsmän och redare som byggde upp Göteborg. Östra kyrkogården invigdes 1860 och är stadens tredje största. Det första året var tungt, för mässling och difteri härjade, och hundratals barn begravdes här. Länge skördades dessutom hö på de lediga gräsytorna.",
+   "story_en": "The poet Karin Boye, the author Viktor Rydberg and the painter Ivar Arosenius all rest here, among many of the merchants and shipowners who built Gothenburg. Östra kyrkogården, the Eastern Cemetery, opened in 1860 and is the city's third largest. Its first year was grim: measles and diphtheria were raging, and hundreds of children were buried here. For many years hay was also harvested on the unused grass.",
+   "src": "Östra kyrkogården, Göteborg"
+  }
+ ],
+ "Stockholm": [
+  {
+   "name": "Amiralitetshuset",
+   "lat": 59.32556,
+   "lon": 18.08138,
+   "story": "Amiralitetshuset byggdes redan på 1600-talet för Amiralitetskollegium, myndigheten som styrde den svenska flottan. Huset på Skeppsholmen har ett latinskt namn också, Palatium Amiralitatis. Sedan 1953 är det statligt byggnadsminne och skyddas som en del av Sveriges kulturarv.",
+   "story_en": "Amiralitetshuset, the Admiralty House, was built back in the 1600s for the Admiralty College, the authority that ran the Swedish navy. This building on Skeppsholmen also has a Latin name, Palatium Amiralitatis. Since 1953 it has been a listed state building, protected as part of Sweden's heritage.",
+   "src": "Amiralitetshuset"
+  },
+  {
+   "name": "Bellevueparken",
+   "lat": 59.35375,
+   "lon": 18.04806,
+   "story": "Bellevue betyder vacker utsikt på franska, och namnet passar perfekt. Från Bellevueparkens högsta punkt har man en vidsträckt utsikt ut över Brunnsviken. Parken ligger i norra Vasastan, mellan vattnet och Wenner-Gren Center, och är en del av Nationalstadsparken.",
+   "story_en": "Bellevue means beautiful view in French, and the name fits perfectly. From the highest point of Bellevueparken you can see far out over Brunnsviken bay. The park lies in northern Vasastan, between the water and Wenner-Gren Center, and is part of the National City Park.",
+   "src": "Bellevueparken"
+  },
+  {
+   "name": "Bergianska trädgården",
+   "lat": 59.36972,
+   "lon": 18.04611,
+   "story": "Cirka 9 000 växtarter samsas i Bergianska trädgården, Stockholms botaniska trädgård vid Brunnsviken. Allt började med två bröder, Bengt och Peter Jonas Bergius, som anlade en trädgård i Vasastan på 1700-talet. Missa inte det lilla Victoriahuset av glas och järn, byggt för jättenäckrosen Victoria. Här finns också ett arkiv som bevarar gamla svenska äppelsorter.",
+   "story_en": "Around 9,000 plant species share the space at Bergianska trädgården, Stockholm's botanical garden by Brunnsviken bay. It all began with two brothers, Bengt and Peter Jonas Bergius, who laid out a garden in Vasastan in the 1700s. Don't miss the little Victoria house of glass and iron, built for the giant Victoria water lily. The garden also keeps an archive that preserves old Swedish apple varieties.",
+   "src": "Bergianska trädgården"
+  },
+  {
+   "name": "Berwaldhallen",
+   "lat": 59.33333,
+   "lon": 18.10055,
+   "story": "Berwaldhallen är Sveriges Radios eget konserthus och hemmascen för Sveriges Radios symfoniorkester och Radiokören. Konserterna här sänds i radio, så musiken når långt fler än de som sitter i salongen. Huset ligger på Östermalm, vid Dag Hammarskjölds väg.",
+   "story_en": "Berwaldhallen is the concert hall of Swedish Radio and home to the Swedish Radio Symphony Orchestra and the Swedish Radio Choir. The concerts here are broadcast on the radio, so the music reaches far more people than those in the seats. The hall is on Östermalm, on Dag Hammarskjölds väg.",
+   "src": "Berwaldhallen"
+  },
+  {
+   "name": "Brännkyrka kyrka",
+   "lat": 59.28194,
+   "lon": 18.02306,
+   "story": "Brännkyrka kyrka har anor från 1100-talet, och under alla dessa århundraden har den både brunnit och renoverats flera gånger. Kyrkan ligger i stadsdelen Örby slott i södra Stockholm och är en av två församlingskyrkor i Brännkyrka församling. Tonsättaren Lars Egebjer var organist här under många år.",
+   "story_en": "Brännkyrka kyrka dates back to the 1100s, and over all those centuries it has burned and been restored several times. The church stands in the Örby slott district of southern Stockholm and is one of two parish churches in Brännkyrka parish. The composer Lars Egebjer was organist here for many years.",
+   "src": "Brännkyrka kyrka"
+  },
+  {
+   "name": "Danviks dårhus",
+   "lat": 59.3151,
+   "lon": 18.11204,
+   "story": "I den här gula byggnaden försökte en holländare en gång koka salt ur Saltsjöns vatten, utan större framgång. Från 1788 blev huset i stället dårhus, och 1820 bodde här 86 intagna i 41 rum. Sjukhuset stängdes 1861. Senare blev det bostäder för fabriksarbetare, och i dag är det vanliga lägenheter.",
+   "story_en": "In this yellow building, a Dutchman once tried to boil salt out of the Baltic water, without much success. From 1788 it became an asylum instead, and by 1820 it held 86 patients in 41 rooms. The asylum closed in 1861. Later it housed factory workers, and today it holds ordinary flats.",
+   "src": "Danviks dårhus"
+  },
+  {
+   "name": "Ekotemplet",
+   "lat": 59.36278,
+   "lon": 18.04139,
+   "story": "Det lilla runda templet med sina vita kolonner heter Ekotemplet och är en av de gustavianska paviljongerna i Hagaparken. Det byggdes för Gustav III, som använde det som matsal under sommaren. Namnet kommer från ekot – ställ dig gärna i mitten och prova själv.",
+   "story_en": "This small round temple with its white columns is called Ekotemplet, the Echo Temple, and it is one of the Gustavian pavilions in Hagaparken. It was built for King Gustav III, who used it as a summer dining room. The name comes from the echo, so feel free to stand in the middle and try it yourself.",
+   "src": "Ekotemplet, Hagaparken"
+  },
+  {
+   "name": "Etnografiska museet",
+   "lat": 59.33259,
+   "lon": 18.12072,
+   "story": "Etnografiska museets rötter går ända tillbaka till 1700-talet och Vetenskapsakademiens naturaliekabinett, en tidig samling av föremål från världens hörn. I dag ligger museet i Museiparken på Ladugårdsgärdet. Mellan 1988 och 2001 hette det Folkens museum Etnografiska, ett namn som många stockholmare fortfarande minns.",
+   "story_en": "The roots of Etnografiska museet, the Museum of Ethnography, go all the way back to the 1700s and the Royal Academy of Sciences' natural history cabinet, an early collection of objects from around the world. Today the museum sits in Museiparken on Ladugårdsgärdet. Between 1988 and 2001 it was called Folkens museum Etnografiska, a name many Stockholmers still remember.",
+   "src": "Etnografiska museet, Stockholm"
+  },
+  {
+   "name": "Fjäderholmarna",
+   "lat": 59.33056,
+   "lon": 18.175,
+   "story": "Fjäderholmarna är en liten grupp öar i Stockholms inre skärgård, mellan Djurgården och Lidingö. Trots att de ligger så nära stan känns de som en riktig skärgårdsutflykt, och på sommaren lockar öarna mängder av stockholmare med sina restauranger, hantverksbodar och klippor att sitta på.",
+   "story_en": "Fjäderholmarna is a small cluster of islands in Stockholm's inner archipelago, between Djurgården and Lidingö. Even though they lie so close to the city, they feel like a proper archipelago outing, and in summer the islands draw crowds of Stockholmers with their restaurants, craft shops and smooth rocks to sit on.",
+   "src": "Fjäderholmarna"
+  },
+  {
+   "name": "Götiska tornet",
+   "lat": 59.32305,
+   "lon": 17.87111,
+   "story": "Från toppen av det här röda tegeltornet skickades meddelanden ända till Stockholms slott med hjälp av en optisk telegraf, och den första hälsningen var en födelsedagshälsning till Gustav IV Adolf. Götiska tornet började byggas 1792, strax innan Gustav III mördades, och därför blev rummen inuti aldrig färdiga. Tornet är åttkantigt och har 124 trappsteg.",
+   "story_en": "From the top of this red brick tower, messages were sent all the way to the Royal Palace in Stockholm by optical telegraph, and the very first one was a birthday greeting to King Gustav IV Adolf. Götiska tornet, the Gothic Tower, was begun in 1792, just before Gustav III was murdered, which is why the rooms inside were never finished. The tower is eight-sided and has 124 steps.",
+   "src": "Götiska tornet"
+  },
+  {
+   "name": "Hornsbergs strandpark",
+   "lat": 59.34056,
+   "lon": 18.00722,
+   "story": "Där folk i dag promenerar längs vattnet låg förr ett industriområde och en hamn. Hornsbergs strandpark byggdes på utfylld mark i Ulvsundasjön och invigdes 2012, samma år som den fick Sienapriset. Parken sträcker sig ungefär 400 meter längs stranden och knöt äntligen ihop promenadstråket runt Kungsholmen.",
+   "story_en": "Where people now stroll along the water, there used to be an industrial area and a harbour. Hornsbergs strandpark was built on reclaimed land in Ulvsundasjön lake and opened in 2012, the same year it won the Siena Prize for landscape architecture. The park runs for about 400 metres along the shore and finally closed the gap in the waterside walk around Kungsholmen.",
+   "src": "Hornsbergs strandpark"
+  },
+  {
+   "name": "Hässelby kvarn",
+   "lat": 59.36528,
+   "lon": 17.85222,
+   "story": "På en liten kulle som kallades Väderkvarnsberget stod en gång Hässelby kvarn, en väderkvarn som hörde till Hässelby slott och som syns på en karta redan 1652. Mjölnarna kunde inte skriva, så de skrev under sina kontrakt med bomärken. I det gamla kvarntorpet föddes 1889 Gerda Rehn, som blev känd som författaren Gerd Ribbing.",
+   "story_en": "On a small hill known as Väderkvarnsberget once stood Hässelby kvarn, a windmill belonging to Hässelby Palace that already appears on a map from 1652. The millers could not write, so they signed their contracts with house marks. In the old miller's cottage, Gerda Rehn was born in 1889, later known as the writer Gerd Ribbing.",
+   "src": "Hässelby kvarn"
+  },
+  {
+   "name": "KTH",
+   "lat": 59.34722,
+   "lon": 18.07278,
+   "story": "Bakom de röda tegelfasaderna ligger Kungliga Tekniska högskolan, eller KTH som alla säger. Det är Sveriges största tekniska universitet, och här utbildas ingenjörer och arkitekter. Campuset ligger på Östermalm, nära Valhallavägen, och är fullt av studenter under terminerna.",
+   "story_en": "Behind the red brick façades is the Royal Institute of Technology, known to everyone as KTH. It is Sweden's largest technical university, where engineers and architects are trained. The campus is on Östermalm, near Valhallavägen, and is full of students during term time.",
+   "src": "Kungliga Tekniska högskolan"
+  },
+  {
+   "name": "Kaknästornet",
+   "lat": 59.335,
+   "lon": 18.12639,
+   "story": "Med sina 155 meter är Kaknästornet den högsta byggnaden i hela Stockholms län. Här är navet i Sveriges radio- och tv-nät, och namnet kommer från Kaknäs, en gammal kungsgård som låg på platsen. Förr åkte tusentals besökare upp till kaféet på 134 meters höjd, men sedan 2018 är tornet stängt för allmänheten på grund av ett skärpt säkerhetsläge.",
+   "story_en": "At 155 metres, Kaknästornet is the tallest building in the whole Stockholm region. It is the hub of Sweden's radio and TV network, and it takes its name from Kaknäs, an old royal farm that once stood here. Thousands of visitors used to ride up to the café 134 metres above the ground, but since 2018 the tower has been closed to the public because of a heightened security situation.",
+   "src": "Kaknästornet"
+  },
+  {
+   "name": "Karlbergs slott",
+   "lat": 59.34083,
+   "lon": 18.0225,
+   "story": "Karlbergs slott är hem för världens äldsta krigsakademi som fortfarande finns på samma plats och i samma byggnad. Innan dess var slottet ett kungligt sommarnöje, och Karl XII växte till stor del upp här. Teglet till de två flyglarna hämtades från Gustav III:s ofullbordade slott i Hagaparken.",
+   "story_en": "Karlbergs slott is home to the world's oldest military academy still in the same place and the same building. Before that it was a royal summer retreat, and King Karl XII spent much of his childhood here. The bricks for its two wings were taken from Gustav III's unfinished palace in Hagaparken.",
+   "src": "Karlbergs slott"
+  },
+  {
+   "name": "Kina slott",
+   "lat": 59.31694,
+   "lon": 17.87861,
+   "story": "Ett kinesiskt lustslott mitt i en svensk kungapark – Kina slott är en av Drottningholms mest oväntade byggnader. Det nuvarande slottet uppfördes mellan 1763 och 1769 efter ritningar av Carl Fredrik Adelcrantz. Slottet räknas till de kungliga slotten och ingår i Unescos världsarv.",
+   "story_en": "A Chinese-style pleasure palace in the middle of a Swedish royal park: Kina slott, the Chinese Pavilion, is one of Drottningholm's most unexpected buildings. The present building was put up between 1763 and 1769 to designs by Carl Fredrik Adelcrantz. It counts as one of the royal palaces and is part of a UNESCO World Heritage Site.",
+   "src": "Kina slott"
+  },
+  {
+   "name": "Kungliga begravningsplatsen",
+   "lat": 59.356,
+   "lon": 18.046,
+   "story": "På den lilla ön Karlsborg i Brunnsviken vilar medlemmar av den svenska kungafamiljen. Kungliga begravningsplatsen ligger i Hagaparken på Solnasidan, och är en del av Kungliga nationalstadsparken. Det är en stilla och undanskymd plats, omgiven av vatten och parkens grönska.",
+   "story_en": "On the little island of Karlsborg in Brunnsviken bay lie members of the Swedish royal family. Kungliga begravningsplatsen, the Royal Cemetery, is in Hagaparken on the Solna side and is part of the Royal National City Park. It is a quiet, secluded spot surrounded by water and the park's greenery.",
+   "src": "Kungliga begravningsplatsen"
+  },
+  {
+   "name": "Oscarskyrkan",
+   "lat": 59.33333,
+   "lon": 18.09333,
+   "story": "Oscarskyrkan invigdes 1903 och ritades av arkitekten Gustaf Hermansson. Kyrkan står vid vägskälet mellan Narvavägen och Fredrikshovsgatan på Östermalm, i ett kvarter med det passande namnet Stallmästaren. Den är församlingskyrka i Hedvig Eleonora och Oscars församling.",
+   "story_en": "Oscarskyrkan, the Oscar Church, was consecrated in 1903 and designed by the architect Gustaf Hermansson. It stands where Narvavägen and Fredrikshovsgatan meet on Östermalm, in a block with the fitting name Stallmästaren, the Stable Master. It is the parish church of Hedvig Eleonora and Oscar parish.",
+   "src": "Oscarskyrkan"
+  },
+  {
+   "name": "Polismuseet",
+   "lat": 59.3325,
+   "lon": 18.11897,
+   "story": "Hur har polisen i Sverige arbetat genom tiderna, och vilken roll har den spelat i samhället? Det är frågorna som Polismuseet utforskar. Museet ligger i Museiparken på Gärdet, granne med Tekniska museet och Etnografiska museet, och delar byggnad med Riksidrottsmuseum.",
+   "story_en": "How have the Swedish police worked through the ages, and what role have they played in society? Those are the questions explored at Polismuseet, the Police Museum. It sits in Museiparken on Gärdet, next to the Museum of Technology and the Museum of Ethnography, and shares a building with the national sports museum.",
+   "src": "Polismuseet"
+  },
+  {
+   "name": "Riksidrottsmuseum",
+   "lat": 59.33306,
+   "lon": 18.11778,
+   "story": "Här i Museiparken på Gärdet finns Riksidrottsmuseum, Sveriges nationella museum för idrott. Det öppnade i de nuvarande lokalerna i juni 2007 och hette fram till 2020 Riksidrottsmuseet. Samma byggnad rymmer också Polismuseet, så här kan man byta sport mot polishistoria utan att gå ut.",
+   "story_en": "Here in Museiparken on Gärdet is Riksidrottsmuseum, Sweden's national sports museum. It opened in its current premises in June 2007 and was called Riksidrottsmuseet until 2020. The same building also houses the Police Museum, so you can swap sport for police history without stepping outside.",
+   "src": "Riksidrottsmuseum"
+  },
+  {
+   "name": "Rosendals slott",
+   "lat": 59.32889,
+   "lon": 18.11833,
+   "story": "Mitt i grönskan på Djurgården ligger Rosendals slott, ett litet kungligt lustslott som byggdes åt kung Karl XIV Johan. Slottet är ett av Stockholms tydligaste exempel på empirestil, med elegant och påkostad inredning. Runt omkring breder parken och Rosendals trädgård ut sig, ett populärt mål för en promenad.",
+   "story_en": "Tucked into the greenery of Djurgården is Rosendals slott, a small royal pleasure palace built for King Karl XIV Johan. It is one of Stockholm's clearest examples of the Empire style, with elegant and lavish interiors. Around it spread the park and the Rosendal garden, a popular spot for a stroll.",
+   "src": "Rosendals slott"
+  },
+  {
+   "name": "Rörstrands slott",
+   "lat": 59.33916,
+   "lon": 18.03473,
+   "story": "Drottning Kristina ägde en gång det här lilla slottet och startade här en riddarakademi där unga adelsmän lärde sig ridning, fäktning och dans. Under ett krig fick ryska krigsfångar hållas här, och i 200 år tillverkades porslin på området av Rörstrands porslinsfabrik. I dag sitter slottet ihop med Filadelfiakyrkan och rymmer ett kafé.",
+   "story_en": "Queen Kristina once owned this little palace and founded an academy here where young noblemen learned riding, fencing and dancing. During one war, Russian prisoners were held here, and for 200 years the Rörstrand factory made porcelain on the site. Today the palace is joined to the Filadelfia church and houses a café.",
+   "src": "Rörstrands slott"
+  },
+  {
+   "name": "Sjöhistoriska museet",
+   "lat": 59.3325,
+   "lon": 18.11583,
+   "story": "Den här ståtliga byggnaden ritades av arkitekten Ragnar Östberg och blev ett av hans sista stora verk. Sjöhistoriska museet invigdes 1938 och berättar om sjöfartens och örlogsflottans historia, alltså både handelsfartygen och den svenska flottan. Museet ligger i Museiparken på Ladugårdsgärdet, inom Kungliga nationalstadsparken.",
+   "story_en": "This stately building was designed by the architect Ragnar Östberg and became one of his last major works. Sjöhistoriska museet, the Maritime Museum, opened in 1938 and tells the story of seafaring and the Swedish navy. It sits in Museiparken on Ladugårdsgärdet, inside the Royal National City Park.",
+   "src": "Sjöhistoriska museet"
+  },
+  {
+   "name": "Sjökarteverket",
+   "lat": 59.325,
+   "lon": 18.08222,
+   "story": "Innan det här huset byggdes låg en liten krog på platsen som hette Tuppen, och den förekommer i en av Bellmans Fredmans epistlar. Huset uppfördes 1871 och 1872 för Sjökarteverket, som gjorde Sveriges sjökort från början till slut, från sjömätning till gravyr och tryck.",
+   "story_en": "Before this building went up, a small tavern called Tuppen, the Rooster, stood here, and it appears in one of Bellman's famous Fredman's Epistles. The building was put up in 1871 and 1872 for Sjökarteverket, the hydrographic office, which made Sweden's nautical charts from start to finish, from surveying the waters to engraving and printing.",
+   "src": "Sjökarteverket"
+  },
+  {
+   "name": "Solna kyrka",
+   "lat": 59.35306,
+   "lon": 18.02406,
+   "story": "Solna kyrka är en av bara åtta medeltida rundkyrkor i Sverige. Den kraftiga stenkyrkan i romansk stil byggdes som en försvarskyrka, där folk kunde söka skydd. Kyrkan ligger på näset mellan Brunnsviken och Ulvsundasjön, omgiven av den gamla Solna kyrkby.",
+   "story_en": "Solna kyrka is one of only eight medieval round churches in Sweden. This sturdy Romanesque stone church was built as a defensive church, where people could take refuge. It stands on the strip of land between Brunnsviken and Ulvsundasjön, surrounded by the old Solna church village.",
+   "src": "Solna kyrka"
+  },
+  {
+   "name": "Spårvägsmuseet",
+   "lat": 59.35806,
+   "lon": 18.09167,
+   "story": "I ett gammalt gasverkshus ritat av Ferdinand Boberg står i dag ett 60-tal spårvagnar, bussar och tåg. Spårvägsmuseet visar hur stockholmarna har tagit sig fram ända sedan 1650-talet. Ett av de finaste föremålen är hästspårvagn nummer 12 från 1877, och samlingens äldsta fordon är en hästdragen omnibus som troligen är den äldsta bevarade i Sverige.",
+   "story_en": "Inside an old gasworks building designed by Ferdinand Boberg stand some 60 trams, buses and trains. Spårvägsmuseet, the Transport Museum, shows how Stockholmers have got around since the 1650s. One of its treasures is horse tram number 12 from 1877, and the oldest vehicle in the collection is a horse-drawn omnibus that is probably the oldest of its kind preserved in Sweden.",
+   "src": "Stockholms Spårvägsmuseum"
+  },
+  {
+   "name": "Stora Blecktornet",
+   "lat": 59.3075,
+   "lon": 18.08501,
+   "story": "Stora Blecktornet var hemmet för arkitekten Ferdinand Boberg och hans hustru Anna, som bodde här mellan 1930 och 1935. Namnet låter kanske som något av plåt, men kommer troligen från ett blektorn där man blekte tyger åt den närbelägna klädesfabriken i Barnängen.",
+   "story_en": "Stora Blecktornet was the home of the architect Ferdinand Boberg and his wife Anna, who lived here from 1930 to 1935. The name might sound like something made of tin, but it most likely comes from a bleaching tower where cloth was bleached for the nearby textile factory in Barnängen.",
+   "src": "Stora Blecktornet"
+  },
+  {
+   "name": "Tantolunden",
+   "lat": 59.3125,
+   "lon": 18.04167,
+   "story": "Små färgglada stugor, blommande rabatter och grönsaksland – Tantolunden är kanske mest känd för sina koloniträdgårdar. Den stora parken ligger på västra Södermalm vid Årstavikens strand, och här finns gott om gräsmattor och kullar där stockholmarna samlas för picknick så fort solen tittar fram.",
+   "story_en": "Tiny colourful cottages, flower beds and vegetable patches: Tantolunden is perhaps best known for its allotment gardens. This large park lies on western Södermalm by the shore of Årstaviken bay, with plenty of lawns and slopes where Stockholmers gather for picnics the moment the sun comes out.",
+   "src": "Tantolunden"
+  },
+  {
+   "name": "Tranebergsbron",
+   "lat": 59.33361,
+   "lon": 17.995,
+   "story": "Tranebergsbron spänner över Tranebergssund och förbinder Kungsholmen med Bromma i västra Stockholm. Det är en stor bågbro av betong, och de mäktiga valven över vattnet har gjort den till ett välkänt landmärke. Bron är en viktig länk mellan innerstaden och de västra förorterna.",
+   "story_en": "Tranebergsbron spans the Tranebergssund strait and links Kungsholmen with Bromma in western Stockholm. It is a large concrete arch bridge, and its mighty arches over the water have made it a well-known landmark. The bridge is an important link between the inner city and the western suburbs.",
+   "src": "Tranebergsbron"
+  },
+  {
+   "name": "Wenner-Gren Center",
+   "lat": 59.35111,
+   "lon": 18.04861,
+   "story": "När Wenner-Gren Center invigdes 1962 var det Europas högsta byggnad med stomme av stål. Pengarna kom från Axel Wenner-Gren, som blivit förmögen på att sälja dammsugare och kylskåp, och tanken var att gästande forskare skulle bo och mötas här. Låghuset har formen av ett solur och följer konturen av den lilla sjön Ormträsket, som en gång fanns på platsen.",
+   "story_en": "When Wenner-Gren Center opened in 1962, it was the tallest building in Europe with a steel frame. The money came from Axel Wenner-Gren, who made his fortune selling vacuum cleaners and fridges, and the idea was for visiting scientists to live and meet here. The low building is shaped like a sundial and traces the outline of Ormträsket, a small lake that once lay on this spot.",
+   "src": "Wenner-Gren Center"
+  }
+ ]
+}

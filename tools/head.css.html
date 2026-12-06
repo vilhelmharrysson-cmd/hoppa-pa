@@ -1038,4 +1038,25 @@ body[data-view="explore"] #home,body[data-view="explore"] #tourView,body[data-vi
 .pl-lb-next{right:8px}
 .pl-lb-next .ic{transform:scaleX(-1)}
 .pl-lb-nav[hidden]{display:none}
+
+.pl-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:16px 0 0}
+.pl-facts[hidden]{display:none}
+.pl-fact{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:11px 13px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);font:inherit;cursor:pointer;min-width:0}
+.pl-fact small{font-size:11.5px;font-weight:750;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.pl-fact b{font-size:19px;line-height:1.2;font-weight:800;overflow-wrap:anywhere}
+.pl-fact:active{transform:scale(.98)}
+.pl-tzs{gap:12px;padding-bottom:10px}
+.pl-tz{--tz:#d6336c;flex:0 0 min(78%,300px);scroll-snap-align:start;display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;position:relative;overflow:hidden;
+  padding:16px 16px 14px;border:0;border-radius:20px;font:inherit;color:var(--ink);cursor:pointer;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--tz) 16%,var(--surface)),color-mix(in srgb,var(--tz) 5%,var(--surface)));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--tz) 22%,transparent)}
+.pl-tz::after{content:"”";position:absolute;right:10px;top:-18px;font:900 110px/1 Georgia,serif;color:var(--tz);opacity:.13;pointer-events:none}
+.pl-tz.tz1{--tz:#1c7c8c}.pl-tz.tz2{--tz:#d98a00}.pl-tz.tz3{--tz:#6b4fbb}
+.pl-tz small{font-size:11.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--tz)}
+.pl-tz .fig{font-size:30px;line-height:1.05;font-weight:850;color:var(--tz);letter-spacing:-.01em}
+.pl-tz .tx{font-size:15px;line-height:1.45;flex:1}
+.pl-tz .go{font-size:13.5px;font-weight:750;color:var(--tz);margin-top:4px}
+.pl-tz:active{transform:scale(.985)}
+mark.pl-hl{background:transparent;color:inherit;border-radius:4px;scroll-margin:120px}
+mark.pl-hl.flash{animation:plflash 2.6s ease-out}
+@keyframes plflash{0%,35%{background:color-mix(in srgb,#ffd43b 70%,transparent)}100%{background:transparent}}
 </style>

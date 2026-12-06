@@ -961,6 +961,48 @@ body.bgv-3.tabs.hem2 .tab-hero{background:transparent;box-shadow:none}
 body.bgv-3.tabs.hem2 .tab-hero .go-anim>rect,body.bgv-3.tabs.hem2 .tab-hero .go-anim>path[fill="#d6336c"]{display:none}
 body.bgv-3.tabs.hem2[data-tab="ride"] .sec-head h2,body.bgv-3.tabs.hem2[data-tab="walk"] .sec-head h2,body.bgv-3.tabs.hem2[data-tab="ride"] .filters h2{color:color-mix(in srgb,var(--tint) 70%,var(--ink))}
 </style>
+
+<style>
+/* Utforska fritt */
+body:not([data-view="explore"]) #expView{display:none}
+body[data-view="explore"] #home,body[data-view="explore"] #tourView,body[data-view="explore"] #recView{display:none}
+.exp-card .rec-ico{background:#d6336c;color:#fff}
+.exp-view{min-height:100dvh;background:linear-gradient(#ff9a50 0,#ff7a59 120px,color-mix(in srgb,#d6336c 10%,var(--bg)) 260px) no-repeat,color-mix(in srgb,#d6336c 10%,var(--bg))}
+.exp-top{position:sticky;top:0;z-index:5;background:transparent;box-shadow:none;color:#fff}
+.exp-top .iconbtn{background:rgba(255,255,255,.25);color:#fff}
+.exp-h{flex:1;min-width:0;display:flex;flex-direction:column}
+.exp-h b{font-size:18px;line-height:1.2}
+.exp-h small{font-size:12.5px;opacity:.9}
+.exp-auto{font-size:12px;padding:7px 11px;background:rgba(255,255,255,.25);color:#fff}
+.exp-auto.on{background:#fff;color:#c2255c}
+.exp-body{padding:4px max(14px,env(safe-area-inset-right,0px)) calc(40px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:12px}
+.exp-status{margin:0;color:#fff;font-size:13px;font-weight:600;text-shadow:0 1px 3px rgba(0,0,0,.2)}
+.exp-status:empty{display:none}
+.exp-now{background:var(--surface);border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.exp-img{height:170px;background:#d6336c center/cover no-repeat}
+.exp-img[hidden]{display:none}
+.exp-now-t{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px}
+.exp-k{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:#c2255c;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+.exp-now h2{margin:0;font-size:22px;line-height:1.2}
+.exp-text{margin:0;color:var(--ink);font-size:15px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+.exp-text.open{display:block}
+.exp-btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.exp-btns .btn.primary{background:#d6336c;color:#fff}
+.exp-btns a[hidden]{display:none}
+.exp-from{align-self:flex-start;border:0;background:none;padding:2px 0;color:var(--muted);font-size:13px;text-align:left}
+.exp-lh{margin:8px 0 0;font-size:17px;color:color-mix(in srgb,#d6336c 70%,var(--ink))}
+.exp-list{display:flex;flex-direction:column;gap:8px}
+.exp-row{display:flex;align-items:center;gap:10px;background:var(--surface);border-radius:16px;padding:8px 10px 8px 8px;box-shadow:var(--shadow)}
+.exp-row.heard{opacity:.7}
+.exp-th{flex:none;width:48px;height:48px;border-radius:12px;background:color-mix(in srgb,#d6336c 25%,var(--faint)) center/cover no-repeat}
+.exp-t{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;border:0;background:none;padding:0;text-align:left;color:var(--ink)}
+.exp-t b{font-size:15px;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.exp-t small{color:var(--muted);font-size:12.5px}
+.exp-arrow{flex:none;display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:color-mix(in srgb,#d6336c 14%,transparent);color:#c2255c;transition:transform .35s ease}
+.exp-arrow .ic{width:15px;height:15px;margin:0}
+.exp-k .exp-arrow{width:22px;height:22px}
+.exp-play{flex:none;background:#d6336c;color:#fff}
+</style>
 <script>try{var t=localStorage.getItem("hp_theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l10.6-6.8a.8.8 0 0 0 0-1.4L9.2 4.5A.8.8 0 0 0 8 5.2z" fill="currentColor" stroke="none"/></symbol><symbol id="i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="5" width="4" height="14" rx="1.2" fill="currentColor" stroke="none"/><rect x="13.5" y="5" width="4" height="14" rx="1.2" fill="currentColor" stroke="none"/></symbol><symbol id="i-stop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2.5" fill="currentColor" stroke="none"/></symbol><symbol id="i-rotate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 4.5v4h4"/></symbol><symbol id="i-volume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5.5 6.8 9H4v6h2.8l4.2 3.5z"/><path d="M15.3 9a4.5 4.5 0 0 1 0 6"/><path d="M18.2 6.2a8.5 8.5 0 0 1 0 11.6"/></symbol><symbol id="i-mute" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5.5 6.8 9H4v6h2.8l4.2 3.5z"/><path d="m15.5 9.5 5 5m0-5-5 5"/></symbol><symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.2 16.5V11a5.8 5.8 0 0 1 11.6 0v5.5l1.7 1.8h-15z"/><path d="M10 20.8a2.2 2.2 0 0 0 4 0"/></symbol><symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19.5h3.8L19 8.8a2.7 2.7 0 0 0-3.8-3.8L4.5 15.7z"/><path d="m13.8 6.4 3.8 3.8"/></symbol><symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9.3 4v16M14.7 4v16M4 9.3h16M4 14.7h16"/></symbol><symbol id="i-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18.80 10.34 L21.10 10.63 L21.10 13.37 L18.80 13.66 L17.98 15.63 L19.40 17.46 L17.46 19.40 L15.63 17.98 L13.66 18.80 L13.37 21.10 L10.63 21.10 L10.34 18.80 L8.37 17.98 L6.54 19.40 L4.60 17.46 L6.02 15.63 L5.20 13.66 L2.90 13.37 L2.90 10.63 L5.20 10.34 L6.02 8.37 L4.60 6.54 L6.54 4.60 L8.37 6.02 L10.34 5.20 L10.63 2.90 L13.37 2.90 L13.66 5.20 L15.63 6.02 L17.46 4.60 L19.40 6.54 L17.98 8.37Z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol><symbol id="i-back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5.5"/><path d="m11 6-6 6 6 6"/></symbol><symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h14"/><path d="m14.5 5 3.5 3.5-3.5 3.5"/><path d="M20 15.5H6"/><path d="m9.5 12-3.5 3.5L9.5 19"/></symbol><symbol id="i-locate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/></symbol><symbol id="i-radar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1.8" fill="currentColor"/><path d="M8.3 8.3a5.2 5.2 0 0 0 0 7.4M15.7 8.3a5.2 5.2 0 0 1 0 7.4"/><path d="M5.4 5.4a9.3 9.3 0 0 0 0 13.2M18.6 5.4a9.3 9.3 0 0 1 0 13.2"/></symbol><symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 0 1 13 0c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol><symbol id="i-headphones" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 15.5V12a7.5 7.5 0 0 1 15 0v3.5"/><rect x="3.5" y="13.5" width="4.5" height="7" rx="1.8"/><rect x="16" y="13.5" width="4.5" height="7" rx="1.8"/></symbol><symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.8C10 5.2 7 4.7 4 5.1v13.2c3-.4 6 .1 8 1.7 2-1.6 5-2.1 8-1.7V5.1c-3-.4-6 .1-8 1.7z"/><path d="M12 6.8V20"/></symbol><symbol id="i-battery" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7.5" width="16" height="9" rx="2.5"/><path d="M21.5 10.5v3"/><path d="M6.5 10.5v3M9.7 10.5v3"/></symbol><symbol id="i-smile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M8.7 14.2a4 4 0 0 0 6.6 0"/><path d="M9.3 9.8h.01M14.7 9.8h.01" stroke-width="2.6"/></symbol><symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15.5v-1.7l-7.5-4.8V4.6a1.5 1.5 0 0 0-3 0V9L3 13.8v1.7l7.5-2.3v4.7l-2.2 1.6v1.4l3.7-1 3.7 1v-1.4l-2.2-1.6v-4.7z" fill="currentColor" stroke="none"/></symbol><symbol id="i-train" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="3" width="13" height="13.5" rx="3.5"/><path d="M5.5 10h13"/><path d="M9 13.4h.01M15 13.4h.01" stroke-width="2.6"/><path d="m8.5 16.5-2.5 4.5M15.5 16.5l2.5 4.5"/></symbol><symbol id="i-walk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="4.3" r="1.9" fill="currentColor" stroke="none"/><path d="m10.5 21 2-5.5 2.5 2.4V21"/><path d="m12.5 15.5-.9-5.7 3.2 2.5 3 .7"/><path d="M11.6 9.8 8.2 11.5 7.5 15"/></symbol><symbol id="i-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5a2 2 0 0 1-2 2H9.5L5 20V6a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2z"/></symbol><symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></symbol><symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" fill="currentColor"/></symbol><symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 4.5 2.9 17.4A2 2 0 0 0 4.6 20.4h14.8a2 2 0 0 0 1.7-3L13.7 4.5a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4.5"/><path d="M12 17h.01" stroke-width="2.6"/></symbol><symbol id="i-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/></symbol><symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14.5V4"/><path d="m7.8 8 4.2-4.2L16.2 8"/><path d="M5 12.5V18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5.5"/></symbol><symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.8"/><path d="M12 11v5.3"/><path d="M12 7.8h.01" stroke-width="2.6"/></symbol><symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></symbol><symbol id="i-ghost" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 20.5V11a6.5 6.5 0 0 1 13 0v9.5l-2.2-1.7-2.1 1.7-2.2-1.7-2.2 1.7-2.1-1.7z"/><path d="M9.6 10.6h.01M14.4 10.6h.01" stroke-width="2.6"/></symbol><symbol id="i-live" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none"/></symbol></defs></svg>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></symbol><symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol><symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.2 11.1 3.5 3.5 0 0 0 7 18z"/></symbol><symbol id="i-rain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 14h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.2 7.1 3.5 3.5 0 0 0 7 14z"/><path d="m8 17.5-1 2.5M12 17.5l-1 2.5M16 17.5l-1 2.5"/></symbol><symbol id="i-snow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 14h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.2 7.1 3.5 3.5 0 0 0 7 14z"/><circle cx="8" cy="18.5" r=".9" fill="currentColor"/><circle cx="12" cy="20.5" r=".9" fill="currentColor"/><circle cx="16" cy="18.5" r=".9" fill="currentColor"/></symbol><symbol id="i-thermo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13.5V5a2 2 0 1 1 4 0v8.5a4 4 0 1 1-4 0z"/><path d="M12 9v7"/></symbol><symbol id="i-boat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 14h17l-2.2 4.2a1.5 1.5 0 0 1-1.3.8H7a1.5 1.5 0 0 1-1.3-.8z"/><path d="M7 14V9.5h8l2 4.5M11 9.5V6"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M8.5 3v4M15.5 3v4"/></symbol><symbol id="i-coffee" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8.5 3.5c0 1.4 1.3 1.6 1.3 3M12.5 3.5c0 1.4 1.3 1.6 1.3 3"/></symbol><symbol id="i-wc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="3"/><path d="M6.5 9l1.3 6 1.4-4.2 1.4 4.2 1.3-6"/><path d="M17.5 9.6a2.4 2.4 0 1 0 0 4.8"/></symbol><symbol id="i-pram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="19" r="1.7"/><circle cx="17" cy="19" r="1.7"/><path d="M3.5 5.5h2l1.6 9.5h11"/><path d="M7 11h12.5A6.5 6.5 0 0 0 13 4.5V11"/></symbol><symbol id="i-wheelchair" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="4.5" r="1.6"/><path d="M10 7.5v6h6l2.2 5"/><path d="M10 10.5h5"/><path d="M7.2 11.8a5.2 5.2 0 1 0 7.4 6.1"/></symbol><symbol id="i-stairs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 19.5h4.5v-4.5h4.5v-4.5h4.5V6h3.5"/></symbol><symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11.5" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0"/><path d="M12 18v3"/></symbol><symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 8.5a2 2 0 0 1 2-2h1.8l1.5-2.2h4.4l1.5 2.2h1.8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2z"/><circle cx="12" cy="12.8" r="3.4"/></symbol><symbol id="i-image" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="9" cy="9.5" r="1.6"/><path d="m4 17.5 5-5 4 4 2.5-2.5 4.5 4.5"/></symbol><symbol id="i-rec" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.2" fill="currentColor" stroke="none"/></symbol><symbol id="i-flag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 21V4"/><path d="M5.5 4.5h11l-2.3 4 2.3 4h-11"/></symbol><symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 7h15"/><path d="M9.5 7V4.8h5V7"/><path d="M6.5 7l1 12.2a1.5 1.5 0 0 0 1.5 1.3h6a1.5 1.5 0 0 0 1.5-1.3l1-12.2"/><path d="M10.2 11v5.5M13.8 11v5.5"/></symbol><symbol id="i-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4.5M16 6h3a3 3 0 0 1-3 4.5M12 13v3.5M8.5 20h7M10 16.5h4V20h-4z"/></symbol><symbol id="i-undo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4.5 9.5 9 5"/><path d="M4.5 9.5H15a5 5 0 0 1 0 10h-3.5"/></symbol><symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5.5"/><path d="m6.5 11 5.5-5.5 5.5 5.5"/></symbol><symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v13.5"/><path d="m6.5 13 5.5 5.5 5.5-5.5"/></symbol><symbol id="i-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/><path d="m9 5.5 3-2.5 3 2.5M9 18.5l3 2.5 3-2.5M5.5 9 3 12l2.5 3M18.5 9l2.5 3-2.5 3"/></symbol></defs></svg>
@@ -1038,6 +1080,11 @@ body.bgv-3.tabs.hem2[data-tab="ride"] .sec-head h2,body.bgv-3.tabs.hem2[data-tab
   <section class="sec" aria-labelledby="walkH" id="walkSec" data-tab="walk" hidden>
     <div class="sec-head"><h2 id="walkH">Upptäck till fots</h2></div>
     <p class="muted sec-sub" id="walkSub">Guidade promenader i din egen takt, med berättelser längs vägen.</p>
+    <button type="button" class="rec-card exp-card" id="expCard">
+      <span class="rec-ico"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg></span>
+      <span class="rec-card-t"><b data-tr>Utforska fritt</b><small data-tr>Gå vart du vill – guiden berättar om det som finns runt dig</small></span>
+      <span class="rec-go" aria-hidden="true">›</span>
+    </button>
     <div class="featured" id="walkFeat"></div>
     <button type="button" class="rec-card" id="recCard">
       <span class="rec-ico"><svg class="ic" aria-hidden="true"><use href="#i-rec"/></svg></span>
@@ -1232,6 +1279,30 @@ body.bgv-3.tabs.hem2[data-tab="ride"] .sec-head h2,body.bgv-3.tabs.hem2[data-tab
   </div>
 </div>
 
+
+<!-- ================= Utforska fritt ================= -->
+<div class="exp-view" id="expView">
+  <header class="rec-top exp-top">
+    <button class="iconbtn" type="button" id="expClose" aria-label="Tillbaka" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg></button>
+    <div class="exp-h"><b data-tr>Utforska fritt</b><small id="expSub"></small></div>
+    <button class="btn exp-auto" type="button" id="expAuto" aria-pressed="true"></button>
+  </header>
+  <div class="exp-body">
+    <p class="exp-status" id="expStatus"></p>
+    <article class="exp-now" id="expNow" hidden>
+      <div class="exp-img" id="expImg"></div>
+      <div class="exp-now-t">
+        <small class="exp-k" id="expK"></small>
+        <h2 id="expName"></h2>
+        <p class="exp-text" id="expText"></p>
+        <div class="exp-btns"><button class="btn primary" type="button" id="expPlay"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span></span></button><a class="btn" id="expWay" target="_blank" rel="noopener"></a></div>
+        <button type="button" class="exp-from" id="expFrom"></button>
+      </div>
+    </article>
+    <h3 class="exp-lh" id="expLH" hidden data-tr>I närheten</h3>
+    <div class="exp-list" id="expList"></div>
+  </div>
+</div>
 
 <!-- ================= Spela in en promenad ================= -->
 <div class="rec-view" id="recView">
@@ -4336,6 +4407,12 @@ body.bgv-3.tabs.hem2[data-tab="ride"] .sec-head h2,body.bgv-3.tabs.hem2[data-tab
       lsEnd(); setView("rec"); window.scrollTo(0,0); recOpen(); return;
     }
     recLeave();
+    if(key==="utforska"){
+      if(DET.watch!==null) detStop();
+      if(T && S.started && !miniFinished()) MINI.keep=true;
+      setView("explore"); window.scrollTo(0,0); expOpen(); return;
+    }
+    expLeave();
     if(key && byId[key]){ if(DET.watch!==null) detStop(); if(MINI.keep && T && T.id!==key) miniEnd(); MINI.keep=false; miniUpdate(); setView("tour"); window.scrollTo(0,0); if(!T || T.id!==key) loadTour(key);
       else{ applyLeg(); applyTo(); updateRoundBar(); if(pendingGps){ pendingGps=false; setMode("gps"); if(!S.gpsOn) startGps(); } } }
     else{
@@ -5949,6 +6026,166 @@ body.bgv-3.tabs.hem2[data-tab="ride"] .sec-head h2,body.bgv-3.tabs.hem2[data-tab
     "Gå hela promenaden: ":"Take the whole walk: ","linjer":"lines","med inläst guide":"with a recorded guide","ny julvandring":"new Christmas walk","Åk hela turen: ":"Ride the whole tour: "," promenader":" walks","Samla stämplar":"Collect stamps","Fortsätt samla i stämpelhäftet":"Keep collecting in your stamp book",
     "Gå en promenad eller åk en linje med GPS":"Take a walk or ride a line with GPS","Animerade kort på Hem":"Animated cards on Home","Spårvagn, buss och båt – med berättelser om det du åker förbi":"Tram, bus and boat – with stories about what you pass","Guidade promenader i din egen takt":"Guided walks at your own pace","På · tryck för foton":"On · tap for photos","Av · tryck för att testa":"Off · tap to try","Testläge: ny Hem":"Test: new Home","Tryck för att stänga av":"Tap to turn off"});
   document.querySelectorAll("#dailySec [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
+  // ===== Utforska fritt: berättelser om det som finns där du är, och förslag i närheten =====
+  var EXP={city:null, pts:null, load:null, watch:null, pos:null, acc:null, heard:new Set(), auto:true, audio:new Audio(), playing:null, nowKey:"", listKey:"", tick:0, wake:null};
+  EXP.audio.preload="auto";
+  try{ EXP.heard=new Set(JSON.parse(sessionStorage.getItem("hp_exp_heard")||"[]")); EXP.auto=localStorage.getItem("hp_exp_auto")!=="0"; }catch(e){}
+  const expKey=p=>p[3]+"#"+p[4];
+  const expSlug=c=>c==="Göteborg"?"goteborg":"stockholm";
+  const MODE_SV={walk:"Promenad",tram:"Spårvagn",bus:"Buss",boat:"Båt",train:"Tåg"};
+  function expFmt(m){ return m<1000 ? Math.round(m/10)*10+" m" : (m/1000).toFixed(1).replace(".",LANG==="en"?".":",")+" km"; }
+  function expLoad(city){
+    if(EXP.city===city && (EXP.pts || EXP.load)) return EXP.load;
+    EXP.city=city; EXP.pts=null; EXP.nowKey=EXP.listKey="";
+    EXP.load=fetch("/data/explore-"+expSlug(city)+".json").then(r=>{ if(!r.ok) throw 0; return r.json(); })
+      .then(j=>{ if(EXP.city===city){ EXP.pts=j; expRender(); } }).catch(()=>{ if(EXP.city===city) $("expStatus").textContent=tr("Kunde inte ladda platserna just nu."); });
+    return EXP.load;
+  }
+  function expAutoBtn(){ const b=$("expAuto"); b.setAttribute("aria-pressed",EXP.auto?"true":"false"); b.textContent=tr(EXP.auto?"Berättar automatiskt":"Bara när jag trycker"); b.classList.toggle("on",EXP.auto); }
+  function expOpen(){
+    $("expSub").textContent=tr("Berättelser om det som finns runt dig");
+    expAutoBtn();
+    if(!EXP.pos) $("expStatus").textContent=tr("Söker din position…");
+    expLoad(pick.city || savedCity() || DATA.tours[0].city);
+    if(EXP.watch===null && "geolocation" in navigator){
+      EXP.watch=navigator.geolocation.watchPosition(pos=>{
+        EXP.pos={lat:pos.coords.latitude,lon:pos.coords.longitude}; EXP.acc=pos.coords.accuracy;
+        const c=CITY_CENTERS.map(c=>({...c,d:distM(EXP.pos,c,EXP.pos.lat)})).sort((a,b)=>a.d-b.d)[0];
+        if(c.d<=60000 && c.city!==EXP.city) expLoad(c.city);
+        if(c.d>60000){ $("expStatus").textContent=tr("Hoppa på finns i Göteborg och Stockholm. Du är ")+Math.round(c.d/1000)+tr(" km från närmaste stad."); return; }
+        expRender();
+      }, err=>{ $("expStatus").textContent = err.code===1 ? tr("Tillåt platsåtkomst så att guiden vet var du är.") : tr("Kunde inte läsa positionen just nu."); },
+      {enableHighAccuracy:true, maximumAge:3000, timeout:30000});
+    }
+    try{ navigator.wakeLock && navigator.wakeLock.request("screen").then(l=>{ EXP.wake=l; }).catch(()=>{}); }catch(e){}
+    clearInterval(EXP.tick); EXP.tick=setInterval(expArrows,400);
+    expRender();
+  }
+  function expLeave(){
+    if(!EXP) return;
+    if(EXP.watch!==null){ try{ navigator.geolocation.clearWatch(EXP.watch); }catch(e){} EXP.watch=null; }
+    clearInterval(EXP.tick); EXP.tick=0;
+    EXP.audio.pause(); EXP.playing=null;
+    try{ EXP.wake && EXP.wake.release(); }catch(e){} EXP.wake=null;
+  }
+  function expNear(){
+    if(!EXP.pts || !EXP.pos) return [];
+    const lat0=EXP.pos.lat, k=Math.cos(lat0*Math.PI/180), out=[];
+    for(const p of EXP.pts){
+      const dy=(p[1]-EXP.pos.lat)*111320, dx=(p[2]-EXP.pos.lon)*111320*k;
+      if(Math.abs(dy)>2500 || Math.abs(dx)>2500) continue;
+      const d=Math.hypot(dx,dy); if(d<=2000) out.push({p,d});
+    }
+    return out.sort((a,b)=>a.d-b.d);
+  }
+  function expArrowDeg(p){
+    const b=bearing(EXP.pos,{lat:p[1],lon:p[2]});
+    return headFresh() ? b-HEAD.deg : b;
+  }
+  function expArrows(){
+    if(!EXP.pos) return;
+    document.querySelectorAll("#expList .exp-arrow").forEach(a=>{ const p=a._p; if(p) a.style.transform="rotate("+expArrowDeg(p).toFixed(0)+"deg)"; });
+    const n=$("expNow")._p, na=$("expK").querySelector(".exp-arrow"); if(n && na) na.style.transform="rotate("+expArrowDeg(n).toFixed(0)+"deg)";
+  }
+  function expPlayIcon(btn,on){ btn.querySelector("use").setAttribute("href",on?"#i-pause":"#i-play"); }
+  function expSyncBtns(){
+    const k=EXP.playing && !EXP.audio.paused ? EXP.playing : "";
+    document.querySelectorAll("#expList .exp-play").forEach(b=>expPlayIcon(b,b.dataset.k===k));
+    const n=$("expNow")._p; if(n){ const on=k===expKey(n); expPlayIcon($("expPlay"),on); $("expPlay").querySelector("span").textContent=tr(on?"Paus":"Lyssna"); }
+  }
+  async function expStory(p){ const t=await fetchTour(p[3]); const st=t.stops[p[4]]; return {st, so:st?storyOf(st):null}; }
+  async function expPlay(p){
+    const k=expKey(p);
+    if(EXP.playing===k && !EXP.audio.paused){ EXP.audio.pause(); expSyncBtns(); return; }
+    if(EXP.playing===k && EXP.audio.src){ EXP.audio.play().catch(()=>{}); expSyncBtns(); return; }
+    let r; try{ r=await expStory(p); }catch(e){ return; }
+    if(!r.so || !r.so.audio){ expShow(p,true); return; }
+    if(MINI.keep && S.playing) playBtn.click();
+    if(typeof dailyStop==="function") dailyStop();
+    EXP.playing=k; EXP.audio.src=r.so.audio; EXP.audio.play().catch(()=>{});
+    EXP.heard.add(k); try{ sessionStorage.setItem("hp_exp_heard",JSON.stringify([...EXP.heard].slice(-300))); }catch(e){}
+    expShow(p,true); expSyncBtns(); expRenderList(true);
+  }
+  ["play","pause","ended"].forEach(ev=>EXP.audio.addEventListener(ev,()=>{ expSyncBtns(); if(ev==="ended") setTimeout(expRender,400); }));
+  async function expShow(p,force){
+    const k=expKey(p); if(!force && EXP.nowKey===k) return; EXP.nowKey=k;
+    const box=$("expNow"); box._p=p; box.hidden=false;
+    $("expName").textContent=p[0];
+    $("expImg").style.backgroundImage=p[6]?cssUrl(p[6]):""; $("expImg").hidden=!p[6];
+    $("expWay").textContent=tr("Visa vägen ↗"); $("expWay").href="https://www.google.com/maps/dir/?api=1&travelmode=walking&destination="+p[1]+","+p[2];
+    const e=byId[p[3]];
+    $("expFrom").textContent = e ? (e.mode==="walk" ? tr("Ingår i promenaden ")+nameOf(e) : tr("Berättas på ")+nameOf(e))+" ›" : "";
+    $("expFrom").hidden=!e;
+    $("expText").textContent="…";
+    expSyncBtns(); expUpdateNow();
+    try{ const r=await expStory(p); if(EXP.nowKey===k && r.so) $("expText").textContent=expTrim(r.so.text); }catch(e){ $("expText").textContent=""; }
+  }
+  // promenadtexter börjar ibland med en vägbeskrivning ("Nu går vi …") – den passar inte i fritt läge
+  const EXP_WAY=/^(nu (går|fortsätter|svänger|viker|tar) (vi|du)|(vi|du) (går|fortsätter|svänger|viker)|gå |fortsätt |sväng |härifrån (går|fortsätter)|now (we|you) (walk|head|continue|turn)|(walk|head|continue|turn) )/i;
+  function expTrim(t){
+    const m=String(t||"").match(/^[^.!?]*[.!?]\s+/);
+    return m && EXP_WAY.test(m[0].trim()) ? t.slice(m[0].length) : t;
+  }
+  function expUpdateNow(){
+    const p=$("expNow")._p; if(!p || !EXP.pos) return;
+    const d=distM(EXP.pos,{lat:p[1],lon:p[2]},EXP.pos.lat), here=d<=Math.max(60,Math.min(EXP.acc||0,90));
+    const kk=$("expK"); kk.textContent="";
+    if(!here){ const a=document.createElement("span"); a.className="exp-arrow"; a.innerHTML='<svg class="ic" aria-hidden="true"><use href="#i-nav"/></svg>'; kk.appendChild(a); }
+    kk.append(here ? tr("Du är här") : expFmt(d)+tr(" bort"));
+    $("expWay").hidden=here;
+  }
+  function expRenderList(force){
+    const near=EXP._near||[], now=$("expNow")._p, nk=now?expKey(now):"";
+    const list=near.filter(x=>expKey(x.p)!==nk).slice(0,14);
+    const key=list.map(x=>expKey(x.p)).join(",");
+    const box=$("expList");
+    if(force || key!==EXP.listKey){
+      EXP.listKey=key; box.textContent="";
+      list.forEach(x=>{
+        const p=x.p, k=expKey(p), row=document.createElement("div"); row.className="exp-row"+(EXP.heard.has(k)?" heard":"");
+        const th=document.createElement("span"); th.className="exp-th"; if(p[6]) th.style.backgroundImage=cssUrl(p[6]);
+        const t=document.createElement("button"); t.type="button"; t.className="exp-t";
+        const b=document.createElement("b"); b.textContent=p[0];
+        const sm=document.createElement("small"); sm.className="exp-d";
+        t.append(b,sm); t.addEventListener("click",()=>{ expShow(p,true); window.scrollTo({top:0,behavior:"smooth"}); });
+        const ar=document.createElement("span"); ar.className="exp-arrow"; ar._p=p; ar.innerHTML='<svg class="ic" aria-hidden="true"><use href="#i-nav"/></svg>';
+        const pl=document.createElement("button"); pl.type="button"; pl.className="iconbtn exp-play"; pl.dataset.k=k; pl.setAttribute("aria-label",tr("Lyssna")+": "+p[0]);
+        pl.innerHTML='<svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>'; pl.addEventListener("click",()=>expPlay(p));
+        row.append(th,t,ar,pl); row._x=x; box.appendChild(row);
+      });
+    }
+    box.querySelectorAll(".exp-row").forEach((r,i)=>{ const x=list[i]; if(!x) return;
+      const m=MODE_SV[x.p[5]]; r.querySelector(".exp-d").textContent=expFmt(x.d)+(EXP.heard.has(expKey(x.p))?" · "+tr("hörd"):""); });
+    $("expLH").hidden=!list.length;
+    expSyncBtns(); expArrows();
+  }
+  function expRender(){
+    if(document.body.dataset.view!=="explore") return;
+    if(!EXP.pos){ return; }
+    if(!EXP.pts){ $("expStatus").textContent=tr("Laddar platserna…"); return; }
+    const near=EXP._near=expNear();
+    if(!near.length){ $("expStatus").textContent=tr("Inga berättelser inom två kilometer härifrån."); $("expNow").hidden=true; expRenderList(); return; }
+    const acc=EXP.acc>40 ? " · ±"+Math.round(EXP.acc)+" m" : "";
+    $("expStatus").textContent=near.length+tr(" platser med berättelser inom 2 km")+acc;
+    // nära (inom ca 60 m) och inte hörd → berätta direkt; annars visa närmaste
+    const here=near.find(x=>x.d<=Math.max(45,Math.min(EXP.acc||0,70)) && !EXP.heard.has(expKey(x.p)));
+    const busy=EXP.playing && !EXP.audio.paused;
+    if(here && EXP.auto && !busy){ expPlay(here.p); try{ navigator.vibrate && navigator.vibrate(120); }catch(e){} }
+    else if(!busy) expShow(here ? here.p : near[0].p);
+    expUpdateNow(); expRenderList();
+  }
+  $("expCard").addEventListener("click",()=>{ enableCompass(); location.hash="utforska"; });
+  $("expClose").addEventListener("click",()=>{ if(history.length>1 && document.referrer!==location.href) history.back(); else location.hash=""; setTimeout(()=>{ if(location.hash==="#utforska") location.hash=""; },300); });
+  $("expAuto").addEventListener("click",()=>{ EXP.auto=!EXP.auto; try{ localStorage.setItem("hp_exp_auto",EXP.auto?"1":"0"); }catch(e){} expAutoBtn(); });
+  $("expPlay").addEventListener("click",()=>{ const p=$("expNow")._p; if(p) expPlay(p); });
+  $("expFrom").addEventListener("click",()=>{ const p=$("expNow")._p; if(p){ expLeave(); location.hash=p[3]; } });
+  $("expText").addEventListener("click",()=>$("expText").classList.toggle("open"));
+  Object.assign(EN_UI,{"Utforska fritt":"Explore freely","Gå vart du vill – guiden berättar om det som finns runt dig":"Go wherever you like – the guide tells you about what's around you",
+    "Berättelser om det som finns runt dig":"Stories about what's around you","Berättar automatiskt":"Tells automatically","Bara när jag trycker":"Only when I tap",
+    "Kunde inte ladda platserna just nu.":"Couldn't load the places right now.","Tillåt platsåtkomst så att guiden vet var du är.":"Allow location access so the guide knows where you are.",
+    "Laddar platserna…":"Loading places…","Inga berättelser inom två kilometer härifrån.":"No stories within two kilometres of here."," platser med berättelser inom 2 km":" places with stories within 2 km",
+    "Du är här":"You are here"," bort":" away","hörd":"heard","Ingår i promenaden ":"Part of the walk ","Berättas på ":"Told on ","I närheten":"Nearby","Tillbaka":"Back"});
+  document.querySelectorAll("#expView [data-tr], #expCard [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
   // ===== Minispelare: en pågående tur/promenad går att återuppta, pausa eller avsluta från startsidan =====
   const MINI={keep:false};
   function miniFinished(){ if(!T || !guided.length) return true; const last=guided[guided.length-1]; return S.s>=T.stops[T.stops.length-1].s-10 && S.played.has(last) && !S.narr; }

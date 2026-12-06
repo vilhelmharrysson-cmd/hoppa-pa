@@ -74,6 +74,7 @@ jobs:
           python3 tools/rounds_build.py
           python3 tools/walk_turns.py || echo "::warning::Vägbeskrivningen (svängar) för promenaderna kunde inte uppdateras"
           python3 tools/search_build.py
+          python3 tools/explore_build.py
           python3 tools/share_build.py || echo "::warning::Delningssidorna (public/t) kunde inte byggas"
       - name: Hämta Piper-röst (cache)
         uses: actions/cache@v4

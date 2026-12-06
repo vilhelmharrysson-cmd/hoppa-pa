@@ -75,6 +75,11 @@
   <section class="sec" aria-labelledby="walkH" id="walkSec" data-tab="walk" hidden>
     <div class="sec-head"><h2 id="walkH">Upptäck till fots</h2></div>
     <p class="muted sec-sub" id="walkSub">Guidade promenader i din egen takt, med berättelser längs vägen.</p>
+    <button type="button" class="rec-card exp-card" id="expCard">
+      <span class="rec-ico"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg></span>
+      <span class="rec-card-t"><b data-tr>Utforska fritt</b><small data-tr>Gå vart du vill – guiden berättar om det som finns runt dig</small></span>
+      <span class="rec-go" aria-hidden="true">›</span>
+    </button>
     <div class="featured" id="walkFeat"></div>
     <button type="button" class="rec-card" id="recCard">
       <span class="rec-ico"><svg class="ic" aria-hidden="true"><use href="#i-rec"/></svg></span>
@@ -269,6 +274,30 @@
   </div>
 </div>
 
+
+<!-- ================= Utforska fritt ================= -->
+<div class="exp-view" id="expView">
+  <header class="rec-top exp-top">
+    <button class="iconbtn" type="button" id="expClose" aria-label="Tillbaka" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg></button>
+    <div class="exp-h"><b data-tr>Utforska fritt</b><small id="expSub"></small></div>
+    <button class="btn exp-auto" type="button" id="expAuto" aria-pressed="true"></button>
+  </header>
+  <div class="exp-body">
+    <p class="exp-status" id="expStatus"></p>
+    <article class="exp-now" id="expNow" hidden>
+      <div class="exp-img" id="expImg"></div>
+      <div class="exp-now-t">
+        <small class="exp-k" id="expK"></small>
+        <h2 id="expName"></h2>
+        <p class="exp-text" id="expText"></p>
+        <div class="exp-btns"><button class="btn primary" type="button" id="expPlay"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span></span></button><a class="btn" id="expWay" target="_blank" rel="noopener"></a></div>
+        <button type="button" class="exp-from" id="expFrom"></button>
+      </div>
+    </article>
+    <h3 class="exp-lh" id="expLH" hidden data-tr>I närheten</h3>
+    <div class="exp-list" id="expList"></div>
+  </div>
+</div>
 
 <!-- ================= Spela in en promenad ================= -->
 <div class="rec-view" id="recView">
@@ -3373,6 +3402,12 @@
       lsEnd(); setView("rec"); window.scrollTo(0,0); recOpen(); return;
     }
     recLeave();
+    if(key==="utforska"){
+      if(DET.watch!==null) detStop();
+      if(T && S.started && !miniFinished()) MINI.keep=true;
+      setView("explore"); window.scrollTo(0,0); expOpen(); return;
+    }
+    expLeave();
     if(key && byId[key]){ if(DET.watch!==null) detStop(); if(MINI.keep && T && T.id!==key) miniEnd(); MINI.keep=false; miniUpdate(); setView("tour"); window.scrollTo(0,0); if(!T || T.id!==key) loadTour(key);
       else{ applyLeg(); applyTo(); updateRoundBar(); if(pendingGps){ pendingGps=false; setMode("gps"); if(!S.gpsOn) startGps(); } } }
     else{
@@ -4986,6 +5021,166 @@
     "Gå hela promenaden: ":"Take the whole walk: ","linjer":"lines","med inläst guide":"with a recorded guide","ny julvandring":"new Christmas walk","Åk hela turen: ":"Ride the whole tour: "," promenader":" walks","Samla stämplar":"Collect stamps","Fortsätt samla i stämpelhäftet":"Keep collecting in your stamp book",
     "Gå en promenad eller åk en linje med GPS":"Take a walk or ride a line with GPS","Animerade kort på Hem":"Animated cards on Home","Spårvagn, buss och båt – med berättelser om det du åker förbi":"Tram, bus and boat – with stories about what you pass","Guidade promenader i din egen takt":"Guided walks at your own pace","På · tryck för foton":"On · tap for photos","Av · tryck för att testa":"Off · tap to try","Testläge: ny Hem":"Test: new Home","Tryck för att stänga av":"Tap to turn off"});
   document.querySelectorAll("#dailySec [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
+  // ===== Utforska fritt: berättelser om det som finns där du är, och förslag i närheten =====
+  var EXP={city:null, pts:null, load:null, watch:null, pos:null, acc:null, heard:new Set(), auto:true, audio:new Audio(), playing:null, nowKey:"", listKey:"", tick:0, wake:null};
+  EXP.audio.preload="auto";
+  try{ EXP.heard=new Set(JSON.parse(sessionStorage.getItem("hp_exp_heard")||"[]")); EXP.auto=localStorage.getItem("hp_exp_auto")!=="0"; }catch(e){}
+  const expKey=p=>p[3]+"#"+p[4];
+  const expSlug=c=>c==="Göteborg"?"goteborg":"stockholm";
+  const MODE_SV={walk:"Promenad",tram:"Spårvagn",bus:"Buss",boat:"Båt",train:"Tåg"};
+  function expFmt(m){ return m<1000 ? Math.round(m/10)*10+" m" : (m/1000).toFixed(1).replace(".",LANG==="en"?".":",")+" km"; }
+  function expLoad(city){
+    if(EXP.city===city && (EXP.pts || EXP.load)) return EXP.load;
+    EXP.city=city; EXP.pts=null; EXP.nowKey=EXP.listKey="";
+    EXP.load=fetch("/data/explore-"+expSlug(city)+".json").then(r=>{ if(!r.ok) throw 0; return r.json(); })
+      .then(j=>{ if(EXP.city===city){ EXP.pts=j; expRender(); } }).catch(()=>{ if(EXP.city===city) $("expStatus").textContent=tr("Kunde inte ladda platserna just nu."); });
+    return EXP.load;
+  }
+  function expAutoBtn(){ const b=$("expAuto"); b.setAttribute("aria-pressed",EXP.auto?"true":"false"); b.textContent=tr(EXP.auto?"Berättar automatiskt":"Bara när jag trycker"); b.classList.toggle("on",EXP.auto); }
+  function expOpen(){
+    $("expSub").textContent=tr("Berättelser om det som finns runt dig");
+    expAutoBtn();
+    if(!EXP.pos) $("expStatus").textContent=tr("Söker din position…");
+    expLoad(pick.city || savedCity() || DATA.tours[0].city);
+    if(EXP.watch===null && "geolocation" in navigator){
+      EXP.watch=navigator.geolocation.watchPosition(pos=>{
+        EXP.pos={lat:pos.coords.latitude,lon:pos.coords.longitude}; EXP.acc=pos.coords.accuracy;
+        const c=CITY_CENTERS.map(c=>({...c,d:distM(EXP.pos,c,EXP.pos.lat)})).sort((a,b)=>a.d-b.d)[0];
+        if(c.d<=60000 && c.city!==EXP.city) expLoad(c.city);
+        if(c.d>60000){ $("expStatus").textContent=tr("Hoppa på finns i Göteborg och Stockholm. Du är ")+Math.round(c.d/1000)+tr(" km från närmaste stad."); return; }
+        expRender();
+      }, err=>{ $("expStatus").textContent = err.code===1 ? tr("Tillåt platsåtkomst så att guiden vet var du är.") : tr("Kunde inte läsa positionen just nu."); },
+      {enableHighAccuracy:true, maximumAge:3000, timeout:30000});
+    }
+    try{ navigator.wakeLock && navigator.wakeLock.request("screen").then(l=>{ EXP.wake=l; }).catch(()=>{}); }catch(e){}
+    clearInterval(EXP.tick); EXP.tick=setInterval(expArrows,400);
+    expRender();
+  }
+  function expLeave(){
+    if(!EXP) return;
+    if(EXP.watch!==null){ try{ navigator.geolocation.clearWatch(EXP.watch); }catch(e){} EXP.watch=null; }
+    clearInterval(EXP.tick); EXP.tick=0;
+    EXP.audio.pause(); EXP.playing=null;
+    try{ EXP.wake && EXP.wake.release(); }catch(e){} EXP.wake=null;
+  }
+  function expNear(){
+    if(!EXP.pts || !EXP.pos) return [];
+    const lat0=EXP.pos.lat, k=Math.cos(lat0*Math.PI/180), out=[];
+    for(const p of EXP.pts){
+      const dy=(p[1]-EXP.pos.lat)*111320, dx=(p[2]-EXP.pos.lon)*111320*k;
+      if(Math.abs(dy)>2500 || Math.abs(dx)>2500) continue;
+      const d=Math.hypot(dx,dy); if(d<=2000) out.push({p,d});
+    }
+    return out.sort((a,b)=>a.d-b.d);
+  }
+  function expArrowDeg(p){
+    const b=bearing(EXP.pos,{lat:p[1],lon:p[2]});
+    return headFresh() ? b-HEAD.deg : b;
+  }
+  function expArrows(){
+    if(!EXP.pos) return;
+    document.querySelectorAll("#expList .exp-arrow").forEach(a=>{ const p=a._p; if(p) a.style.transform="rotate("+expArrowDeg(p).toFixed(0)+"deg)"; });
+    const n=$("expNow")._p, na=$("expK").querySelector(".exp-arrow"); if(n && na) na.style.transform="rotate("+expArrowDeg(n).toFixed(0)+"deg)";
+  }
+  function expPlayIcon(btn,on){ btn.querySelector("use").setAttribute("href",on?"#i-pause":"#i-play"); }
+  function expSyncBtns(){
+    const k=EXP.playing && !EXP.audio.paused ? EXP.playing : "";
+    document.querySelectorAll("#expList .exp-play").forEach(b=>expPlayIcon(b,b.dataset.k===k));
+    const n=$("expNow")._p; if(n){ const on=k===expKey(n); expPlayIcon($("expPlay"),on); $("expPlay").querySelector("span").textContent=tr(on?"Paus":"Lyssna"); }
+  }
+  async function expStory(p){ const t=await fetchTour(p[3]); const st=t.stops[p[4]]; return {st, so:st?storyOf(st):null}; }
+  async function expPlay(p){
+    const k=expKey(p);
+    if(EXP.playing===k && !EXP.audio.paused){ EXP.audio.pause(); expSyncBtns(); return; }
+    if(EXP.playing===k && EXP.audio.src){ EXP.audio.play().catch(()=>{}); expSyncBtns(); return; }
+    let r; try{ r=await expStory(p); }catch(e){ return; }
+    if(!r.so || !r.so.audio){ expShow(p,true); return; }
+    if(MINI.keep && S.playing) playBtn.click();
+    if(typeof dailyStop==="function") dailyStop();
+    EXP.playing=k; EXP.audio.src=r.so.audio; EXP.audio.play().catch(()=>{});
+    EXP.heard.add(k); try{ sessionStorage.setItem("hp_exp_heard",JSON.stringify([...EXP.heard].slice(-300))); }catch(e){}
+    expShow(p,true); expSyncBtns(); expRenderList(true);
+  }
+  ["play","pause","ended"].forEach(ev=>EXP.audio.addEventListener(ev,()=>{ expSyncBtns(); if(ev==="ended") setTimeout(expRender,400); }));
+  async function expShow(p,force){
+    const k=expKey(p); if(!force && EXP.nowKey===k) return; EXP.nowKey=k;
+    const box=$("expNow"); box._p=p; box.hidden=false;
+    $("expName").textContent=p[0];
+    $("expImg").style.backgroundImage=p[6]?cssUrl(p[6]):""; $("expImg").hidden=!p[6];
+    $("expWay").textContent=tr("Visa vägen ↗"); $("expWay").href="https://www.google.com/maps/dir/?api=1&travelmode=walking&destination="+p[1]+","+p[2];
+    const e=byId[p[3]];
+    $("expFrom").textContent = e ? (e.mode==="walk" ? tr("Ingår i promenaden ")+nameOf(e) : tr("Berättas på ")+nameOf(e))+" ›" : "";
+    $("expFrom").hidden=!e;
+    $("expText").textContent="…";
+    expSyncBtns(); expUpdateNow();
+    try{ const r=await expStory(p); if(EXP.nowKey===k && r.so) $("expText").textContent=expTrim(r.so.text); }catch(e){ $("expText").textContent=""; }
+  }
+  // promenadtexter börjar ibland med en vägbeskrivning ("Nu går vi …") – den passar inte i fritt läge
+  const EXP_WAY=/^(nu (går|fortsätter|svänger|viker|tar) (vi|du)|(vi|du) (går|fortsätter|svänger|viker)|gå |fortsätt |sväng |härifrån (går|fortsätter)|now (we|you) (walk|head|continue|turn)|(walk|head|continue|turn) )/i;
+  function expTrim(t){
+    const m=String(t||"").match(/^[^.!?]*[.!?]\s+/);
+    return m && EXP_WAY.test(m[0].trim()) ? t.slice(m[0].length) : t;
+  }
+  function expUpdateNow(){
+    const p=$("expNow")._p; if(!p || !EXP.pos) return;
+    const d=distM(EXP.pos,{lat:p[1],lon:p[2]},EXP.pos.lat), here=d<=Math.max(60,Math.min(EXP.acc||0,90));
+    const kk=$("expK"); kk.textContent="";
+    if(!here){ const a=document.createElement("span"); a.className="exp-arrow"; a.innerHTML='<svg class="ic" aria-hidden="true"><use href="#i-nav"/></svg>'; kk.appendChild(a); }
+    kk.append(here ? tr("Du är här") : expFmt(d)+tr(" bort"));
+    $("expWay").hidden=here;
+  }
+  function expRenderList(force){
+    const near=EXP._near||[], now=$("expNow")._p, nk=now?expKey(now):"";
+    const list=near.filter(x=>expKey(x.p)!==nk).slice(0,14);
+    const key=list.map(x=>expKey(x.p)).join(",");
+    const box=$("expList");
+    if(force || key!==EXP.listKey){
+      EXP.listKey=key; box.textContent="";
+      list.forEach(x=>{
+        const p=x.p, k=expKey(p), row=document.createElement("div"); row.className="exp-row"+(EXP.heard.has(k)?" heard":"");
+        const th=document.createElement("span"); th.className="exp-th"; if(p[6]) th.style.backgroundImage=cssUrl(p[6]);
+        const t=document.createElement("button"); t.type="button"; t.className="exp-t";
+        const b=document.createElement("b"); b.textContent=p[0];
+        const sm=document.createElement("small"); sm.className="exp-d";
+        t.append(b,sm); t.addEventListener("click",()=>{ expShow(p,true); window.scrollTo({top:0,behavior:"smooth"}); });
+        const ar=document.createElement("span"); ar.className="exp-arrow"; ar._p=p; ar.innerHTML='<svg class="ic" aria-hidden="true"><use href="#i-nav"/></svg>';
+        const pl=document.createElement("button"); pl.type="button"; pl.className="iconbtn exp-play"; pl.dataset.k=k; pl.setAttribute("aria-label",tr("Lyssna")+": "+p[0]);
+        pl.innerHTML='<svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>'; pl.addEventListener("click",()=>expPlay(p));
+        row.append(th,t,ar,pl); row._x=x; box.appendChild(row);
+      });
+    }
+    box.querySelectorAll(".exp-row").forEach((r,i)=>{ const x=list[i]; if(!x) return;
+      const m=MODE_SV[x.p[5]]; r.querySelector(".exp-d").textContent=expFmt(x.d)+(EXP.heard.has(expKey(x.p))?" · "+tr("hörd"):""); });
+    $("expLH").hidden=!list.length;
+    expSyncBtns(); expArrows();
+  }
+  function expRender(){
+    if(document.body.dataset.view!=="explore") return;
+    if(!EXP.pos){ return; }
+    if(!EXP.pts){ $("expStatus").textContent=tr("Laddar platserna…"); return; }
+    const near=EXP._near=expNear();
+    if(!near.length){ $("expStatus").textContent=tr("Inga berättelser inom två kilometer härifrån."); $("expNow").hidden=true; expRenderList(); return; }
+    const acc=EXP.acc>40 ? " · ±"+Math.round(EXP.acc)+" m" : "";
+    $("expStatus").textContent=near.length+tr(" platser med berättelser inom 2 km")+acc;
+    // nära (inom ca 60 m) och inte hörd → berätta direkt; annars visa närmaste
+    const here=near.find(x=>x.d<=Math.max(45,Math.min(EXP.acc||0,70)) && !EXP.heard.has(expKey(x.p)));
+    const busy=EXP.playing && !EXP.audio.paused;
+    if(here && EXP.auto && !busy){ expPlay(here.p); try{ navigator.vibrate && navigator.vibrate(120); }catch(e){} }
+    else if(!busy) expShow(here ? here.p : near[0].p);
+    expUpdateNow(); expRenderList();
+  }
+  $("expCard").addEventListener("click",()=>{ enableCompass(); location.hash="utforska"; });
+  $("expClose").addEventListener("click",()=>{ if(history.length>1 && document.referrer!==location.href) history.back(); else location.hash=""; setTimeout(()=>{ if(location.hash==="#utforska") location.hash=""; },300); });
+  $("expAuto").addEventListener("click",()=>{ EXP.auto=!EXP.auto; try{ localStorage.setItem("hp_exp_auto",EXP.auto?"1":"0"); }catch(e){} expAutoBtn(); });
+  $("expPlay").addEventListener("click",()=>{ const p=$("expNow")._p; if(p) expPlay(p); });
+  $("expFrom").addEventListener("click",()=>{ const p=$("expNow")._p; if(p){ expLeave(); location.hash=p[3]; } });
+  $("expText").addEventListener("click",()=>$("expText").classList.toggle("open"));
+  Object.assign(EN_UI,{"Utforska fritt":"Explore freely","Gå vart du vill – guiden berättar om det som finns runt dig":"Go wherever you like – the guide tells you about what's around you",
+    "Berättelser om det som finns runt dig":"Stories about what's around you","Berättar automatiskt":"Tells automatically","Bara när jag trycker":"Only when I tap",
+    "Kunde inte ladda platserna just nu.":"Couldn't load the places right now.","Tillåt platsåtkomst så att guiden vet var du är.":"Allow location access so the guide knows where you are.",
+    "Laddar platserna…":"Loading places…","Inga berättelser inom två kilometer härifrån.":"No stories within two kilometres of here."," platser med berättelser inom 2 km":" places with stories within 2 km",
+    "Du är här":"You are here"," bort":" away","hörd":"heard","Ingår i promenaden ":"Part of the walk ","Berättas på ":"Told on ","I närheten":"Nearby","Tillbaka":"Back"});
+  document.querySelectorAll("#expView [data-tr], #expCard [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
   // ===== Minispelare: en pågående tur/promenad går att återuppta, pausa eller avsluta från startsidan =====
   const MINI={keep:false};
   function miniFinished(){ if(!T || !guided.length) return true; const last=guided[guided.length-1]; return S.s>=T.stops[T.stops.length-1].s-10 && S.played.has(last) && !S.narr; }

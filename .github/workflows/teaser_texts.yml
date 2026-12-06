@@ -1,0 +1,13 @@
+name: Wikipedia-texter för rubriker (engång)
+on:
+  push:
+    branches: [claude/teasers]
+    paths: [tools/research/teaser_want.json, tools/research/fetch_texts.py]
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/research/fetch_texts.py
+      - uses: actions/upload-artifact@v4
+        with: { name: teaser-texts, path: teaser_texts.json }

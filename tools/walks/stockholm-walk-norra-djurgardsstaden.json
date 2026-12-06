@@ -94,8 +94,8 @@
    "name": "Värtaverket",
    "lat": 59.354,
    "lon": 18.104,
-   "story": "Gå söderut längs Lidingövägen. Till vänster ser du Värtaverket, ett stort kraftvärmeverk. Det invigdes 1903 för att ge Stockholm elektricitet, och många av husen ritades av arkitekten Ferdinand Boberg. Länge eldades här kol och koks. I dag går mycket av anläggningen på flis, grenar och kvistar från skogen. Vid vattnet nära Ropsten finns jättelika värmepumpar som hämtar värme ur havsvattnet till stans fjärrvärme. När de var färdigbyggda 1986 var de världens största i sitt slag. Längre söderut ligger Värtahamnen, där färjorna till Finland och Baltikum lägger till.",
-   "story_en": "Walk south along Lidingövägen. On your left is Värtaverket, a large combined heat and power plant. It opened in 1903 to give Stockholm electricity, and many of its buildings were designed by the architect Ferdinand Boberg. For a long time it burned coal and coke. Today much of the plant runs on wood chips, branches and twigs from the forest. Down by the water near Ropsten are giant heat pumps that pull warmth out of the seawater for the city's district heating. When they were completed in 1986 they were the largest of their kind in the world. Further south lies Värtahamnen, where the ferries to Finland and the Baltic states dock.",
+   "story": "Gå söderut mot Hjorthagen. Till vänster, nere vid vattnet, ser du Värtaverket, ett stort kraftvärmeverk. Det invigdes 1903 för att ge Stockholm elektricitet, och många av husen ritades av arkitekten Ferdinand Boberg. Länge eldades här kol och koks. I dag går mycket av anläggningen på flis, grenar och kvistar från skogen. Vid vattnet nära Ropsten finns jättelika värmepumpar som hämtar värme ur havsvattnet till stans fjärrvärme. När de var färdigbyggda 1986 var de världens största i sitt slag. Längre söderut ligger Värtahamnen, där färjorna till Finland och Baltikum lägger till.",
+   "story_en": "Walk south towards Hjorthagen. On your left, down by the water, is Värtaverket, a large combined heat and power plant. It opened in 1903 to give Stockholm electricity, and many of its buildings were designed by the architect Ferdinand Boberg. For a long time it burned coal and coke. Today much of the plant runs on wood chips, branches and twigs from the forest. Down by the water near Ropsten are giant heat pumps that pull warmth out of the seawater for the city's district heating. When they were completed in 1986 they were the largest of their kind in the world. Further south lies Värtahamnen, where the ferries to Finland and the Baltic states dock.",
    "src": [
     "Värtaverket",
     "Värtahamnen"
@@ -137,7 +137,8 @@
      "Volcanoes"
     ],
     "how": "story"
-   }
+   },
+   "via": false
   },
   {
    "name": "Hjorthagens kyrka",
@@ -283,7 +284,8 @@
      "Round"
     ],
     "how": "look"
-   }
+   },
+   "via": false
   },
   {
    "name": "Karl XI:s fiskarstuga",

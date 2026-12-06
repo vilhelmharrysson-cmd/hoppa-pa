@@ -146,8 +146,8 @@
   },
   {
    "name": "Kungliga slottet",
-   "lat": 59.32731,
-   "lon": 18.07108,
+   "lat": 59.32762,
+   "lon": 18.07196,
    "story": "Gå upp mot slottets norra sida, där stenlejonen vaktar backen. Djupt därnere finns källarvalv kvar från borgen Tre Kronor, som brann 1697. Där sägs Grå gubben hålla till. Han är en skyddsande som vakar över slottet och kan se in i framtiden. En del tror att han är Birger jarl själv. Det berättas att han visade sig för arkitekten Nicodemus Tessin och sa att Tessin aldrig skulle få se slottet färdigt. Tessin dog 1728. Kungafamiljen flyttade in först 1754. Men slottets mest fruktade spöke är Vita frun. Hon är lång och klädd i vitt siden. Det enda man hör när hon närmar sig är prasslet från klänningen. När hon visar sig ska någon i kungahuset dö. Stå stilla en stund. Prasslar det?",
    "story_en": "Walk up to the north side of the palace, where stone lions guard the slope. Deep below lie cellar vaults from the old Three Crowns castle, which burned in 1697. That's where the Grey Old Man is said to dwell. He's a guardian spirit who watches over the palace and can see the future. Some believe he is Birger Jarl himself, the city's founder. The story goes that he appeared to the architect Nicodemus Tessin and told him he would never see the palace finished. Tessin died in 1728. The royal family only moved in in 1754. But the palace's most feared ghost is the White Lady. She is tall and dressed in white silk. The only sound as she approaches is the rustle of her gown. When she appears, someone in the royal family will die. Stand still for a moment. Is something rustling?",
    "src": [
@@ -191,7 +191,13 @@
      "Lions"
     ],
     "how": "look"
-   }
+   },
+   "through": [
+    [
+     59.32615,
+     18.0725
+    ]
+   ]
   },
   {
    "name": "Kungliga Operan",

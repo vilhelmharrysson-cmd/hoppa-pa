@@ -76,6 +76,7 @@ def wp_hash(wps):
 def waypoints(t):
     """Samma punkter som gångvägen ritades med: promenader = punkterna (walk_build.py), rundornas minipromenader =
     start + punkterna + mål (rounds_build.py; start och mål är vägens ändar, som OSRM redan lagt på närmaste väg)."""
+    if t.get("wps"): return [tuple(p) for p in t["wps"]]       # vägpunkterna smart_route faktiskt använde
     ll = [(s["lat"], s["lon"]) for s in t["stops"]]
     if t.get("round"):
         ll = [tuple(t["route"][0])] + ll + [tuple(t["route"][-1])]

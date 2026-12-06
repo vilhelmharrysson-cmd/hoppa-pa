@@ -386,7 +386,8 @@
      "Sculptures"
     ],
     "how": "look"
-   }
+   },
+   "via": false
   },
   {
    "name": "Östasiatiska museet",
@@ -451,7 +452,8 @@
      "Mexico and Peru"
     ],
     "how": "story"
-   }
+   },
+   "via": false
   },
   {
    "name": "Skeppsholmskyrkan",

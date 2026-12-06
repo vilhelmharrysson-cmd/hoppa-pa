@@ -47,6 +47,62 @@ def foot_route(pts):
             print("  gångväg: försöker igen:", e); time.sleep(5 * (k + 1))
     return None
 
+def _seg_dist(p, a, b, k):
+    ax, ay = a[1] * k, a[0]; bx, by = b[1] * k, b[0]; px, py = p[1] * k, p[0]
+    dx, dy = bx - ax, by - ay; L = dx * dx + dy * dy
+    t = 0 if L == 0 else max(0, min(1, ((px - ax) * dx + (py - ay) * dy) / L))
+    return math.hypot(px - ax - t * dx, py - ay - t * dy) * 111320
+
+def near_route(p, route):
+    k = math.cos(math.radians(p[0]))
+    return min(_seg_dist(p, route[i], route[i + 1], k) for i in range(len(route) - 1)) if len(route) > 1 else 1e9
+
+# punkter man ska gå till, stå på eller gå längs (enligt texten eller namnet) är alltid vägpunkter
+GO_HERE = re.compile(r"\b(gå (in|upp|ner|ut|fram|längs|över|runt|till|genom|uppför|nedför)|ta trappan|ta hissen|ställ dig|stanna (vid|på|här)|nu står (du|vi)|du står|klättra|kliv (upp|in|ut)|sätt dig|följ (stigen|gången|kajen|vägen)|längs (stigen|gången|kajen|promenad))", re.I)
+GO_NAME = re.compile(r"(gatan|gata|vägen|gränd|gången|stigen|backen|trappan|terrass|berget|bergen|kullen|utsikt|udde|udden|bron|kajen|strand|bryggan|holmen|lunden|parken|torget|torg|platsen|plan)\b", re.I)
+
+def must_visit(p):
+    return bool(GO_NAME.search(p.get("name", "")) or GO_HERE.search(p.get("story", "")[:260]))
+
+def smart_route(ll, cache, tag="", via=None, near=80, gain=40):
+    """Gångväg genom punkterna – men utan onödiga vändningar.
+    En sevärdhets koordinat ligger ofta mitt i ett hus eller på en gård; att tvinga vägen exakt dit ger
+    "fram och tillbaka"-stumpar. Passerar vägen förbi utan punkten ändå inom `near` meter och sparar minst
+    `gain` meter, så släpps den som vägpunkt (guiden berättar ändå när man är närmast).
+    via = {index: True (alltid via) | False (aldrig via)} från promenadfilen."""
+    via = via or {}
+    def R(pts):
+        key = tag + "|" + "|".join(f"{a:.5f},{b:.5f}" for a, b in pts)
+        r = cache["routes"].get(key)
+        if not r:
+            r = foot_route(pts)
+            if r: cache["routes"][key] = r; time.sleep(0.15)
+        return r
+    keep = list(range(len(ll)))
+    i = 1
+    while i < len(keep) - 1:
+        a, k, b = keep[i - 1], keep[i], keep[i + 1]
+        if via.get(k) is True: i += 1; continue
+        if via.get(k) is False: keep.pop(i); continue
+        byp, thr = R([ll[a], ll[b]]), R([ll[a], ll[k], ll[b]])
+        if byp and thr and near_route(ll[k], byp) <= near and length_m(thr) - length_m(byp) >= gain:
+            keep.pop(i); continue
+        i += 1
+    return R([ll[j] for j in keep]), keep
+
+def walk_route(pts, cache):
+    """Promenadens gångväg: (route, vägpunkter, namn på punkter som passeras på avstånd)."""
+    ll = [(p["lat"], p["lon"]) for p in pts]
+    # "through": [[lat, lon], …] på en punkt = gatupunkter vägen ska gå via på väg dit (för att slippa gå samma väg tillbaka)
+    rl, via, own = [], {}, []
+    for i, p in enumerate(pts):
+        for q in p.get("through", []):
+            via[len(rl)] = True; rl.append(tuple(q)); own.append(None)
+        if "via" in p or must_visit(p): via[len(rl)] = p["via"] if "via" in p else True
+        rl.append(ll[i]); own.append(i)
+    route, kept = smart_route(rl, cache, "w", via)
+    return route, [list(rl[j]) for j in kept], [pts[own[j]]["name"] for j in range(len(rl)) if own[j] is not None and j not in kept]
+
 def images_for(titles, cache):
     """Wikipedia-titel → [bild] (Commons, fri licens). Bara titlar som inte redan slagits upp frågas efter."""
     todo = [] if os.environ.get("WALK_NO_IMAGES") else [t for t in titles if t not in cache]
@@ -93,12 +149,9 @@ def more_cards(city, name):
 def build(w, cache):
     pts = w["points"]
     ll = [(p["lat"], p["lon"]) for p in pts]
-    rkey = w["id"] + "|" + "|".join(f"{a:.5f},{b:.5f}" for a, b in ll)
-    route = cache["routes"].get(rkey)
-    if not route:
-        route = foot_route(ll)
-        if route: cache["routes"][rkey] = route
-        else: route = [[round(a, 6), round(b, 6)] for a, b in ll]; print("  raka linjer för", w["id"])
+    route, wps, passed = walk_route(pts, cache)
+    if not route: route = [[round(a, 6), round(b, 6)] for a, b in ll]; wps = [list(p) for p in ll]; print("  raka linjer för", w["id"])
+    elif passed: print("  ", w["id"], "– vägen passerar förbi i stället för exakt till:", passed)
     titles = sorted({t for p in pts + w.get("looks", []) for t in p.get("src", []) if not t.startswith("http")})
     images_for(titles, cache["images"])
     km = length_m(route) / 1000
@@ -142,7 +195,7 @@ def build(w, cache):
          "themes": w.get("themes", []), "tones": w.get("tones", []), "ghost": bool(w.get("ghost")), "kidsOk": bool(w.get("kids")),
          "best_time": w.get("best_time", ""), "best_time_en": w.get("best_time_en", ""),
          "vehicle": "promenad", "vehicleLong": "promenad", "operator": "", "tab": "Promenader", "guide": None,
-         "speedKmh": SPEED_KMH, "dwellSec": 25, "route": route, "stops": stops, "looks": looks,
+         "speedKmh": SPEED_KMH, "dwellSec": 25, "route": route, "wps": wps, "stops": stops, "looks": looks,
          "from": start, "to": end, "startNote": w.get("start", {}).get("note", ""), "endNote": w.get("end", {}).get("note", ""),
          "startLines": stop_lines(w["city"], w.get("start", {}).get("stop", "")), "endLines": stop_lines(w["city"], w.get("end", {}).get("stop", "")),
          "km": round(km, 1), "minutes": minutes, "variant": "", "color": color, "access": w.get("access"),

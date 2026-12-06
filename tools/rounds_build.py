@@ -17,7 +17,7 @@ import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(os.path.dirname(HERE), "public", "data")
 sys.path.insert(0, HERE)
-from walk_build import foot_route, length_m, dist, SPEED_KMH, COLOR, CACHE, images_for
+from walk_build import foot_route, smart_route, must_visit, length_m, dist, SPEED_KMH, COLOR, CACHE, images_for
 
 RW = os.path.join(HERE, "round_walks")
 
@@ -156,10 +156,14 @@ def main():
             ll = [p for i, p in enumerate(ll) if i == 0 or dist(p, ll[i - 1]) > 15]
             if len(ll) < 2: ll = [a, a]
             rkey = "round|" + "|".join(f"{x:.5f},{y:.5f}" for x, y in ll)
-            route = cache["routes"].get(rkey)
-            if not route and (len(ll) > 2 or ll[0] != ll[-1]):
-                route = foot_route(ll)
-                if route: cache["routes"][rkey] = route
+            route, wps = None, [list(p) for p in ll]
+            if len(ll) > 2 or ll[0] != ll[-1]:
+                pv = {}
+                for p in pts:
+                    for j, q in enumerate(ll):
+                        if dist(q, (p["lat"], p["lon"])) < 1 and ("via" in p or must_visit(p)): pv[j] = p["via"] if "via" in p else True
+                route, kept = smart_route(ll, cache, "round", pv)
+                if route: wps = [list(ll[j]) for j in kept]
             if not route: route = [[round(x, 6), round(y, 6)] for x, y in ll]
             m = length_m(route)
             s["m"] = int(round(m / 10) * 10)
@@ -194,7 +198,7 @@ def main():
                  "label": title, "title": title, "title_en": title_en,
                  "pitch": s.get("walk", ""), "pitch_en": s.get("walk_en", ""),
                  "vehicle": "promenad", "vehicleLong": "promenad", "operator": "", "tab": "Promenader", "guide": None,
-                 "speedKmh": SPEED_KMH, "dwellSec": 25, "route": route, "stops": stops, "looks": [],
+                 "speedKmh": SPEED_KMH, "dwellSec": 25, "route": route, "wps": wps, "stops": stops, "looks": [],
                  "from": s.get("at", ""), "to": end_name, "startNote": "", "endNote": "",
                  "km": round(m / 1000, 1), "minutes": round(m / 1000 / SPEED_KMH * 60 + talk * 0.5 + len(pts)), "variant": "", "color": COLOR,
                  "source": "Fakta: svenska Wikipedia och Hoppa på:s kunskapsbank. Gångvägen: © OpenStreetMaps bidragsgivare (ODbL), OSRM. Bilder: Wikimedia Commons."}

@@ -92,55 +92,6 @@
    }
   },
   {
-   "name": "Stockholms stadsbibliotek",
-   "lat": 59.34333,
-   "lon": 18.05472,
-   "story": "Titta på huset på höjden. En stor orange kub, och mitt i den en hög rund cylinder. Det är Stockholms stadsbibliotek, ritat av Gunnar Asplund och invigt i mars 1928. Asplund arbetade med det i tio år. De första skisserna hade en kupol, men han valde till slut den höga rotundan. Inne i den står böckerna längs väggarna, runt hela salen, som i en jättelik bokrulle. Pengarna kom bland annat från Knut och Alice Wallenbergs stiftelse. Huset stängdes 2024 för en stor renovering, så är dörrarna stängda får du njuta av utsidan i stället.",
-   "story_en": "Look at the building up on the rise. A big orange cube, and in the middle of it a tall round cylinder. This is Stockholm City Library, designed by Gunnar Asplund and opened in March 1928. Asplund spent ten years on it. His first sketches had a dome, but in the end he chose the tall rotunda. Inside, the books line the walls all the way round the hall, like a giant scroll. Much of the money came from the Knut and Alice Wallenberg Foundation. The building closed in 2024 for a major renovation, so if the doors are shut, enjoy the outside instead.",
-   "src": [
-    "Stockholms stadsbibliotek",
-    "Observatorielunden"
-   ],
-   "kids": {
-    "t": "Rotundan är 24 meter hög. Hur många vuxna skulle behöva stå på varandras axlar för att nå taket?",
-    "t_en": "The rotunda is 24 metres high. How many grown-ups would have to stand on each other's shoulders to reach the top?"
-   },
-   "more": [
-    {
-     "k": "Arkitektur",
-     "h": "Swedish grace",
-     "t": "Biblioteket blev ett av de främsta exemplen på svensk tjugotalsklassicism, som utomlands kallades Swedish grace. En förebild var en rund tullbyggnad i Paris från 1700-talet. Men längorna mot Sveavägen pekar redan framåt mot funktionalismen, som Asplund gick över till helt två år senare.",
-     "src": "Stockholms stadsbibliotek",
-     "h_en": "Swedish grace",
-     "t_en": "The library became one of the finest examples of Swedish 1920s classicism, known abroad as Swedish Grace. One model was a round eighteenth-century toll house in Paris. But the low wings along Sveavägen already point towards functionalism, which Asplund fully embraced just two years later."
-    },
-    {
-     "k": "Förr och nu",
-     "h": "Väderkvarnen som brann",
-     "t": "Här på åsen stod förr många väderkvarnar. En av dem, Spelbomskan, hade stått på Observatoriekullens norra sluttning sedan 1600-talet. Den malde säd till malt och mjöl och brann ner 1868. Nära kvarnens plats invigdes sedan stadsbiblioteket.",
-     "src": "Spelbomskan",
-     "h_en": "The windmill that burned",
-     "t_en": "This ridge used to bristle with windmills. One of them, Spelbomskan, had stood on the northern slope of Observatory Hill since the 1600s. It ground grain into malt and flour, and burned down in 1868. The library later opened close to where the mill had been."
-    }
-   ],
-   "quiz": {
-    "q": "Vilken färg har bibliotekets stora kub?",
-    "a": [
-     "Blå",
-     "Orange",
-     "Grön"
-    ],
-    "c": 1,
-    "q_en": "What colour is the library's big cube?",
-    "a_en": [
-     "Blue",
-     "Orange",
-     "Green"
-    ],
-    "how": "look"
-   }
-  },
-  {
    "name": "Vanadislunden",
    "lat": 59.34861,
    "lon": 18.055,
@@ -185,6 +136,55 @@
      "Four",
      "Twelve",
      "One"
+    ],
+    "how": "look"
+   }
+  },
+  {
+   "name": "Stockholms stadsbibliotek",
+   "lat": 59.34333,
+   "lon": 18.05472,
+   "story": "Titta på huset på höjden. En stor orange kub, och mitt i den en hög rund cylinder. Det är Stockholms stadsbibliotek, ritat av Gunnar Asplund och invigt i mars 1928. Asplund arbetade med det i tio år. De första skisserna hade en kupol, men han valde till slut den höga rotundan. Inne i den står böckerna längs väggarna, runt hela salen, som i en jättelik bokrulle. Pengarna kom bland annat från Knut och Alice Wallenbergs stiftelse. Huset stängdes 2024 för en stor renovering, så är dörrarna stängda får du njuta av utsidan i stället.",
+   "story_en": "Look at the building up on the rise. A big orange cube, and in the middle of it a tall round cylinder. This is Stockholm City Library, designed by Gunnar Asplund and opened in March 1928. Asplund spent ten years on it. His first sketches had a dome, but in the end he chose the tall rotunda. Inside, the books line the walls all the way round the hall, like a giant scroll. Much of the money came from the Knut and Alice Wallenberg Foundation. The building closed in 2024 for a major renovation, so if the doors are shut, enjoy the outside instead.",
+   "src": [
+    "Stockholms stadsbibliotek",
+    "Observatorielunden"
+   ],
+   "kids": {
+    "t": "Rotundan är 24 meter hög. Hur många vuxna skulle behöva stå på varandras axlar för att nå taket?",
+    "t_en": "The rotunda is 24 metres high. How many grown-ups would have to stand on each other's shoulders to reach the top?"
+   },
+   "more": [
+    {
+     "k": "Arkitektur",
+     "h": "Swedish grace",
+     "t": "Biblioteket blev ett av de främsta exemplen på svensk tjugotalsklassicism, som utomlands kallades Swedish grace. En förebild var en rund tullbyggnad i Paris från 1700-talet. Men längorna mot Sveavägen pekar redan framåt mot funktionalismen, som Asplund gick över till helt två år senare.",
+     "src": "Stockholms stadsbibliotek",
+     "h_en": "Swedish grace",
+     "t_en": "The library became one of the finest examples of Swedish 1920s classicism, known abroad as Swedish Grace. One model was a round eighteenth-century toll house in Paris. But the low wings along Sveavägen already point towards functionalism, which Asplund fully embraced just two years later."
+    },
+    {
+     "k": "Förr och nu",
+     "h": "Väderkvarnen som brann",
+     "t": "Här på åsen stod förr många väderkvarnar. En av dem, Spelbomskan, hade stått på Observatoriekullens norra sluttning sedan 1600-talet. Den malde säd till malt och mjöl och brann ner 1868. Nära kvarnens plats invigdes sedan stadsbiblioteket.",
+     "src": "Spelbomskan",
+     "h_en": "The windmill that burned",
+     "t_en": "This ridge used to bristle with windmills. One of them, Spelbomskan, had stood on the northern slope of Observatory Hill since the 1600s. It ground grain into malt and flour, and burned down in 1868. The library later opened close to where the mill had been."
+    }
+   ],
+   "quiz": {
+    "q": "Vilken färg har bibliotekets stora kub?",
+    "a": [
+     "Blå",
+     "Orange",
+     "Grön"
+    ],
+    "c": 1,
+    "q_en": "What colour is the library's big cube?",
+    "a_en": [
+     "Blue",
+     "Orange",
+     "Green"
     ],
     "how": "look"
    }

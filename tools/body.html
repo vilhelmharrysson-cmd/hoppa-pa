@@ -5633,6 +5633,37 @@
     const el=document.querySelector('.hl-tile[data-i="'+x.i+'"]'); if(el) el.scrollIntoView({behavior:"smooth",block:"center"});
     setTimeout(()=>{ HL.busy=false; hlNext(); },ok?1100:2000);
   }
+  // dra brickan: en kopia följer fingret, närmaste lucka lyser upp och listan rullar när man närmar sig kanten
+  function hlDrag(t){
+    t.addEventListener("pointerdown",e=>{
+      if(HL.busy || (e.pointerType==="mouse" && e.button!==0)) return;
+      const r=t.getBoundingClientRect(), sx=e.clientX, sy=e.clientY, body=$("hlBody");
+      let ghost=null, over=null, y=sy, raf=0;
+      try{ t.setPointerCapture(e.pointerId); }catch(err){}
+      const pick=()=>{ const top=$("hlCur").getBoundingClientRect().bottom; let best=null, bd=1e9;
+        document.querySelectorAll("#hlLine .hl-gap").forEach(g=>{ const q=g.getBoundingClientRect(); if(q.bottom<top) return; const d=Math.abs((q.top+q.bottom)/2-y); if(d<bd){ bd=d; best=g; } });
+        if(y<top-10) best=null;
+        if(best!==over){ if(over) over.classList.remove("over"); over=best; if(over){ over.classList.add("over"); if(navigator.vibrate) try{ navigator.vibrate(8); }catch(err){} } } };
+      const loop=()=>{ raf=0; if(!ghost) return; const br=body.getBoundingClientRect(), top=$("hlCur").getBoundingClientRect().bottom;
+        let v=0; if(y>br.bottom-70) v=Math.min(18,(y-(br.bottom-70))/3); else if(y<top+50 && y>top-40) v=-Math.min(18,(top+50-y)/3);
+        if(v){ body.scrollTop+=v; pick(); } raf=requestAnimationFrame(loop); };
+      const move=ev=>{ y=ev.clientY;
+        if(!ghost){ if(Math.hypot(ev.clientX-sx,ev.clientY-sy)<6) return;
+          ghost=t.cloneNode(true); ghost.classList.add("hl-ghost"); ghost.style.width=r.width+"px"; document.body.appendChild(ghost);
+          t.classList.add("lifted"); $("hlView").classList.add("dragging"); raf=requestAnimationFrame(loop); }
+        ev.preventDefault();
+        // kopian svävar ovanför fingret så att luckan under fingret syns
+        ghost.style.transform="translate("+(r.left+ev.clientX-sx)+"px,"+Math.max(8,ev.clientY-r.height*0.82-18)+"px) rotate(-2deg) scale(.82)";
+        pick(); };
+      const end=ev=>{ t.removeEventListener("pointermove",move); t.removeEventListener("pointerup",end); t.removeEventListener("pointercancel",end);
+        if(raf) cancelAnimationFrame(raf); raf=0;
+        if(!ghost) return;
+        const pos=over && ev.type==="pointerup" ? +over.dataset.pos : null;
+        ghost.remove(); ghost=null; t.classList.remove("lifted"); $("hlView").classList.remove("dragging"); if(over) over.classList.remove("over");
+        if(pos!==null) hlPlace(pos); };
+      t.addEventListener("pointermove",move); t.addEventListener("pointerup",end); t.addEventListener("pointercancel",end);
+    });
+  }
   function hlFinish(){
     const g=HL.g; hit("headlines_done",g.mode);
     if(g.mode==="day") hlLS("hp_hl_day",{day:g.day, city:g.city, res:g.res});
@@ -5655,8 +5686,8 @@
     // aktuell bricka eller resultat
     const cur=$("hlCur"); cur.textContent=""; cur.className="hl-cur";
     if(g.cur){
-      cur.append(hlEl("small","hl-hint",g.line.length===1&&g.res.length===0?tr("Hände det här före eller efter? Tryck där brickan ska ligga."):tr("Var på tidslinjen hör den här hemma?")));
-      const t=hlEl("div","hl-tile cur"); t.append(hlEl("small","hl-k",hlKick(g.cur)), hlEl("b","hl-h",hlTitle(g.cur)), hlEl("span","hl-pl",g.cur.p+" · "+hlCity(g.cur.c)));
+      cur.append(hlEl("small","hl-hint",g.line.length===1&&g.res.length===0?tr("Hände det här före eller efter? Dra brickan dit den hör hemma – eller tryck på en lucka."):tr("Var på tidslinjen hör den här hemma?")));
+      const t=hlEl("div","hl-tile cur"); t.append(hlEl("small","hl-k",hlKick(g.cur)), hlEl("b","hl-h",hlTitle(g.cur)), hlEl("span","hl-pl",g.cur.p+" · "+hlCity(g.cur.c))); hlDrag(t);
       cur.append(t);
     } else if(g.last && HL.busy){
       cur.classList.add(g.last.ok?"good":"bad");
@@ -5683,7 +5714,7 @@
     const gap=pos=>{ const li=hlEl("li","hl-gapli"), b=hlEl("button","hl-gap"); b.type="button";
       const lo=g.line[pos-1], hi=g.line[pos];
       b.textContent = !lo ? tr("Före ")+hi.y : !hi ? tr("Efter ")+lo.y : hi.y+" – "+lo.y;
-      b.setAttribute("aria-label",tr("Lägg brickan här: ")+b.textContent); b.addEventListener("click",()=>hlPlace(pos)); li.append(b); ol.append(li); };
+      b.setAttribute("aria-label",tr("Lägg brickan här: ")+b.textContent); b.dataset.pos=pos; b.addEventListener("click",()=>hlPlace(pos)); li.append(b); ol.append(li); };
     if(g.cur && !HL.busy) gap(g.line.length);
     g.line.slice().reverse().forEach((x,r)=>{
       const i=g.line.length-1-r;
@@ -5722,7 +5753,7 @@
   // delad länk: /#headlines öppnar dagens tidslinje
   if(location.hash==="#headlines"){ try{ history.replaceState(null,"",location.pathname+location.search); }catch(e){} setTimeout(()=>openHeadlines("day"),400); }
   Object.assign(EN_UI,{"Lägg stadens historia i rätt ordning – dagens tidslinje":"Put the city's history in the right order – today's timeline",
-    "Dagens tidslinje":"Today's timeline","Fritt spel":"Free play","Hände det här före eller efter? Tryck där brickan ska ligga.":"Did this happen before or after? Tap where the tile belongs.",
+    "Dagens tidslinje":"Today's timeline","Fritt spel":"Free play","Hände det här före eller efter? Dra brickan dit den hör hemma – eller tryck på en lucka.":"Did this happen before or after? Drag the tile to where it belongs – or tap a gap.",
     "Var på tidslinjen hör den här hemma?":"Where on the timeline does this belong?","Rätt!":"Correct!","Fel – det hände ":"Wrong – it happened in ",
     "rätt":"correct","Nya brickor i morgon. Tryck på en bricka för att läsa mer.":"New tiles tomorrow. Tap a tile to read more.","Dela resultatet":"Share your result",
     "Spela fritt":"Free play","Slut på liv":"Out of lives","Slut på brickor":"Out of tiles","bricka":"tile","brickor":"tiles","Nytt rekord!":"New record!",

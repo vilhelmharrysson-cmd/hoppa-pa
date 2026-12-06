@@ -1046,8 +1046,6 @@ body[data-view="explore"] #home,body[data-view="explore"] #tourView,body[data-vi
 .hl-tile.cur{flex-direction:column;align-items:flex-start;gap:5px;cursor:default;border:0;color:#111b1f;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.18);animation:hlin .35s ease-out}
 .hl-tile.cur{touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
 .hl-tile.cur.lifted{opacity:.35}
-.yr-blur{color:transparent!important;text-shadow:0 0 9px var(--ink);user-select:none;-webkit-user-select:none;border-radius:4px}
-.hl-tile.cur .yr-blur{text-shadow:0 0 9px #111b1f}
 .hl-tap{font-size:12px;font-weight:600;color:#6b4fbb;opacity:.8;margin-top:2px}
 .hl-curmore{display:flex;flex-direction:column;gap:4px;border-top:1px solid #e3e7ea;margin-top:6px;padding-top:10px;width:100%}
 .hl-curmore p{margin:0;font-size:15px;line-height:1.45;color:#111b1f}
@@ -6727,19 +6725,10 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
     try{ hit("place",o.tour||""); }catch(e){}
     try{
       const res=await plLoad(o); if(PL.cur!==o) return;
-      plRender(o,res); if(o.noYears) plBlurYears($("plView"));
+      plRender(o,res);
       $("plStatus").textContent = res.wiki||res.imgs.length ? "" : tr("Hittade ingen mer information om platsen.");
       if(o.hlq && PL.qid && document.getElementById(PL.qid)) setTimeout(()=>{ if(PL.cur===o) plJump(PL.qid); },350);
     }catch(e){ if(PL.cur===o) $("plStatus").textContent=tr("Kunde inte hämta mer just nu. Kontrollera uppkopplingen."); }
-  }
-  // Headlines: innan man gissat får platsvyn inte avslöja året – alla årtal suddas ut
-  const PL_YR=/\b(1[0-9]{3}|20[0-9]{2})(?:-?talet|-tal|s)?\b|\b[0-9]{3,4}-talet\b/g;
-  function plBlurYears(root){
-    const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement && n.parentElement.closest(".yr-blur,script,style") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT}), list=[];
-    while(w.nextNode()){ PL_YR.lastIndex=0; if(PL_YR.test(w.currentNode.nodeValue)) list.push(w.currentNode); }
-    list.forEach(n=>{ const f=document.createDocumentFragment(); let last=0; const t=n.nodeValue; PL_YR.lastIndex=0; let m;
-      while((m=PL_YR.exec(t))){ f.append(t.slice(last,m.index)); const sp=document.createElement("span"); sp.className="yr-blur"; sp.textContent=m[0]; sp.setAttribute("aria-label",tr("dolt årtal")); f.append(sp); last=m.index+m[0].length; }
-      f.append(t.slice(last)); n.parentNode.replaceChild(f,n); });
   }
   function plClose(){ $("plView").hidden=true; plLbHide(); PL.cur=null; document.documentElement.classList.remove("pl-open"); }
   function plLbOpen(i){
@@ -6755,7 +6744,6 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
     const a=$("plLbCredit"); a.textContent=tr("Foto: ")+(im.credit||tr("okänd"))+(im.license?" · "+im.license:"")+(im.page?" ↗":"");
     if(im.page) a.href=im.page; else a.removeAttribute("href");
     $("plLbPrev").hidden=PL.lb<=0; $("plLbNext").hidden=PL.lb>=PL.imgs.length-1;
-    if(PL.cur && PL.cur.noYears) plBlurYears($("plLb"));
   }
   function plLbHide(){ $("plLb").hidden=true; $("plLbImg").removeAttribute("src"); }
   function plLbStep(d){ const n=PL.lb+d; if(n>=0 && n<PL.imgs.length){ PL.lb=n; plLbShow(); } }
@@ -6956,10 +6944,7 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
       const t=hlEl("div","hl-tile cur"); t.append(hlEl("small","hl-k",hlKick(g.cur)), hlEl("b","hl-h",hlTitle(g.cur)), hlEl("span","hl-pl",g.cur.p+" · "+hlCity(g.cur.c))); hlDrag(t);
       const x=g.cur;
       if(g.curOpen){ const more=hlEl("div","hl-curmore"); const p=hlEl("p",null,(LANG==="en"&&x.xe?x.xe:x.x)||""); more.append(p);
-        const a=hlEl("button","hl-more",tr("Läs mer om platsen")+" ›"); a.type="button";
-        a.addEventListener("pointerdown",e=>e.stopPropagation());
-        a.addEventListener("click",e=>{ e.stopPropagation(); hit("headlines_more",x.t||""); openPlace({name:x.p, lat:x.la, lon:x.lo, title:x.a, tour:x.t, noYears:true}); });
-        more.append(a, hlEl("small","hl-nb",tr("Årtalen är dolda tills du har placerat brickan."))); t.append(more); plBlurYears(more); }
+        t.append(more); }
       else t.append(hlEl("span","hl-tap",tr("Tryck för mer · dra för att placera")));
       t.setAttribute("role","button"); t.tabIndex=0; t.setAttribute("aria-expanded",g.curOpen?"true":"false");
       const tog=()=>{ if(t._dragged){ t._dragged=false; return; } g.curOpen=!g.curOpen; hlRender(); };
@@ -7003,7 +6988,7 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
         const a=hlEl("button","hl-more",tr("Läs mer om platsen")+" ›"); a.type="button";
         a.addEventListener("click",()=>{ hit("headlines_more",x.t||""); openPlace({name:x.p, lat:x.la, lon:x.lo, title:x.a, tour:x.t, hlq:x.q}); });
         more.append(a); li.append(more); }
-      t.addEventListener("click",()=>{ if(g.cur && !HL.busy) return; g.open = g.open===x.i ? -1 : x.i; hlRender(); });
+      t.addEventListener("click",()=>{ if(HL.busy) return; g.open = g.open===x.i ? -1 : x.i; hlRender(); });
       t.setAttribute("aria-expanded",g.open===x.i?"true":"false");
       ol.append(li);
       if(g.cur && !HL.busy) gap(i);
@@ -7036,7 +7021,7 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
     "Spela fritt":"Free play","Slut på liv":"Out of lives","Slut på brickor":"Out of tiles","bricka":"tile","brickor":"tiles","Nytt rekord!":"New record!",
     "Ditt rekord: ":"Your record: ","Spela igen":"Play again","Före ":"Before ","Efter ":"After ","Lägg brickan här: ":"Place the tile here: ",
     "Läs mer om platsen":"More about this place","Lägg stadens historia i rätt ordning":"Put the city's history in the right order",
-    "Dagens tidslinje: ":"Today's timeline: ","Topplista i dag":"Today's leaderboard","spelare":"players","Hämtar topplistan…":"Loading the leaderboard…","Topplistan går inte att nå just nu.":"The leaderboard can't be reached right now.","Anonym":"Anonymous","du":"you","Ditt namn":"Your name","Ditt namn på topplistan":"Your name on the leaderboard","Spara":"Save","Byt namn på topplistan":"Change your name on the leaderboard","Vill du synas med namn? Annars står du som Anonym.":"Want to show your name? Otherwise you're listed as Anonymous.","Byt namn":"Change name","Flest rätt vinner, vid lika gäller snabbast tid. Ett försök per dag.":"Most correct wins; ties go to the fastest time. One try per day.","plats ":"rank ","av ":"of ","Det namnet går inte att använda. Välj ett annat.":"That name can't be used. Please choose another.","Tryck för mer · dra för att placera":"Tap for more · drag to place","Årtalen är dolda tills du har placerat brickan.":"Years are hidden until you have placed the tile.","dolt årtal":"hidden year","Spela ett spel!":"Play a game!","Hur väl känner du din stad?":"How well do you know your city?","Lägg historien i rätt ordning":"Put history in the right order","Bricka ":"Tile "});
+    "Dagens tidslinje: ":"Today's timeline: ","Topplista i dag":"Today's leaderboard","spelare":"players","Hämtar topplistan…":"Loading the leaderboard…","Topplistan går inte att nå just nu.":"The leaderboard can't be reached right now.","Anonym":"Anonymous","du":"you","Ditt namn":"Your name","Ditt namn på topplistan":"Your name on the leaderboard","Spara":"Save","Byt namn på topplistan":"Change your name on the leaderboard","Vill du synas med namn? Annars står du som Anonym.":"Want to show your name? Otherwise you're listed as Anonymous.","Byt namn":"Change name","Flest rätt vinner, vid lika gäller snabbast tid. Ett försök per dag.":"Most correct wins; ties go to the fastest time. One try per day.","plats ":"rank ","av ":"of ","Det namnet går inte att använda. Välj ett annat.":"That name can't be used. Please choose another.","Tryck för mer · dra för att placera":"Tap for more · drag to place","Spela ett spel!":"Play a game!","Hur väl känner du din stad?":"How well do you know your city?","Lägg historien i rätt ordning":"Put history in the right order","Bricka ":"Tile "});
   document.querySelectorAll("#hlView [data-tr], #hlEntryWrap [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
   document.querySelectorAll("#hlView [data-tr-aria]").forEach(e=>e.setAttribute("aria-label",tr(e.getAttribute("aria-label"))));
 

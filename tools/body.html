@@ -5523,10 +5523,19 @@
     try{ hit("place",o.tour||""); }catch(e){}
     try{
       const res=await plLoad(o); if(PL.cur!==o) return;
-      plRender(o,res);
+      plRender(o,res); if(o.noYears) plBlurYears($("plView"));
       $("plStatus").textContent = res.wiki||res.imgs.length ? "" : tr("Hittade ingen mer information om platsen.");
       if(o.hlq && PL.qid && document.getElementById(PL.qid)) setTimeout(()=>{ if(PL.cur===o) plJump(PL.qid); },350);
     }catch(e){ if(PL.cur===o) $("plStatus").textContent=tr("Kunde inte hämta mer just nu. Kontrollera uppkopplingen."); }
+  }
+  // Headlines: innan man gissat får platsvyn inte avslöja året – alla årtal suddas ut
+  const PL_YR=/\b(1[0-9]{3}|20[0-9]{2})(?:-?talet|-tal|s)?\b|\b[0-9]{3,4}-talet\b/g;
+  function plBlurYears(root){
+    const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement && n.parentElement.closest(".yr-blur,script,style") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT}), list=[];
+    while(w.nextNode()){ PL_YR.lastIndex=0; if(PL_YR.test(w.currentNode.nodeValue)) list.push(w.currentNode); }
+    list.forEach(n=>{ const f=document.createDocumentFragment(); let last=0; const t=n.nodeValue; PL_YR.lastIndex=0; let m;
+      while((m=PL_YR.exec(t))){ f.append(t.slice(last,m.index)); const sp=document.createElement("span"); sp.className="yr-blur"; sp.textContent=m[0]; sp.setAttribute("aria-label",tr("dolt årtal")); f.append(sp); last=m.index+m[0].length; }
+      f.append(t.slice(last)); n.parentNode.replaceChild(f,n); });
   }
   function plClose(){ $("plView").hidden=true; plLbHide(); PL.cur=null; document.documentElement.classList.remove("pl-open"); }
   function plLbOpen(i){
@@ -5542,6 +5551,7 @@
     const a=$("plLbCredit"); a.textContent=tr("Foto: ")+(im.credit||tr("okänd"))+(im.license?" · "+im.license:"")+(im.page?" ↗":"");
     if(im.page) a.href=im.page; else a.removeAttribute("href");
     $("plLbPrev").hidden=PL.lb<=0; $("plLbNext").hidden=PL.lb>=PL.imgs.length-1;
+    if(PL.cur && PL.cur.noYears) plBlurYears($("plLb"));
   }
   function plLbHide(){ $("plLb").hidden=true; $("plLbImg").removeAttribute("src"); }
   function plLbStep(d){ const n=PL.lb+d; if(n>=0 && n<PL.imgs.length){ PL.lb=n; plLbShow(); } }
@@ -5617,6 +5627,7 @@
   }
   function hlNext(){
     const g=HL.g; g.line.forEach(x=>{ if(x.st==="new"||x.st==="bad"||x.st==="good") x.st="done"; });
+    g.curOpen=false;
     g.cur = g.mode==="day" ? g.queue.shift()||null : hlPick(g);
     if(!g.cur || (g.mode==="free" && g.lives<=0)){ g.cur=null; g.over=true; hlFinish(); }
     else g.used.add(g.cur.i);
@@ -5650,7 +5661,7 @@
       const move=ev=>{ y=ev.clientY;
         if(!ghost){ if(Math.hypot(ev.clientX-sx,ev.clientY-sy)<6) return;
           ghost=t.cloneNode(true); ghost.classList.add("hl-ghost"); ghost.style.width=r.width+"px"; document.body.appendChild(ghost);
-          t.classList.add("lifted"); $("hlView").classList.add("dragging"); raf=requestAnimationFrame(loop); }
+          t.classList.add("lifted"); t._dragged=true; $("hlView").classList.add("dragging"); raf=requestAnimationFrame(loop); }
         ev.preventDefault();
         // kopian svävar ovanför fingret så att luckan under fingret syns
         ghost.style.transform="translate("+(r.left+ev.clientX-sx)+"px,"+Math.max(8,ev.clientY-r.height*0.82-18)+"px) rotate(-2deg) scale(.82)";
@@ -5688,6 +5699,16 @@
     if(g.cur){
       cur.append(hlEl("small","hl-hint",g.line.length===1&&g.res.length===0?tr("Hände det här före eller efter? Dra brickan dit den hör hemma – eller tryck på en lucka."):tr("Var på tidslinjen hör den här hemma?")));
       const t=hlEl("div","hl-tile cur"); t.append(hlEl("small","hl-k",hlKick(g.cur)), hlEl("b","hl-h",hlTitle(g.cur)), hlEl("span","hl-pl",g.cur.p+" · "+hlCity(g.cur.c))); hlDrag(t);
+      const x=g.cur;
+      if(g.curOpen){ const more=hlEl("div","hl-curmore"); const p=hlEl("p",null,(LANG==="en"&&x.xe?x.xe:x.x)||""); more.append(p);
+        const a=hlEl("button","hl-more",tr("Läs mer om platsen")+" ›"); a.type="button";
+        a.addEventListener("pointerdown",e=>e.stopPropagation());
+        a.addEventListener("click",e=>{ e.stopPropagation(); hit("headlines_more",x.t||""); openPlace({name:x.p, lat:x.la, lon:x.lo, title:x.a, tour:x.t, noYears:true}); });
+        more.append(a, hlEl("small","hl-nb",tr("Årtalen är dolda tills du har placerat brickan."))); t.append(more); plBlurYears(more); }
+      else t.append(hlEl("span","hl-tap",tr("Tryck för mer · dra för att placera")));
+      t.setAttribute("role","button"); t.tabIndex=0; t.setAttribute("aria-expanded",g.curOpen?"true":"false");
+      const tog=()=>{ if(t._dragged){ t._dragged=false; return; } g.curOpen=!g.curOpen; hlRender(); };
+      t.addEventListener("click",tog); t.addEventListener("keydown",e=>{ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); tog(); } });
       cur.append(t);
     } else if(g.last && HL.busy){
       cur.classList.add(g.last.ok?"good":"bad");
@@ -5759,7 +5780,7 @@
     "Spela fritt":"Free play","Slut på liv":"Out of lives","Slut på brickor":"Out of tiles","bricka":"tile","brickor":"tiles","Nytt rekord!":"New record!",
     "Ditt rekord: ":"Your record: ","Spela igen":"Play again","Före ":"Before ","Efter ":"After ","Lägg brickan här: ":"Place the tile here: ",
     "Läs mer om platsen":"More about this place","Lägg stadens historia i rätt ordning":"Put the city's history in the right order",
-    "Dagens tidslinje: ":"Today's timeline: ","Spela ett spel!":"Play a game!","Hur väl känner du din stad?":"How well do you know your city?","Lägg historien i rätt ordning":"Put history in the right order","Bricka ":"Tile "});
+    "Dagens tidslinje: ":"Today's timeline: ","Tryck för mer · dra för att placera":"Tap for more · drag to place","Årtalen är dolda tills du har placerat brickan.":"Years are hidden until you have placed the tile.","dolt årtal":"hidden year","Spela ett spel!":"Play a game!","Hur väl känner du din stad?":"How well do you know your city?","Lägg historien i rätt ordning":"Put history in the right order","Bricka ":"Tile "});
   document.querySelectorAll("#hlView [data-tr], #hlEntryWrap [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
   document.querySelectorAll("#hlView [data-tr-aria]").forEach(e=>e.setAttribute("aria-label",tr(e.getAttribute("aria-label"))));
 

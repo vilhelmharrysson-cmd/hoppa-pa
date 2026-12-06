@@ -17,7 +17,7 @@ import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(os.path.dirname(HERE), "public", "data")
 sys.path.insert(0, HERE)
-from walk_build import foot_route, length_m, dist, SPEED_KMH, COLOR, CACHE, images_for
+from walk_build import foot_route, smart_route, length_m, dist, SPEED_KMH, COLOR, CACHE, images_for
 
 RW = os.path.join(HERE, "round_walks")
 
@@ -156,10 +156,9 @@ def main():
             ll = [p for i, p in enumerate(ll) if i == 0 or dist(p, ll[i - 1]) > 15]
             if len(ll) < 2: ll = [a, a]
             rkey = "round|" + "|".join(f"{x:.5f},{y:.5f}" for x, y in ll)
-            route = cache["routes"].get(rkey)
-            if not route and (len(ll) > 2 or ll[0] != ll[-1]):
-                route = foot_route(ll)
-                if route: cache["routes"][rkey] = route
+            route = None
+            if len(ll) > 2 or ll[0] != ll[-1]:
+                route, _ = smart_route(ll, cache, "round")
             if not route: route = [[round(x, 6), round(y, 6)] for x, y in ll]
             m = length_m(route)
             s["m"] = int(round(m / 10) * 10)

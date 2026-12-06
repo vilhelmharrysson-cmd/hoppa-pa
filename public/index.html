@@ -20,7 +20,7 @@ img{max-width:100%}
 <body>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
 /* Hoppa på – två lägen: startsidan (välj linje) och turen (karta + guide). */
 :root{
@@ -1004,6 +1004,45 @@ body[data-view="explore"] #home,body[data-view="explore"] #tourView,body[data-vi
 .exp-play{flex:none;background:#d6336c;color:#fff}
 
 /* ---- Mer om platsen ---- */
+.hl-entry{display:flex;align-items:center;gap:14px;width:100%;box-sizing:border-box;margin:22px 0 4px;padding:14px 16px;border:0;border-radius:16px;background:#ffd400;color:#111;text-align:left;font:inherit;cursor:pointer;box-shadow:0 2px 0 #111}
+.hl-entry[hidden]{display:none}
+.hl-entry-k{flex:none;background:#d71920;color:#fff;font:900 13px/1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;padding:7px 8px;transform:rotate(-4deg)}
+.hl-entry-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.hl-entry-t b{font:900 22px/1 Anton,Impact,"Arial Narrow Bold",sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.hl-entry-t small{font-size:13px;opacity:.8}
+.hl-entry .go-arrow{font-size:24px}
+.hl-view{position:fixed;inset:0;z-index:55;background:#141414;display:grid;grid-template-rows:auto minmax(0,1fr)}
+.hl-view[hidden]{display:none}
+.hl-top{display:flex;align-items:center;gap:10px;padding:calc(8px + env(safe-area-inset-top)) 12px 8px;color:#fff}
+.hl-x{border:0;background:rgba(255,255,255,.12);color:#fff;width:38px;height:38px;border-radius:50%;font-size:16px;cursor:pointer}
+.hl-logo{flex:1;font:900 20px/1 Anton,Impact,"Arial Narrow Bold",sans-serif;text-transform:uppercase;letter-spacing:.03em;color:#ffd400}
+.hl-score{font-weight:700;font-variant-numeric:tabular-nums;font-size:14px}
+.hl-gt{border:1.5px solid rgba(255,255,255,.5);background:transparent;color:#fff;border-radius:999px;padding:7px 12px;font:600 14px/1 system-ui,sans-serif;cursor:pointer}
+.hl-gt[aria-pressed="true"]{background:#ffd400;border-color:#ffd400;color:#111}
+.hl-deck{overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.hl-deck::-webkit-scrollbar{display:none}
+.hl-card{height:100%;scroll-snap-align:start;scroll-snap-stop:always;padding:6px 14px calc(14px + env(safe-area-inset-bottom));box-sizing:border-box;display:flex}
+.hl-paper{flex:1;padding-top:56px!important;display:flex;flex-direction:column;justify-content:center;gap:14px;position:relative;background:#ffd400;color:#111;border-radius:6px;padding:18px 18px 16px;box-shadow:0 8px 30px rgba(0,0,0,.4);overflow:hidden;max-width:560px;margin:0 auto;width:100%}
+.hl-line{position:absolute;left:18px;right:18px;top:18px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-bottom:3px solid #111;padding-bottom:8px;font:700 13px/1.2 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.hl-place{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hl-year{flex:none;font-variant-numeric:tabular-nums}
+.hl-year.pop{animation:hlpop .5s ease-out}
+@keyframes hlpop{0%{transform:scale(1)}40%{transform:scale(1.6);color:#d71920}100%{transform:scale(1)}}
+.hl-k{align-self:flex-start;background:#d71920;color:#fff;font:900 15px/1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;padding:6px 9px}
+.hl-h{margin:0;font:400 clamp(36px,11.5vw,64px)/1.02 Anton,Impact,"Arial Narrow Bold",sans-serif;text-transform:uppercase;letter-spacing:-.005em;overflow-wrap:break-word;hyphens:auto}
+.hl-dek{margin:0;font:600 17px/1.35 Georgia,"Times New Roman",serif}
+.hl-guess{display:none;flex-direction:column;align-items:stretch;gap:8px;padding-top:8px;border-top:2px solid #111}
+.hl-view.guess .hl-card:not(.answered) .hl-guess{display:flex}
+.hl-view.guess .hl-card:not(.answered) .hl-year{visibility:hidden}
+.hl-gv{text-align:center;font:400 44px/1 Anton,Impact,"Arial Narrow Bold",sans-serif;font-variant-numeric:tabular-nums}
+.hl-guess input[type=range]{width:100%;accent-color:#d71920;height:32px}
+.hl-grow{display:flex;gap:6px}
+.hl-n{flex:1;border:2px solid #111;background:transparent;color:#111;border-radius:8px;padding:9px 0;font:700 14px/1 system-ui,sans-serif;cursor:pointer;min-width:0}
+.hl-ok{flex:1.6;border:0;background:#111;color:#ffd400;border-radius:8px;font:800 16px/1 system-ui,sans-serif;text-transform:uppercase;cursor:pointer}
+.hl-res{margin:0;font:800 18px/1.2 system-ui,sans-serif;padding:10px 12px;border-radius:8px;background:#111;color:#fff}
+.hl-res.good{background:#1b7f3b}.hl-res.mid{background:#111}.hl-res.bad{background:#d71920}
+.hl-more{align-self:flex-start;border:0;background:transparent;color:#111;font:700 15px/1 system-ui,sans-serif;padding:8px 0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.hl-empty{color:#fff;text-align:center;padding:40px 20px}
 .pl-view{position:fixed;inset:0;z-index:60;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
 .pl-view[hidden],.pl-lb[hidden]{display:none}
 .pl-top{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:12px;padding:calc(10px + env(safe-area-inset-top)) 16px 10px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -1121,6 +1160,7 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
       </div>
     </div>
   </section>
+  <button type="button" class="hl-entry" id="hlEntry" data-tab="home" hidden><span class="hl-entry-k">Extra!</span><span class="hl-entry-t"><b>Headlines</b><small data-tr>Stadens historia som löpsedlar – svep och gissa året</small></span><span class="go-arrow" aria-hidden="true">›</span></button>
   <section class="sec sugg-sec" aria-labelledby="suggH" id="suggSec" data-tab="home" hidden>
     <div class="sec-head"><h2 id="suggH">Förslag just nu</h2><small class="sugg-wx" id="suggWx"></small></div>
     <div class="near-card"><div class="near-list" id="suggList"></div></div>
@@ -1383,6 +1423,15 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
   </div>
 </div>
 <!-- Mer om platsen: Wikipedia, bilder och historiska foton (hämtas när man öppnar) -->
+<div class="hl-view" id="hlView" hidden role="dialog" aria-modal="true" aria-label="Headlines">
+  <div class="hl-top">
+    <button type="button" class="hl-x" id="hlClose" aria-label="Stäng" data-tr-aria>✕</button>
+    <b class="hl-logo">Headlines</b>
+    <span class="hl-score" id="hlScore" hidden></span>
+    <button type="button" class="hl-gt" id="hlGuessBtn" aria-pressed="false" data-tr>Gissa året</button>
+  </div>
+  <div class="hl-deck" id="hlDeck"></div>
+</div>
 <div class="pl-view" id="plView" hidden role="dialog" aria-modal="true" aria-labelledby="plName">
   <header class="pl-top">
     <button class="iconbtn" type="button" id="plClose" aria-label="Tillbaka" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg></button>
@@ -6520,6 +6569,9 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
     const box=$("plWiki"); box.textContent="";
     const F=w ? plFacts(w,res.cur) : {tiles:[],teasers:[]}, marks=[];
     F.tiles.concat(F.teasers.map(t=>({ref:t.s, tz:t}))).forEach((x,i)=>{ x.id="plm"+i; marks.push({s:x.ref, id:x.id}); });
+    // från Headlines: meningen rubriken bygger på
+    PL.qid=null;
+    if(o.hlq && w){ const qs=String(o.hlq).replace(/\s+/g," ").trim(), ex=marks.find(m=>m.s===qs); if(ex) PL.qid=ex.id; else { marks.push({s:qs, id:"plmq"}); PL.qid="plmq"; } }
     // stycke med markerade meningar (de som fakta och kort pekar på)
     const para=(t,into)=>String(t||"").split(/\n+/).forEach(x=>{ x=x.trim(); if(!x) return; const p=document.createElement("p");
       let rest=x.replace(/\s+/g," ");
@@ -6589,6 +6641,7 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
       const res=await plLoad(o); if(PL.cur!==o) return;
       plRender(o,res);
       $("plStatus").textContent = res.wiki||res.imgs.length ? "" : tr("Hittade ingen mer information om platsen.");
+      if(o.hlq && PL.qid && document.getElementById(PL.qid)) setTimeout(()=>{ if(PL.cur===o) plJump(PL.qid); },350);
     }catch(e){ if(PL.cur===o) $("plStatus").textContent=tr("Kunde inte hämta mer just nu. Kontrollera uppkopplingen."); }
   }
   function plClose(){ $("plView").hidden=true; plLbHide(); PL.cur=null; document.documentElement.classList.remove("pl-open"); }
@@ -6639,6 +6692,104 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
     "Bilder, historia och Wikipedia om ":"Photos, history and Wikipedia about "});
   document.querySelectorAll("#plView [data-tr], #expMore [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
   document.querySelectorAll("#plView [data-tr-aria], #plLb [data-tr-aria]").forEach(e=>e.setAttribute("aria-label",tr(e.getAttribute("aria-label"))));
+  // ===== Headlines: stadens historia som löpsedlar, en i taget – med "Gissa året" =====
+  const HL={data:null, list:[], score:0, streak:0, done:new Map(), guess:false};
+  try{ HL.guess=localStorage.getItem("hp_hl_guess")==="1"; }catch(e){}
+  function hlData(){ if(!HL.data) HL.data=fetch("/headlines.json").then(r=>r.ok?r.json():[]).catch(()=>{ HL.data=null; return []; }); return HL.data; }
+  function hlShuffle(a){ for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+  const HL_MIN=1500, HL_MAX=new Date().getFullYear();
+  function hlYearText(x){ return (x.d && LANG!=="en" ? x.d+" " : "")+x.y; }
+  function hlCard(x,i){
+    const en=LANG==="en" && x.he;
+    const c=document.createElement("article"); c.className="hl-card"; c.dataset.i=i;
+    const pp=document.createElement("div"); pp.className="hl-paper";
+    const top=document.createElement("div"); top.className="hl-line";
+    const pl=document.createElement("span"); pl.className="hl-place"; pl.textContent=x.p+(x.c?" · "+(LANG==="en"&&x.c==="Göteborg"?"Gothenburg":x.c):"");
+    const yr=document.createElement("span"); yr.className="hl-year"; yr.textContent=hlYearText(x);
+    top.append(pl,yr);
+    const k=document.createElement("small"); k.className="hl-k"; k.textContent=(en?x.ke:x.k)||"";
+    const h=document.createElement("h2"); h.className="hl-h"; h.textContent=en?x.he:x.h;
+    const d=document.createElement("p"); d.className="hl-dek"; d.textContent=(en?x.xe:x.x)||"";
+    const g=document.createElement("div"); g.className="hl-guess";
+    const out=document.createElement("output"); out.className="hl-gv"; out.textContent="1900";
+    const rg=document.createElement("input"); rg.type="range"; rg.min=HL_MIN; rg.max=HL_MAX; rg.step=1; rg.value=1900; rg.setAttribute("aria-label",tr("Gissa året"));
+    rg.addEventListener("input",()=>{ out.textContent=rg.value; });
+    const nudge=dv=>{ rg.value=Math.min(HL_MAX,Math.max(HL_MIN,+rg.value+dv)); out.textContent=rg.value; };
+    const row=document.createElement("div"); row.className="hl-grow";
+    const mk=(t,dv)=>{ const b=document.createElement("button"); b.type="button"; b.className="hl-n"; b.textContent=t; b.addEventListener("click",()=>nudge(dv)); return b; };
+    const ok=document.createElement("button"); ok.type="button"; ok.className="hl-ok"; ok.textContent=tr("Gissa");
+    ok.addEventListener("click",()=>hlAnswer(c,x,+rg.value));
+    row.append(mk("−10",-10),mk("−1",-1),ok,mk("+1",1),mk("+10",10));
+    g.append(out,rg,row);
+    const res=document.createElement("p"); res.className="hl-res"; res.hidden=true;
+    const more=document.createElement("button"); more.type="button"; more.className="hl-more"; more.textContent=tr("Läs mer om platsen")+" ›";
+    more.addEventListener("click",()=>{ hit("headlines_more",x.t||""); openPlace({name:x.p, lat:x.la, lon:x.lo, title:x.a, tour:x.t, hlq:x.q}); });
+    pp.append(top,k,h,d,g,res,more); c.append(pp);
+    if(HL.done.has(i)) hlShow(c,x,HL.done.get(i));
+    return c;
+  }
+  function hlShow(c,x,r){
+    c.classList.add("answered");
+    const res=c.querySelector(".hl-res"); res.hidden=false;
+    res.textContent = r.diff===0 ? tr("Mitt i prick!")+" +"+r.pts : (tr("Du gissade ")+r.g+" – "+r.diff+(LANG==="en"&&r.diff===1?" year off":tr(" år fel"))+(r.pts?" · +"+r.pts:""));
+    res.className="hl-res "+(r.diff<=5?"good":r.diff<=25?"mid":"bad");
+  }
+  function hlAnswer(c,x,g){
+    const i=+c.dataset.i; if(HL.done.has(i)) return;
+    const diff=Math.abs(g-x.y), pts=Math.max(0,Math.round(100-diff*4));
+    HL.score+=pts; HL.streak = diff<=10 ? HL.streak+1 : 0;
+    const r={g,diff,pts}; HL.done.set(i,r); hlShow(c,x,r); hlScore();
+    c.querySelector(".hl-year").classList.remove("pop"); void c.offsetWidth; c.querySelector(".hl-year").classList.add("pop");
+    if(navigator.vibrate) try{ navigator.vibrate(diff<=5?[30,40,30]:20); }catch(e){}
+  }
+  function hlScore(){
+    const s=$("hlScore"); s.hidden=!HL.guess;
+    s.textContent=HL.score+" "+tr("p")+(HL.streak>=2?" · 🔥"+HL.streak:"");
+  }
+  function hlMode(on){
+    HL.guess=on; try{ localStorage.setItem("hp_hl_guess",on?"1":"0"); }catch(e){}
+    $("hlView").classList.toggle("guess",on); $("hlGuessBtn").setAttribute("aria-pressed",on?"true":"false"); hlScore();
+  }
+  async function openHeadlines(){
+    const v=$("hlView");
+    if(v.hidden){ v.hidden=false; document.documentElement.classList.add("pl-open"); try{ history.pushState({hl:1},""); }catch(e){} }
+    hit("headlines","");
+    hlMode(HL.guess);
+    const deck=$("hlDeck");
+    const all=await hlData();
+    const city=pick.city;
+    if(HL.city!==city || !HL.list.length){
+      HL.city=city; HL.done=new Map(); HL.score=0; HL.streak=0; hlScore();
+      HL.list=hlShuffle(all.filter(x=>x.c===city));
+      // nära dig först: de tolv närmaste händelserna blandas in bland de första korten
+      const p=SUGG.pos;
+      if(p && HL.list.length){ const near=HL.list.map(x=>({x,d:distM(p,{lat:x.la,lon:x.lo},p.lat)})).filter(o=>o.d<1500).sort((a,b)=>a.d-b.d).slice(0,12).map(o=>o.x);
+        if(near.length){ const rest=HL.list.filter(x=>!near.includes(x)); HL.list=[...hlShuffle(near),...rest]; } }
+      deck.textContent=""; deck.scrollTop=0;
+      HL.list.forEach((x,i)=>deck.appendChild(hlCard(x,i)));
+      if(!HL.list.length){ const e=document.createElement("p"); e.className="hl-empty"; e.textContent=tr("Inga rubriker för den här staden än."); deck.appendChild(e); }
+    }
+  }
+  function hlClose(){ $("hlView").hidden=true; if($("plView").hidden) document.documentElement.classList.remove("pl-open"); }
+  function hlBack(){ if(history.state && history.state.hl) history.back(); else hlClose(); }
+  window.addEventListener("popstate",()=>{ if(!$("hlView").hidden && $("plView").hidden && !(history.state && history.state.hl)) hlClose(); });
+  $("hlClose").addEventListener("click",hlBack);
+  $("hlGuessBtn").addEventListener("click",()=>hlMode(!HL.guess));
+  $("hlEntry").addEventListener("click",openHeadlines);
+  document.addEventListener("keydown",e=>{
+    if($("hlView").hidden || !$("plView").hidden) return;
+    const deck=$("hlDeck");
+    if(e.key==="Escape"){ e.preventDefault(); hlBack(); }
+    else if((e.key==="ArrowDown"||e.key==="PageDown"||e.key==="j") && e.target.type!=="range"){ e.preventDefault(); deck.scrollBy({top:deck.clientHeight,behavior:"smooth"}); }
+    else if((e.key==="ArrowUp"||e.key==="PageUp"||e.key==="k") && e.target.type!=="range"){ e.preventDefault(); deck.scrollBy({top:-deck.clientHeight,behavior:"smooth"}); }
+  });
+  hlData().then(d=>{ $("hlEntry").hidden=!d.length; });
+  Object.assign(EN_UI,{"Stadens historia som löpsedlar – svep och gissa året":"The city's history as front pages – swipe and guess the year",
+    "Gissa året":"Guess the year","Gissa":"Guess","Läs mer om platsen":"More about this place","Mitt i prick!":"Spot on!","Du gissade ":"You guessed ",
+    " år fel":" years off","p":"pts","Inga rubriker för den här staden än.":"No headlines for this city yet."});
+  document.querySelectorAll("#hlView [data-tr], #hlEntry [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
+  document.querySelectorAll("#hlView [data-tr-aria]").forEach(e=>e.setAttribute("aria-label",tr(e.getAttribute("aria-label"))));
+
   // ===== Minispelare: en pågående tur/promenad går att återuppta, pausa eller avsluta från startsidan =====
   const MINI={keep:false};
   function miniFinished(){ if(!T || !guided.length) return true; const last=guided[guided.length-1]; return S.s>=T.stops[T.stops.length-1].s-10 && S.played.has(last) && !S.narr; }

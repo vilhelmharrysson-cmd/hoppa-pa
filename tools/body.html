@@ -313,6 +313,7 @@
       <button type="button" role="tab" class="hl-tab" id="hlTabFree" data-tr>Fritt spel</button>
     </div>
     <div class="hl-cur" id="hlCur" aria-live="polite"></div>
+    <section class="hl-board" id="hlBoard" hidden aria-label="Topplista"></section>
     <ol class="hl-line" id="hlLine"></ol>
   </div>
 </div>
@@ -5615,10 +5616,18 @@
     const g=HL.g={mode, city:HL.city, pool:HL.pool, line:[], used:new Set(), res:[], lives:3, cur:null, over:false, open:-1};
     if(mode==="day"){
       g.day=hlToday(); g.set=hlDaySet(g.pool,g.city,g.day);
-      const saved=hlLS("hp_hl_day");
-      if(saved && saved.day===g.day && saved.city===g.city && saved.res && saved.res.length>=g.set.length-1){
-        g.line=g.set.slice().sort((a,b)=>a.y-b.y); g.line.forEach(x=>x.st="done"); g.res=saved.res; g.set.slice(1).forEach((x,i)=>x.miss=!saved.res[i]); g.set[0].miss=false; g.over=true; g.set.forEach(x=>g.used.add(x.i)); hlRender(); return; }
-      g.set.forEach(x=>x.miss=false); g.line=[g.set[0]]; g.used.add(g.set[0].i); g.queue=g.set.slice(1);
+      const saved=hlLS(hlDayKey(g.city)), ok=saved && saved.day===g.day && Array.isArray(saved.res);
+      g.set.forEach(x=>x.miss=false); g.set.forEach((x,i)=>x.st=i?"done":"anchor");
+      if(ok && saved.res.length>=g.set.length-1){
+        g.line=g.set.slice().sort((a,b)=>a.y-b.y); g.res=saved.res; g.secs=saved.secs||0; g.sent=!!saved.sent;
+        g.set.slice(1).forEach((x,i)=>x.miss=!saved.res[i]); g.over=true; g.set.forEach(x=>g.used.add(x.i)); hlRender(); hlBoardLoad(); return; }
+      // påbörjad men inte klar: fortsätt där man var (dagens brickor går inte att spela om)
+      const k=ok ? saved.res.length : 0;
+      g.res=ok ? saved.res.slice() : []; g.t0=ok && saved.t0 ? saved.t0 : Date.now();
+      g.set.slice(1,k+1).forEach((x,i)=>x.miss=!g.res[i]);
+      g.line=g.set.slice(0,k+1).sort((a,b)=>a.y-b.y); g.line.forEach(x=>g.used.add(x.i)); g.queue=g.set.slice(k+1);
+      hlLS(hlDayKey(g.city),{day:g.day, res:g.res, t0:g.t0});
+      hlNext(); return;
     } else {
       g.pool.forEach(x=>x.miss=false); const a=g.pool[Math.floor(Math.random()*g.pool.length)]; if(a){ g.line=[a]; g.used.add(a.i); }
     }
@@ -5637,6 +5646,7 @@
     const g=HL.g, x=g.cur; if(!x || HL.busy) return;
     const lo=g.line[pos-1], hi=g.line[pos], ok=(!lo||lo.y<=x.y)&&(!hi||x.y<=hi.y);
     g.res.push(ok); x.miss=!ok; if(!ok && g.mode==="free") g.lives--;
+    if(g.mode==="day") hlLS(hlDayKey(g.city),{day:g.day, res:g.res, t0:g.t0});
     let at=pos; if(!ok){ at=g.line.findIndex(l=>l.y>x.y); if(at<0) at=g.line.length; }
     x.st=ok?"good":"bad"; g.line.splice(at,0,x); g.cur=null; g.last={x,ok};
     if(navigator.vibrate) try{ navigator.vibrate(ok?25:[60,60,60]); }catch(e){}
@@ -5677,12 +5687,54 @@
   }
   function hlFinish(){
     const g=HL.g; hit("headlines_done",g.mode);
-    if(g.mode==="day") hlLS("hp_hl_day",{day:g.day, city:g.city, res:g.res});
+    if(g.mode==="day"){ g.secs=Math.max(1,Math.round((Date.now()-(g.t0||Date.now()))/1000)); g.sent=false; hlLS(hlDayKey(g.city),{day:g.day, res:g.res, t0:g.t0, secs:g.secs, sent:false}); hlBoardLoad(); }
     else { const k="hp_hl_best_"+g.city, best=hlLS(k)||0, n=g.line.length-1; g.best=Math.max(best,n); g.record=n>best && n>0; if(n>best) hlLS(k,n); }
+  }
+  function hlDayKey(city){ return "hp_hl_day_"+city; }
+  function hlFmt(sec){ sec=Math.round(sec||0); return Math.floor(sec/60)+":"+String(sec%60).padStart(2,"0"); }
+  function hlMyName(){ return hlLS("hp_hl_name")||""; }
+  // topplistan: skicka in resultatet (en gång, sedan bara namnbyten) och hämta dagens lista
+  async function hlBoardLoad(nameErr){
+    const g=HL.g; if(!g || g.mode!=="day" || !g.over) return;
+    const q="day="+g.day+"&city="+encodeURIComponent(g.city)+"&dev="+devId;
+    try{
+      let r;
+      if(!g.sent || nameErr===false) r=await fetch("/api/hl",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({day:g.day,city:g.city,dev:devId,name:hlMyName(),res:g.res,secs:g.secs||1})});
+      else r=await fetch("/api/hl?"+q);
+      const d=await r.json().catch(()=>null);
+      if(!r.ok){ g.boardErr = r.status===400 && d && d.error==="välj ett annat namn" ? tr("Det namnet går inte att använda. Välj ett annat.") : tr("Topplistan går inte att nå just nu."); if(r.status===400 && nameErr===false){ g.nameErr=g.boardErr; g.boardErr=""; g.editName=true; hlLS("hp_hl_name",g.prevName||""); } }
+      else { g.board=d; g.boardErr=""; g.nameErr=""; if(!g.sent){ g.sent=true; const s=hlLS(hlDayKey(g.city))||{}; s.sent=true; hlLS(hlDayKey(g.city),s); } }
+    }catch(e){ g.boardErr=tr("Topplistan går inte att nå just nu."); }
+    if(HL.g===g) hlBoardRender();
+  }
+  function hlBoardRender(){
+    const g=HL.g, box=$("hlBoard"); box.textContent="";
+    box.hidden=!(g && g.mode==="day" && g.over); if(box.hidden) return;
+    const head=hlEl("div","hl-bhead"); head.append(hlEl("b",null,tr("Topplista i dag")), hlEl("small",null,hlCity(g.city)+(g.board?" · "+g.board.n+" "+tr("spelare"):"")));
+    box.append(head);
+    if(!g.board){ box.append(hlEl("p","hl-bmsg",g.boardErr||tr("Hämtar topplistan…"))); return; }
+    const ol=hlEl("ol","hl-blist"), row=(rank,r,me)=>{ const li=hlEl("li",me?"me":null);
+      li.append(hlEl("span","hl-brank",String(rank)), hlEl("span","hl-bname",(r.name||tr("Anonym"))+(me?" ("+tr("du")+")":"")), hlEl("span","hl-bscore",r.score+"/10"), hlEl("span","hl-btime",hlFmt(r.secs))); return li; };
+    const top=g.board.top.slice(0,10); top.forEach((r,i)=>ol.append(row(i+1,r,r.me)));
+    const me=g.board.me;
+    if(me && !top.some(r=>r.me)){ ol.append(hlEl("li","hl-bgap","…")); ol.append(row(me.rank,me,true)); }
+    box.append(ol);
+    if(g.boardErr) box.append(hlEl("p","hl-bmsg",g.boardErr));
+    // namn på topplistan
+    const named=!!hlMyName();
+    if(!named || g.editName){
+      const f=hlEl("form","hl-bname-f"); const inp=document.createElement("input"); inp.maxLength=16; inp.placeholder=tr("Ditt namn"); inp.value=hlMyName(); inp.autocomplete="nickname"; inp.setAttribute("aria-label",tr("Ditt namn på topplistan"));
+      const btn=hlEl("button","hl-bsave",tr("Spara")); btn.type="submit";
+      f.append(hlEl("label",null,named?tr("Byt namn på topplistan"):tr("Vill du synas med namn? Annars står du som Anonym.")), inp, btn);
+      if(g.nameErr) f.append(hlEl("small","hl-berr",g.nameErr));
+      f.addEventListener("submit",e=>{ e.preventDefault(); const v=inp.value.trim(); g.prevName=hlMyName(); hlLS("hp_hl_name",v); g.editName=false; btn.disabled=true; hlBoardLoad(false); });
+      box.append(f);
+    } else { const ch=hlEl("button","hl-bedit",tr("Byt namn")); ch.type="button"; ch.addEventListener("click",()=>{ g.editName=true; hlBoardRender(); }); box.append(ch); }
+    box.append(hlEl("small","hl-bnote",tr("Flest rätt vinner, vid lika gäller snabbast tid. Ett försök per dag.")));
   }
   function hlShare(){
     const g=HL.g, ok=g.res.filter(Boolean).length;
-    const txt="Headlines – "+tr("Dagens tidslinje")+" "+hlCity(g.city)+" "+g.day.slice(8).replace(/^0/,"")+"/"+g.day.slice(5,7).replace(/^0/,"")+"\n"+g.res.map(b=>b?"🟩":"🟥").join("")+"\n"+ok+"/"+g.res.length+"\n"+location.origin+"/#headlines";
+    const txt="Headlines – "+tr("Dagens tidslinje")+" "+hlCity(g.city)+" "+g.day.slice(8).replace(/^0/,"")+"/"+g.day.slice(5,7).replace(/^0/,"")+"\n"+g.res.map(b=>b?"🟩":"🟥").join("")+"\n"+ok+"/"+g.res.length+(g.board&&g.board.me?" · "+tr("plats ")+g.board.me.rank+" "+tr("av ")+g.board.n:"")+"\n"+location.origin+"/#headlines";
     hit("share","headlines");
     if(navigator.share) navigator.share({text:txt}).catch(()=>{});
     else if(navigator.clipboard) navigator.clipboard.writeText(txt).then(()=>{ const b=$("hlShareBtn"); if(b){ b.textContent=tr("Kopierad"); setTimeout(()=>b.textContent=tr("Dela resultatet"),1800); } }).catch(()=>{});
@@ -5730,6 +5782,7 @@
         row.append(again); cur.append(row);
       }
     }
+    hlBoardRender();
     // tidslinjen, nyast överst och äldst underst, med luckor att trycka i
     const ol=$("hlLine"); ol.textContent="";
     const gap=pos=>{ const li=hlEl("li","hl-gapli"), b=hlEl("button","hl-gap"); b.type="button";
@@ -5769,7 +5822,7 @@
   $("hlTabFree").addEventListener("click",()=>{ if(!HL.busy && HL.g && HL.g.mode!=="free") hlStart("free"); });
   $("hlEntry").addEventListener("click",()=>openHeadlines());
   document.addEventListener("keydown",e=>{ if(!$("hlView").hidden && $("plView").hidden && e.key==="Escape"){ e.preventDefault(); hlBack(); } });
-  function hlEntryMeta(){ const s=hlLS("hp_hl_day"); $("hlEntryMeta").textContent = s && s.day===hlToday() && s.city===pick.city && s.res ? tr("Dagens tidslinje: ")+s.res.filter(Boolean).length+"/"+s.res.length+" "+tr("rätt") : tr("Dagens tidslinje")+" · "+HL_DAY_N+" "+tr("brickor"); }
+  function hlEntryMeta(){ const s=hlLS(hlDayKey(pick.city)); $("hlEntryMeta").textContent = s && s.day===hlToday() && s.res && s.res.length>=HL_DAY_N ? tr("Dagens tidslinje: ")+s.res.filter(Boolean).length+"/"+s.res.length+" "+tr("rätt") : tr("Dagens tidslinje")+" · "+HL_DAY_N+" "+tr("brickor"); }
   hlData().then(d=>{ $("hlEntryWrap").hidden=!d.length; hlEntryMeta(); });
   // delad länk: /#headlines öppnar dagens tidslinje
   if(location.hash==="#headlines"){ try{ history.replaceState(null,"",location.pathname+location.search); }catch(e){} setTimeout(()=>openHeadlines("day"),400); }
@@ -5780,7 +5833,7 @@
     "Spela fritt":"Free play","Slut på liv":"Out of lives","Slut på brickor":"Out of tiles","bricka":"tile","brickor":"tiles","Nytt rekord!":"New record!",
     "Ditt rekord: ":"Your record: ","Spela igen":"Play again","Före ":"Before ","Efter ":"After ","Lägg brickan här: ":"Place the tile here: ",
     "Läs mer om platsen":"More about this place","Lägg stadens historia i rätt ordning":"Put the city's history in the right order",
-    "Dagens tidslinje: ":"Today's timeline: ","Tryck för mer · dra för att placera":"Tap for more · drag to place","Årtalen är dolda tills du har placerat brickan.":"Years are hidden until you have placed the tile.","dolt årtal":"hidden year","Spela ett spel!":"Play a game!","Hur väl känner du din stad?":"How well do you know your city?","Lägg historien i rätt ordning":"Put history in the right order","Bricka ":"Tile "});
+    "Dagens tidslinje: ":"Today's timeline: ","Topplista i dag":"Today's leaderboard","spelare":"players","Hämtar topplistan…":"Loading the leaderboard…","Topplistan går inte att nå just nu.":"The leaderboard can't be reached right now.","Anonym":"Anonymous","du":"you","Ditt namn":"Your name","Ditt namn på topplistan":"Your name on the leaderboard","Spara":"Save","Byt namn på topplistan":"Change your name on the leaderboard","Vill du synas med namn? Annars står du som Anonym.":"Want to show your name? Otherwise you're listed as Anonymous.","Byt namn":"Change name","Flest rätt vinner, vid lika gäller snabbast tid. Ett försök per dag.":"Most correct wins; ties go to the fastest time. One try per day.","plats ":"rank ","av ":"of ","Det namnet går inte att använda. Välj ett annat.":"That name can't be used. Please choose another.","Tryck för mer · dra för att placera":"Tap for more · drag to place","Årtalen är dolda tills du har placerat brickan.":"Years are hidden until you have placed the tile.","dolt årtal":"hidden year","Spela ett spel!":"Play a game!","Hur väl känner du din stad?":"How well do you know your city?","Lägg historien i rätt ordning":"Put history in the right order","Bricka ":"Tile "});
   document.querySelectorAll("#hlView [data-tr], #hlEntryWrap [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
   document.querySelectorAll("#hlView [data-tr-aria]").forEach(e=>e.setAttribute("aria-label",tr(e.getAttribute("aria-label"))));
 

@@ -6833,14 +6833,15 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
         row.append(again); cur.append(row);
       }
     }
-    // tidslinjen, äldst överst, med luckor att trycka i
+    // tidslinjen, nyast överst och äldst underst, med luckor att trycka i
     const ol=$("hlLine"); ol.textContent="";
     const gap=pos=>{ const li=hlEl("li","hl-gapli"), b=hlEl("button","hl-gap"); b.type="button";
       const lo=g.line[pos-1], hi=g.line[pos];
-      b.textContent = !lo ? tr("Före ")+hi.y : !hi ? tr("Efter ")+lo.y : lo.y+" – "+hi.y;
+      b.textContent = !lo ? tr("Före ")+hi.y : !hi ? tr("Efter ")+lo.y : hi.y+" – "+lo.y;
       b.setAttribute("aria-label",tr("Lägg brickan här: ")+b.textContent); b.addEventListener("click",()=>hlPlace(pos)); li.append(b); ol.append(li); };
-    g.line.forEach((x,i)=>{
-      if(g.cur && !HL.busy) gap(i);
+    if(g.cur && !HL.busy) gap(g.line.length);
+    g.line.slice().reverse().forEach((x,r)=>{
+      const i=g.line.length-1-r;
       const li=hlEl("li"), t=hlEl("button","hl-tile "+(x.st||"done")+(x.st==="anchor"?"":x.miss?" miss":" hit")); t.type="button"; t.dataset.i=x.i;
       const yr=hlEl("span","hl-yr"); yr.append(hlEl("b",null,String(x.y))); if(x.d && LANG!=="en") yr.append(hlEl("small",null,x.d));
       const tx=hlEl("span","hl-tx"); tx.append(hlEl("small","hl-k",hlKick(x)), hlEl("b","hl-h",hlTitle(x)), hlEl("span","hl-pl",x.p));
@@ -6852,8 +6853,8 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
       t.addEventListener("click",()=>{ if(g.cur && !HL.busy) return; g.open = g.open===x.i ? -1 : x.i; hlRender(); });
       t.setAttribute("aria-expanded",g.open===x.i?"true":"false");
       ol.append(li);
+      if(g.cur && !HL.busy) gap(i);
     });
-    if(g.cur && !HL.busy) gap(g.line.length);
   }
   async function openHeadlines(mode){
     const v=$("hlView");

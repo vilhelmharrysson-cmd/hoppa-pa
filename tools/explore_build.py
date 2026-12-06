@@ -9,6 +9,10 @@ Turernas texter är skrivna för en bestämd väg ("Strax kör vi upp på Väste
 version, som läggs i turens hållplats som "free"/"free_en" när den skiljer sig från berättelsen; google_audio.py och
 piper_audio.py spelar in den ("free_audio"/"free_audio_en"). Blir för lite kvar tas platsen inte med i fritt läge.
 
+Fristående platser som inte berättas på någon tur (tools/explore_places.json) läggs i en egen turfil per stad,
+public/data/tours/explore-<stad>.json (finns inte i index.json, så den syns inte bland linjerna). Där spelar
+google_audio.py och piper_audio.py in dem som vanliga berättelser, och Utforska hämtar texten därifrån.
+
 Bussens och spårvagnens texter handlar ofta om något bredvid hållplatsen ("Kyrkan med de två tornen här bredvid är
 Högalidskyrkan"). I fritt läge ska platsen heta det texten handlar om och ligga där: nämns inte hållplatsen i texten,
 väljs det ställe som nämns först bland hållplatsens tips, tools/tip_places.json och svenska Wikipedia-artiklar med
@@ -23,7 +27,29 @@ SLUG = {"Göteborg": "goteborg", "Stockholm": "stockholm"}
 GEO_CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "explore_geo.json")
 GAZ = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "tip_places.json"), encoding="utf8"))
 UA = {"User-Agent": "hoppa-pa-utforska/1.0 (open source travel guide prototype)"}
-RANK = {"walk": 0, "round": 1, "tram": 2, "boat": 2, "train": 3, "bus": 4}
+RANK = {"walk": 0, "round": 1, "tram": 2, "boat": 2, "train": 3, "bus": 4, "place": 6}
+PLACES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "explore_places.json")
+
+def own_places(items):
+    """tools/explore_places.json → en turfil per stad med en "hållplats" per plats (sist i rangordningen)."""
+    src = json.load(open(PLACES, encoding="utf8")) if os.path.exists(PLACES) else {}
+    for city, slug in SLUG.items():
+        tid = "explore-" + slug
+        fp = os.path.join(DATA, "tours", tid + ".json")
+        stops = []
+        for pl in src.get(city, []):
+            st = {"name": pl["name"], "lat": round(pl["lat"], 6), "lon": round(pl["lon"], 6), "story": pl["story"],
+                  "dur": round(len(pl["story"]) / 14, 1)}
+            if pl.get("story_en"): st["story_en"] = pl["story_en"]
+            if pl.get("images"): st["images"] = pl["images"]
+            stops.append(st)
+        if not stops:
+            if os.path.exists(fp): os.remove(fp)
+            continue
+        t = {"id": tid, "group": tid, "city": city, "mode": "place", "guide": None, "route": [], "stops": stops, "looks": []}
+        json.dump(t, open(fp, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
+        for i, st in enumerate(stops):
+            items.append((city, RANK["place"], tid, i, "place", {k: st.get(k) for k in ("name", "lat", "lon", "tips", "images")}, st["story"]))
 
 def norm(n):
     return re.sub(r"[^a-zåäöé0-9]+", " ", re.sub(r"\(.*?\)", "", (n or "").lower())).strip()
@@ -137,12 +163,13 @@ def main():
             items.append((city, rank, e["id"], i, e.get("mode"), st, fs))
         if changed:
             json.dump(t, open(fp, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
+    own_places(items)
     # vad handlar texten om? först utan Wikipedia, sedan slås de rutor upp som behövs, och sist resten
     for it in items:
-        if it[4] != "walk": subject(it[5], it[0], it[6], cache, wiki=False)
+        if it[4] not in ("walk", "place"): subject(it[5], it[0], it[6], cache, wiki=False)
     wiki_prefetch(WANT)
     for city, rank, tid, i, mode, s, fs in items:
-        if mode == "walk":
+        if mode in ("walk", "place"):
             name, la, lo = s["name"], round(s["lat"], 5), round(s["lon"], 5)
         else:
             sub = subject(s, city, fs, cache)

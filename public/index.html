@@ -6298,6 +6298,7 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
   }
   function expAutoBtn(){ const b=$("expAuto"); b.setAttribute("aria-pressed",EXP.auto?"true":"false"); b.textContent=tr(EXP.auto?"Berättar automatiskt":"Bara när jag trycker"); b.classList.toggle("on",EXP.auto); }
   function expOpen(){
+    EXP.pick=null;
     $("expSub").textContent=tr("Berättelser om det som finns runt dig");
     expAutoBtn();
     if(!EXP.pos) $("expStatus").textContent=tr("Söker din position…");
@@ -6369,6 +6370,7 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
     expShow(p,true); expSyncBtns(); expRenderList(true);
   }
   ["play","pause","ended"].forEach(ev=>EXP.audio.addEventListener(ev,()=>{ expSyncBtns(); if(ev==="ended") setTimeout(expRender,400); }));
+  function expPick(p){ EXP.pick={pos:EXP.pos}; expShow(p,true); }
   async function expShow(p,force){
     const k=expKey(p); if(!force && EXP.nowKey===k) return; EXP.nowKey=k;
     const box=$("expNow"); box._p=p; box.hidden=false;
@@ -6409,10 +6411,10 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
         const t=document.createElement("button"); t.type="button"; t.className="exp-t";
         const b=document.createElement("b"); b.textContent=p[0];
         const sm=document.createElement("small"); sm.className="exp-d";
-        t.append(b,sm); t.addEventListener("click",()=>{ expShow(p,true); window.scrollTo({top:0,behavior:"smooth"}); });
+        t.append(b,sm); t.addEventListener("click",()=>{ expPick(p); window.scrollTo({top:0,behavior:"smooth"}); });
         const ar=document.createElement("span"); ar.className="exp-arrow"; ar._p=p; ar.innerHTML='<svg class="ic" aria-hidden="true"><use href="#i-nav"/></svg>';
         const pl=document.createElement("button"); pl.type="button"; pl.className="iconbtn exp-play"; pl.dataset.k=k; pl.setAttribute("aria-label",tr("Lyssna")+": "+p[0]);
-        pl.innerHTML='<svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>'; pl.addEventListener("click",()=>expPlay(p));
+        pl.innerHTML='<svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>'; pl.addEventListener("click",()=>{ EXP.pick={pos:EXP.pos}; expPlay(p); });
         row.append(th,t,ar,pl); row._x=x; box.appendChild(row);
       });
     }
@@ -6433,8 +6435,15 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
     // nära (inom ca 60 m) och inte hörd → berätta direkt; annars visa närmaste
     const here=near.find(x=>x.d<=Math.max(45,Math.min(EXP.acc||0,70)) && !EXP.heard.has(expKey(x.p)));
     const busy=EXP.playing && !EXP.audio.paused;
-    if(here && EXP.auto && !busy){ expPlay(here.p); try{ navigator.vibrate && navigator.vibrate(120); }catch(e){} }
-    else if(!busy) expShow(here ? here.p : near[0].p);
+    // en plats man själv valt (i listan eller på kartan) står kvar tills man gått ca 100 m därifrån
+    if(EXP.pick && !(EXP.pick.pos && distM(EXP.pick.pos,EXP.pos,EXP.pos.lat)<100)) EXP.pick=null;
+    if(EXP.pick){}
+    else if(here && EXP.auto && !busy){ expPlay(here.p); try{ navigator.vibrate && navigator.vibrate(120); }catch(e){} }
+    else if(!busy){
+      // redan hörd närmast? visa hellre nästa ohörda om den inte ligger mycket längre bort
+      const fresh=near.find(x=>!EXP.heard.has(expKey(x.p)) && x.d<=near[0].d+150);
+      expShow(here ? here.p : (fresh||near[0]).p);
+    }
     expUpdateNow(); expRenderList(); expMapSync();
   }
   // kartläge: alla platser som prickar, din position och den valda platsen; tryck på en prick för att visa den
@@ -6487,7 +6496,7 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
       const pickAt=e=>{ const f=M.queryRenderedFeatures([[e.point.x-14,e.point.y-14],[e.point.x+14,e.point.y+14]],{layers:["exp-dots"]});
         if(!f.length) return; const ctr=e.point; f.sort((a,b)=>{ const pa=M.project(a.geometry.coordinates), pb=M.project(b.geometry.coordinates); return Math.hypot(pa.x-ctr.x,pa.y-ctr.y)-Math.hypot(pb.x-ctr.x,pb.y-ctr.y); });
         const p=EXP.pts[f[0].properties.i]; if(!p) return;
-        expShow(p,true); expMapSync(); setTimeout(()=>$("expNow").scrollIntoView({behavior:"smooth",block:"nearest"}),60); };
+        expPick(p); expMapSync(); setTimeout(()=>$("expNow").scrollIntoView({behavior:"smooth",block:"nearest"}),60); };
       M.on("click",pickAt);
       M.on("mouseenter","exp-dots",()=>{ M.getCanvas().style.cursor="pointer"; }); M.on("mouseleave","exp-dots",()=>{ M.getCanvas().style.cursor=""; });
     }).catch(()=>{ $("expMapMsg").textContent=tr("Kartan kunde inte laddas. Kontrollera uppkopplingen."); });

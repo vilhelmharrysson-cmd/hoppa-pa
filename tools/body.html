@@ -309,6 +309,8 @@
     </article>
     <h3 class="exp-lh" id="expLH" hidden data-tr>I närheten</h3>
     <div class="exp-list" id="expList"></div>
+    <div class="exp-off"><button class="btn" type="button" id="expOffBtn"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg><span data-tr>Spara området offline</span></button>
+      <p class="exp-off-note" id="expOffNote" data-tr>Berättelser, ljud och bilder inom 1,5 km härifrån, så att guiden fungerar utan täckning. Kartbilden behöver nät.</p></div>
   </div>
 </div>
 <!-- Mer om platsen: Wikipedia, bilder och historiska foton (hämtas när man öppnar) -->
@@ -5268,6 +5270,42 @@
   $("expUp").addEventListener("click",()=>{ const p=$("expNow")._p; if(p) expVote(expVotes[expKey(p)]===1?0:1); });
   $("expDown").addEventListener("click",()=>{ const p=$("expNow")._p; if(p) expVote(expVotes[expKey(p)]===-1?0:-1); });
   $("expWhy").addEventListener("click",e=>{ const c=e.target.closest(".chip"); if(c) expVote(-1,c.dataset.why); });
+  // ---- spara området offline: platserna inom 1,5 km, deras turdata, ljud (båda språken) och bilder ----
+  const EXP_OFF_R=1500;
+  function expOffAreas(){ try{ return JSON.parse(localStorage.getItem("hp_offline_areas")||"[]"); }catch(e){ return []; } }
+  function expOffSync(){
+    const b=$("expOffBtn"); if(!("caches" in window)){ $("expOffBtn").parentNode.hidden=true; return; }
+    if(b.disabled) return;
+    const a=EXP.pos && expOffAreas().find(x=>x.city===EXP.city && distM(EXP.pos,x,EXP.pos.lat)<=EXP_OFF_R*0.6);
+    label(b,a?"check":"download",a?tr("Området är sparat offline"):tr("Spara området offline"));
+  }
+  $("expOffBtn").addEventListener("click",async()=>{
+    const b=$("expOffBtn"); if(!EXP.pos || !EXP.pts || b.disabled) return;
+    const here={lat:EXP.pos.lat,lon:EXP.pos.lon}, k=Math.cos(here.lat*Math.PI/180);
+    const pts=EXP.pts.filter(p=>(p[7]?expAreaDist(p[7],here,k):distM(here,{lat:p[1],lon:p[2]},here.lat))<=EXP_OFF_R);
+    const urls=new Set(["./","index.html","data/index.json","/data/explore-"+expSlug(EXP.city)+".json"]), ext=new Set();
+    b.disabled=true; b.textContent=tr("Förbereder…");
+    let n=0, fail=0;
+    try{
+      const tids=[...new Set(pts.map(p=>p[3]))];
+      tids.forEach(id=>urls.add("data/tours/"+encodeURIComponent(id)+".json"));
+      for(const id of tids){ let t; try{ t=await fetchTour(id); }catch(e){ fail++; continue; }
+        pts.filter(p=>p[3]===id).forEach(p=>{ const st=t.stops[p[4]]; if(!st) return;
+          [st.free_audio,st.free_audio_en,st.audio,st.audio_en,st.deep_audio,st.deep_audio_en].forEach(a=>a&&urls.add(a)); }); }
+      pts.forEach(p=>{ if(p[6]) ext.add(p[6]); });
+      const all=[...urls].map(u=>[u,false]).concat([...ext].map(u=>[u,true])), q=[...all], c=await caches.open(OFF);
+      const worker=async()=>{ while(q.length){ const [u,x]=q.shift();
+        try{ if(!(await c.match(u))){ const r = x ? await fetch(u,{mode:"cors"}).catch(()=>fetch(u,{mode:"no-cors"})) : await fetch(u);
+            if(r.ok || r.type==="opaque") await c.put(u,r); else fail++; } }catch(e){ fail++; }
+        n++; b.textContent=tr("Sparar… ")+Math.round(n/all.length*100)+" %"; } };
+      await Promise.all([worker(),worker(),worker(),worker()]);
+      const l=expOffAreas().filter(x=>!(x.city===EXP.city && distM(here,x,here.lat)<300)); l.push({city:EXP.city,lat:here.lat,lon:here.lon,n:pts.length,at:Date.now()});
+      try{ localStorage.setItem("hp_offline_areas",JSON.stringify(l.slice(-12))); }catch(e){}
+      try{ navigator.storage && navigator.storage.persist && navigator.storage.persist(); }catch(e){}
+      hit("offline","explore-"+expSlug(EXP.city));
+      b.disabled=false; label(b,"check",(fail?tr("Sparad (")+fail+tr(" filer saknas)"):tr("Området är sparat offline"))+" · "+pts.length+tr(" platser"));
+    }catch(e){ b.disabled=false; b.textContent=tr("Kunde inte spara – försök igen"); }
+  });
   if(/[?&]debug\b/.test(location.search)) window.__exp={EXP,expKey,expNear};   // bara för tester
   function expPick(p){ EXP.pick={pos:EXP.pos}; expShow(p,true); }
   async function expShow(p,force){
@@ -5343,7 +5381,7 @@
       const fresh=near.find(x=>!EXP.heard.has(expKey(x.p)) && x.d<=near[0].d+150);
       expShow(here ? here.p : (fresh||near[0]).p);
     }
-    expUpdateNow(); expRenderList(); expMapSync();
+    expUpdateNow(); expRenderList(); expMapSync(); expOffSync();
   }
   // kartläge: alla platser som prickar, din position och den valda platsen; tryck på en prick för att visa den
   const EXPM={map:null, ready:false, me:null, centered:false, dataKey:"", city:null};
@@ -5418,7 +5456,8 @@
     "Ficksläge – lyssna med telefonen i fickan":"Pocket mode – listen with your phone in your pocket","Ficksläge":"Pocket mode","Håll inne för att avsluta":"Press and hold to exit",
     "Berättar om ":"Telling you about ","rakt fram":"straight ahead","bakom dig":"behind you","till höger":"to your right","till vänster":"to your left",
     "norrut":"to the north","åt nordost":"to the northeast","österut":"to the east","åt sydost":"to the southeast","söderut":"to the south","åt sydväst":"to the southwest","västerut":"to the west","åt nordväst":"to the northwest",
-    "Nästa berättelse: ":"Next story: ","Var berättelsen bra?":"Was the story good?","Bra berättelse":"Good story","Inte så bra":"Not so good","Vad var fel?":"What was wrong?",
+    "Nästa berättelse: ":"Next story: ","Spara området offline":"Save this area offline","Området är sparat offline":"This area is saved offline","Förbereder…":"Preparing…"," platser":" places",
+    "Berättelser, ljud och bilder inom 1,5 km härifrån, så att guiden fungerar utan täckning. Kartbilden behöver nät.":"Stories, audio and pictures within 1.5 km of here, so the guide works without coverage. The map background needs a connection.","Var berättelsen bra?":"Was the story good?","Bra berättelse":"Good story","Inte så bra":"Not so good","Vad var fel?":"What was wrong?",
     "Fel plats":"Wrong place","Fel fakta":"Wrong facts","För kort":"Too short","Tråkig":"Boring","Konstig text":"Odd text","ungefär ":"about ","Positionen har inte uppdaterats på ":"Your position hasn't updated for "," s. Kontrollera att platstjänster är på.":" s. Check that location services are on.",
     "Skärmen var avstängd, så platser du passerade under tiden berättades inte. Använd ficksläge när telefonen ligger i fickan.":"The screen was off, so places you passed in the meantime weren't told. Use pocket mode when your phone is in your pocket.","Berättar automatiskt":"Tells automatically","Bara när jag trycker":"Only when I tap",
     "Kunde inte ladda platserna just nu.":"Couldn't load the places right now.","Tillåt platsåtkomst så att guiden vet var du är.":"Allow location access so the guide knows where you are.",

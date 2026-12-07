@@ -278,6 +278,12 @@
 
 <!-- ================= Utforska fritt ================= -->
 <div class="exp-view" id="expView">
+  <div class="exp-pocket" id="expPocket" hidden role="dialog" aria-label="Ficksläge" data-tr-aria>
+    <p class="exp-pocket-k" data-tr>Ficksläge</p>
+    <p class="exp-pocket-now" id="expPocketNow"></p>
+    <p class="exp-pocket-st" id="expPocketSt"></p>
+    <div class="exp-pocket-hold" id="expPocketHold"><span id="expPocketRing"></span><b data-tr>Håll inne för att avsluta</b></div>
+  </div>
   <header class="rec-top exp-top">
     <button class="iconbtn" type="button" id="expClose" aria-label="Tillbaka" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg></button>
     <div class="exp-h"><b data-tr>Utforska fritt</b><small id="expSub"></small></div>
@@ -285,6 +291,7 @@
   </header>
   <div class="exp-body">
     <div class="seg exp-seg" role="group" aria-label="Visa som" data-tr-aria><button type="button" id="expModeList" aria-pressed="false" data-tr>Lista</button><button type="button" id="expModeMap" aria-pressed="true" data-tr>Karta</button></div>
+    <button type="button" class="btn exp-pocket-btn" id="expPocketBtn"><svg class="ic" aria-hidden="true"><use href="#i-headphones"/></svg><span data-tr>Ficksläge – lyssna med telefonen i fickan</span></button>
     <p class="exp-status" id="expStatus"></p>
     <div class="exp-map" id="expMap" hidden><div class="exp-mapgl" id="expMapGL"></div><button type="button" class="iconbtn exp-me-btn" id="expMe" aria-label="Visa var jag är" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-nav"/></svg></button><p class="exp-map-msg" id="expMapMsg" hidden></p></div>
     <article class="exp-now" id="expNow" hidden>
@@ -5070,10 +5077,16 @@
     "Gå en promenad eller åk en linje med GPS":"Take a walk or ride a line with GPS","Animerade kort på Hem":"Animated cards on Home","Spårvagn, buss och båt – med berättelser om det du åker förbi":"Tram, bus and boat – with stories about what you pass","Guidade promenader i din egen takt":"Guided walks at your own pace","På · tryck för foton":"On · tap for photos","Av · tryck för att testa":"Off · tap to try","Testläge: ny Hem":"Test: new Home","Tryck för att stänga av":"Tap to turn off"});
   document.querySelectorAll("#dailySec [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
   // ===== Utforska fritt: berättelser om det som finns där du är, och förslag i närheten =====
-  var EXP={city:null, pts:null, load:null, watch:null, pos:null, acc:null, heard:new Set(), auto:true, audio:new Audio(), playing:null, nowKey:"", listKey:"", tick:0, wake:null};
+  var EXP={city:null, pts:null, load:null, watch:null, pos:null, acc:null, heard:new Set(), auto:true, track:[], posAt:0, stale:0, pocket:false, hiddenAt:0, audio:new Audio(), playing:null, nowKey:"", listKey:"", tick:0, wake:null};
   EXP.audio.preload="auto";
-  try{ EXP.heard=new Set(JSON.parse(sessionStorage.getItem("hp_exp_heard")||"[]")); EXP.auto=localStorage.getItem("hp_exp_auto")!=="0"; }catch(e){}
-  const expKey=p=>p[3]+"#"+p[4];
+  // hörda platser minns i 60 dagar (nyckeln är namn + position, så den håller när turerna byggs om)
+  const EXP_HEARD_DAYS=60;
+  EXP.heardAt={};
+  try{ const o=JSON.parse(localStorage.getItem("hp_exp_heard2")||"{}"), lim=Date.now()-EXP_HEARD_DAYS*864e5;
+    for(const k in o) if(o[k]>lim) EXP.heardAt[k]=o[k]; }catch(e){}
+  EXP.heard=new Set(Object.keys(EXP.heardAt));
+  try{ EXP.auto=localStorage.getItem("hp_exp_auto")!=="0"; }catch(e){}
+  const expKey=p=>p[0]+"@"+(+p[1]).toFixed(3)+","+(+p[2]).toFixed(3);
   const expSlug=c=>c==="Göteborg"?"goteborg":"stockholm";
   const MODE_SV={walk:"Promenad",tram:"Spårvagn",bus:"Buss",boat:"Båt",train:"Tåg"};
   function expFmt(m){ return m<1000 ? Math.round(m/10)*10+" m" : (m/1000).toFixed(1).replace(".",LANG==="en"?".":",")+" km"; }
@@ -5093,7 +5106,8 @@
     expLoad(pick.city || savedCity() || DATA.tours[0].city);
     if(EXP.watch===null && "geolocation" in navigator){
       EXP.watch=navigator.geolocation.watchPosition(pos=>{
-        EXP.pos={lat:pos.coords.latitude,lon:pos.coords.longitude}; EXP.acc=pos.coords.accuracy;
+        EXP.pos={lat:pos.coords.latitude,lon:pos.coords.longitude}; EXP.acc=pos.coords.accuracy; EXP.posAt=Date.now();
+        if(pos.coords.accuracy<=50){ EXP.track.push({lat:EXP.pos.lat,lon:EXP.pos.lon,t:EXP.posAt}); if(EXP.track.length>40) EXP.track.shift(); }
         const c=CITY_CENTERS.map(c=>({...c,d:distM(EXP.pos,c,EXP.pos.lat)})).sort((a,b)=>a.d-b.d)[0];
         if(c.d<=60000 && c.city!==EXP.city) expLoad(c.city);
         if(c.d>60000){ $("expStatus").textContent=tr("Hoppa på finns i Göteborg och Stockholm. Du är ")+Math.round(c.d/1000)+tr(" km från närmaste stad."); return; }
@@ -5103,6 +5117,7 @@
     }
     try{ navigator.wakeLock && navigator.wakeLock.request("screen").then(l=>{ EXP.wake=l; }).catch(()=>{}); }catch(e){}
     clearInterval(EXP.tick); EXP.tick=setInterval(expArrows,400);
+    clearInterval(EXP.stale); EXP.stale=setInterval(expStaleCheck,5000);
     expSetMode(EXP.mode||"map");
     expRender();
   }
@@ -5112,6 +5127,7 @@
     clearInterval(EXP.tick); EXP.tick=0;
     EXP.audio.pause(); EXP.playing=null;
     try{ EXP.wake && EXP.wake.release(); }catch(e){} EXP.wake=null;
+    clearInterval(EXP.stale); expPocket(false);
   }
   function expAreaDist(poly,pos,k){
     const P=poly.map(q=>[(q[1]-pos.lon)*111320*k,(q[0]-pos.lat)*111320]);
@@ -5166,10 +5182,73 @@
     if(MINI.keep && S.playing) playBtn.click();
     if(typeof dailyStop==="function") dailyStop();
     EXP.playing=k; EXP.audio.src=r.so.audio; EXP.audio.play().catch(()=>{});
-    EXP.heard.add(k); try{ sessionStorage.setItem("hp_exp_heard",JSON.stringify([...EXP.heard].slice(-300))); }catch(e){}
-    expShow(p,true); expSyncBtns(); expRenderList(true);
+    EXP.heard.add(k); EXP.heardAt[k]=Date.now();
+    try{ const e=Object.entries(EXP.heardAt).sort((a,b)=>b[1]-a[1]).slice(0,3000); localStorage.setItem("hp_exp_heard2",JSON.stringify(Object.fromEntries(e))); }catch(e){}
+    expShow(p,true); expSyncBtns(); expRenderList(true); expMedia(p);
   }
-  ["play","pause","ended"].forEach(ev=>EXP.audio.addEventListener(ev,()=>{ expSyncBtns(); if(ev==="ended") setTimeout(expRender,400); }));
+  ["play","pause","ended"].forEach(ev=>EXP.audio.addEventListener(ev,()=>{ expSyncBtns(); if(ev==="ended"){ const done=EXP.playing; setTimeout(()=>{ expRender(); setTimeout(()=>expBridge(done),900); },400); } }));
+  // ---- riktning: kompassen när telefonen hålls i handen, annars gångriktningen (i fickan pekar kompassen fel) ----
+  function expWalkHeading(){
+    const t=EXP.track, last=t[t.length-1]; if(!last || Date.now()-last.t>30000) return null;
+    for(let i=t.length-2;i>=0;i--){ if(last.t-t[i].t>90000) break; if(distM(t[i],last,last.lat)>=18) return bearing(t[i],last); }
+    return null;
+  }
+  function expDirWords(p){
+    const b=bearing(EXP.pos,{lat:p[1],lon:p[2]}), h=(!EXP.pocket && headFresh()) ? HEAD.deg : expWalkHeading();
+    if(h!=null){ const a=angDiff(b,h), A=Math.abs(a); return tr(A<=40?"rakt fram":A>=140?"bakom dig":a>0?"till höger":"till vänster"); }
+    return tr(["norrut","åt nordost","österut","åt sydost","söderut","åt sydväst","västerut","åt nordväst"][Math.round(b/45)%8]);
+  }
+  // ---- när en berättelse tagit slut och inget nytt börjar: säg kort vart nästa berättelse finns ----
+  function expBridge(doneKey){
+    if(!EXP.auto || document.body.dataset.view!=="explore" || !EXP.pos) return;
+    if(EXP.playing!==doneKey || !EXP.audio.paused) return;            // något nytt har redan börjat
+    const nx=(EXP._near||[]).find(x=>!EXP.heard.has(expKey(x.p)) && x.d>0 && x.d<=700);
+    if(!nx || !("speechSynthesis" in window) || S.voice==="off") return;
+    const msg=tr("Nästa berättelse: ")+nx.p[0]+", "+tr("ungefär ")+expFmt(Math.max(20,Math.round(nx.d/10)*10))+" "+expDirWords(nx.p)+".";
+    try{ const u=new SpeechSynthesisUtterance(msg); u.lang=LANG==="en"?"en-GB":"sv-SE"; u.rate=1; speechSynthesis.cancel(); speechSynthesis.speak(u); }catch(e){}
+    $("expPocketSt").textContent=msg;
+  }
+  // ---- låsskärm och hörlurar: titel och knappar (nästa = närmaste ohörda) ----
+  function expMedia(p){
+    if(!("mediaSession" in navigator)) return;
+    try{ navigator.mediaSession.metadata=new MediaMetadata({title:p[0], artist:tr("Utforska fritt"), album:"Hoppa på", artwork:p[6]?[{src:p[6],sizes:"512x512"}]:[]}); }catch(e){}
+    const h=(a,f)=>{ try{ navigator.mediaSession.setActionHandler(a,f); }catch(e){} };
+    h("play",()=>EXP.audio.play().catch(()=>{})); h("pause",()=>EXP.audio.pause());
+    h("nexttrack",()=>{ const nx=(EXP._near||[]).find(x=>!EXP.heard.has(expKey(x.p))); if(nx) expPlay(nx.p); });
+    h("previoustrack",null);
+  }
+  // ---- ficksläge: svart skärm som håller telefonen vaken (då fortsätter positionen att uppdateras) ----
+  async function expWake(){ try{ if(navigator.wakeLock && !(EXP.wake && !EXP.wake.released)) EXP.wake=await navigator.wakeLock.request("screen"); }catch(e){} }
+  function expPocket(on){
+    EXP.pocket=!!on; $("expPocket").hidden=!on; document.body.classList.toggle("exp-pocket-on",!!on);
+    if(on){ if(!EXP.auto){ EXP.auto=true; try{ localStorage.setItem("hp_exp_auto","1"); }catch(e){} expAutoBtn(); } expWake(); expPocketSync(); }
+  }
+  function expPocketSync(){
+    if(!EXP.pocket) return; const p=$("expNow")._p;
+    $("expPocketNow").textContent = p ? ((EXP.playing===expKey(p) && !EXP.audio.paused ? tr("Berättar om ") : "")+p[0]) : tr("Söker din position…");
+  }
+  (()=>{ let t=0; const hold=$("expPocketHold");
+    const start=e=>{ e.preventDefault(); hold.classList.add("holding"); t=setTimeout(()=>{ hold.classList.remove("holding"); expPocket(false); },1200); };
+    const stop=()=>{ clearTimeout(t); hold.classList.remove("holding"); };
+    hold.addEventListener("pointerdown",start); ["pointerup","pointerleave","pointercancel"].forEach(ev=>hold.addEventListener(ev,stop));
+    $("expPocket").addEventListener("contextmenu",e=>e.preventDefault());
+  })();
+  // ---- har positionen stannat? (skärmen låst, platstjänster av, inne i ett hus) ----
+  function expStaleCheck(){
+    if(document.body.dataset.view!=="explore" || document.visibilityState!=="visible" || !EXP.posAt) return;
+    const s=Math.round((Date.now()-EXP.posAt)/1000);
+    if(s>=45){ const m=tr("Positionen har inte uppdaterats på ")+s+tr(" s. Kontrollera att platstjänster är på."); $("expStatus").textContent=m; $("expPocketSt").textContent=m; }
+  }
+  document.addEventListener("visibilitychange",()=>{
+    if(document.body.dataset.view!=="explore") return;
+    if(document.visibilityState==="hidden"){ EXP.hiddenAt=Date.now(); return; }
+    expWake();
+    if(EXP.hiddenAt && Date.now()-EXP.hiddenAt>30000 && EXP.auto && !EXP.pocket)
+      $("expStatus").textContent=tr("Skärmen var avstängd, så platser du passerade under tiden berättades inte. Använd ficksläge när telefonen ligger i fickan.");
+    EXP.hiddenAt=0;
+  });
+  $("expPocketBtn").addEventListener("click",()=>{ enableCompass(); expPocket(true); });
+  if(/[?&]debug\b/.test(location.search)) window.__exp={EXP,expKey,expNear};   // bara för tester
   function expPick(p){ EXP.pick={pos:EXP.pos}; expShow(p,true); }
   async function expShow(p,force){
     const k=expKey(p); if(!force && EXP.nowKey===k) return; EXP.nowKey=k;
@@ -5181,7 +5260,7 @@
     $("expFrom").textContent = e ? (e.mode==="walk" ? tr("Ingår i promenaden ")+nameOf(e) : tr("Berättas på ")+nameOf(e))+" ›" : "";
     $("expFrom").hidden=!e;
     $("expText").textContent="…";
-    expSyncBtns(); expUpdateNow(); if(typeof expMapSync==="function") expMapSync();
+    expSyncBtns(); expUpdateNow(); if(typeof expMapSync==="function") expMapSync(); expPocketSync();
     try{ const r=await expStory(p); if(EXP.nowKey===k && r.so) $("expText").textContent=expTrim(r.so.text); }catch(e){ $("expText").textContent=""; }
   }
   // promenadtexter börjar ibland med en vägbeskrivning ("Nu går vi …") – den passar inte i fritt läge
@@ -5195,7 +5274,7 @@
     const d=p[7] ? expAreaDist(p[7],EXP.pos,Math.cos(EXP.pos.lat*Math.PI/180)) : distM(EXP.pos,{lat:p[1],lon:p[2]},EXP.pos.lat), here=d<=Math.max(60,Math.min(EXP.acc||0,90));
     const kk=$("expK"); kk.textContent="";
     if(!here){ const a=document.createElement("span"); a.className="exp-arrow"; a.innerHTML='<svg class="ic" aria-hidden="true"><use href="#i-nav"/></svg>'; kk.appendChild(a); }
-    kk.append(here ? tr("Du är här") : expFmt(d)+tr(" bort"));
+    kk.append(here ? tr("Du är här") : expFmt(d)+tr(" bort")+" · "+expDirWords(p));
     $("expWay").hidden=here;
   }
   function expRenderList(force){
@@ -5315,7 +5394,12 @@
   $("expFrom").addEventListener("click",()=>{ const p=$("expNow")._p; if(p){ expLeave(); location.hash=p[3]; } });
   $("expText").addEventListener("click",()=>$("expText").classList.toggle("open"));
   Object.assign(EN_UI,{"Utforska fritt":"Explore freely","Gå vart du vill – guiden berättar om det som finns runt dig":"Go wherever you like – the guide tells you about what's around you",
-    "Berättelser om det som finns runt dig":"Stories about what's around you","Berättar automatiskt":"Tells automatically","Bara när jag trycker":"Only when I tap",
+    "Berättelser om det som finns runt dig":"Stories about what's around you",
+    "Ficksläge – lyssna med telefonen i fickan":"Pocket mode – listen with your phone in your pocket","Ficksläge":"Pocket mode","Håll inne för att avsluta":"Press and hold to exit",
+    "Berättar om ":"Telling you about ","rakt fram":"straight ahead","bakom dig":"behind you","till höger":"to your right","till vänster":"to your left",
+    "norrut":"to the north","åt nordost":"to the northeast","österut":"to the east","åt sydost":"to the southeast","söderut":"to the south","åt sydväst":"to the southwest","västerut":"to the west","åt nordväst":"to the northwest",
+    "Nästa berättelse: ":"Next story: ","ungefär ":"about ","Positionen har inte uppdaterats på ":"Your position hasn't updated for "," s. Kontrollera att platstjänster är på.":" s. Check that location services are on.",
+    "Skärmen var avstängd, så platser du passerade under tiden berättades inte. Använd ficksläge när telefonen ligger i fickan.":"The screen was off, so places you passed in the meantime weren't told. Use pocket mode when your phone is in your pocket.","Berättar automatiskt":"Tells automatically","Bara när jag trycker":"Only when I tap",
     "Kunde inte ladda platserna just nu.":"Couldn't load the places right now.","Tillåt platsåtkomst så att guiden vet var du är.":"Allow location access so the guide knows where you are.",
     "Laddar platserna…":"Loading places…","Inga berättelser inom två kilometer härifrån.":"No stories within two kilometres of here."," platser med berättelser inom 2 km":" places with stories within 2 km",
     "Du är här":"You are here","Lista":"List","Karta":"Map","Visa som":"Show as","Laddar kartan…":"Loading the map…","Kartan kunde inte visas här.":"The map can't be shown here.","Kartan kunde inte laddas. Kontrollera uppkopplingen.":"The map couldn't load. Check your connection."," bort":" away","hörd":"heard","Ingår i promenaden ":"Part of the walk ","Berättas på ":"Told on ","I närheten":"Nearby","Tillbaka":"Back"});

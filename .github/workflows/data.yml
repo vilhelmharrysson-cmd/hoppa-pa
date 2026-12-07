@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: data
@@ -111,4 +112,19 @@ jobs:
           else
             git commit -m "Uppdatera linjer från GTFS ($(date -u +%Y-%m-%d))"
             for i in 1 2 3 4; do git pull --rebase --autostash && git push && exit 0; sleep $((i*15)); done; exit 1
+          fi
+      - name: Varna om bygget misslyckades
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # ett öppet ärende per fel: finns det redan läggs en kommentar till (GitHub mejlar ägaren om båda)
+          url="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          n=$(gh issue list --repo "${{ github.repository }}" --state open --label databygge --json number -q '.[0].number' 2>/dev/null || true)
+          if [ -n "$n" ]; then
+            gh issue comment "$n" --repo "${{ github.repository }}" --body "Misslyckades igen $(date -u +%Y-%m-%d): $url"
+          else
+            gh label create databygge --repo "${{ github.repository }}" --color d6336c --description "Nattbygget av linjer och ljud" 2>/dev/null || true
+            gh issue create --repo "${{ github.repository }}" --label databygge --title "Databygget misslyckades ($(date -u +%Y-%m-%d))" \
+              --body "Nattbygget (Uppdatera linjer) föll. Sajten har kvar gårdagens data tills det är rättat. Logg: $url — stäng ärendet när bygget går igen."
           fi

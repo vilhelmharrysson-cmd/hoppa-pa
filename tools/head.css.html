@@ -957,6 +957,17 @@ body[data-view="explore"] #home,body[data-view="explore"] #tourView,body[data-vi
 .exp-h small{font-size:12.5px;opacity:.9}
 .exp-auto{font-size:12px;padding:7px 11px;background:rgba(255,255,255,.25);color:#fff}
 .exp-auto.on{background:#fff;color:#c2255c}
+.exp-pocket-btn{display:flex;align-items:center;gap:8px;width:100%;justify-content:center;margin:10px 0 2px;background:rgba(255,255,255,.92);color:#a61e4d;font-weight:600}
+.exp-pocket{position:fixed;inset:0;z-index:200;background:#000;color:#5c5c5c;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;text-align:center;touch-action:none;user-select:none;-webkit-user-select:none}
+.exp-pocket[hidden]{display:none}
+.exp-pocket-k{font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin:0}
+.exp-pocket-now{font-size:22px;color:#8a8a8a;margin:0;max-width:22em}
+.exp-pocket-st{font-size:14px;margin:0;max-width:24em;min-height:1.4em}
+.exp-pocket-hold{position:absolute;bottom:calc(48px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;gap:10px;font-size:14px;color:#6a6a6a;padding:12px 24px}
+.exp-pocket-hold span{width:64px;height:64px;border-radius:50%;border:2px solid #333;display:block;transition:border-color .2s}
+.exp-pocket-hold.holding span{border-color:#d6336c;animation:expHold 1.2s linear forwards}
+@keyframes expHold{from{box-shadow:inset 0 0 0 0 #d6336c55}to{box-shadow:inset 0 0 0 32px #d6336c55}}
+body.exp-pocket-on{overflow:hidden}
 .exp-body{padding:4px max(14px,env(safe-area-inset-right,0px)) calc(40px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:12px}
 .exp-seg{align-self:flex-start;background:rgba(255,255,255,.25)}
 .exp-seg button{color:#fff}

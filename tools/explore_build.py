@@ -5,7 +5,8 @@ public/data/explore-<stad>.json = [[namn, lat, lon, tur-id, stoppindex, läge, b
 Samma plats som finns i flera turer tas bara med en gång (promenad > runda > spårvagn/båt/tåg > buss).
 Själva texten och ljudet hämtas från turen när man lyssnar, så filen hålls liten och alltid aktuell.
 
-Turernas texter är skrivna för en bestämd väg ("Strax kör vi upp på Västerbron"). free_text.py gör en fristående
+Turernas texter är skrivna för en bestämd väg ("Strax kör vi upp på Västerbron"). tools/free_overrides.json har
+handgranskade fristående versioner; för övriga gör free_text.py en fristående
 version, som läggs i turens hållplats som "free"/"free_en" när den skiljer sig från berättelsen; google_audio.py och
 piper_audio.py spelar in den ("free_audio"/"free_audio_en"). Blir för lite kvar tas platsen inte med i fritt läge.
 
@@ -29,6 +30,10 @@ GAZ = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "t
 UA = {"User-Agent": "hoppa-pa-utforska/1.0 (open source travel guide prototype)"}
 RANK = {"walk": 0, "round": 1, "tram": 2, "boat": 2, "train": 3, "bus": 4, "place": 6}
 PLACES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "explore_places.json")
+# handgranskade fristående texter: {sha1(story)[:12]: {"sv": text|None, "en": text}} – går före free_text.py,
+# och "sv": None betyder att berättelsen inte går att göra fristående (platsen visas då inte i fritt läge)
+OVERRIDES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "free_overrides.json")
+OV = json.load(open(OVERRIDES, encoding="utf8")) if os.path.exists(OVERRIDES) else {}
 
 def own_places(items):
     """tools/explore_places.json → en turfil per stad med en "hållplats" per plats (sist i rangordningen)."""
@@ -149,7 +154,12 @@ def main():
         for i, s in enumerate(t.get("stops", [])):
             before = {k: s.get(k) for k in ("free", "free_en")}
             for k in ("free", "free_en"): s.pop(k, None)
-            if s.get("story"):
+            ov = s.get("story") and OV.get(hashlib.sha1(s["story"].encode()).hexdigest()[:12])
+            if ov:
+                fs = ov.get("sv")
+                if fs and fs != s["story"].strip(): s["free"] = fs
+                if fs and ov.get("en") and ov["en"] != (s.get("story_en") or "").strip(): s["free_en"] = ov["en"]
+            elif s.get("story"):
                 fs = free(s["story"], "sv")
                 if fs and fs != s["story"].strip(): s["free"] = fs
                 fe = free(s.get("story_en"), "en") if fs else None

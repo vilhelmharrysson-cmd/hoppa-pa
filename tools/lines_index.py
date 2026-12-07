@@ -43,6 +43,7 @@ def main():
         t = json.load(open(os.path.join(DATA, "tours", f), encoding="utf8"))
         if t.get("guide"): continue          # inlästa turer har en vanlig motsvarighet
         if t.get("mode") == "walk": continue   # promenader är inga linjer (annars "åker" man dem när man går)
+        if t.get("mode") == "place" or not t.get("route"): continue   # Utforskas egna platser (explore_build.py)
         route = t["route"]; lat0 = route[0][0]
         r = simplify(route, lat0)
         out.setdefault(t["city"], {})[t["id"]] = {

@@ -986,6 +986,14 @@ body[data-view="explore"] #home,body[data-view="explore"] #tourView,body[data-vi
 .exp-pocket-hold.holding span{border-color:#d6336c;animation:expHold 1.2s linear forwards}
 @keyframes expHold{from{box-shadow:inset 0 0 0 0 #d6336c55}to{box-shadow:inset 0 0 0 32px #d6336c55}}
 body.exp-pocket-on{overflow:hidden}
+.exp-round{margin:16px 0 4px;background:#fff;border-radius:18px;padding:12px 14px;box-shadow:0 1px 3px #0000000f}
+.exp-round-pick{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.exp-round-pick .seg button{font-size:13px;padding:6px 10px}
+.exp-round-on{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.exp-round-on p{margin:0;font-size:14px}
+.exp-round-on .btn{font-size:13px;padding:6px 12px;white-space:nowrap}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .exp-round{background:#1d1d22}}
+:root[data-theme="dark"] .exp-round{background:#1d1d22}
 .exp-off{margin:18px 0 8px;text-align:center}
 .exp-off .btn{display:inline-flex;align-items:center;gap:8px}
 .exp-off-note{font-size:13px;color:var(--muted,#6b7280);margin:8px auto 0;max-width:30em}
@@ -1541,6 +1549,10 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
         <button type="button" class="exp-from" id="expFrom"></button>
       </div>
     </article>
+    <div class="exp-round" id="expRound">
+      <div class="exp-round-pick" id="expRoundPick"><b data-tr>Gå en runda härifrån</b><div class="seg"><button type="button" data-min="30">30 min</button><button type="button" data-min="60">60 min</button><button type="button" data-min="90">90 min</button></div></div>
+      <div class="exp-round-on" id="expRoundOn" hidden><p id="expRoundInfo"></p><button type="button" class="btn" id="expRoundEnd" data-tr>Avsluta rundan</button></div>
+    </div>
     <h3 class="exp-lh" id="expLH" hidden data-tr>I närheten</h3>
     <div class="exp-list" id="expList"></div>
     <div class="exp-off"><button class="btn" type="button" id="expOffBtn"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg><span data-tr>Spara området offline</span></button>
@@ -6315,7 +6327,7 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
     "Gå en promenad eller åk en linje med GPS":"Take a walk or ride a line with GPS","Animerade kort på Hem":"Animated cards on Home","Spårvagn, buss och båt – med berättelser om det du åker förbi":"Tram, bus and boat – with stories about what you pass","Guidade promenader i din egen takt":"Guided walks at your own pace","På · tryck för foton":"On · tap for photos","Av · tryck för att testa":"Off · tap to try","Testläge: ny Hem":"Test: new Home","Tryck för att stänga av":"Tap to turn off"});
   document.querySelectorAll("#dailySec [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
   // ===== Utforska fritt: berättelser om det som finns där du är, och förslag i närheten =====
-  var EXP={city:null, pts:null, load:null, watch:null, pos:null, acc:null, heard:new Set(), auto:true, track:[], posAt:0, stale:0, pocket:false, hiddenAt:0, audio:new Audio(), playing:null, nowKey:"", listKey:"", tick:0, wake:null};
+  var EXP={city:null, pts:null, load:null, watch:null, pos:null, acc:null, heard:new Set(), auto:true, round:null, track:[], posAt:0, stale:0, pocket:false, hiddenAt:0, audio:new Audio(), playing:null, nowKey:"", listKey:"", tick:0, wake:null};
   EXP.audio.preload="auto";
   // hörda platser minns i 60 dagar (nyckeln är namn + position, så den håller när turerna byggs om)
   const EXP_HEARD_DAYS=60;
@@ -6440,9 +6452,9 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
   function expBridge(doneKey){
     if(!EXP.auto || document.body.dataset.view!=="explore" || !EXP.pos) return;
     if(EXP.playing!==doneKey || !EXP.audio.paused) return;            // något nytt har redan börjat
-    const nx=(EXP._near||[]).find(x=>!EXP.heard.has(expKey(x.p)) && x.d>0 && x.d<=700);
+    const rp=expRoundNext(), nx=rp ? {p:rp, d:distM(EXP.pos,{lat:rp[1],lon:rp[2]},EXP.pos.lat)} : (EXP._near||[]).find(x=>!EXP.heard.has(expKey(x.p)) && x.d>0 && x.d<=700);
     if(!nx || !("speechSynthesis" in window) || S.voice==="off") return;
-    const msg=tr("Nästa berättelse: ")+nx.p[0]+", "+tr("ungefär ")+expFmt(Math.max(20,Math.round(nx.d/10)*10))+" "+expDirWords(nx.p)+".";
+    const msg=tr(rp?"Nästa på rundan: ":"Nästa berättelse: ")+nx.p[0]+", "+tr("ungefär ")+expFmt(Math.max(20,Math.round(nx.d/10)*10))+" "+expDirWords(nx.p)+".";
     try{ const u=new SpeechSynthesisUtterance(msg); u.lang=LANG==="en"?"en-GB":"sv-SE"; u.rate=1; speechSynthesis.cancel(); speechSynthesis.speak(u); }catch(e){}
     $("expPocketSt").textContent=msg;
   }
@@ -6540,7 +6552,59 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
       b.disabled=false; label(b,"check",(fail?tr("Sparad (")+fail+tr(" filer saknas)"):tr("Området är sparat offline"))+" · "+pts.length+tr(" platser"));
     }catch(e){ b.disabled=false; b.textContent=tr("Kunde inte spara – försök igen"); }
   });
-  if(/[?&]debug\b/.test(location.search)) window.__exp={EXP,expKey,expNear};   // bara för tester
+  // ---- gå en runda: ohörda platser i en slinga som börjar och slutar där du står ----
+  const EXP_WALK=75;   // m per minut
+  function expRoundNext(){ if(!EXP.round) return null; return EXP.round.pts.find(p=>!EXP.heard.has(expKey(p)))||null; }
+  function expPlan(min){
+    const here={lat:EXP.pos.lat,lon:EXP.pos.lon}, k=Math.cos(here.lat*Math.PI/180);
+    const xy=p=>[(p[2]-here.lon)*111320*k,(p[1]-here.lat)*111320];
+    const budgetM=min*EXP_WALK, R=budgetM/1.3/3.2;
+    const C=(EXP.pts||[]).filter(p=>!EXP.heard.has(expKey(p))).map(p=>{ const q=xy(p); return {p, x:q[0], y:q[1], r:Math.hypot(q[0],q[1])}; })
+      .filter(c=>c.r>=40 && c.r<=R).map(c=>({...c, v:1+(c.p[5]==="walk"||c.p[5]==="place"?0.6:0)+(c.p[6]?0.3:0)+(c.p[7]?0.4:0)}));
+    const D=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y), O={x:0,y:0};
+    let tour=[O,O], len=0; const used=new Set();
+    const cost=(n,l)=>l*1.3/EXP_WALK+n*1.4;    // gångtid (gatorna slingrar sig) + ungefär lyssningstid
+    for(;;){
+      let best=null;
+      for(const c of C){ if(used.has(c)) continue;
+        // samma plats två gånger (eller två platser nästan på samma ställe) är onödigt
+        if(tour.some(t=>t!==O && D(t,c)<35)) continue;
+        for(let i=0;i<tour.length-1;i++){ const add=D(tour[i],c)+D(c,tour[i+1])-D(tour[i],tour[i+1]);
+          if(cost(used.size+1,len+add)>min) continue;
+          const sc=c.v/(add+60); if(!best || sc>best.sc) best={c,i,add,sc}; } }
+      if(!best || used.size>=24) break;
+      tour.splice(best.i+1,0,best.c); used.add(best.c); len+=best.add;
+    }
+    return tour.slice(1,-1).map(c=>c.p);
+  }
+  async function expRoundStart(min){
+    if(!EXP.pos || !EXP.pts) return;
+    let pts=expPlan(min);
+    if(pts.length<2){ $("expRoundInfo").textContent=tr("Hittade för få nya platser här för en runda."); $("expRoundOn").hidden=false; $("expRoundPick").hidden=true; EXP.round=null; return; }
+    $("expRoundPick").hidden=true; $("expRoundOn").hidden=false; $("expRoundInfo").textContent=tr("Lägger rundan…");
+    let line=null, m=0;
+    for(let tries=0;tries<4;tries++){
+      const coords=[[EXP.pos.lon,EXP.pos.lat],...pts.map(p=>[p[2],p[1]]),[EXP.pos.lon,EXP.pos.lat]].map(c=>c[0].toFixed(5)+","+c[1].toFixed(5)).join(";");
+      try{ const r=await fetch("/api/walk/route?coords="+coords); if(r.ok){ const j=await r.json(); line=j.line; m=j.m; } }catch(e){}
+      if(!line) break;
+      if(m/EXP_WALK+pts.length*1.4<=min*1.15 || pts.length<=3) break;
+      pts=pts.slice(0,-1);   // för lång på riktiga gator: ta bort den sista platsen och lägg om
+      line=null;
+    }
+    EXP.round={min, pts, line, m};
+    expRoundInfo(); expRender(); expRenderList(true); expMapSync();
+  }
+  function expRoundInfo(){
+    const r=EXP.round; if(!r) return;
+    const left=r.pts.filter(p=>!EXP.heard.has(expKey(p))).length;
+    const km=r.m ? (Math.round(r.m/100)/10).toLocaleString(LANG==="en"?"en-GB":"sv-SE")+" km · " : "";
+    $("expRoundInfo").textContent=tr("Runda: ")+r.pts.length+tr(" platser")+" · "+km+tr("ca ")+r.min+" min"+(left<r.pts.length?" · "+left+tr(" kvar"):"")+(r.line?"":" · "+tr("gångvägen kunde inte hämtas"));
+    if(!left) $("expRoundInfo").textContent=tr("Rundan är klar! Du har hört alla ")+r.pts.length+tr(" platser.");
+  }
+  function expRoundEnd(){ EXP.round=null; $("expRoundPick").hidden=false; $("expRoundOn").hidden=true; expRender(); expRenderList(true); expMapSync(); }
+  $("expRoundPick").addEventListener("click",e=>{ const b=e.target.closest("button[data-min]"); if(b) expRoundStart(+b.dataset.min); });
+  $("expRoundEnd").addEventListener("click",expRoundEnd);
+  if(/[?&]debug\b/.test(location.search)) window.__exp={EXP,expKey,expNear,get M(){ return EXPM.map; }};   // bara för tester
   function expPick(p){ EXP.pick={pos:EXP.pos}; expShow(p,true); }
   async function expShow(p,force){
     const k=expKey(p); if(!force && EXP.nowKey===k) return; EXP.nowKey=k;
@@ -6571,7 +6635,9 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
   }
   function expRenderList(force){
     const near=EXP._near||[], now=$("expNow")._p, nk=now?expKey(now):"";
-    const list=near.filter(x=>expKey(x.p)!==nk).slice(0,14);
+    const list=EXP.round ? EXP.round.pts.map(p=>({p, d:EXP.pos?distM(EXP.pos,{lat:p[1],lon:p[2]},EXP.pos.lat):0}))
+      : near.filter(x=>expKey(x.p)!==nk).slice(0,14);
+    $("expLH").textContent=tr(EXP.round?"Rundan":"I närheten");
     const key=list.map(x=>expKey(x.p)).join(",");
     const box=$("expList");
     if(force || key!==EXP.listKey){
@@ -6612,10 +6678,10 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
     else if(here && EXP.auto && !busy){ expPlay(here.p); try{ navigator.vibrate && navigator.vibrate(120); }catch(e){} }
     else if(!busy){
       // redan hörd närmast? visa hellre nästa ohörda om den inte ligger mycket längre bort
-      const fresh=near.find(x=>!EXP.heard.has(expKey(x.p)) && x.d<=near[0].d+150);
-      expShow(here ? here.p : (fresh||near[0]).p);
+      const fresh=near.find(x=>!EXP.heard.has(expKey(x.p)) && x.d<=near[0].d+150), rn=expRoundNext();
+      expShow(here ? here.p : rn ? rn : (fresh||near[0]).p);
     }
-    expUpdateNow(); expRenderList(); expMapSync(); expOffSync();
+    expUpdateNow(); expRenderList(); expMapSync(); expOffSync(); expRoundInfo();
   }
   // kartläge: alla platser som prickar, din position och den valda platsen; tryck på en prick för att visa den
   const EXPM={map:null, ready:false, me:null, centered:false, dataKey:"", city:null};
@@ -6630,13 +6696,16 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
     const now=$("expNow")._p, nk=now?expKey(now):"";
     const pts=EXP.pts||[], fs=pts.map((p,i)=>({type:"Feature", id:i, geometry:{type:"Point",coordinates:[p[2],p[1]]},
       properties:{i, name:p[0], heard:EXP.heard.has(expKey(p))?1:0, now:expKey(p)===nk?1:0}}));
+    if(EXP.round){ const rk=new Map(EXP.round.pts.map((p,j)=>[expKey(p),j+1])); fs.forEach(f=>{ const n=rk.get(expKey(pts[f.properties.i])); if(n) f.properties.rn=n; });
+      if(EXP.round.line) fs.push({type:"Feature", geometry:{type:"LineString",coordinates:EXP.round.line.map(q=>[q[1],q[0]])}, properties:{}}); }
     pts.forEach((p,i)=>{ if(p[7]) fs.push({type:"Feature", geometry:{type:"Polygon",coordinates:[p[7].map(q=>[q[1],q[0]])]}, properties:{i, now:expKey(p)===nk?1:0}}); });
     return {type:"FeatureCollection", features:fs};
   }
   function expMapSync(){
     const M=EXPM.map; if(!M || !EXPM.ready || EXP.mode!=="map") return;
-    const now=$("expNow")._p, key=EXP.city+"|"+(EXP.pts?EXP.pts.length:0)+"|"+(now?expKey(now):"")+"|"+EXP.heard.size;
-    if(key!==EXPM.dataKey){ EXPM.dataKey=key; M.getSource("exp").setData(expMapData()); }
+    const now=$("expNow")._p, key=EXP.city+"|"+(EXP.pts?EXP.pts.length:0)+"|"+(now?expKey(now):"")+"|"+EXP.heard.size+"|"+(EXP.round?EXP.round.pts.length+":"+!!EXP.round.line:"");
+    if(key!==EXPM.dataKey){ EXPM.dataKey=key; M.getSource("exp").setData(expMapData());
+      if(EXP.round && EXP.round.line && EXPM.fitRound!==EXP.round){ EXPM.fitRound=EXP.round; try{ const ln=EXP.round.line.filter(q=>Array.isArray(q)&&isFinite(q[0])&&isFinite(q[1])); if(ln.length>1){ const b=new maplibregl.LngLatBounds([ln[0][1],ln[0][0]],[ln[0][1],ln[0][0]]); ln.forEach(q=>b.extend([q[1],q[0]])); M.fitBounds(b,{padding:40,maxZoom:16}); } }catch(e){} } }
     if(EXP.pos){
       if(!EXPM.me){ const d=document.createElement("div"); d.className="exp-me"; EXPM.me=new maplibregl.Marker({element:d}).setLngLat([EXP.pos.lon,EXP.pos.lat]).addTo(M); }
       else EXPM.me.setLngLat([EXP.pos.lon,EXP.pos.lat]);
@@ -6658,14 +6727,16 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
         M.addSource("exp",{type:"geojson",data:expMapData()});
         M.addLayer({id:"exp-area",type:"fill",source:"exp",filter:["==",["geometry-type"],"Polygon"],paint:{"fill-color":"#d6336c","fill-opacity":["case",["==",["get","now"],1],0.16,0.05]}});
         M.addLayer({id:"exp-area-edge",type:"line",source:"exp",filter:["all",["==",["geometry-type"],"Polygon"],["==",["get","now"],1]],paint:{"line-color":"#d6336c","line-width":1.5,"line-opacity":0.6}});
+        M.addLayer({id:"exp-route",type:"line",source:"exp",filter:["==",["geometry-type"],"LineString"],layout:{"line-join":"round","line-cap":"round"},paint:{"line-color":"#d6336c","line-width":4,"line-opacity":0.75,"line-dasharray":[1,1.6]}});
         M.addLayer({id:"exp-dots",type:"circle",source:"exp",filter:["==",["geometry-type"],"Point"],paint:{
-          "circle-radius":["interpolate",["linear"],["zoom"],11,3,14,6,17,9],
+          "circle-radius":["interpolate",["linear"],["zoom"],11,["case",["has","rn"],6,3],14,["case",["has","rn"],9,6],17,["case",["has","rn"],11,9]],
           "circle-color":["case",["==",["get","heard"],1],"#e9a3bd","#d6336c"],
           "circle-stroke-color":"#fff","circle-stroke-width":["interpolate",["linear"],["zoom"],11,1,15,2]}});
         M.addLayer({id:"exp-now",type:"circle",source:"exp",filter:["all",["==",["geometry-type"],"Point"],["==",["get","now"],1]],paint:{
           "circle-radius":["interpolate",["linear"],["zoom"],11,7,15,12,17,15],"circle-color":"#d6336c","circle-stroke-color":"#fff","circle-stroke-width":3}});
         M.addLayer({id:"exp-names",type:"symbol",source:"exp",minzoom:15,filter:["==",["geometry-type"],"Point"],layout:{"text-field":["get","name"],"text-font":["Noto Sans Regular"],"text-size":12,
           "text-offset":[0,1.1],"text-anchor":"top","text-max-width":9,"text-optional":true},paint:{"text-color":isDark()?"#f3c4d5":"#a61e4d","text-halo-color":isDark()?"#111":"#fff","text-halo-width":1.4}});
+        M.addLayer({id:"exp-rnum",type:"symbol",source:"exp",filter:["all",["==",["geometry-type"],"Point"],["has","rn"]],layout:{"text-field":["to-string",["get","rn"]],"text-font":["Noto Sans Regular"],"text-size":11,"text-allow-overlap":true},paint:{"text-color":"#fff"}});
         EXPM.ready=true; EXPM.dataKey=""; expMapSync();
       });
       const pickAt=e=>{ const f=M.queryRenderedFeatures([[e.point.x-14,e.point.y-14],[e.point.x+14,e.point.y+14]],{layers:["exp-dots"]});
@@ -6690,7 +6761,9 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
     "Ficksläge – lyssna med telefonen i fickan":"Pocket mode – listen with your phone in your pocket","Ficksläge":"Pocket mode","Håll inne för att avsluta":"Press and hold to exit",
     "Berättar om ":"Telling you about ","rakt fram":"straight ahead","bakom dig":"behind you","till höger":"to your right","till vänster":"to your left",
     "norrut":"to the north","åt nordost":"to the northeast","österut":"to the east","åt sydost":"to the southeast","söderut":"to the south","åt sydväst":"to the southwest","västerut":"to the west","åt nordväst":"to the northwest",
-    "Nästa berättelse: ":"Next story: ","Spara området offline":"Save this area offline","Området är sparat offline":"This area is saved offline","Förbereder…":"Preparing…"," platser":" places",
+    "Nästa berättelse: ":"Next story: ","Nästa på rundan: ":"Next on the walk: ","Gå en runda härifrån":"Take a walk from here","Avsluta rundan":"End the walk","Rundan":"The walk",
+    "Hittade för få nya platser här för en runda.":"Couldn't find enough new places here for a walk.","Lägger rundan…":"Planning the walk…","Runda: ":"Walk: "," kvar":" left",
+    "gångvägen kunde inte hämtas":"couldn't fetch the walking route","Rundan är klar! Du har hört alla ":"Walk complete! You've heard all ","Spara området offline":"Save this area offline","Området är sparat offline":"This area is saved offline","Förbereder…":"Preparing…"," platser":" places",
     "Berättelser, ljud och bilder inom 1,5 km härifrån, så att guiden fungerar utan täckning. Kartbilden behöver nät.":"Stories, audio and pictures within 1.5 km of here, so the guide works without coverage. The map background needs a connection.","Var berättelsen bra?":"Was the story good?","Bra berättelse":"Good story","Inte så bra":"Not so good","Vad var fel?":"What was wrong?",
     "Fel plats":"Wrong place","Fel fakta":"Wrong facts","För kort":"Too short","Tråkig":"Boring","Konstig text":"Odd text","ungefär ":"about ","Positionen har inte uppdaterats på ":"Your position hasn't updated for "," s. Kontrollera att platstjänster är på.":" s. Check that location services are on.",
     "Skärmen var avstängd, så platser du passerade under tiden berättades inte. Använd ficksläge när telefonen ligger i fickan.":"The screen was off, so places you passed in the meantime weren't told. Use pocket mode when your phone is in your pocket.","Berättar automatiskt":"Tells automatically","Bara när jag trycker":"Only when I tap",

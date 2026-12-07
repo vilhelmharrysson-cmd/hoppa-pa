@@ -6325,13 +6325,25 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
     EXP.audio.pause(); EXP.playing=null;
     try{ EXP.wake && EXP.wake.release(); }catch(e){} EXP.wake=null;
   }
+  function expAreaDist(poly,pos,k){
+    const P=poly.map(q=>[(q[1]-pos.lon)*111320*k,(q[0]-pos.lat)*111320]);
+    let inside=false, best=Infinity;
+    for(let i=0,j=P.length-1;i<P.length;j=i++){
+      const [xi,yi]=P[i], [xj,yj]=P[j];
+      if((yi>0)!==(yj>0) && 0<(xj-xi)*(0-yi)/(yj-yi)+xi) inside=!inside;
+      const ex=xj-xi, ey=yj-yi, L=ex*ex+ey*ey, t=L?Math.max(0,Math.min(1,-(xi*ex+yi*ey)/L)):0;
+      best=Math.min(best,Math.hypot(xi+t*ex,yi+t*ey));
+    }
+    return inside?0:best;
+  }
   function expNear(){
     if(!EXP.pts || !EXP.pos) return [];
     const lat0=EXP.pos.lat, k=Math.cos(lat0*Math.PI/180), out=[];
     for(const p of EXP.pts){
       const dy=(p[1]-EXP.pos.lat)*111320, dx=(p[2]-EXP.pos.lon)*111320*k;
-      if(Math.abs(dy)>2500 || Math.abs(dx)>2500) continue;
-      const d=Math.hypot(dx,dy); if(d<=2000) out.push({p,d});
+      if(Math.abs(dy)>4500 || Math.abs(dx)>4500) continue;
+      // områden (ö, stadsdel, park …) har en gräns: avståndet är 0 innanför och annars avståndet till kanten
+      const d=p[7] ? expAreaDist(p[7],EXP.pos,k) : Math.hypot(dx,dy); if(d<=2000) out.push({p,d});
     }
     return out.sort((a,b)=>a.d-b.d);
   }
@@ -6392,7 +6404,7 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
   }
   function expUpdateNow(){
     const p=$("expNow")._p; if(!p || !EXP.pos) return;
-    const d=distM(EXP.pos,{lat:p[1],lon:p[2]},EXP.pos.lat), here=d<=Math.max(60,Math.min(EXP.acc||0,90));
+    const d=p[7] ? expAreaDist(p[7],EXP.pos,Math.cos(EXP.pos.lat*Math.PI/180)) : distM(EXP.pos,{lat:p[1],lon:p[2]},EXP.pos.lat), here=d<=Math.max(60,Math.min(EXP.acc||0,90));
     const kk=$("expK"); kk.textContent="";
     if(!here){ const a=document.createElement("span"); a.className="exp-arrow"; a.innerHTML='<svg class="ic" aria-hidden="true"><use href="#i-nav"/></svg>'; kk.appendChild(a); }
     kk.append(here ? tr("Du är här") : expFmt(d)+tr(" bort"));
@@ -6457,8 +6469,10 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
   }
   function expMapData(){
     const now=$("expNow")._p, nk=now?expKey(now):"";
-    return {type:"FeatureCollection", features:(EXP.pts||[]).map((p,i)=>({type:"Feature", id:i, geometry:{type:"Point",coordinates:[p[2],p[1]]},
-      properties:{i, name:p[0], heard:EXP.heard.has(expKey(p))?1:0, now:expKey(p)===nk?1:0}}))};
+    const pts=EXP.pts||[], fs=pts.map((p,i)=>({type:"Feature", id:i, geometry:{type:"Point",coordinates:[p[2],p[1]]},
+      properties:{i, name:p[0], heard:EXP.heard.has(expKey(p))?1:0, now:expKey(p)===nk?1:0}}));
+    pts.forEach((p,i)=>{ if(p[7]) fs.push({type:"Feature", geometry:{type:"Polygon",coordinates:[p[7].map(q=>[q[1],q[0]])]}, properties:{i, now:expKey(p)===nk?1:0}}); });
+    return {type:"FeatureCollection", features:fs};
   }
   function expMapSync(){
     const M=EXPM.map; if(!M || !EXPM.ready || EXP.mode!=="map") return;
@@ -6483,13 +6497,15 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
       M.on("load",()=>{
         $("expMapMsg").hidden=true;
         M.addSource("exp",{type:"geojson",data:expMapData()});
-        M.addLayer({id:"exp-dots",type:"circle",source:"exp",paint:{
+        M.addLayer({id:"exp-area",type:"fill",source:"exp",filter:["==",["geometry-type"],"Polygon"],paint:{"fill-color":"#d6336c","fill-opacity":["case",["==",["get","now"],1],0.16,0.05]}});
+        M.addLayer({id:"exp-area-edge",type:"line",source:"exp",filter:["all",["==",["geometry-type"],"Polygon"],["==",["get","now"],1]],paint:{"line-color":"#d6336c","line-width":1.5,"line-opacity":0.6}});
+        M.addLayer({id:"exp-dots",type:"circle",source:"exp",filter:["==",["geometry-type"],"Point"],paint:{
           "circle-radius":["interpolate",["linear"],["zoom"],11,3,14,6,17,9],
           "circle-color":["case",["==",["get","heard"],1],"#e9a3bd","#d6336c"],
           "circle-stroke-color":"#fff","circle-stroke-width":["interpolate",["linear"],["zoom"],11,1,15,2]}});
-        M.addLayer({id:"exp-now",type:"circle",source:"exp",filter:["==",["get","now"],1],paint:{
+        M.addLayer({id:"exp-now",type:"circle",source:"exp",filter:["all",["==",["geometry-type"],"Point"],["==",["get","now"],1]],paint:{
           "circle-radius":["interpolate",["linear"],["zoom"],11,7,15,12,17,15],"circle-color":"#d6336c","circle-stroke-color":"#fff","circle-stroke-width":3}});
-        M.addLayer({id:"exp-names",type:"symbol",source:"exp",minzoom:15,layout:{"text-field":["get","name"],"text-font":["Noto Sans Regular"],"text-size":12,
+        M.addLayer({id:"exp-names",type:"symbol",source:"exp",minzoom:15,filter:["==",["geometry-type"],"Point"],layout:{"text-field":["get","name"],"text-font":["Noto Sans Regular"],"text-size":12,
           "text-offset":[0,1.1],"text-anchor":"top","text-max-width":9,"text-optional":true},paint:{"text-color":isDark()?"#f3c4d5":"#a61e4d","text-halo-color":isDark()?"#111":"#fff","text-halo-width":1.4}});
         EXPM.ready=true; EXPM.dataKey=""; expMapSync();
       });

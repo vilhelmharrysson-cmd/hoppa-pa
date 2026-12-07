@@ -284,7 +284,9 @@
     <button class="btn exp-auto" type="button" id="expAuto" aria-pressed="true"></button>
   </header>
   <div class="exp-body">
+    <div class="seg exp-seg" role="group" aria-label="Visa som" data-tr-aria><button type="button" id="expModeList" aria-pressed="true" data-tr>Lista</button><button type="button" id="expModeMap" aria-pressed="false" data-tr>Karta</button></div>
     <p class="exp-status" id="expStatus"></p>
+    <div class="exp-map" id="expMap" hidden><div class="exp-mapgl" id="expMapGL"></div><button type="button" class="iconbtn exp-me-btn" id="expMe" aria-label="Visa var jag är" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-nav"/></svg></button><p class="exp-map-msg" id="expMapMsg" hidden></p></div>
     <article class="exp-now" id="expNow" hidden>
       <div class="exp-img" id="expImg"></div>
       <div class="exp-now-t">
@@ -5079,7 +5081,7 @@
     if(EXP.city===city && (EXP.pts || EXP.load)) return EXP.load;
     EXP.city=city; EXP.pts=null; EXP.nowKey=EXP.listKey="";
     EXP.load=fetch("/data/explore-"+expSlug(city)+".json").then(r=>{ if(!r.ok) throw 0; return r.json(); })
-      .then(j=>{ if(EXP.city===city){ EXP.pts=j; expRender(); } }).catch(()=>{ if(EXP.city===city) $("expStatus").textContent=tr("Kunde inte ladda platserna just nu."); });
+      .then(j=>{ if(EXP.city===city){ EXP.pts=j; expRender(); if(typeof expMapSync==="function") expMapSync(); } }).catch(()=>{ if(EXP.city===city) $("expStatus").textContent=tr("Kunde inte ladda platserna just nu."); });
     return EXP.load;
   }
   function expAutoBtn(){ const b=$("expAuto"); b.setAttribute("aria-pressed",EXP.auto?"true":"false"); b.textContent=tr(EXP.auto?"Berättar automatiskt":"Bara när jag trycker"); b.classList.toggle("on",EXP.auto); }
@@ -5100,6 +5102,7 @@
     }
     try{ navigator.wakeLock && navigator.wakeLock.request("screen").then(l=>{ EXP.wake=l; }).catch(()=>{}); }catch(e){}
     clearInterval(EXP.tick); EXP.tick=setInterval(expArrows,400);
+    expSetMode(EXP.mode||"list");
     expRender();
   }
   function expLeave(){
@@ -5164,7 +5167,7 @@
     $("expFrom").textContent = e ? (e.mode==="walk" ? tr("Ingår i promenaden ")+nameOf(e) : tr("Berättas på ")+nameOf(e))+" ›" : "";
     $("expFrom").hidden=!e;
     $("expText").textContent="…";
-    expSyncBtns(); expUpdateNow();
+    expSyncBtns(); expUpdateNow(); if(typeof expMapSync==="function") expMapSync();
     try{ const r=await expStory(p); if(EXP.nowKey===k && r.so) $("expText").textContent=expTrim(r.so.text); }catch(e){ $("expText").textContent=""; }
   }
   // promenadtexter börjar ibland med en vägbeskrivning ("Nu går vi …") – den passar inte i fritt läge
@@ -5210,6 +5213,7 @@
     if(document.body.dataset.view!=="explore") return;
     if(!EXP.pos){ return; }
     if(!EXP.pts){ $("expStatus").textContent=tr("Laddar platserna…"); return; }
+    expMapSync();
     const near=EXP._near=expNear();
     if(!near.length){ $("expStatus").textContent=tr("Inga berättelser inom två kilometer härifrån."); $("expNow").hidden=true; expRenderList(); return; }
     const acc=EXP.acc>40 ? " · ±"+Math.round(EXP.acc)+" m" : "";
@@ -5219,8 +5223,66 @@
     const busy=EXP.playing && !EXP.audio.paused;
     if(here && EXP.auto && !busy){ expPlay(here.p); try{ navigator.vibrate && navigator.vibrate(120); }catch(e){} }
     else if(!busy) expShow(here ? here.p : near[0].p);
-    expUpdateNow(); expRenderList();
+    expUpdateNow(); expRenderList(); expMapSync();
   }
+  // kartläge: alla platser som prickar, din position och den valda platsen; tryck på en prick för att visa den
+  const EXPM={map:null, ready:false, me:null, centered:false, dataKey:"", city:null};
+  try{ EXP.mode=localStorage.getItem("hp_exp_mode")==="map"?"map":"list"; }catch(e){ EXP.mode="list"; }
+  function expSetMode(m){
+    EXP.mode=m; try{ localStorage.setItem("hp_exp_mode",m); }catch(e){}
+    $("expModeList").setAttribute("aria-pressed",m==="list"?"true":"false"); $("expModeMap").setAttribute("aria-pressed",m==="map"?"true":"false");
+    $("expMap").hidden=m!=="map"; $("expView").classList.toggle("map-mode",m==="map");
+    if(m==="map") expMapInit(); else expRenderList(true);
+  }
+  function expMapData(){
+    const now=$("expNow")._p, nk=now?expKey(now):"";
+    return {type:"FeatureCollection", features:(EXP.pts||[]).map((p,i)=>({type:"Feature", id:i, geometry:{type:"Point",coordinates:[p[2],p[1]]},
+      properties:{i, name:p[0], heard:EXP.heard.has(expKey(p))?1:0, now:expKey(p)===nk?1:0}}))};
+  }
+  function expMapSync(){
+    const M=EXPM.map; if(!M || !EXPM.ready || EXP.mode!=="map") return;
+    const now=$("expNow")._p, key=EXP.city+"|"+(EXP.pts?EXP.pts.length:0)+"|"+(now?expKey(now):"")+"|"+EXP.heard.size;
+    if(key!==EXPM.dataKey){ EXPM.dataKey=key; M.getSource("exp").setData(expMapData()); }
+    if(EXP.pos){
+      if(!EXPM.me){ const d=document.createElement("div"); d.className="exp-me"; EXPM.me=new maplibregl.Marker({element:d}).setLngLat([EXP.pos.lon,EXP.pos.lat]).addTo(M); }
+      else EXPM.me.setLngLat([EXP.pos.lon,EXP.pos.lat]);
+      if(!EXPM.centered){ EXPM.centered=true; M.jumpTo({center:[EXP.pos.lon,EXP.pos.lat],zoom:15}); }
+    }
+    if(EXP.city && EXPM.city!==EXP.city){ EXPM.city=EXP.city; if(!EXP.pos || distM(EXP.pos,CITY_CENTERS.find(c=>c.city===EXP.city),EXP.pos.lat)>60000){ const c=CITY_CENTERS.find(c=>c.city===EXP.city); M.jumpTo({center:[c.lon,c.lat],zoom:13}); } }
+  }
+  function expMapInit(){
+    if(EXPM.map){ setTimeout(()=>{ EXPM.map.resize(); expMapSync(); },0); return; }
+    $("expMapMsg").hidden=false; $("expMapMsg").textContent=tr("Laddar kartan…");
+    loadGL().then(()=>{
+      if(EXPM.map) return;
+      const c=EXP.pos ? [EXP.pos.lon,EXP.pos.lat] : (()=>{ const x=CITY_CENTERS.find(c=>c.city===EXP.city)||CITY_CENTERS[0]; return [x.lon,x.lat]; })();
+      let M; try{ M=new maplibregl.Map({container:"expMapGL",style:"https://tiles.openfreemap.org/styles/"+(isDark()?"dark":"positron"),center:c,zoom:EXP.pos?15:13,attributionControl:{compact:true}}); }
+      catch(e){ $("expMapMsg").textContent=tr("Kartan kunde inte visas här."); return; }
+      EXPM.map=M; if(EXP.pos) EXPM.centered=true;
+      M.on("load",()=>{
+        $("expMapMsg").hidden=true;
+        M.addSource("exp",{type:"geojson",data:expMapData()});
+        M.addLayer({id:"exp-dots",type:"circle",source:"exp",paint:{
+          "circle-radius":["interpolate",["linear"],["zoom"],11,3,14,6,17,9],
+          "circle-color":["case",["==",["get","heard"],1],"#e9a3bd","#d6336c"],
+          "circle-stroke-color":"#fff","circle-stroke-width":["interpolate",["linear"],["zoom"],11,1,15,2]}});
+        M.addLayer({id:"exp-now",type:"circle",source:"exp",filter:["==",["get","now"],1],paint:{
+          "circle-radius":["interpolate",["linear"],["zoom"],11,7,15,12,17,15],"circle-color":"#d6336c","circle-stroke-color":"#fff","circle-stroke-width":3}});
+        M.addLayer({id:"exp-names",type:"symbol",source:"exp",minzoom:15,layout:{"text-field":["get","name"],"text-font":["Noto Sans Regular"],"text-size":12,
+          "text-offset":[0,1.1],"text-anchor":"top","text-max-width":9,"text-optional":true},paint:{"text-color":isDark()?"#f3c4d5":"#a61e4d","text-halo-color":isDark()?"#111":"#fff","text-halo-width":1.4}});
+        EXPM.ready=true; EXPM.dataKey=""; expMapSync();
+      });
+      const pickAt=e=>{ const f=M.queryRenderedFeatures([[e.point.x-14,e.point.y-14],[e.point.x+14,e.point.y+14]],{layers:["exp-dots"]});
+        if(!f.length) return; const ctr=e.point; f.sort((a,b)=>{ const pa=M.project(a.geometry.coordinates), pb=M.project(b.geometry.coordinates); return Math.hypot(pa.x-ctr.x,pa.y-ctr.y)-Math.hypot(pb.x-ctr.x,pb.y-ctr.y); });
+        const p=EXP.pts[f[0].properties.i]; if(!p) return;
+        expShow(p,true); expMapSync(); setTimeout(()=>$("expNow").scrollIntoView({behavior:"smooth",block:"nearest"}),60); };
+      M.on("click",pickAt);
+      M.on("mouseenter","exp-dots",()=>{ M.getCanvas().style.cursor="pointer"; }); M.on("mouseleave","exp-dots",()=>{ M.getCanvas().style.cursor=""; });
+    }).catch(()=>{ $("expMapMsg").textContent=tr("Kartan kunde inte laddas. Kontrollera uppkopplingen."); });
+  }
+  $("expModeList").addEventListener("click",()=>expSetMode("list"));
+  $("expModeMap").addEventListener("click",()=>expSetMode("map"));
+  $("expMe").addEventListener("click",()=>{ if(EXPM.map && EXP.pos) EXPM.map.easeTo({center:[EXP.pos.lon,EXP.pos.lat],zoom:Math.max(EXPM.map.getZoom(),15)}); });
   $("expCard").addEventListener("click",()=>{ enableCompass(); location.hash="utforska"; });
   $("expClose").addEventListener("click",()=>{ if(history.length>1 && document.referrer!==location.href) history.back(); else location.hash=""; setTimeout(()=>{ if(location.hash==="#utforska") location.hash=""; },300); });
   $("expAuto").addEventListener("click",()=>{ EXP.auto=!EXP.auto; try{ localStorage.setItem("hp_exp_auto",EXP.auto?"1":"0"); }catch(e){} expAutoBtn(); });
@@ -5231,7 +5293,7 @@
     "Berättelser om det som finns runt dig":"Stories about what's around you","Berättar automatiskt":"Tells automatically","Bara när jag trycker":"Only when I tap",
     "Kunde inte ladda platserna just nu.":"Couldn't load the places right now.","Tillåt platsåtkomst så att guiden vet var du är.":"Allow location access so the guide knows where you are.",
     "Laddar platserna…":"Loading places…","Inga berättelser inom två kilometer härifrån.":"No stories within two kilometres of here."," platser med berättelser inom 2 km":" places with stories within 2 km",
-    "Du är här":"You are here"," bort":" away","hörd":"heard","Ingår i promenaden ":"Part of the walk ","Berättas på ":"Told on ","I närheten":"Nearby","Tillbaka":"Back"});
+    "Du är här":"You are here","Lista":"List","Karta":"Map","Visa som":"Show as","Laddar kartan…":"Loading the map…","Kartan kunde inte visas här.":"The map can't be shown here.","Kartan kunde inte laddas. Kontrollera uppkopplingen.":"The map couldn't load. Check your connection."," bort":" away","hörd":"heard","Ingår i promenaden ":"Part of the walk ","Berättas på ":"Told on ","I närheten":"Nearby","Tillbaka":"Back"});
   document.querySelectorAll("#expView [data-tr], #expCard [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
   // ===== Mer om platsen: Wikipedia-text, bildgalleri och historiska bilder, hämtas först när man öppnar =====
   const PL={cache:new Map(), cur:null, imgs:[], lb:-1, depth:0};

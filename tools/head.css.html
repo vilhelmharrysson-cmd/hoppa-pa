@@ -958,6 +958,17 @@ body[data-view="explore"] #home,body[data-view="explore"] #tourView,body[data-vi
 .exp-auto{font-size:12px;padding:7px 11px;background:rgba(255,255,255,.25);color:#fff}
 .exp-auto.on{background:#fff;color:#c2255c}
 .exp-body{padding:4px max(14px,env(safe-area-inset-right,0px)) calc(40px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:12px}
+.exp-seg{align-self:flex-start;background:rgba(255,255,255,.25)}
+.exp-seg button{color:#fff}
+.exp-seg button[aria-pressed="true"]{background:#fff;color:#c2255c}
+.exp-map{position:relative;height:min(58dvh,520px);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:var(--faint)}
+.exp-map[hidden]{display:none}
+.exp-mapgl{position:absolute;inset:0}
+.exp-map-msg{position:absolute;inset:auto 12px 12px;margin:0;padding:8px 12px;border-radius:12px;background:var(--surface);color:var(--muted);font-size:13px}
+.exp-map-msg[hidden]{display:none}
+.exp-me-btn{position:absolute;right:10px;bottom:30px;z-index:2;background:var(--surface);color:#c2255c;box-shadow:var(--shadow)}
+.exp-me{width:16px;height:16px;border-radius:50%;background:#2f7de1;border:3px solid #fff;box-shadow:0 0 0 6px rgba(47,125,225,.22),0 1px 4px rgba(0,0,0,.3)}
+.exp-view.map-mode .exp-list,.exp-view.map-mode .exp-lh{display:none}
 .exp-status{margin:0;color:#fff;font-size:13px;font-weight:600;text-shadow:0 1px 3px rgba(0,0,0,.2)}
 .exp-status:empty{display:none}
 .exp-now{background:var(--surface);border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}

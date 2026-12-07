@@ -1496,7 +1496,7 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
     <button class="btn exp-auto" type="button" id="expAuto" aria-pressed="true"></button>
   </header>
   <div class="exp-body">
-    <div class="seg exp-seg" role="group" aria-label="Visa som" data-tr-aria><button type="button" id="expModeList" aria-pressed="true" data-tr>Lista</button><button type="button" id="expModeMap" aria-pressed="false" data-tr>Karta</button></div>
+    <div class="seg exp-seg" role="group" aria-label="Visa som" data-tr-aria><button type="button" id="expModeList" aria-pressed="false" data-tr>Lista</button><button type="button" id="expModeMap" aria-pressed="true" data-tr>Karta</button></div>
     <p class="exp-status" id="expStatus"></p>
     <div class="exp-map" id="expMap" hidden><div class="exp-mapgl" id="expMapGL"></div><button type="button" class="iconbtn exp-me-btn" id="expMe" aria-label="Visa var jag är" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-nav"/></svg></button><p class="exp-map-msg" id="expMapMsg" hidden></p></div>
     <article class="exp-now" id="expNow" hidden>
@@ -6314,7 +6314,7 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
     }
     try{ navigator.wakeLock && navigator.wakeLock.request("screen").then(l=>{ EXP.wake=l; }).catch(()=>{}); }catch(e){}
     clearInterval(EXP.tick); EXP.tick=setInterval(expArrows,400);
-    expSetMode(EXP.mode||"list");
+    expSetMode(EXP.mode||"map");
     expRender();
   }
   function expLeave(){
@@ -6439,7 +6439,7 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
   }
   // kartläge: alla platser som prickar, din position och den valda platsen; tryck på en prick för att visa den
   const EXPM={map:null, ready:false, me:null, centered:false, dataKey:"", city:null};
-  try{ EXP.mode=localStorage.getItem("hp_exp_mode")==="map"?"map":"list"; }catch(e){ EXP.mode="list"; }
+  try{ EXP.mode=localStorage.getItem("hp_exp_mode")==="list"?"list":"map"; }catch(e){ EXP.mode="map"; }
   function expSetMode(m){
     EXP.mode=m; try{ localStorage.setItem("hp_exp_mode",m); }catch(e){}
     $("expModeList").setAttribute("aria-pressed",m==="list"?"true":"false"); $("expModeMap").setAttribute("aria-pressed",m==="map"?"true":"false");

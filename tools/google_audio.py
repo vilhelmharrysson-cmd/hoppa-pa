@@ -79,6 +79,7 @@ def main():
         for st in t["stops"]:
             if own(t) and st.get("story"): jobs.setdefault(key(st["story"]), st["story"])
             if st.get("free"): jobs.setdefault(key(st["free"]), st["free"])  # fristående version för Utforska (explore_build.py)
+            if st.get("deep"): jobs.setdefault(key(st["deep"]), st["deep"])  # Utforskas "Berätta mer" (explore_build.py)
             if kids(st): jobs.setdefault(key(kids(st)), kids(st))
         for L in t.get("looks", []):
             if kids(L): jobs.setdefault(key(kids(L)), kids(L))
@@ -123,6 +124,7 @@ def main():
                     st["audio"] = path(k)
                     if k in cat: st["dur"] = cat[k]
             if st.get("free") and have(key(st["free"])): st["free_audio"] = path(key(st["free"]))
+            if st.get("deep") and have(key(st["deep"])): st["deep_audio"] = path(key(st["deep"]))
             if kids(st) and have(key(kids(st))): st["kids"]["audio"] = path(key(kids(st)))
         for L in t.get("looks", []):
             if kids(L) and have(key(kids(L))): L["kids"]["audio"] = path(key(kids(L)))

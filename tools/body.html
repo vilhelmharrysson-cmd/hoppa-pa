@@ -301,6 +301,8 @@
         <h2 id="expName"></h2>
         <p class="exp-text" id="expText"></p>
         <div class="exp-btns"><button class="btn primary" type="button" id="expPlay"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span></span></button><a class="btn" id="expWay" target="_blank" rel="noopener"></a></div>
+        <button type="button" class="btn exp-deep" id="expDeep" hidden><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><span></span></button>
+        <p class="exp-text exp-deep-text" id="expDeepText" hidden></p>
         <button type="button" class="exp-more" id="expMore"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><span data-tr>Mer om platsen – bilder och historia</span> ›</button>
         <div class="exp-vote" id="expVote"><span data-tr>Var berättelsen bra?</span><button type="button" class="iconbtn" id="expUp" aria-pressed="false" aria-label="Bra berättelse" data-tr-aria>👍</button><button type="button" class="iconbtn" id="expDown" aria-pressed="false" aria-label="Inte så bra" data-tr-aria>👎</button></div>
         <div class="exp-why" id="expWhy" hidden><span data-tr>Vad var fel?</span><button type="button" class="chip" data-why="fel_plats" data-tr>Fel plats</button><button type="button" class="chip" data-why="fel_fakta" data-tr>Fel fakta</button><button type="button" class="chip" data-why="for_kort" data-tr>För kort</button><button type="button" class="chip" data-why="trakig" data-tr>Tråkig</button><button type="button" class="chip" data-why="konstig_text" data-tr>Konstig text</button></div>
@@ -5363,6 +5365,27 @@
   $("expRoundPick").addEventListener("click",e=>{ const b=e.target.closest("button[data-min]"); if(b) expRoundStart(+b.dataset.min); });
   $("expRoundEnd").addEventListener("click",expRoundEnd);
   if(/[?&]debug\b/.test(location.search)) window.__exp={EXP,expKey,expNear,get M(){ return EXPM.map; }};   // bara för tester
+  // ---- Berätta mer: en längre fördjupning för en del platser (st.deep, explore_build.py) ----
+  function expDeepOf(st){
+    if(LANG==="en") return st.deep_en ? {text:st.deep_en, audio:st.deep_audio_en||null} : null;
+    return st.deep ? {text:st.deep, audio:st.deep_audio||null} : null;
+  }
+  function expDeepBtn(){
+    const b=$("expDeep"), d=b._d; if(!d) return;
+    const on=EXP.playing==="deep:"+EXP.nowKey && !EXP.audio.paused, min=Math.max(1,Math.round(d.text.length/14/60));
+    b.querySelector("span").textContent = on ? tr("Paus") : tr("Berätta mer")+" · "+tr("ca ")+min+" min";
+  }
+  $("expDeep").addEventListener("click",()=>{
+    const b=$("expDeep"), d=b._d, p=$("expNow")._p; if(!d || !p) return;
+    const k="deep:"+expKey(p);
+    $("expDeepText").textContent=d.text; $("expDeepText").hidden=false;
+    if(!d.audio){ expDeepBtn(); return; }
+    if(EXP.playing===k && !EXP.audio.paused){ EXP.audio.pause(); }
+    else if(EXP.playing===k && EXP.audio.src){ EXP.audio.play().catch(()=>{}); }
+    else { EXP.pick={pos:EXP.pos}; EXP.playing=k; EXP.audio.src=d.audio; EXP.audio.play().catch(()=>{}); expMedia(p); }
+    expDeepBtn(); expSyncBtns();
+  });
+  ["play","pause","ended"].forEach(ev=>EXP.audio.addEventListener(ev,expDeepBtn));
   function expPick(p){ EXP.pick={pos:EXP.pos}; expShow(p,true); }
   async function expShow(p,force){
     const k=expKey(p); if(!force && EXP.nowKey===k) return; EXP.nowKey=k;
@@ -5375,7 +5398,9 @@
     $("expFrom").hidden=!e;
     $("expText").textContent="…";
     expSyncBtns(); expUpdateNow(); if(typeof expMapSync==="function") expMapSync(); expPocketSync(); expVoteSync();
-    try{ const r=await expStory(p); if(EXP.nowKey===k && r.so) $("expText").textContent=expTrim(r.so.text); }catch(e){ $("expText").textContent=""; }
+    $("expDeep").hidden=true; $("expDeepText").hidden=true; $("expDeep")._d=null;
+    try{ const r=await expStory(p); if(EXP.nowKey===k && r.so) $("expText").textContent=expTrim(r.so.text);
+      const d=r.st && expDeepOf(r.st); if(EXP.nowKey===k && d){ $("expDeep")._d=d; $("expDeep").hidden=false; expDeepBtn(); } }catch(e){ $("expText").textContent=""; }
   }
   // promenadtexter börjar ibland med en vägbeskrivning ("Nu går vi …") – den passar inte i fritt läge
   const EXP_WAY=/^(nu (går|fortsätter|svänger|viker|tar) (vi|du)|(vi|du) (går|fortsätter|svänger|viker)|gå |fortsätt |sväng |härifrån (går|fortsätter)|now (we|you) (walk|head|continue|turn)|(walk|head|continue|turn) )/i;
@@ -5519,7 +5544,7 @@
     "Ficksläge – lyssna med telefonen i fickan":"Pocket mode – listen with your phone in your pocket","Ficksläge":"Pocket mode","Håll inne för att avsluta":"Press and hold to exit",
     "Berättar om ":"Telling you about ","rakt fram":"straight ahead","bakom dig":"behind you","till höger":"to your right","till vänster":"to your left",
     "norrut":"to the north","åt nordost":"to the northeast","österut":"to the east","åt sydost":"to the southeast","söderut":"to the south","åt sydväst":"to the southwest","västerut":"to the west","åt nordväst":"to the northwest",
-    "Nästa berättelse: ":"Next story: ","Nästa på rundan: ":"Next on the walk: ","Gå en runda härifrån":"Take a walk from here","Avsluta rundan":"End the walk","Rundan":"The walk",
+    "Nästa berättelse: ":"Next story: ","Berätta mer":"Tell me more","Nästa på rundan: ":"Next on the walk: ","Gå en runda härifrån":"Take a walk from here","Avsluta rundan":"End the walk","Rundan":"The walk",
     "Hittade för få nya platser här för en runda.":"Couldn't find enough new places here for a walk.","Lägger rundan…":"Planning the walk…","Runda: ":"Walk: "," kvar":" left",
     "gångvägen kunde inte hämtas":"couldn't fetch the walking route","Rundan är klar! Du har hört alla ":"Walk complete! You've heard all ","Spara området offline":"Save this area offline","Området är sparat offline":"This area is saved offline","Förbereder…":"Preparing…"," platser":" places",
     "Berättelser, ljud och bilder inom 1,5 km härifrån, så att guiden fungerar utan täckning. Kartbilden behöver nät.":"Stories, audio and pictures within 1.5 km of here, so the guide works without coverage. The map background needs a connection.","Var berättelsen bra?":"Was the story good?","Bra berättelse":"Good story","Inte så bra":"Not so good","Vad var fel?":"What was wrong?",

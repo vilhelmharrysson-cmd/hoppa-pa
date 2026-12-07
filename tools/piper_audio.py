@@ -69,6 +69,7 @@ def main():
         for st in t["stops"]:
             if own(t) and story(st): jobs.setdefault(key(story(st)), story(st))
             if LANG != "sv" and st.get("free" + SFX): jobs.setdefault(key(st["free" + SFX]), st["free" + SFX])  # Utforska
+            if LANG != "sv" and st.get("deep" + SFX): jobs.setdefault(key(st["deep" + SFX]), st["deep" + SFX])  # Utforska, Berätta mer
             if kids(st): jobs.setdefault(key(kids(st)), kids(st))
         for L in t.get("looks", []):
             if kids(L): jobs.setdefault(key(kids(L)), kids(L))
@@ -96,6 +97,7 @@ def main():
                 k = key(story(st)); st["audio" + SFX] = f"audio/{SUB}/{k}.mp3"
                 if k in cat: st["dur" + SFX] = cat[k]
             if LANG != "sv" and st.get("free" + SFX): st["free_audio" + SFX] = f"audio/{SUB}/{key(st['free' + SFX])}.mp3"
+            if LANG != "sv" and st.get("deep" + SFX): st["deep_audio" + SFX] = f"audio/{SUB}/{key(st['deep' + SFX])}.mp3"
             if kids(st):
                 k = key(kids(st)); st["kids"]["audio"] = f"audio/{SUB}/{k}.mp3"
         for L in t.get("looks", []):

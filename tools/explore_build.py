@@ -34,6 +34,55 @@ PLACES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "explore_place
 # och "sv": None betyder att berättelsen inte går att göra fristående (platsen visas då inte i fritt läge)
 OVERRIDES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "free_overrides.json")
 OV = json.load(open(OVERRIDES, encoding="utf8")) if os.path.exists(OVERRIDES) else {}
+# områden (ö, stadsdel, park …) med gräns från OpenStreetMap: {stad: {namn: {"poly": [[lat, lon], …], "osm": "way/1"}}}
+# – i appen är man "vid" ett område så fort man är innanför gränsen (tools/explore_areas.json)
+_load = lambda f: json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), f), encoding="utf8")) \
+    if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), f)) else {}
+AREAS = _load("explore_areas.json")
+# längre berättelser: {stad: {namn: {"sv", "en", "main"}}} – "deep"/"deep_en" på hållplatsen (Berätta mer i appen);
+# med "main": true blir den långa texten platsens huvudberättelse (för områden: allt om ön när man kliver iland)
+DEEP = _load("explore_deep.json")
+# rättade positioner (kontroll mot OpenStreetMap): {stad: {namn: [lat, lon]}}
+FIX = _load("explore_fix.json")
+
+def inside(poly, la, lo):
+    c = False
+    for i in range(len(poly)):
+        (ya, xa), (yb, xb) = poly[i], poly[i - 1]
+        if (ya > la) != (yb > la) and lo < (xb - xa) * (la - ya) / (yb - ya) + xa: c = not c
+    return c
+
+def near_poly(poly, la, lo, m=400):
+    return inside(poly, la, lo) or min(dist((la, lo), q) for q in poly) <= m
+
+def apply_deep(keep, city):
+    """Lägger "deep"/"deep_en" (och för "main" även "free"/"free_en") på de hållplatser som blev kvar i fritt läge,
+    och tar bort gamla från hållplatser som inte längre har någon."""
+    want = {}
+    for p in keep:
+        d = DEEP.get(city, {}).get(p[1])
+        if d and d.get("sv"): want[(p[4], p[5])] = d
+    for f in os.listdir(os.path.join(DATA, "tours")):
+        fp = os.path.join(DATA, "tours", f)
+        t = json.load(open(fp, encoding="utf8"))
+        if t.get("city") != city: continue
+        changed = False
+        for i, st in enumerate(t.get("stops", [])):
+            d = want.get((t["id"], i))
+            new = {"deep": None, "deep_en": None}
+            if d:
+                if d.get("main"):
+                    for k, v in (("free", d["sv"]), ("free_en", d.get("en"))):
+                        if v and st.get(k) != v:
+                            st[k] = v; st.pop(k.replace("free", "free_audio"), None); changed = True
+                else:
+                    new = {"deep": d["sv"], "deep_en": d.get("en")}
+            for k, v in new.items():
+                if st.get(k) != v:
+                    if v: st[k] = v
+                    else: st.pop(k, None)
+                    st.pop(k.replace("deep", "deep_audio"), None); changed = True
+        if changed: json.dump(t, open(fp, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
 
 def own_places(items):
     """tools/explore_places.json → en turfil per stad med en "hållplats" per plats (sist i rangordningen)."""
@@ -190,15 +239,25 @@ def main():
         img = next((im.get("src", "") for im in imgs if name == s["name"] or own_name(name, im.get("title", "") + " " + im.get("page", ""))), "")
         per[city].append((rank, name, round(la, 5), round(lo, 5), tid, i, mode, img))
     for city, pts in per.items():
+        fix, areas = FIX.get(city, {}), AREAS.get(city, {})
+        pts = [(p[0], p[1], *fix[p[1]], *p[4:]) if p[1] in fix and dist(p[2:4], fix[p[1]]) < 3000 else p for p in pts]
         pts.sort(key=lambda p: (p[0], p[4], p[5]))
         keep, byname = [], {}
         for p in pts:
             k = norm(p[1]); dup = False
+            a = areas.get(p[1])
             for q in byname.get(k, []):
-                if dist(p[2:4], q[2:4]) < 300: dup = True; break
+                # samma namn: samma plats om de ligger nära varandra, eller båda i samma område
+                if dist(p[2:4], q[2:4]) < 300 or (a and inside(a["poly"], *p[2:4]) and inside(a["poly"], *q[2:4])): dup = True; break
             if dup: continue
             byname.setdefault(k, []).append(p); keep.append(p)
-        out = [[p[1], p[2], p[3], p[4], p[5], p[6], p[7]] for p in keep]
+        apply_deep(keep, city)
+        out = []
+        for p in keep:
+            a = areas.get(p[1])
+            row = [p[1], p[2], p[3], p[4], p[5], p[6], p[7]]
+            if a and near_poly(a["poly"], p[2], p[3]): row.append(a["poly"])
+            out.append(row)
         json.dump(out, open(os.path.join(DATA, "explore-" + SLUG[city] + ".json"), "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
         print("Utforska", city, len(out), "platser av", len(pts))
     cache = {k: v for k, v in cache.items() if k in USED}

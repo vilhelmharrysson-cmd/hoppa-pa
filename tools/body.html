@@ -87,6 +87,11 @@
       <span class="rec-card-t"><b id="recCardT" data-tr>Spela in din promenad</b><small id="recCardSub" data-tr>Dela din bästa promenadsträcka</small></span>
       <span class="rec-go" aria-hidden="true">›</span>
     </button>
+    <button type="button" class="rec-card ps-card" id="psCard">
+      <span class="rec-ico"><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg></span>
+      <span class="rec-card-t"><b data-tr>Dela ditt minne av en plats</b><small data-tr>Röst, film, foto eller text</small></span>
+      <span class="rec-go" aria-hidden="true">›</span>
+    </button>
   </section>
 
   <section class="sec" aria-labelledby="roundH" id="roundSec" data-tab="ride" hidden>
@@ -105,6 +110,7 @@
       <button type="button" class="me-row" id="meSettings"><svg class="ic" aria-hidden="true"><use href="#i-settings"/></svg><span data-tr>Inställningar</span><small data-tr>Röst, språk, barnläge och tema</small></button>
       <button type="button" class="me-row" id="meAnim"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span data-tr>Animerade kort på Hem</span><small id="meAnimS"></small></button>
       <button type="button" class="me-row" id="meRec"><svg class="ic" aria-hidden="true"><use href="#i-rec"/></svg><span data-tr>Spela in din promenad</span><small data-tr>Dela din bästa promenadsträcka</small></button>
+      <button type="button" class="me-row" id="mePs"><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg><span data-tr>Dela ditt minne av en plats</span><small data-tr>Röst, film, foto eller text</small></button>
       <button type="button" class="me-row" data-about><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span data-tr>Så fungerar guiden</span><small data-tr>GPS, ljud och offline</small></button>
       <a class="me-row" href="/bidra.html"><svg class="ic" aria-hidden="true"><use href="#i-pen"/></svg><span data-tr>Bli lokal berättare</span><small data-tr>Skriv om din stadsdel</small></a>
     </div>
@@ -292,7 +298,9 @@
   <div class="exp-body">
     <div class="seg exp-seg" role="group" aria-label="Visa som" data-tr-aria><button type="button" id="expModeList" aria-pressed="false" data-tr>Lista</button><button type="button" id="expModeMap" aria-pressed="true" data-tr>Karta</button></div>
     <button type="button" class="btn exp-pocket-btn" id="expPocketBtn"><svg class="ic" aria-hidden="true"><use href="#i-headphones"/></svg><span data-tr>Fickläge – lyssna med telefonen i fickan</span></button>
+    <button type="button" class="btn exp-pocket-btn ps-add" id="psAddBtn"><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg><span data-tr>Berätta om en plats – röst, film, foto eller text</span></button>
     <p class="exp-status" id="expStatus"></p>
+    <button type="button" class="ps-herebox" id="psHereBox" hidden><svg class="ic" aria-hidden="true"><use href="#i-message"/></svg><span id="psHereT"></span><b aria-hidden="true">›</b></button>
     <div class="exp-map" id="expMap" hidden><div class="exp-mapgl" id="expMapGL"></div><button type="button" class="iconbtn exp-me-btn" id="expMe" aria-label="Visa var jag är" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-nav"/></svg></button><p class="exp-map-msg" id="expMapMsg" hidden></p></div>
     <article class="exp-now" id="expNow" hidden>
       <div class="exp-img" id="expImg"></div>
@@ -317,6 +325,85 @@
     <div class="exp-list" id="expList"></div>
     <div class="exp-off"><button class="btn" type="button" id="expOffBtn"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg><span data-tr>Spara området offline</span></button>
       <p class="exp-off-note" id="expOffNote" data-tr>Berättelser, ljud och bilder inom 1,5 km härifrån, så att guiden fungerar utan täckning. Kartbilden behöver nät.</p></div>
+  </div>
+</div>
+<!-- Din berättelse: egna minnen och berättelser knutna till en plats (röst, foto, film, text). Granskas innan de visas. -->
+<div class="ps-view" id="psView" hidden role="dialog" aria-modal="true" aria-labelledby="psH">
+  <header class="ps-top">
+    <button class="iconbtn" type="button" id="psClose" aria-label="Stäng" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <h2 id="psH" data-tr>Berätta om en plats</h2>
+  </header>
+  <div class="ps-body" id="psForm">
+    <p class="ps-lead" data-tr>Har du ett minne från en plats? Berätta det med din röst, en film, ett foto eller några rader text.</p>
+    <h3 class="ps-step"><span>1</span><b data-tr>Var?</b></h3>
+    <div class="ps-map"><div class="ps-mapgl" id="psMapGL"></div><svg class="ps-pin" aria-hidden="true"><use href="#i-pin"/></svg>
+      <button type="button" class="btn ps-here" id="psHere"><svg class="ic" aria-hidden="true"><use href="#i-nav"/></svg><span data-tr>Där jag står</span></button></div>
+    <p class="ps-hint" id="psPosNote" data-tr>Flytta kartan så att nålen hamnar på rätt ställe.</p>
+    <h3 class="ps-step"><span>2</span><b data-tr>Berätta</b></h3>
+    <div class="ps-kinds">
+      <button type="button" class="ps-kind" data-k="audio"><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg><b data-tr>Prata in</b></button>
+      <button type="button" class="ps-kind" data-k="video"><svg class="ic" aria-hidden="true"><use href="#i-rec"/></svg><b data-tr>Film</b></button>
+      <button type="button" class="ps-kind" data-k="photo"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg><b data-tr>Foto</b></button>
+      <button type="button" class="ps-kind" data-k="text"><svg class="ic" aria-hidden="true"><use href="#i-pen"/></svg><b data-tr>Skriv</b></button>
+    </div>
+    <div class="ps-part" id="psAudioPart" hidden>
+      <button type="button" class="btn primary ps-big" id="psAudioBtn"><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg><span data-tr>Börja prata</span></button>
+      <p class="ps-timer" id="psAudioTime" hidden></p>
+      <div class="ps-got" id="psAudioGot" hidden><audio id="psAudioPlay" controls preload="metadata"></audio><button type="button" class="btn" id="psAudioDel"><svg class="ic" aria-hidden="true"><use href="#i-trash"/></svg><span data-tr>Ta bort</span></button></div>
+      <p class="ps-hint" data-tr>Upp till 5 minuter.</p>
+    </div>
+    <div class="ps-part" id="psVideoPart" hidden>
+      <div class="ps-row"><button type="button" class="btn primary ps-big" id="psVidRec"><svg class="ic" aria-hidden="true"><use href="#i-rec"/></svg><span data-tr>Filma nu</span></button>
+        <label class="btn ps-big"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><span data-tr>Välj en film</span><input type="file" id="psVidFile" accept="video/*" hidden></label></div>
+      <div class="ps-got" id="psVideoGot" hidden><video id="psVideoPlay" controls playsinline preload="metadata"></video><button type="button" class="btn" id="psVideoDel"><svg class="ic" aria-hidden="true"><use href="#i-trash"/></svg><span data-tr>Ta bort</span></button></div>
+      <p class="ps-hint" id="psVideoNote" data-tr>Upp till 5 minuter. Filmar du här i appen blir filmen liten och snabb att skicka.</p>
+    </div>
+    <div class="ps-part" id="psPhotoPart" hidden>
+      <label class="btn primary ps-big"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg><span data-tr>Ta eller välj ett foto</span><input type="file" id="psPhotoFile" accept="image/*" hidden></label>
+      <div class="ps-got" id="psPhotoGot" hidden><img id="psPhotoImg" alt=""><button type="button" class="btn" id="psPhotoDel"><svg class="ic" aria-hidden="true"><use href="#i-trash"/></svg><span data-tr>Ta bort</span></button></div>
+      <p class="ps-hint" data-tr>Gamla bilder är extra roliga: så här såg det ut förr.</p>
+    </div>
+    <div class="ps-part" id="psTextPart" hidden>
+      <textarea id="psText" rows="6" maxlength="6000" placeholder="Skriv din berättelse här…" data-tr-ph></textarea>
+    </div>
+    <h3 class="ps-step"><span>3</span><b data-tr>Om berättelsen</b></h3>
+    <label class="ps-f"><span data-tr>Rubrik</span><input id="psTitle" maxlength="100" placeholder="t.ex. Badet vid bryggan" data-tr-ph></label>
+    <label class="ps-f"><span data-tr>Vilket år ungefär? (om du vill)</span><input id="psYear" maxlength="20" inputmode="numeric" placeholder="t.ex. 1962" data-tr-ph></label>
+    <label class="ps-f"><span data-tr>Ditt namn eller en signatur (om du vill)</span><input id="psSig" maxlength="60" placeholder="t.ex. Gunnel, 78" data-tr-ph></label>
+    <label class="ps-check"><input type="checkbox" id="psOk"><span data-tr>Jag har rätt att dela det här, och de som syns eller hörs har sagt ja. Berättelsen granskas innan den visas för andra.</span></label>
+    <label class="ps-check" id="psWifiRow" hidden><input type="checkbox" id="psWifi"><span data-tr>Skicka filmen först när jag är på wifi</span></label>
+    <p class="ps-err" id="psErr" hidden></p>
+    <button type="button" class="btn primary ps-big ps-send" id="psSend"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span data-tr>Skicka berättelsen</span></button>
+  </div>
+  <div class="ps-body ps-done" id="psDone" hidden>
+    <svg class="ic ps-done-ic" aria-hidden="true"><use href="#i-check"/></svg>
+    <h3 id="psDoneH"></h3>
+    <p id="psDoneP"></p>
+    <div class="ps-bar" id="psBar" hidden><span id="psBarIn"></span></div>
+    <button type="button" class="btn primary ps-big" id="psDoneOk" data-tr>Klart</button>
+  </div>
+  <div class="ps-mine" id="psMine" hidden>
+    <h3 data-tr>Mina berättelser</h3>
+    <div id="psMineList"></div>
+  </div>
+</div>
+<div class="ps-cam" id="psCam" hidden role="dialog" aria-modal="true" aria-label="Filma" data-tr-aria>
+  <video id="psCamV" playsinline muted autoplay></video>
+  <p class="ps-cam-t" id="psCamT">0:00 / 5:00</p>
+  <div class="ps-cam-btns">
+    <button type="button" class="iconbtn" id="psCamX" aria-label="Avbryt" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <button type="button" class="ps-cam-rec" id="psCamRec" aria-label="Börja filma" data-tr-aria></button>
+    <button type="button" class="iconbtn" id="psCamFlip" aria-label="Byt kamera" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-rotate"/></svg></button>
+  </div>
+</div>
+<div class="ps-show" id="psShow" hidden role="dialog" aria-modal="true" aria-labelledby="psShowH">
+  <div class="ps-show-in">
+    <button class="iconbtn ps-show-x" type="button" id="psShowX" aria-label="Stäng" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <small class="ps-show-k" data-tr>Berättat av en besökare</small>
+    <h2 id="psShowH"></h2>
+    <p class="ps-show-by" id="psShowBy"></p>
+    <div id="psShowMedia"></div>
+    <p class="ps-show-t" id="psShowT"></p>
   </div>
 </div>
 <!-- Mer om platsen: Wikipedia, bilder och historiska foton (hämtas när man öppnar) -->
@@ -5103,6 +5190,7 @@
   function expLoad(city){
     if(EXP.city===city && (EXP.pts || EXP.load)) return EXP.load;
     EXP.city=city; EXP.pts=null; EXP.nowKey=EXP.listKey="";
+    psLoad(city);
     EXP.load=fetch("/data/explore-"+expSlug(city)+".json").then(r=>{ if(!r.ok) throw 0; return r.json(); })
       .then(j=>{ if(EXP.city===city){ EXP.pts=j; expRender(); if(typeof expMapSync==="function") expMapSync(); } }).catch(()=>{ if(EXP.city===city) $("expStatus").textContent=tr("Kunde inte ladda platserna just nu."); });
     return EXP.load;
@@ -5114,6 +5202,7 @@
     expAutoBtn();
     if(!EXP.pos) $("expStatus").textContent=tr("Söker din position…");
     expLoad(pick.city || savedCity() || DATA.tours[0].city);
+    psLoad(pick.city || savedCity() || DATA.tours[0].city);
     if(EXP.watch===null && "geolocation" in navigator){
       EXP.watch=navigator.geolocation.watchPosition(pos=>{
         EXP.pos={lat:pos.coords.latitude,lon:pos.coords.longitude}; EXP.acc=pos.coords.accuracy; EXP.posAt=Date.now();
@@ -5464,7 +5553,7 @@
       const fresh=near.find(x=>!EXP.heard.has(expKey(x.p)) && x.d<=near[0].d+150), rn=expRoundNext();
       expShow(here ? here.p : rn ? rn : (fresh||near[0]).p);
     }
-    expUpdateNow(); expRenderList(); expMapSync(); expOffSync(); expRoundInfo();
+    expUpdateNow(); expRenderList(); expMapSync(); expOffSync(); expRoundInfo(); psNearSync();
   }
   // kartläge: alla platser som prickar, din position och den valda platsen; tryck på en prick för att visa den
   const EXPM={map:null, ready:false, me:null, centered:false, dataKey:"", city:null};
@@ -5520,9 +5609,9 @@
         M.addLayer({id:"exp-names",type:"symbol",source:"exp",minzoom:15,filter:["==",["geometry-type"],"Point"],layout:{"text-field":["get","name"],"text-font":["Noto Sans Regular"],"text-size":12,
           "text-offset":[0,1.1],"text-anchor":"top","text-max-width":9,"text-optional":true},paint:{"text-color":isDark()?"#f3c4d5":"#a61e4d","text-halo-color":isDark()?"#111":"#fff","text-halo-width":1.4}});
         M.addLayer({id:"exp-rnum",type:"symbol",source:"exp",filter:["all",["==",["geometry-type"],"Point"],["has","rn"]],layout:{"text-field":["to-string",["get","rn"]],"text-font":["Noto Sans Regular"],"text-size":11,"text-allow-overlap":true},paint:{"text-color":"#fff"}});
-        EXPM.ready=true; EXPM.dataKey=""; expMapSync();
+        EXPM.ready=true; EXPM.dataKey=""; expMapSync(); psMapAdd(M);
       });
-      const pickAt=e=>{ const f=M.queryRenderedFeatures([[e.point.x-14,e.point.y-14],[e.point.x+14,e.point.y+14]],{layers:["exp-dots"]});
+      const pickAt=e=>{ if(M.getLayer("ps-dots") && M.queryRenderedFeatures([[e.point.x-12,e.point.y-12],[e.point.x+12,e.point.y+12]],{layers:["ps-dots"]}).length) return; const f=M.queryRenderedFeatures([[e.point.x-14,e.point.y-14],[e.point.x+14,e.point.y+14]],{layers:["exp-dots"]});
         if(!f.length) return; const ctr=e.point; f.sort((a,b)=>{ const pa=M.project(a.geometry.coordinates), pb=M.project(b.geometry.coordinates); return Math.hypot(pa.x-ctr.x,pa.y-ctr.y)-Math.hypot(pb.x-ctr.x,pb.y-ctr.y); });
         const p=EXP.pts[f[0].properties.i]; if(!p) return;
         expPick(p); expMapSync(); setTimeout(()=>$("expNow").scrollIntoView({behavior:"smooth",block:"nearest"}),60); };
@@ -5554,6 +5643,322 @@
     "Laddar platserna…":"Loading places…","Inga berättelser inom två kilometer härifrån.":"No stories within two kilometres of here."," platser med berättelser inom 2 km":" places with stories within 2 km",
     "Du är här":"You are here","Lista":"List","Karta":"Map","Visa som":"Show as","Laddar kartan…":"Loading the map…","Kartan kunde inte visas här.":"The map can't be shown here.","Kartan kunde inte laddas. Kontrollera uppkopplingen.":"The map couldn't load. Check your connection."," bort":" away","hörd":"heard","Ingår i promenaden ":"Part of the walk ","Berättas på ":"Told on ","I närheten":"Nearby","Tillbaka":"Back"});
   document.querySelectorAll("#expView [data-tr], #expCard [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
+  // ===== Din berättelse: egna berättelser om en plats (röst, film, foto, text). Skickas till /api/ps och granskas innan de visas. =====
+  // Media ligger i IndexedDB tills allt är uppladdat, så att en avbruten uppladdning (dålig täckning, appen stängd) kan fortsätta senare.
+  const PS={pos:null, map:null, media:{}, kinds:new Set(), rec:null, recT:0, items:[], city:null, shown:new Set(), busy:false, layer:false};
+  const PS_MAX_SECS=300, PS_MAX_FILE=300*1024*1024, PS_PART=8*1024*1024;
+  let psIdbP=null;
+  function psIdb(){ if(!psIdbP) psIdbP=new Promise((res,rej)=>{ try{ const o=indexedDB.open("hp_ps",1); o.onupgradeneeded=()=>o.result.createObjectStore("q",{keyPath:"id"}); o.onsuccess=()=>res(o.result); o.onerror=()=>rej(o.error); }catch(e){ rej(e); } }); return psIdbP; }
+  async function psQ(mode,fn){ const db=await psIdb(); return new Promise((res,rej)=>{ const tx=db.transaction("q",mode), st=tx.objectStore("q"); const r=fn(st); tx.oncomplete=()=>res(r&&r.result); tx.onerror=()=>rej(tx.error); }); }
+  const psQPut=rec=>psQ("readwrite",st=>st.put(rec)), psQDel=id=>psQ("readwrite",st=>st.delete(id)), psQAll=()=>psQ("readonly",st=>st.getAll());
+  const psMine=()=>{ try{ return JSON.parse(localStorage.getItem("hp_ps_mine")||"[]"); }catch(e){ return []; } };
+  const psMineSave=l=>{ try{ localStorage.setItem("hp_ps_mine",JSON.stringify(l.slice(-50))); }catch(e){} };
+  const psFmt=s=>Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0");
+  const psMime=(kind)=>{ const c=kind==="video" ? ["video/mp4;codecs=avc1,mp4a","video/mp4","video/webm;codecs=vp9,opus","video/webm;codecs=vp8,opus","video/webm"] : ["audio/mp4","audio/webm;codecs=opus","audio/webm","audio/ogg"];
+    try{ return c.find(t=>window.MediaRecorder && MediaRecorder.isTypeSupported(t))||""; }catch(e){ return ""; } };
+  const psErr=t=>{ const e=$("psErr"); e.textContent=t||""; e.hidden=!t; if(t) e.scrollIntoView({behavior:"smooth",block:"center"}); };
+
+  function psOpen(){
+    PS.media={}; PS.kinds.clear(); psErr("");
+    ["psText","psTitle","psYear","psSig"].forEach(i=>{ $(i).value=""; }); $("psOk").checked=false; $("psWifi").checked=false;
+    document.querySelectorAll(".ps-kind").forEach(b=>b.setAttribute("aria-pressed","false"));
+    ["psAudioPart","psVideoPart","psPhotoPart","psTextPart","psAudioGot","psVideoGot","psPhotoGot","psWifiRow","psDone"].forEach(i=>{ $(i).hidden=true; });
+    $("psForm").hidden=false; $("psView").hidden=false; document.body.classList.add("ps-open"); $("psView").scrollTop=0;
+    psMineRender();
+    const start=EXP.pos ? {...EXP.pos} : null;
+    PS.pos=start;
+    psMapInit(start);
+    if(!start) psLocate(true);
+  }
+  function psClose(){
+    psStopRec(true);
+    $("psView").hidden=true; document.body.classList.remove("ps-open");
+    ["psAudioPlay","psVideoPlay"].forEach(i=>{ const m=$(i); try{ m.pause(); }catch(e){} if(m.src.startsWith("blob:")) URL.revokeObjectURL(m.src); m.removeAttribute("src"); });
+  }
+  function psLocate(move){
+    if(!("geolocation" in navigator)) return;
+    navigator.geolocation.getCurrentPosition(p=>{ PS.pos={lat:p.coords.latitude,lon:p.coords.longitude}; if(move && PS.map) PS.map.jumpTo({center:[PS.pos.lon,PS.pos.lat],zoom:17}); },
+      ()=>{ $("psPosNote").textContent=tr("Vi hittar inte din position. Flytta kartan till platsen du vill berätta om."); },{enableHighAccuracy:true,timeout:15000,maximumAge:10000});
+  }
+  function psMapInit(start){
+    loadGL().then(()=>{
+      const c=start ? [start.lon,start.lat] : (()=>{ const x=CITY_CENTERS.find(c=>c.city===(EXP.city||savedCity()))||CITY_CENTERS[0]; return [x.lon,x.lat]; })();
+      if(PS.map){ PS.map.resize(); PS.map.jumpTo({center:c,zoom:start?17:13}); return; }
+      try{ PS.map=new maplibregl.Map({container:"psMapGL",style:"https://tiles.openfreemap.org/styles/"+(isDark()?"dark":"positron"),center:c,zoom:start?17:13,attributionControl:{compact:true}}); }catch(e){ return; }
+      PS.map.on("moveend",()=>{ const m=PS.map.getCenter(); PS.pos={lat:m.lat,lon:m.lng}; });
+    }).catch(()=>{});
+  }
+  function psKind(k){
+    const on=!PS.kinds.has(k); if(on) PS.kinds.add(k); else PS.kinds.delete(k);
+    document.querySelector(`.ps-kind[data-k="${k}"]`).setAttribute("aria-pressed",on?"true":"false");
+    const part={audio:"psAudioPart",video:"psVideoPart",photo:"psPhotoPart",text:"psTextPart"}[k];
+    $(part).hidden=!on;
+    if(on){ $(part).scrollIntoView({behavior:"smooth",block:"nearest"}); if(k==="text") setTimeout(()=>$("psText").focus(),250); }
+  }
+  // ---- röst ----
+  async function psAudioToggle(){
+    if(PS.rec && PS.rec.kind==="audio"){ psStopRec(); return; }
+    if(!window.MediaRecorder){ psErr(tr("Telefonen kan inte spela in ljud här. Skriv i stället.")); return; }
+    let s; try{ s=await navigator.mediaDevices.getUserMedia({audio:true}); }catch(e){ psErr(tr("Tillåt mikrofonen för att kunna prata in.")); return; }
+    psErr(""); psRecord("audio",s,b=>{ PS.media.audio={blob:b,type:(b.type||"audio/webm")}; const a=$("psAudioPlay"); a.src=URL.createObjectURL(b); $("psAudioGot").hidden=false; });
+  }
+  // ---- film ----
+  async function psCamOpen(face){
+    if(!window.MediaRecorder){ psErr(tr("Telefonen kan inte filma här. Välj en film du redan har.")); return; }
+    PS.face=face||PS.face||"environment";
+    let s; try{ s=await navigator.mediaDevices.getUserMedia({audio:true,video:{facingMode:PS.face,width:{ideal:1280},height:{ideal:720},frameRate:{ideal:30,max:30}}}); }
+    catch(e){ psErr(tr("Tillåt kameran och mikrofonen för att kunna filma.")); return; }
+    psErr(""); PS.camStream=s; const v=$("psCamV"); v.srcObject=s; v.play().catch(()=>{});
+    $("psCam").hidden=false; $("psCamRec").classList.remove("on"); $("psCamT").textContent="0:00 / "+psFmt(PS_MAX_SECS);
+  }
+  function psCamClose(){ psStopRec(true); if(PS.camStream){ PS.camStream.getTracks().forEach(t=>t.stop()); PS.camStream=null; } $("psCamV").srcObject=null; $("psCam").hidden=true; }
+  function psCamRec(){
+    if(PS.rec){ psStopRec(); return; }
+    if(!PS.camStream) return;
+    $("psCamRec").classList.add("on"); $("psCamFlip").disabled=true;
+    psRecord("video",PS.camStream,(b,secs)=>{ psSetVideo(b,secs); psCamClose(); $("psCamFlip").disabled=false; },true);
+  }
+  function psSetVideo(blob,secs,name){
+    const type=(blob.type||"").split(";")[0] || (/\.mov$/i.test(name||"") ? "video/quicktime" : /\.webm$/i.test(name||"") ? "video/webm" : "video/mp4");
+    PS.media.video={blob,type:blob.type||type,secs:Math.round(secs||0)};
+    const v=$("psVideoPlay"); if(v.src.startsWith("blob:")) URL.revokeObjectURL(v.src); v.src=URL.createObjectURL(blob); $("psVideoGot").hidden=false;
+    $("psVideoNote").textContent=tr("Filmen är ")+psFmt(secs||0)+" · "+(blob.size/1048576).toFixed(blob.size<1048576*10?1:0).replace(".",",")+" MB";
+    $("psWifiRow").hidden=!(blob.size>20*1048576 && navigator.connection && "type" in navigator.connection);
+  }
+  async function psVideoFile(input){
+    const f=input.files && input.files[0]; input.value=""; if(!f) return;
+    if(f.size>PS_MAX_FILE){ psErr(tr("Filmen är för stor (högst 300 MB). Filma direkt här i appen i stället, då blir den mindre.")); return; }
+    const secs=await new Promise(res=>{ const v=document.createElement("video"); v.preload="metadata"; const u=URL.createObjectURL(f); let done=false;
+      const end=x=>{ if(done) return; done=true; URL.revokeObjectURL(u); res(x); }; v.onloadedmetadata=()=>end(v.duration); v.onerror=()=>end(0); setTimeout(()=>end(0),8000); v.src=u; });
+    if(secs>PS_MAX_SECS+30){ psErr(tr("Filmen är längre än 5 minuter. Korta den i telefonens bildapp och välj den igen.")); return; }
+    psErr(""); psSetVideo(f,isFinite(secs)?secs:0,f.name);
+  }
+  // gemensam inspelare för röst och film: stannar själv efter 5 minuter
+  function psRecord(kind,stream,done,keepStream){
+    const mime=psMime(kind), opt=kind==="video" ? {videoBitsPerSecond:1200000,audioBitsPerSecond:64000} : {audioBitsPerSecond:48000};
+    if(mime) opt.mimeType=mime;
+    let r; try{ r=new MediaRecorder(stream,opt); }catch(e){ try{ r=new MediaRecorder(stream); }catch(e2){ psErr(tr("Inspelningen kunde inte starta.")); return; } }
+    const chunks=[], t0=Date.now(), label=kind==="audio"?$("psAudioTime"):$("psCamT");
+    PS.rec={r,kind,stream,keepStream,cancel:false};
+    r.ondataavailable=e=>{ if(e.data && e.data.size) chunks.push(e.data); };
+    r.onstop=()=>{ clearInterval(PS.recT); const secs=(Date.now()-t0)/1000, cancel=PS.rec && PS.rec.cancel; PS.rec=null;
+      if(!keepStream) stream.getTracks().forEach(t=>t.stop());
+      if(kind==="audio"){ $("psAudioBtn").classList.remove("on"); $("psAudioBtn").querySelector("span").textContent=tr("Spela in igen"); $("psAudioTime").hidden=true; }
+      $("psCamRec").classList.remove("on");
+      if(cancel || !chunks.length) return;
+      done(new Blob(chunks,{type:(r.mimeType||mime||"").split(";")[0]||(kind==="audio"?"audio/webm":"video/webm")}),secs); };
+    r.start(1000);
+    if(kind==="audio"){ $("psAudioBtn").classList.add("on"); $("psAudioBtn").querySelector("span").textContent=tr("Klar – sluta spela in"); label.hidden=false; }
+    clearInterval(PS.recT);
+    PS.recT=setInterval(()=>{ const s=(Date.now()-t0)/1000; label.textContent=psFmt(s)+" / "+psFmt(PS_MAX_SECS); if(s>=PS_MAX_SECS) psStopRec(); },250);
+  }
+  function psStopRec(cancel){ if(!PS.rec) return; PS.rec.cancel=!!cancel; try{ PS.rec.r.state!=="inactive" ? PS.rec.r.stop() : null; }catch(e){} }
+  // ---- foto ----
+  async function psPhotoFile(input){
+    const f=input.files && input.files[0]; input.value=""; if(!f) return;
+    try{ const b=await recShrink(f); PS.media.photo={blob:b}; const im=$("psPhotoImg"); if(im.src.startsWith("blob:")) URL.revokeObjectURL(im.src); im.src=URL.createObjectURL(b); $("psPhotoGot").hidden=false; psErr(""); }
+    catch(e){ psErr(tr("Bilden kunde inte läsas.")); }
+  }
+  // ---- skicka ----
+  async function psSend(){
+    if(PS.busy) return;
+    if(PS.rec){ psErr(tr("Avsluta inspelningen först.")); return; }
+    const text=$("psText").value.trim(), title=$("psTitle").value.trim(), m=PS.media;
+    if(!m.audio && !m.video && !m.photo && text.length<20){ psErr(tr("Berätta något: prata in, filma, ta ett foto eller skriv minst en mening.")); return; }
+    if(!m.audio && !m.video && m.photo && text.length<20 && !title){ psErr(tr("Skriv en rubrik eller några ord om bilden.")); return; }
+    if(title.length<2){ psErr(tr("Ge berättelsen en rubrik.")); $("psTitle").focus(); return; }
+    if(!PS.pos){ psErr(tr("Välj platsen på kartan.")); return; }
+    if(!$("psOk").checked){ psErr(tr("Kryssa i rutan om att du får dela det här.")); return; }
+    PS.busy=true; $("psSend").disabled=true; psErr("");
+    const body={lat:PS.pos.lat, lon:PS.pos.lon, city:EXP.city||savedCity()||"", title, text, year:$("psYear").value.trim(), sig:$("psSig").value.trim(), lang:LANG, consent:true,
+      ...(m.photo?{photo:true}:{}), ...(m.audio?{audio:{type:m.audio.type,bytes:m.audio.blob.size}}:{}), ...(m.video?{video:{type:m.video.type,bytes:m.video.blob.size,secs:m.video.secs}}:{})};
+    let j;
+    try{ const r=await fetch("/api/ps",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(body)}); j=await r.json().catch(()=>({}));
+      if(!r.ok){ psErr(j.error==="storage_full" ? tr("Just nu tar vi inte emot fler filmer. Försök igen senare eller skicka bara text och foto.") : (j.error ? tr("Det gick inte: ")+j.error : tr("Det gick inte att skicka. Försök igen."))); PS.busy=false; $("psSend").disabled=false; return; } }
+    catch(e){ psErr(tr("Ingen uppkoppling. Försök igen när du har nät.")); PS.busy=false; $("psSend").disabled=false; return; }
+    const rec={id:j.id, t:j.t, title, at:Date.now(), photo:m.photo?m.photo.blob:null, audio:m.audio?m.audio.blob:null, atype:m.audio?m.audio.type:"",
+      video:m.video?m.video.blob:null, done:[], upload:null, parts:[], wifi:!$("psWifiRow").hidden && $("psWifi").checked};
+    const mine=psMine(); mine.push({id:j.id,t:j.t,title,at:rec.at}); psMineSave(mine);
+    const needs=rec.photo||rec.audio||rec.video;
+    if(needs){ try{ await psQPut(rec); }catch(e){} }
+    $("psForm").hidden=true; $("psDone").hidden=false; $("psView").scrollTop=0;
+    $("psDoneH").textContent=tr("Tack för din berättelse!");
+    PS.busy=false; $("psSend").disabled=false;
+    if(!needs){ $("psDoneP").textContent=tr("Vi läser den och publicerar den snart. Du hittar den under Mina berättelser här nedanför."); $("psBar").hidden=true; psMineRender(); return; }
+    if(rec.wifi && psOnCell()){ $("psDoneP").textContent=tr("Filmen skickas när telefonen är på wifi. Du kan stänga appen under tiden."); psMineRender(); return; }
+    $("psDoneP").textContent=tr("Skickar… Du kan fortsätta använda appen. Stängs den fortsätter uppladdningen nästa gång du öppnar den.");
+    $("psBar").hidden=false; $("psBarIn").style.width="2%";
+    const ok=await psPump(rec,f=>{ $("psBarIn").style.width=Math.max(2,Math.round(f*100))+"%"; });
+    $("psDoneP").textContent= ok===true ? tr("Allt är skickat. Vi tittar på berättelsen och publicerar den snart.") : tr("Uppladdningen blev inte klar. Den fortsätter automatiskt nästa gång du har nät.");
+    if(ok===true) $("psBar").hidden=true;
+    psMineRender();
+  }
+  const psOnCell=()=>{ try{ const c=navigator.connection; return !!(c && c.type && c.type!=="wifi" && c.type!=="ethernet"); }catch(e){ return false; } };
+  // laddar upp det som saknas i en köpost; true när allt är klart. Sparar framstegen efter varje del.
+  async function psPump(rec,onProg){
+    if(rec._run) return rec._run;
+    rec._run=(async()=>{
+      const q=`id=${rec.id}&t=${rec.t}`, total=(rec.photo?rec.photo.size:0)+(rec.audio?rec.audio.size:0)+(rec.video?rec.video.size:0);
+      let sent=0; const prog=()=>onProg && onProg(Math.min(1,sent/Math.max(1,total)));
+      const put=async(url,body,type)=>{ for(let i=0;i<4;i++){ try{ const r=await fetch(url,{method:"PUT",headers:type?{"content-type":type}:{},body}); if(r.ok) return r.json().catch(()=>({}));
+          if(r.status===403||r.status===404||r.status===410) throw Object.assign(new Error("gone"),{gone:true}); if(r.status===409) throw Object.assign(new Error("restart"),{restart:true}); }
+          catch(e){ if(e.gone||e.restart) throw e; } await new Promise(r=>setTimeout(r,1500*(i+1)*(i+1))); } throw new Error("net"); };
+      try{
+        for(const k of ["photo","audio"]){
+          if(!rec[k]) continue;
+          if(!rec.done.includes(k)){ await put(`/api/ps/${k}?${q}`,rec[k],k==="photo"?"image/jpeg":rec.atype); rec.done.push(k); await psQPut(rec).catch(()=>{}); }
+          sent+=rec[k].size; prog();
+        }
+        if(rec.video && !rec.done.includes("video")){
+          for(let attempt=0;attempt<2;attempt++){
+            try{
+              if(!rec.upload){ const r=await fetch(`/api/ps/video/start?${q}`,{method:"POST"}); const j=await r.json().catch(()=>({})); if(j.done) break; if(!r.ok||!j.upload) throw new Error("start");
+                if(j.upload!==rec.upload){ rec.parts=[]; } rec.upload=j.upload; rec.size=j.size||PS_PART; await psQPut(rec).catch(()=>{}); }
+              const size=rec.size||PS_PART, n=Math.ceil(rec.video.size/size);
+              for(let i=1;i<=n;i++){
+                const chunk=rec.video.slice((i-1)*size,Math.min(i*size,rec.video.size));
+                if(!rec.parts[i-1]){ const j=await put(`/api/ps/video/part?${q}&upload=${encodeURIComponent(rec.upload)}&n=${i}`,chunk); rec.parts[i-1]={n:i,etag:j.etag}; await psQPut(rec).catch(()=>{}); }
+                sent+=chunk.size; prog();
+              }
+              const r=await fetch(`/api/ps/video/done?${q}&upload=${encodeURIComponent(rec.upload)}`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({parts:rec.parts})});
+              if(r.status===409){ throw Object.assign(new Error("restart"),{restart:true}); }
+              if(!r.ok) throw new Error("done");
+              break;
+            }catch(e){ if(e.restart && attempt===0){ rec.upload=null; rec.parts=[]; sent=(rec.photo?rec.photo.size:0)+(rec.audio?rec.audio.size:0); continue; } throw e; }
+          }
+          rec.done.push("video");
+        }
+        await psQDel(rec.id).catch(()=>{});
+        return true;
+      }catch(e){
+        if(e.gone){ await psQDel(rec.id).catch(()=>{}); return "gone"; }
+        await psQPut({...rec,_run:undefined}).catch(()=>{});
+        return false;
+      }finally{ rec._run=null; }
+    })();
+    return rec._run;
+  }
+  // vid start och när nätet kommer tillbaka: fortsätt avbrutna uppladdningar
+  async function psResume(){
+    if(!navigator.onLine || !window.indexedDB) return;
+    let list=[]; try{ list=await psQAll(); }catch(e){ return; }
+    for(const rec of list){
+      if(rec.wifi && psOnCell()) continue;
+      if(Date.now()-rec.at>14*864e5){ psQDel(rec.id).catch(()=>{}); continue; }
+      const ok=await psPump(rec);
+      if(ok===true) toast(tr("Din berättelse ”")+rec.title+tr("” är uppladdad."));
+    }
+  }
+  async function psMineRender(){
+    const mine=psMine().slice().reverse(), box=$("psMineList");
+    $("psMine").hidden=!mine.length; if(!mine.length) return;
+    let queued=new Set(); try{ queued=new Set((await psQAll()).map(r=>r.id)); }catch(e){}
+    box.innerHTML="";
+    for(const s of mine){
+      const row=document.createElement("div"); row.className="ps-mine-row";
+      row.innerHTML=`<span><b></b><small></small></span><button type="button" class="iconbtn" aria-label="${tr("Ta bort")}"><svg class="ic" aria-hidden="true"><use href="#i-trash"/></svg></button>`;
+      row.querySelector("b").textContent=s.title;
+      const st=row.querySelector("small"); st.textContent=queued.has(s.id) ? tr("Väntar på uppladdning") : tr("Kollar…");
+      if(!queued.has(s.id)) fetch(`/api/ps/mine?id=${s.id}&t=${s.t}`).then(r=>r.ok?r.json():Promise.reject(r.status)).then(j=>{
+        st.textContent=j.status==="approved" ? tr("Publicerad") : j.status==="rejected" ? tr("Inte publicerad") : tr("Granskas"); }).catch(x=>{ st.textContent=x===404 ? tr("Borttagen") : ""; });
+      row.querySelector("button").addEventListener("click",async()=>{
+        if(!confirm(tr("Ta bort ”")+s.title+tr("”? Den försvinner för alla och går inte att få tillbaka."))) return;
+        try{ const r=await fetch(`/api/ps?id=${s.id}&t=${s.t}`,{method:"DELETE"}); if(!r.ok && r.status!==404) throw new Error(r.status); }catch(e){ alert(tr("Det gick inte att ta bort just nu. Försök igen när du har nät.")); return; }
+        psQDel(s.id).catch(()=>{}); psMineSave(psMine().filter(x=>x.id!==s.id)); PS.items=PS.items.filter(x=>x.id!==s.id); psMapSync(); psMineRender();
+      });
+      box.appendChild(row);
+    }
+  }
+  // ---- visa godkända berättelser: prickar på Utforska-kartan och en ruta när man står vid en ----
+  function psLoad(city){
+    if(!city || PS.city===city) return; PS.city=city;
+    fetch("/api/ps?city="+encodeURIComponent(city)).then(r=>r.ok?r.json():{items:[]}).then(j=>{ PS.items=(j.items||[]).filter(x=>!x.lang||x.lang===LANG||LANG==="sv"); psMapSync(); psNearSync(); }).catch(()=>{});
+  }
+  function psMapAdd(M){
+    if(!M || M.getSource("ps")) return;
+    M.addSource("ps",{type:"geojson",data:{type:"FeatureCollection",features:[]}});
+    M.addLayer({id:"ps-dots",type:"circle",source:"ps",paint:{"circle-radius":["interpolate",["linear"],["zoom"],11,4,15,8,17,11],"circle-color":"#7048e8","circle-stroke-color":"#fff","circle-stroke-width":2}});
+    M.addLayer({id:"ps-ic",type:"symbol",source:"ps",minzoom:14,layout:{"text-field":["get","ic"],"text-size":11,"text-allow-overlap":true,"text-font":["Noto Sans Regular"]},paint:{"text-color":"#fff"}});
+    M.on("click","ps-dots",e=>{ const f=e.features && e.features[0]; const it=f && PS.items.find(x=>x.id===f.properties.id); if(it){ e.originalEvent && (e.originalEvent._ps=1); psShowItem(it); } });
+    M.on("mouseenter","ps-dots",()=>{ M.getCanvas().style.cursor="pointer"; }); M.on("mouseleave","ps-dots",()=>{ M.getCanvas().style.cursor=""; });
+    psMapSync();
+  }
+  function psMapSync(){
+    const M=EXPM.map; if(!M || !M.getSource || !M.getSource("ps")) return;
+    M.getSource("ps").setData({type:"FeatureCollection",features:PS.items.map(x=>({type:"Feature",properties:{id:x.id,ic:x.vi?"▶":x.au?"♪":x.ph?"■":"✎"},geometry:{type:"Point",coordinates:[x.lon,x.lat]}}))});
+  }
+  function psNearSync(){
+    const box=$("psHere"+"Box"); if(!box) return;
+    if(!EXP.pos || !PS.items.length){ box.hidden=true; return; }
+    const near=PS.items.map(x=>({x,d:distM(EXP.pos,x,EXP.pos.lat)})).filter(o=>o.d<=60).sort((a,b)=>a.d-b.d)[0];
+    if(!near){ box.hidden=true; return; }
+    const it=near.x; box.hidden=false; box._it=it;
+    $("psHereT").textContent=tr("Här finns en berättelse från ")+(it.by||tr("en besökare"))+": "+it.h;
+    if(!PS.shown.has(it.id)){ PS.shown.add(it.id); try{ navigator.vibrate && navigator.vibrate([60,80,60]); }catch(e){} }
+  }
+  function psShowItem(it){
+    $("psShowH").textContent=it.h;
+    $("psShowBy").textContent=[it.by, it.y].filter(Boolean).join(" · ");
+    $("psShowT").textContent=it.t||"";
+    const m=$("psShowMedia"); m.innerHTML="";
+    const src=k=>`/api/ps/media?id=${it.id}&k=${k}`;
+    if(it.vi){ const v=document.createElement("video"); v.controls=true; v.playsInline=true; v.preload="metadata"; v.src=src("video"); if(it.ph) v.poster=src("photo"); m.appendChild(v); }
+    else if(it.ph){ const im=document.createElement("img"); im.alt=""; im.src=src("photo"); m.appendChild(im); }
+    if(it.au){ const a=document.createElement("audio"); a.controls=true; a.preload="metadata"; a.src=src("audio"); m.appendChild(a); }
+    if(it.vi && it.ph){ const im=document.createElement("img"); im.alt=""; im.src=src("photo"); m.appendChild(im); }
+    try{ EXP.audio && !EXP.audio.paused && EXP.audio.pause(); }catch(e){}
+    $("psShow").hidden=false; document.body.classList.add("ps-open");
+  }
+  function psShowClose(){ $("psShow").querySelectorAll("video,audio").forEach(x=>{ try{ x.pause(); }catch(e){} }); $("psShow").hidden=true; if($("psView").hidden) document.body.classList.remove("ps-open"); }
+
+  $("psAddBtn").addEventListener("click",psOpen);
+  $("psCard").addEventListener("click",psOpen);
+  $("mePs").addEventListener("click",psOpen);
+  $("psClose").addEventListener("click",psClose);
+  $("psDoneOk").addEventListener("click",psClose);
+  $("psHere").addEventListener("click",()=>{ psLocate(true); });
+  document.querySelectorAll(".ps-kind").forEach(b=>b.addEventListener("click",()=>psKind(b.dataset.k)));
+  $("psAudioBtn").addEventListener("click",psAudioToggle);
+  $("psAudioDel").addEventListener("click",()=>{ delete PS.media.audio; $("psAudioGot").hidden=true; $("psAudioBtn").querySelector("span").textContent=tr("Börja prata"); });
+  $("psVidRec").addEventListener("click",()=>psCamOpen());
+  $("psVidFile").addEventListener("change",e=>psVideoFile(e.target));
+  $("psVideoDel").addEventListener("click",()=>{ delete PS.media.video; $("psVideoGot").hidden=true; $("psWifiRow").hidden=true; $("psVideoNote").textContent=tr("Upp till 5 minuter. Filmar du här i appen blir filmen liten och snabb att skicka."); });
+  $("psCamRec").addEventListener("click",psCamRec);
+  $("psCamX").addEventListener("click",psCamClose);
+  $("psCamFlip").addEventListener("click",()=>{ if(PS.rec) return; const f=PS.face==="user"?"environment":"user"; if(PS.camStream) PS.camStream.getTracks().forEach(t=>t.stop()); psCamOpen(f); });
+  $("psPhotoFile").addEventListener("change",e=>psPhotoFile(e.target));
+  $("psPhotoDel").addEventListener("click",()=>{ delete PS.media.photo; $("psPhotoGot").hidden=true; });
+  $("psSend").addEventListener("click",psSend);
+  $("psShowX").addEventListener("click",psShowClose);
+  $("psShow").addEventListener("click",e=>{ if(e.target===$("psShow")) psShowClose(); });
+  $("psHereBox").addEventListener("click",()=>{ const it=$("psHereBox")._it; if(it) psShowItem(it); });
+  window.addEventListener("online",()=>setTimeout(psResume,2000));
+  setTimeout(psResume,6000);
+  try{ navigator.connection && navigator.connection.addEventListener && navigator.connection.addEventListener("change",()=>setTimeout(psResume,3000)); }catch(e){}
+  Object.assign(EN_UI,{"Berätta om en plats":"Tell a story about a place","Har du ett minne från en plats? Berätta det med din röst, en film, ett foto eller några rader text.":"Do you have a memory of a place? Tell it with your voice, a video, a photo or a few lines of text.",
+    "Var?":"Where?","Där jag står":"Where I am","Flytta kartan så att nålen hamnar på rätt ställe.":"Move the map so the pin is in the right spot.","Berätta":"Tell it","Prata in":"Speak","Film":"Video","Foto":"Photo","Skriv":"Write",
+    "Börja prata":"Start talking","Spela in igen":"Record again","Klar – sluta spela in":"Done – stop recording","Ta bort":"Remove","Upp till 5 minuter.":"Up to 5 minutes.","Filma nu":"Film now","Välj en film":"Choose a video",
+    "Upp till 5 minuter. Filmar du här i appen blir filmen liten och snabb att skicka.":"Up to 5 minutes. Filming here in the app keeps the video small and quick to send.","Ta eller välj ett foto":"Take or choose a photo",
+    "Gamla bilder är extra roliga: så här såg det ut förr.":"Old pictures are extra fun: this is how it looked back then.","Skriv din berättelse här…":"Write your story here…","Om berättelsen":"About the story","Rubrik":"Title",
+    "t.ex. Badet vid bryggan":"e.g. Swimming off the jetty","Vilket år ungefär? (om du vill)":"About what year? (optional)","t.ex. 1962":"e.g. 1962","Ditt namn eller en signatur (om du vill)":"Your name or a signature (optional)","t.ex. Gunnel, 78":"e.g. Gunnel, 78",
+    "Jag har rätt att dela det här, och de som syns eller hörs har sagt ja. Berättelsen granskas innan den visas för andra.":"I have the right to share this, and anyone who can be seen or heard has agreed. The story is reviewed before others can see it.",
+    "Skicka filmen först när jag är på wifi":"Send the video only when I'm on wifi","Skicka berättelsen":"Send the story","Klart":"Done","Mina berättelser":"My stories","Filma":"Film","Avbryt":"Cancel","Börja filma":"Start filming","Byt kamera":"Switch camera",
+    "Berättat av en besökare":"Told by a visitor","Vi hittar inte din position. Flytta kartan till platsen du vill berätta om.":"We can't find your position. Move the map to the place you want to tell about.",
+    "Telefonen kan inte spela in ljud här. Skriv i stället.":"Your phone can't record audio here. Write instead.","Tillåt mikrofonen för att kunna prata in.":"Allow the microphone to record.","Telefonen kan inte filma här. Välj en film du redan har.":"Your phone can't film here. Choose a video you already have.",
+    "Tillåt kameran och mikrofonen för att kunna filma.":"Allow the camera and microphone to film.","Filmen är ":"The video is ","Filmen är för stor (högst 300 MB). Filma direkt här i appen i stället, då blir den mindre.":"The video is too large (max 300 MB). Film directly in the app instead, which makes it smaller.",
+    "Filmen är längre än 5 minuter. Korta den i telefonens bildapp och välj den igen.":"The video is longer than 5 minutes. Trim it in your phone's photo app and choose it again.","Inspelningen kunde inte starta.":"The recording couldn't start.","Bilden kunde inte läsas.":"The picture couldn't be read.",
+    "Avsluta inspelningen först.":"Finish the recording first.","Berätta något: prata in, filma, ta ett foto eller skriv minst en mening.":"Tell us something: speak, film, take a photo or write at least a sentence.","Skriv en rubrik eller några ord om bilden.":"Write a title or a few words about the picture.",
+    "Ge berättelsen en rubrik.":"Give the story a title.","Välj platsen på kartan.":"Choose the place on the map.","Kryssa i rutan om att du får dela det här.":"Tick the box confirming you may share this.",
+    "Just nu tar vi inte emot fler filmer. Försök igen senare eller skicka bara text och foto.":"We can't take more videos right now. Try later or send just text and a photo.","Det gick inte: ":"That didn't work: ","Det gick inte att skicka. Försök igen.":"Couldn't send. Please try again.",
+    "Ingen uppkoppling. Försök igen när du har nät.":"No connection. Try again when you're online.","Tack för din berättelse!":"Thank you for your story!","Vi läser den och publicerar den snart. Du hittar den under Mina berättelser här nedanför.":"We'll read it and publish it soon. You'll find it under My stories below.",
+    "Filmen skickas när telefonen är på wifi. Du kan stänga appen under tiden.":"The video will be sent when your phone is on wifi. You can close the app meanwhile.","Skickar… Du kan fortsätta använda appen. Stängs den fortsätter uppladdningen nästa gång du öppnar den.":"Sending… You can keep using the app. If it's closed, the upload continues next time you open it.",
+    "Allt är skickat. Vi tittar på berättelsen och publicerar den snart.":"Everything is sent. We'll look at the story and publish it soon.","Uppladdningen blev inte klar. Den fortsätter automatiskt nästa gång du har nät.":"The upload didn't finish. It will continue automatically next time you're online.",
+    "Din berättelse ”":"Your story “","” är uppladdad.":"” has been uploaded.","Väntar på uppladdning":"Waiting to upload","Kollar…":"Checking…","Publicerad":"Published","Inte publicerad":"Not published","Granskas":"Being reviewed","Borttagen":"Removed",
+    "Ta bort ”":"Remove “","”? Den försvinner för alla och går inte att få tillbaka.":"”? It disappears for everyone and can't be restored.","Det gick inte att ta bort just nu. Försök igen när du har nät.":"Couldn't remove it right now. Try again when you're online.",
+    "Här finns en berättelse från ":"There's a story here from ","en besökare":"a visitor","Berätta om en plats – röst, film, foto eller text":"Tell a story about a place – voice, video, photo or text","Dela ditt minne av en plats":"Share your memory of a place","Röst, film, foto eller text":"Voice, video, photo or text"});
+  document.querySelectorAll("#psView [data-tr], #psCam [data-tr], #psShow [data-tr], #psAddBtn [data-tr], #psCard [data-tr], #mePs [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
+  document.querySelectorAll("#psView [data-tr-aria], #psCam [data-tr-aria], #psShow [data-tr-aria]").forEach(e=>e.setAttribute("aria-label",tr(e.getAttribute("aria-label"))));
+  document.querySelectorAll("#psView [data-tr-ph]").forEach(e=>e.setAttribute("placeholder",tr(e.getAttribute("placeholder"))));
   // ===== Mer om platsen: Wikipedia-text, bildgalleri och historiska bilder, hämtas först när man öppnar =====
   const PL={cache:new Map(), cur:null, imgs:[], lb:-1, depth:0};
   const PL_SKIP=/^(referenser|källor|noter|fotnoter|externa länkar|se även|vidare läsning|litteratur|galleri|bildgalleri|bilder|references|notes|sources|external links|see also|further reading|bibliography|gallery)$/i;

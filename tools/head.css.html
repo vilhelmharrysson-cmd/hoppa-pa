@@ -968,6 +968,14 @@ body[data-view="explore"] #home,body[data-view="explore"] #tourView,body[data-vi
 .exp-pocket-hold.holding span{border-color:#d6336c;animation:expHold 1.2s linear forwards}
 @keyframes expHold{from{box-shadow:inset 0 0 0 0 #d6336c55}to{box-shadow:inset 0 0 0 32px #d6336c55}}
 body.exp-pocket-on{overflow:hidden}
+.exp-vote{display:flex;align-items:center;gap:6px;margin-top:12px;font-size:14px;color:var(--muted,#6b7280)}
+.exp-vote span{margin-right:auto}
+.exp-vote .iconbtn{font-size:18px;width:40px;height:40px;filter:grayscale(1);opacity:.75}
+.exp-vote .iconbtn[aria-pressed="true"]{filter:none;opacity:1;background:#fde7ef}
+.exp-why{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px;font-size:13px}
+.exp-why span{width:100%;color:var(--muted,#6b7280)}
+.exp-why .chip{border:1px solid #e5c2cf;background:transparent;border-radius:99px;padding:5px 10px;font-size:13px;color:inherit}
+.exp-why .chip[aria-pressed="true"]{background:#d6336c;border-color:#d6336c;color:#fff}
 .exp-body{padding:4px max(14px,env(safe-area-inset-right,0px)) calc(40px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:12px}
 .exp-seg{align-self:flex-start;background:rgba(255,255,255,.25)}
 .exp-seg button{color:#fff}

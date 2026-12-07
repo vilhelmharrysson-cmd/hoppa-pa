@@ -127,6 +127,10 @@ async function load(){
     { const n=k=>(j.stats.byEv.find(r=>r.ev===k)||{}).n||0, L=n("voice_listen"), R=n("voice_read"), D=n("audio_done"), C=n("audio_cut");
       const pct=(a,b)=>b?Math.round(a/b*100)+" %":"–";
       s.append(table("Lyssna eller läsa",[{k:"Väljer att lyssna",n:pct(L,L+R)},{k:"Väljer att läsa",n:pct(R,L+R)},{k:"Berättelser hörda till slut",n:pct(D,D+C)},{k:"Stängde av ljudet under turen",n:n("voice_off")},{k:"Läsare som ville höra ändå",n:n("listen_again")}],r=>r.k)); }
+    { const WHY={fel_plats:"fel plats",fel_fakta:"fel fakta",for_kort:"för kort",trakig:"tråkig",konstig_text:"konstig text"};
+      const v=(j.votes||[]).map(r=>{ const w={}; String(r.why||"").split(",").filter(Boolean).forEach(x=>w[x]=(w[x]||0)+1);
+        return {k:r.place.split("@")[0]+" ("+(r.city||"?")+")"+(Object.keys(w).length?" – "+Object.entries(w).map(([x,n])=>(WHY[x]||x)+" ×"+n).join(", "):""), n:"👍 "+r.up+" · 👎 "+r.down}; });
+      s.append(table("Utforska: berättelser med flest tummar ner",v,r=>r.k)); }
     s.append(table("Mest öppnade turer",j.stats.topTours,r=>r.tour));
     s.append(table("Öppnade turer per dag",j.stats.byDay.slice().reverse(),r=>r.day));
     renderListen(j.listen||[]);

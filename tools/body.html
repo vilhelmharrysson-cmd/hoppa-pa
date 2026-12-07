@@ -302,6 +302,8 @@
         <p class="exp-text" id="expText"></p>
         <div class="exp-btns"><button class="btn primary" type="button" id="expPlay"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span></span></button><a class="btn" id="expWay" target="_blank" rel="noopener"></a></div>
         <button type="button" class="exp-more" id="expMore"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><span data-tr>Mer om platsen – bilder och historia</span> ›</button>
+        <div class="exp-vote" id="expVote"><span data-tr>Var berättelsen bra?</span><button type="button" class="iconbtn" id="expUp" aria-pressed="false" aria-label="Bra berättelse" data-tr-aria>👍</button><button type="button" class="iconbtn" id="expDown" aria-pressed="false" aria-label="Inte så bra" data-tr-aria>👎</button></div>
+        <div class="exp-why" id="expWhy" hidden><span data-tr>Vad var fel?</span><button type="button" class="chip" data-why="fel_plats" data-tr>Fel plats</button><button type="button" class="chip" data-why="fel_fakta" data-tr>Fel fakta</button><button type="button" class="chip" data-why="for_kort" data-tr>För kort</button><button type="button" class="chip" data-why="trakig" data-tr>Tråkig</button><button type="button" class="chip" data-why="konstig_text" data-tr>Konstig text</button></div>
         <button type="button" class="exp-from" id="expFrom"></button>
       </div>
     </article>
@@ -5248,6 +5250,24 @@
     EXP.hiddenAt=0;
   });
   $("expPocketBtn").addEventListener("click",()=>{ enableCompass(); expPocket(true); });
+  // ---- tumme upp/ner: visar oss vilka berättelser som är svaga eller ligger fel (adminsidan listar dem) ----
+  const expVotes=(()=>{ try{ return JSON.parse(localStorage.getItem("hp_exp_votes")||"{}"); }catch(e){ return {}; } })();
+  function expVoteSync(){
+    const p=$("expNow")._p; if(!p) return; const v=expVotes[expKey(p)]||0;
+    $("expUp").setAttribute("aria-pressed",v===1?"true":"false"); $("expDown").setAttribute("aria-pressed",v===-1?"true":"false");
+    $("expWhy").hidden=v!==-1; $("expWhy").querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.why===expVotes[expKey(p)+"|why"]?"true":"false"));
+  }
+  function expVote(vote,reason){
+    const p=$("expNow")._p; if(!p) return; const k=expKey(p);
+    if(vote!==-1) delete expVotes[k+"|why"]; else if(reason) expVotes[k+"|why"]=reason;
+    if(vote) expVotes[k]=vote; else delete expVotes[k];
+    try{ localStorage.setItem("hp_exp_votes",JSON.stringify(expVotes)); }catch(e){}
+    expVoteSync();
+    try{ fetch("/api/vote",{method:"POST",keepalive:true,headers:{"content-type":"application/json"},body:JSON.stringify({place:k,city:EXP.city,tour:p[3],dev:devId,vote,reason:reason||""})}).catch(()=>{}); }catch(e){}
+  }
+  $("expUp").addEventListener("click",()=>{ const p=$("expNow")._p; if(p) expVote(expVotes[expKey(p)]===1?0:1); });
+  $("expDown").addEventListener("click",()=>{ const p=$("expNow")._p; if(p) expVote(expVotes[expKey(p)]===-1?0:-1); });
+  $("expWhy").addEventListener("click",e=>{ const c=e.target.closest(".chip"); if(c) expVote(-1,c.dataset.why); });
   if(/[?&]debug\b/.test(location.search)) window.__exp={EXP,expKey,expNear};   // bara för tester
   function expPick(p){ EXP.pick={pos:EXP.pos}; expShow(p,true); }
   async function expShow(p,force){
@@ -5260,7 +5280,7 @@
     $("expFrom").textContent = e ? (e.mode==="walk" ? tr("Ingår i promenaden ")+nameOf(e) : tr("Berättas på ")+nameOf(e))+" ›" : "";
     $("expFrom").hidden=!e;
     $("expText").textContent="…";
-    expSyncBtns(); expUpdateNow(); if(typeof expMapSync==="function") expMapSync(); expPocketSync();
+    expSyncBtns(); expUpdateNow(); if(typeof expMapSync==="function") expMapSync(); expPocketSync(); expVoteSync();
     try{ const r=await expStory(p); if(EXP.nowKey===k && r.so) $("expText").textContent=expTrim(r.so.text); }catch(e){ $("expText").textContent=""; }
   }
   // promenadtexter börjar ibland med en vägbeskrivning ("Nu går vi …") – den passar inte i fritt läge
@@ -5398,7 +5418,8 @@
     "Ficksläge – lyssna med telefonen i fickan":"Pocket mode – listen with your phone in your pocket","Ficksläge":"Pocket mode","Håll inne för att avsluta":"Press and hold to exit",
     "Berättar om ":"Telling you about ","rakt fram":"straight ahead","bakom dig":"behind you","till höger":"to your right","till vänster":"to your left",
     "norrut":"to the north","åt nordost":"to the northeast","österut":"to the east","åt sydost":"to the southeast","söderut":"to the south","åt sydväst":"to the southwest","västerut":"to the west","åt nordväst":"to the northwest",
-    "Nästa berättelse: ":"Next story: ","ungefär ":"about ","Positionen har inte uppdaterats på ":"Your position hasn't updated for "," s. Kontrollera att platstjänster är på.":" s. Check that location services are on.",
+    "Nästa berättelse: ":"Next story: ","Var berättelsen bra?":"Was the story good?","Bra berättelse":"Good story","Inte så bra":"Not so good","Vad var fel?":"What was wrong?",
+    "Fel plats":"Wrong place","Fel fakta":"Wrong facts","För kort":"Too short","Tråkig":"Boring","Konstig text":"Odd text","ungefär ":"about ","Positionen har inte uppdaterats på ":"Your position hasn't updated for "," s. Kontrollera att platstjänster är på.":" s. Check that location services are on.",
     "Skärmen var avstängd, så platser du passerade under tiden berättades inte. Använd ficksläge när telefonen ligger i fickan.":"The screen was off, so places you passed in the meantime weren't told. Use pocket mode when your phone is in your pocket.","Berättar automatiskt":"Tells automatically","Bara när jag trycker":"Only when I tap",
     "Kunde inte ladda platserna just nu.":"Couldn't load the places right now.","Tillåt platsåtkomst så att guiden vet var du är.":"Allow location access so the guide knows where you are.",
     "Laddar platserna…":"Loading places…","Inga berättelser inom två kilometer härifrån.":"No stories within two kilometres of here."," platser med berättelser inom 2 km":" places with stories within 2 km",

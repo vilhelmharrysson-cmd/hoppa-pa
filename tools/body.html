@@ -278,8 +278,8 @@
 
 <!-- ================= Utforska fritt ================= -->
 <div class="exp-view" id="expView">
-  <div class="exp-pocket" id="expPocket" hidden role="dialog" aria-label="Ficksläge" data-tr-aria>
-    <p class="exp-pocket-k" data-tr>Ficksläge</p>
+  <div class="exp-pocket" id="expPocket" hidden role="dialog" aria-label="Fickläge" data-tr-aria>
+    <p class="exp-pocket-k" data-tr>Fickläge</p>
     <p class="exp-pocket-now" id="expPocketNow"></p>
     <p class="exp-pocket-st" id="expPocketSt"></p>
     <div class="exp-pocket-hold" id="expPocketHold"><span id="expPocketRing"></span><b data-tr>Håll inne för att avsluta</b></div>
@@ -291,7 +291,7 @@
   </header>
   <div class="exp-body">
     <div class="seg exp-seg" role="group" aria-label="Visa som" data-tr-aria><button type="button" id="expModeList" aria-pressed="false" data-tr>Lista</button><button type="button" id="expModeMap" aria-pressed="true" data-tr>Karta</button></div>
-    <button type="button" class="btn exp-pocket-btn" id="expPocketBtn"><svg class="ic" aria-hidden="true"><use href="#i-headphones"/></svg><span data-tr>Ficksläge – lyssna med telefonen i fickan</span></button>
+    <button type="button" class="btn exp-pocket-btn" id="expPocketBtn"><svg class="ic" aria-hidden="true"><use href="#i-headphones"/></svg><span data-tr>Fickläge – lyssna med telefonen i fickan</span></button>
     <p class="exp-status" id="expStatus"></p>
     <div class="exp-map" id="expMap" hidden><div class="exp-mapgl" id="expMapGL"></div><button type="button" class="iconbtn exp-me-btn" id="expMe" aria-label="Visa var jag är" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-nav"/></svg></button><p class="exp-map-msg" id="expMapMsg" hidden></p></div>
     <article class="exp-now" id="expNow" hidden>
@@ -5219,7 +5219,7 @@
     h("nexttrack",()=>{ const nx=(EXP._near||[]).find(x=>!EXP.heard.has(expKey(x.p))); if(nx) expPlay(nx.p); });
     h("previoustrack",null);
   }
-  // ---- ficksläge: svart skärm som håller telefonen vaken (då fortsätter positionen att uppdateras) ----
+  // ---- fickläge: svart skärm som håller telefonen vaken (då fortsätter positionen att uppdateras) ----
   async function expWake(){ try{ if(navigator.wakeLock && !(EXP.wake && !EXP.wake.released)) EXP.wake=await navigator.wakeLock.request("screen"); }catch(e){} }
   function expPocket(on){
     EXP.pocket=!!on; $("expPocket").hidden=!on; document.body.classList.toggle("exp-pocket-on",!!on);
@@ -5246,7 +5246,7 @@
     if(document.visibilityState==="hidden"){ EXP.hiddenAt=Date.now(); return; }
     expWake();
     if(EXP.hiddenAt && Date.now()-EXP.hiddenAt>30000 && EXP.auto && !EXP.pocket)
-      $("expStatus").textContent=tr("Skärmen var avstängd, så platser du passerade under tiden berättades inte. Använd ficksläge när telefonen ligger i fickan.");
+      $("expStatus").textContent=tr("Skärmen var avstängd, så platser du passerade under tiden berättades inte. Använd fickläge när telefonen ligger i fickan.");
     EXP.hiddenAt=0;
   });
   $("expPocketBtn").addEventListener("click",()=>{ enableCompass(); expPocket(true); });
@@ -5415,12 +5415,12 @@
   $("expText").addEventListener("click",()=>$("expText").classList.toggle("open"));
   Object.assign(EN_UI,{"Utforska fritt":"Explore freely","Gå vart du vill – guiden berättar om det som finns runt dig":"Go wherever you like – the guide tells you about what's around you",
     "Berättelser om det som finns runt dig":"Stories about what's around you",
-    "Ficksläge – lyssna med telefonen i fickan":"Pocket mode – listen with your phone in your pocket","Ficksläge":"Pocket mode","Håll inne för att avsluta":"Press and hold to exit",
+    "Fickläge – lyssna med telefonen i fickan":"Pocket mode – listen with your phone in your pocket","Fickläge":"Pocket mode","Håll inne för att avsluta":"Press and hold to exit",
     "Berättar om ":"Telling you about ","rakt fram":"straight ahead","bakom dig":"behind you","till höger":"to your right","till vänster":"to your left",
     "norrut":"to the north","åt nordost":"to the northeast","österut":"to the east","åt sydost":"to the southeast","söderut":"to the south","åt sydväst":"to the southwest","västerut":"to the west","åt nordväst":"to the northwest",
     "Nästa berättelse: ":"Next story: ","Var berättelsen bra?":"Was the story good?","Bra berättelse":"Good story","Inte så bra":"Not so good","Vad var fel?":"What was wrong?",
     "Fel plats":"Wrong place","Fel fakta":"Wrong facts","För kort":"Too short","Tråkig":"Boring","Konstig text":"Odd text","ungefär ":"about ","Positionen har inte uppdaterats på ":"Your position hasn't updated for "," s. Kontrollera att platstjänster är på.":" s. Check that location services are on.",
-    "Skärmen var avstängd, så platser du passerade under tiden berättades inte. Använd ficksläge när telefonen ligger i fickan.":"The screen was off, so places you passed in the meantime weren't told. Use pocket mode when your phone is in your pocket.","Berättar automatiskt":"Tells automatically","Bara när jag trycker":"Only when I tap",
+    "Skärmen var avstängd, så platser du passerade under tiden berättades inte. Använd fickläge när telefonen ligger i fickan.":"The screen was off, so places you passed in the meantime weren't told. Use pocket mode when your phone is in your pocket.","Berättar automatiskt":"Tells automatically","Bara när jag trycker":"Only when I tap",
     "Kunde inte ladda platserna just nu.":"Couldn't load the places right now.","Tillåt platsåtkomst så att guiden vet var du är.":"Allow location access so the guide knows where you are.",
     "Laddar platserna…":"Loading places…","Inga berättelser inom två kilometer härifrån.":"No stories within two kilometres of here."," platser med berättelser inom 2 km":" places with stories within 2 km",
     "Du är här":"You are here","Lista":"List","Karta":"Map","Visa som":"Show as","Laddar kartan…":"Loading the map…","Kartan kunde inte visas här.":"The map can't be shown here.","Kartan kunde inte laddas. Kontrollera uppkopplingen.":"The map couldn't load. Check your connection."," bort":" away","hörd":"heard","Ingår i promenaden ":"Part of the walk ","Berättas på ":"Told on ","I närheten":"Nearby","Tillbaka":"Back"});

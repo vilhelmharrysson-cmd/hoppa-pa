@@ -89,7 +89,7 @@
     </button>
     <button type="button" class="rec-card ps-card" id="psCard">
       <span class="rec-ico"><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg></span>
-      <span class="rec-card-t"><b data-tr>Dela ditt minne av en plats</b><small data-tr>Röst, film, foto eller text</small></span>
+      <span class="rec-card-t"><b data-tr>Dela ditt minne av en plats</b><small data-tr>Växte du upp här? Träffade du din kärlek här? Berätta!</small></span>
       <span class="rec-go" aria-hidden="true">›</span>
     </button>
   </section>
@@ -315,6 +315,7 @@
         <div class="exp-vote" id="expVote"><span data-tr>Var berättelsen bra?</span><button type="button" class="iconbtn" id="expUp" aria-pressed="false" aria-label="Bra berättelse" data-tr-aria>👍</button><button type="button" class="iconbtn" id="expDown" aria-pressed="false" aria-label="Inte så bra" data-tr-aria>👎</button></div>
         <div class="exp-why" id="expWhy" hidden><span data-tr>Vad var fel?</span><button type="button" class="chip" data-why="fel_plats" data-tr>Fel plats</button><button type="button" class="chip" data-why="fel_fakta" data-tr>Fel fakta</button><button type="button" class="chip" data-why="for_kort" data-tr>För kort</button><button type="button" class="chip" data-why="trakig" data-tr>Tråkig</button><button type="button" class="chip" data-why="konstig_text" data-tr>Konstig text</button></div>
         <button type="button" class="exp-from" id="expFrom"></button>
+        <button type="button" class="ps-askhere" id="psAskHere" hidden><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg><span></span></button>
       </div>
     </article>
     <div class="exp-round" id="expRound">
@@ -334,7 +335,8 @@
     <h2 id="psH" data-tr>Berätta om en plats</h2>
   </header>
   <div class="ps-body" id="psForm">
-    <p class="ps-lead" data-tr>Har du ett minne från en plats? Berätta det med din röst, en film, ett foto eller några rader text.</p>
+    <div class="ps-inspo" id="psInspo" role="button" tabindex="0" aria-live="polite"><p class="ps-ask" id="psAsk"></p><small data-tr>Tryck för fler frågor</small></div>
+    <p class="ps-lead" data-tr>Det är de personliga berättelserna som gör en plats levande: där du växte upp, där du jobbade, där något hände dig. Berätta med din röst, en film, ett foto eller några rader text.</p>
     <h3 class="ps-step"><span>1</span><b data-tr>Var?</b></h3>
     <div class="ps-map"><div class="ps-mapgl" id="psMapGL"></div><svg class="ps-pin" aria-hidden="true"><use href="#i-pin"/></svg>
       <button type="button" class="btn ps-here" id="psHere"><svg class="ic" aria-hidden="true"><use href="#i-nav"/></svg><span data-tr>Där jag står</span></button></div>
@@ -364,10 +366,10 @@
       <p class="ps-hint" data-tr>Gamla bilder är extra roliga: så här såg det ut förr.</p>
     </div>
     <div class="ps-part" id="psTextPart" hidden>
-      <textarea id="psText" rows="6" maxlength="6000" placeholder="Skriv din berättelse här…" data-tr-ph></textarea>
+      <textarea id="psText" rows="6" maxlength="6000" placeholder="Till exempel: Här växte jag upp. Varje sommar…" data-tr-ph></textarea>
     </div>
     <h3 class="ps-step"><span>3</span><b data-tr>Om berättelsen</b></h3>
-    <label class="ps-f"><span data-tr>Rubrik</span><input id="psTitle" maxlength="100" placeholder="t.ex. Badet vid bryggan" data-tr-ph></label>
+    <label class="ps-f"><span data-tr>Rubrik</span><input id="psTitle" maxlength="100" placeholder="t.ex. Där jag träffade Gösta" data-tr-ph></label>
     <label class="ps-f"><span data-tr>Vilket år ungefär? (om du vill)</span><input id="psYear" maxlength="20" inputmode="numeric" placeholder="t.ex. 1962" data-tr-ph></label>
     <label class="ps-f"><span data-tr>Ditt namn eller en signatur (om du vill)</span><input id="psSig" maxlength="60" placeholder="t.ex. Gunnel, 78" data-tr-ph></label>
     <label class="ps-check"><input type="checkbox" id="psOk"><span data-tr>Jag har rätt att dela det här, och de som syns eller hörs har sagt ja. Berättelsen granskas innan den visas för andra.</span></label>
@@ -5658,20 +5660,21 @@
     try{ return c.find(t=>window.MediaRecorder && MediaRecorder.isTypeSupported(t))||""; }catch(e){ return ""; } };
   const psErr=t=>{ const e=$("psErr"); e.textContent=t||""; e.hidden=!t; if(t) e.scrollIntoView({behavior:"smooth",block:"center"}); };
 
-  function psOpen(){
+  function psOpen(at){
     PS.media={}; PS.kinds.clear(); psErr("");
     ["psText","psTitle","psYear","psSig"].forEach(i=>{ $(i).value=""; }); $("psOk").checked=false; $("psWifi").checked=false;
     document.querySelectorAll(".ps-kind").forEach(b=>b.setAttribute("aria-pressed","false"));
     ["psAudioPart","psVideoPart","psPhotoPart","psTextPart","psAudioGot","psVideoGot","psPhotoGot","psWifiRow","psDone"].forEach(i=>{ $(i).hidden=true; });
     $("psForm").hidden=false; $("psView").hidden=false; document.body.classList.add("ps-open"); $("psView").scrollTop=0;
     psMineRender();
-    const start=EXP.pos ? {...EXP.pos} : null;
+    const start=at && at.lat ? {lat:at.lat,lon:at.lon} : EXP.pos ? {...EXP.pos} : null;
+    psAskStart(at && at.name);
     PS.pos=start;
     psMapInit(start);
     if(!start) psLocate(true);
   }
   function psClose(){
-    psStopRec(true);
+    psStopRec(true); clearInterval(PS.askT);
     $("psView").hidden=true; document.body.classList.remove("ps-open");
     ["psAudioPlay","psVideoPlay"].forEach(i=>{ const m=$(i); try{ m.pause(); }catch(e){} if(m.src.startsWith("blob:")) URL.revokeObjectURL(m.src); m.removeAttribute("src"); });
   }
@@ -5889,6 +5892,8 @@
   }
   function psNearSync(){
     const box=$("psHere"+"Box"); if(!box) return;
+    const np=$("expNow")._p, ah=$("psAskHere");
+    if(np && !$("expNow").hidden){ ah.hidden=false; ah.querySelector("span").textContent=tr("Har du ett eget minne av ")+np[0]+tr("? Berätta det"); } else ah.hidden=true;
     if(!EXP.pos || !PS.items.length){ box.hidden=true; return; }
     const near=PS.items.map(x=>({x,d:distM(EXP.pos,x,EXP.pos.lat)})).filter(o=>o.d<=60).sort((a,b)=>a.d-b.d)[0];
     if(!near){ box.hidden=true; return; }
@@ -5911,9 +5916,33 @@
   }
   function psShowClose(){ $("psShow").querySelectorAll("video,audio").forEach(x=>{ try{ x.pause(); }catch(e){} }); $("psShow").hidden=true; if($("psView").hidden) document.body.classList.remove("ps-open"); }
 
-  $("psAddBtn").addEventListener("click",psOpen);
-  $("psCard").addEventListener("click",psOpen);
-  $("mePs").addEventListener("click",psOpen);
+  // frågor som lockar fram personliga minnen; först platsen man står vid, sedan stadens och allmänna (växlar var 5:e sekund eller vid tryck)
+  const PS_ASK={all:["Växte du upp i ett av husen här?","Träffade du din kärlek här?","Gick du i skolan här i närheten?","Hade du ditt första jobb här?","Minns du hur det såg ut här förr?",
+      "Har du firat något stort här – ett bröllop, en student, en midsommar?","Har du en gammal bild härifrån?","Vad hände här som bara du vet om?","Lekte du här som barn?","Bodde din mormor eller farfar här?"],
+    "Göteborg":["Jobbade du på varvet?","Åkte du spårvagn hit varje dag?","Var du på Liseberg som barn?","Var du på Ullevi en kväll du aldrig glömmer?","Handlade du på Saluhallen med dina föräldrar?"],
+    "Stockholm":["Träffade du din kärlek i Kungsträdgården?","Åkte du skridskor i Kungsträdgården?","Jobbade du i hamnen?","Badade du vid Långholmen som ung?","Tog du färjan till Djurgården varje sommar?"]};
+  function psAskList(name){
+    const city=EXP.city||savedCity(), l=[...(PS_ASK[city]||[]),...PS_ASK.all].map(tr);
+    for(let i=l.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [l[i],l[j]]=[l[j],l[i]]; }
+    let here=name;
+    if(!here && EXP._near && EXP._near[0] && EXP._near[0].d<150) here=EXP._near[0].p[0];
+    if(here) l.unshift(tr("Har du ett eget minne från ")+here+"?");
+    return l;
+  }
+  function psAskStart(name){
+    PS.ask=psAskList(name); PS.askI=0; psAskShow();
+    clearInterval(PS.askT); PS.askT=setInterval(()=>{ PS.askI++; psAskShow(); },5500);
+  }
+  function psAskShow(){
+    const e=$("psAsk"); if(!PS.ask || !PS.ask.length) return;
+    e.classList.remove("in"); void e.offsetWidth; e.textContent=PS.ask[PS.askI%PS.ask.length]; e.classList.add("in");
+  }
+  $("psInspo").addEventListener("click",()=>{ PS.askI++; psAskShow(); clearInterval(PS.askT); PS.askT=setInterval(()=>{ PS.askI++; psAskShow(); },5500); });
+  $("psInspo").addEventListener("keydown",e=>{ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); $("psInspo").click(); } });
+  $("psAskHere").addEventListener("click",()=>{ const p=$("expNow")._p; psOpen(p ? {lat:p[1],lon:p[2],name:p[0]} : null); });
+  $("psAddBtn").addEventListener("click",()=>psOpen());
+  $("psCard").addEventListener("click",()=>psOpen());
+  $("mePs").addEventListener("click",()=>psOpen());
   $("psClose").addEventListener("click",psClose);
   $("psDoneOk").addEventListener("click",psClose);
   $("psHere").addEventListener("click",()=>{ psLocate(true); });
@@ -5955,7 +5984,19 @@
     "Allt är skickat. Vi tittar på berättelsen och publicerar den snart.":"Everything is sent. We'll look at the story and publish it soon.","Uppladdningen blev inte klar. Den fortsätter automatiskt nästa gång du har nät.":"The upload didn't finish. It will continue automatically next time you're online.",
     "Din berättelse ”":"Your story “","” är uppladdad.":"” has been uploaded.","Väntar på uppladdning":"Waiting to upload","Kollar…":"Checking…","Publicerad":"Published","Inte publicerad":"Not published","Granskas":"Being reviewed","Borttagen":"Removed",
     "Ta bort ”":"Remove “","”? Den försvinner för alla och går inte att få tillbaka.":"”? It disappears for everyone and can't be restored.","Det gick inte att ta bort just nu. Försök igen när du har nät.":"Couldn't remove it right now. Try again when you're online.",
-    "Här finns en berättelse från ":"There's a story here from ","en besökare":"a visitor","Berätta om en plats – röst, film, foto eller text":"Tell a story about a place – voice, video, photo or text","Dela ditt minne av en plats":"Share your memory of a place","Röst, film, foto eller text":"Voice, video, photo or text"});
+    "Här finns en berättelse från ":"There's a story here from ","en besökare":"a visitor","Berätta om en plats – röst, film, foto eller text":"Tell a story about a place – voice, video, photo or text","Dela ditt minne av en plats":"Share your memory of a place","Röst, film, foto eller text":"Voice, video, photo or text",
+    "Växte du upp här? Träffade du din kärlek här? Berätta!":"Did you grow up here? Meet your love here? Tell us!","Tryck för fler frågor":"Tap for more questions",
+    "Det är de personliga berättelserna som gör en plats levande: där du växte upp, där du jobbade, där något hände dig. Berätta med din röst, en film, ett foto eller några rader text.":"Personal stories are what bring a place to life: where you grew up, where you worked, where something happened to you. Tell it with your voice, a video, a photo or a few lines of text.",
+    "Till exempel: Här växte jag upp. Varje sommar…":"For example: I grew up here. Every summer…","t.ex. Där jag träffade Gösta":"e.g. Where I met Gösta",
+    "Har du ett eget minne från ":"Do you have a memory of ","Har du ett eget minne av ":"Do you have a memory of ","? Berätta det":"? Tell us",
+    "Växte du upp i ett av husen här?":"Did you grow up in one of the houses here?","Träffade du din kärlek här?":"Did you meet your love here?","Gick du i skolan här i närheten?":"Did you go to school near here?",
+    "Hade du ditt första jobb här?":"Did you have your first job here?","Minns du hur det såg ut här förr?":"Do you remember what it looked like here before?",
+    "Har du firat något stort här – ett bröllop, en student, en midsommar?":"Did you celebrate something big here – a wedding, a graduation, a midsummer?","Har du en gammal bild härifrån?":"Do you have an old picture from here?",
+    "Vad hände här som bara du vet om?":"What happened here that only you know about?","Lekte du här som barn?":"Did you play here as a child?","Bodde din mormor eller farfar här?":"Did your grandparents live here?",
+    "Jobbade du på varvet?":"Did you work at the shipyard?","Åkte du spårvagn hit varje dag?":"Did you take the tram here every day?","Var du på Liseberg som barn?":"Did you go to Liseberg as a child?",
+    "Var du på Ullevi en kväll du aldrig glömmer?":"Were you at Ullevi on a night you'll never forget?","Handlade du på Saluhallen med dina föräldrar?":"Did you shop at the market hall with your parents?",
+    "Träffade du din kärlek i Kungsträdgården?":"Did you meet your love in Kungsträdgården?","Åkte du skridskor i Kungsträdgården?":"Did you skate in Kungsträdgården?","Jobbade du i hamnen?":"Did you work in the harbour?",
+    "Badade du vid Långholmen som ung?":"Did you swim at Långholmen when you were young?","Tog du färjan till Djurgården varje sommar?":"Did you take the ferry to Djurgården every summer?"});
   document.querySelectorAll("#psView [data-tr], #psCam [data-tr], #psShow [data-tr], #psAddBtn [data-tr], #psCard [data-tr], #mePs [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
   document.querySelectorAll("#psView [data-tr-aria], #psCam [data-tr-aria], #psShow [data-tr-aria]").forEach(e=>e.setAttribute("aria-label",tr(e.getAttribute("aria-label"))));
   document.querySelectorAll("#psView [data-tr-ph]").forEach(e=>e.setAttribute("placeholder",tr(e.getAttribute("placeholder"))));
@@ -6647,6 +6688,26 @@
     if(t==="me"){ const d=$("stampPanel"); if(d && !d.open){ d.open=true; } }
     if(scroll!==false) window.scrollTo(0,0);
   }
+  // svep åt vänster/höger på startsidan byter flik (Hem · Åk · Gå · Mina). Inte i karuseller, kartor eller fält, och inte från skärmkanten (systemets bakåtgest).
+  (function(){
+    const ORDER=["home","ride","walk","me"]; let s=null;
+    const hscroll=el=>{ for(let e=el;e && e!==document.body;e=e.parentElement){
+      if(/^(INPUT|TEXTAREA|SELECT|CANVAS)$/.test(e.tagName) || e.classList.contains("maplibregl-map")) return true;
+      if(e.scrollWidth>e.clientWidth+4){ const o=getComputedStyle(e).overflowX; if(o==="auto"||o==="scroll") return true; } } return false; };
+    $("home").addEventListener("touchstart",e=>{
+      s=null; if(e.touches.length!==1 || !document.body.classList.contains("tabs") || $("home").hidden || document.body.dataset.view && document.body.dataset.view!=="home") return;
+      const t=e.touches[0]; if(t.clientX<24 || t.clientX>innerWidth-24 || hscroll(e.target)) return;
+      s={x:t.clientX,y:t.clientY,at:Date.now()};
+    },{passive:true});
+    $("home").addEventListener("touchend",e=>{
+      if(!s) return; const t=e.changedTouches[0], dx=t.clientX-s.x, dy=t.clientY-s.y, dt=Date.now()-s.at; s=null;
+      if(dt>800 || Math.abs(dx)<70 || Math.abs(dx)<2*Math.abs(dy)) return;
+      const i=ORDER.indexOf(document.body.dataset.tab||"home"), j=i+(dx<0?1:-1);
+      if(j<0 || j>=ORDER.length) return;
+      setTab(ORDER[j]);
+      const h=$("home"); h.classList.remove("tab-in-l","tab-in-r"); void h.offsetWidth; h.classList.add(dx<0?"tab-in-r":"tab-in-l");
+    },{passive:true});
+  })();
   function setTabsOn(on){
     document.body.classList.toggle("tabs",on); $("tabBar").hidden=!on;
     if(on){ let t="home"; try{ t=sessionStorage.getItem("hp_tab")||"home"; }catch(e){} setTab(t,false); }

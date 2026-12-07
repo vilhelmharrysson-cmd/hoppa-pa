@@ -1230,7 +1230,7 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
 <style>
 /* Din berättelse: stora knappar och tydlig text, så att det är lätt även för den som inte är van vid appar */
 .ps-card .rec-ico{background:#7048e8;color:#fff}
-.ps-add{color:#5f3dc4}
+.ps-add{color:color-mix(in srgb,#7048e8 75%,var(--ink))}
 body.ps-open{overflow:hidden}
 .ps-view{position:fixed;inset:0;z-index:60;background:var(--bg);color:var(--ink);overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:calc(30px + env(safe-area-inset-bottom))}
 .ps-top{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 14px 10px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px)}
@@ -1299,4 +1299,19 @@ body.ps-open{overflow:hidden}
 #psShowMedia video,#psShowMedia img{width:100%;max-height:60vh;border-radius:12px;background:#000;object-fit:contain}
 #psShowMedia audio{width:100%}
 .ps-show-t{font-size:18px;line-height:1.5;white-space:pre-wrap;margin:14px 0 0}
+</style>
+<style>
+/* Din berättelse: frågor som lockar fram personliga minnen */
+.ps-inspo{margin:6px 0 12px;padding:18px 18px 12px;border-radius:18px;background:linear-gradient(135deg,#7048e8,#9c36b5);color:#fff;cursor:pointer;box-shadow:var(--shadow);min-height:92px;display:flex;flex-direction:column;justify-content:space-between}
+.ps-ask{margin:0;font-size:22px;line-height:1.3;font-weight:700}
+.ps-ask.in{animation:psask .5s ease-out}
+@keyframes psask{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.ps-inspo small{opacity:.8;font-size:13px;margin-top:8px}
+.ps-askhere{display:flex;align-items:center;gap:8px;width:100%;margin:10px 0 0;padding:10px 12px;border:1px dashed #7048e8;border-radius:12px;background:transparent;color:color-mix(in srgb,#7048e8 75%,var(--ink));font-size:15px;text-align:left}
+/* svep mellan flikarna */
+@keyframes tabinr{from{opacity:.4;transform:translateX(28px)}to{opacity:1;transform:none}}
+@keyframes tabinl{from{opacity:.4;transform:translateX(-28px)}to{opacity:1;transform:none}}
+#home.tab-in-r{animation:tabinr .22s ease-out}
+#home.tab-in-l{animation:tabinl .22s ease-out}
+@media (prefers-reduced-motion:reduce){#home.tab-in-r,#home.tab-in-l,.ps-ask.in{animation:none}}
 </style>

@@ -1243,6 +1243,22 @@ body.ps-open{overflow:hidden}
 .ps-mapgl{position:absolute;inset:0}
 .ps-pin{position:absolute;left:50%;top:50%;width:40px;height:40px;margin:-38px 0 0 -20px;color:#7048e8;pointer-events:none;filter:drop-shadow(0 2px 3px rgba(0,0,0,.35));fill:#7048e8;stroke:#fff}
 .ps-here{position:absolute;left:10px;top:10px;display:flex;gap:6px;align-items:center;background:var(--surface);box-shadow:var(--shadow);font-size:16px}
+.ps-find{position:relative;display:flex;align-items:center;gap:8px;margin:0 0 8px;padding:0 12px;border-radius:12px;background:var(--surface);border:1px solid var(--faint)}
+.ps-find>.ic{width:18px;height:18px;color:var(--muted);flex:none}
+.ps-find input{flex:1;min-width:0;border:0;background:transparent;color:var(--ink);font:inherit;font-size:16px;padding:10px 0;outline:none}
+.ps-find-list{position:absolute;left:-1px;right:-1px;top:calc(100% + 4px);z-index:5;list-style:none;margin:0;padding:4px;border-radius:12px;background:var(--surface);box-shadow:0 8px 28px rgba(0,0,0,.22);max-height:320px;overflow-y:auto}
+.ps-find-list button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;padding:10px 12px;border:0;border-radius:8px;background:transparent;color:var(--ink);text-align:left;font:inherit;font-size:16px;cursor:pointer}
+.ps-find-list button:hover,.ps-find-list button:focus-visible{background:color-mix(in srgb,#7048e8 10%,var(--surface))}
+.ps-find-list small{color:var(--muted);font-size:14px}
+.ps-find-none{padding:10px 12px;color:var(--muted);font-size:15px}
+.ps-parts{display:flex;flex-direction:column}
+.ps-extra{order:99;margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.ps-extra>span{flex-basis:100%;color:var(--muted);font-size:15px;margin:0 2px}
+.ps-plus{display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:999px;border:1.5px dashed #7048e8;background:transparent;color:color-mix(in srgb,#7048e8 75%,var(--ink));font:inherit;font-size:16px;cursor:pointer}
+.ps-plus .ic{width:20px;height:20px}
+.ps-plus[hidden]{display:none}
+.ps-cam-x{position:absolute;top:calc(10px + env(safe-area-inset-top));left:12px;z-index:2;background:rgba(0,0,0,.4)!important;color:#fff;width:46px;height:46px}
+.ps-cam-lib{display:grid;place-items:center;cursor:pointer}
 .ps-hint{color:var(--muted);font-size:15px;margin:8px 2px 0;line-height:1.4}
 .ps-kinds{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .ps-kind{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:96px;border-radius:18px;border:2px solid var(--faint);background:var(--surface);color:var(--ink);font-size:18px;box-shadow:var(--shadow)}
@@ -1302,14 +1318,14 @@ body.ps-open{overflow:hidden}
 </style>
 <style>
 /* Din berättelse: frågor som lockar fram personliga minnen */
-.ps-inspo{margin:6px 0 12px;padding:18px 18px 12px;border-radius:18px;background:linear-gradient(135deg,#7048e8,#9c36b5);color:#fff;cursor:pointer;box-shadow:var(--shadow);min-height:92px;display:flex;flex-direction:column;justify-content:space-between}
-.ps-ask{margin:0;font-size:22px;line-height:1.3;font-weight:700}
-.ps-ask.in{animation:psask .5s ease-out}
-@keyframes psask{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.ps-inspo small{opacity:.8;font-size:13px;margin-top:8px}
+.ps-inspo{margin:6px 0 12px;padding:16px 18px;border-radius:18px;background:linear-gradient(135deg,#7048e8,#9c36b5);color:#fff;box-shadow:var(--shadow);height:112px;box-sizing:border-box;overflow:hidden;display:flex;align-items:center}
+.ps-ask{margin:0;font-size:21px;line-height:1.3;font-weight:700;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ps-ask.in{animation:psask .45s ease-out}
+.ps-ask.out{transition:transform .35s ease-in,opacity .35s ease-in;transform:translateY(-70%);opacity:0}
+@keyframes psask{from{opacity:0;transform:translateY(70%)}to{opacity:1;transform:none}}
 .ps-askhere{display:flex;align-items:center;gap:8px;width:100%;margin:10px 0 0;padding:10px 12px;border:1px dashed #7048e8;border-radius:12px;background:transparent;color:color-mix(in srgb,#7048e8 75%,var(--ink));font-size:15px;text-align:left}
 /* svep mellan flikarna */
 html.swiping,html.swiping body{overflow-x:clip}
 html.swiping #home{will-change:transform}
-@media (prefers-reduced-motion:reduce){.ps-ask.in{animation:none}}
+@media (prefers-reduced-motion:reduce){.ps-ask.in{animation:none}.ps-ask.out{transition:none}}
 </style>

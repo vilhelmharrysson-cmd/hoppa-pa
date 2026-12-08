@@ -1259,6 +1259,29 @@ body.ps-open{overflow:hidden}
 .ps-plus[hidden]{display:none}
 .ps-cam-x{position:absolute;top:calc(10px + env(safe-area-inset-top));left:12px;z-index:2;background:rgba(0,0,0,.4)!important;color:#fff;width:46px;height:46px}
 .ps-cam-lib{display:grid;place-items:center;cursor:pointer}
+.ps-react{display:flex;align-items:center;gap:12px;margin:16px 0 0}
+.ps-heart{display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1.5px solid color-mix(in srgb,#e03131 40%,var(--faint));background:var(--surface);color:var(--ink);font:inherit;font-size:17px;font-weight:700;cursor:pointer}
+.ps-heart .ic{width:24px;height:24px;color:#e03131}
+.ps-heart[aria-pressed="true"]{background:color-mix(in srgb,#e03131 12%,var(--surface));border-color:#e03131}
+.ps-heart .ic{fill:none}
+.ps-heart[aria-pressed="true"] .ic{fill:#e03131}
+.ps-heart[hidden]{display:none}
+.ps-react small{color:var(--muted);font-size:15px}
+.ps-greet{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.ps-greet>span{flex-basis:100%;color:var(--muted);font-size:15px}
+.ps-greet button{padding:10px 14px;border-radius:999px;border:1.5px solid #7048e8;background:transparent;color:color-mix(in srgb,#7048e8 75%,var(--ink));font:inherit;font-size:16px;cursor:pointer}
+.ps-greet button.sent{background:#7048e8;color:#fff;cursor:default}
+.ps-greet[hidden]{display:none}
+.ps-own{color:var(--muted);font-size:15px;margin:12px 0 0}
+.ps-mine-row.new{box-shadow:0 0 0 2px #7048e8,var(--shadow)}
+.ps-new{font-style:normal;font-size:12px;font-weight:700;color:#fff;background:#7048e8;border-radius:999px;padding:2px 8px;vertical-align:middle}
+.ps-mine-g{color:color-mix(in srgb,#7048e8 75%,var(--ink))!important;white-space:normal}
+.ps-dot{position:absolute;top:12px;right:12px;width:12px;height:12px;border-radius:50%;background:#e03131;box-shadow:0 0 0 2px var(--surface)}
+#mePs{position:relative}
+.ps-lh{color:color-mix(in srgb,#7048e8 75%,var(--ink))}
+.ps-th{display:grid;place-items:center;background:#7048e8 center/cover no-repeat;color:#fff}
+.ps-th .ic{width:20px;height:20px}
+.ps-row{border-left:4px solid #7048e8}
 .ps-hint{color:var(--muted);font-size:15px;margin:8px 2px 0;line-height:1.4}
 .ps-kinds{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .ps-kind{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:96px;border-radius:18px;border:2px solid var(--faint);background:var(--surface);color:var(--ink);font-size:18px;box-shadow:var(--shadow)}

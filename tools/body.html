@@ -6764,6 +6764,7 @@
     document.querySelectorAll("#tabBar [data-tabv]").forEach(b=>{ const on=b.dataset.tabv===t; b.classList.toggle("on",on); if(on) b.setAttribute("aria-current","page"); else b.removeAttribute("aria-current"); });
     if(t==="me"){ const d=$("stampPanel"); if(d && !d.open){ d.open=true; } }
     if(scroll!==false) window.scrollTo(0,0);
+    if(typeof moveStart==="function") setTimeout(moveStart,60);   // gubben/tåget rör sig igen när fliken syns (även vid svep)
   }
   // svep åt vänster/höger på startsidan byter flik (Hem · Åk · Gå · Mina). Sidan följer fingret och glider ut/in.
   // Inte i karuseller, kartor eller fält, och inte från skärmkanten (systemets bakåtgest).

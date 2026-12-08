@@ -6688,25 +6688,48 @@
     if(t==="me"){ const d=$("stampPanel"); if(d && !d.open){ d.open=true; } }
     if(scroll!==false) window.scrollTo(0,0);
   }
-  // svep åt vänster/höger på startsidan byter flik (Hem · Åk · Gå · Mina). Inte i karuseller, kartor eller fält, och inte från skärmkanten (systemets bakåtgest).
+  // svep åt vänster/höger på startsidan byter flik (Hem · Åk · Gå · Mina). Sidan följer fingret och glider ut/in.
+  // Inte i karuseller, kartor eller fält, och inte från skärmkanten (systemets bakåtgest).
   (function(){
-    const ORDER=["home","ride","walk","me"]; let s=null;
+    const ORDER=["home","ride","walk","me"], h=$("home"), root=document.documentElement; let s=null, busy=false;
     const hscroll=el=>{ for(let e=el;e && e!==document.body;e=e.parentElement){
       if(/^(INPUT|TEXTAREA|SELECT|CANVAS)$/.test(e.tagName) || e.classList.contains("maplibregl-map")) return true;
       if(e.scrollWidth>e.clientWidth+4){ const o=getComputedStyle(e).overflowX; if(o==="auto"||o==="scroll") return true; } } return false; };
-    $("home").addEventListener("touchstart",e=>{
-      s=null; if(e.touches.length!==1 || !document.body.classList.contains("tabs") || $("home").hidden || document.body.dataset.view && document.body.dataset.view!=="home") return;
+    const calm=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const put=(x,ms,ease)=>{ h.style.transition=ms?`transform ${ms}ms ${ease||"cubic-bezier(.2,.7,.3,1)"}`:"none"; h.style.transform=x?`translate3d(${x}px,0,0)`:""; };
+    const after=(ms,fn)=>{ let done=false; const go=()=>{ if(done) return; done=true; h.removeEventListener("transitionend",go); fn(); };
+      h.addEventListener("transitionend",go); setTimeout(go,ms+80); };
+    const reset=()=>{ put(0,0); h.style.transition=""; root.classList.remove("swiping"); busy=false; };
+    const next=dx=>{ const j=ORDER.indexOf(document.body.dataset.tab||"home")+(dx<0?1:-1); return j>=0 && j<ORDER.length ? ORDER[j] : null; };
+    h.addEventListener("touchstart",e=>{
+      s=null; if(busy || e.touches.length!==1 || !document.body.classList.contains("tabs") || h.hidden || document.body.dataset.view && document.body.dataset.view!=="home") return;
       const t=e.touches[0]; if(t.clientX<24 || t.clientX>innerWidth-24 || hscroll(e.target)) return;
-      s={x:t.clientX,y:t.clientY,at:Date.now()};
+      s={x:t.clientX,y:t.clientY,lock:0,dx:0,hist:[[Date.now(),t.clientX]]};
     },{passive:true});
-    $("home").addEventListener("touchend",e=>{
-      if(!s) return; const t=e.changedTouches[0], dx=t.clientX-s.x, dy=t.clientY-s.y, dt=Date.now()-s.at; s=null;
-      if(dt>800 || Math.abs(dx)<70 || Math.abs(dx)<2*Math.abs(dy)) return;
-      const i=ORDER.indexOf(document.body.dataset.tab||"home"), j=i+(dx<0?1:-1);
-      if(j<0 || j>=ORDER.length) return;
-      setTab(ORDER[j]);
-      const h=$("home"); h.classList.remove("tab-in-l","tab-in-r"); void h.offsetWidth; h.classList.add(dx<0?"tab-in-r":"tab-in-l");
-    },{passive:true});
+    h.addEventListener("touchmove",e=>{
+      if(!s) return; const t=e.touches[0], dx=t.clientX-s.x, dy=t.clientY-s.y;
+      if(!s.lock){ if(Math.abs(dx)<10 && Math.abs(dy)<10) return;
+        if(Math.abs(dx)<=Math.abs(dy)*1.2){ s=null; return; }        // lodrätt: vanlig scroll
+        s.lock=1; s.x=t.clientX; root.classList.add("swiping"); }
+      e.preventDefault();
+      let x=t.clientX-s.x; if(!next(x)) x=x/3;                          // ingen flik åt det hållet: gummiband
+      s.dx=x; s.hist.push([Date.now(),t.clientX]); if(s.hist.length>6) s.hist.shift();
+      put(x,0);
+    },{passive:false});
+    const end=()=>{
+      if(!s) return; const st=s; s=null; if(!st.lock) return;
+      const [t0,x0]=st.hist[0], [t1,x1]=st.hist[st.hist.length-1], v=t1>t0?(x1-x0)/(t1-t0):0;  // px/ms
+      const to=next(st.dx), W=innerWidth;
+      const go=to && (Math.abs(st.dx)>W*0.3 || (Math.abs(v)>0.35 && Math.abs(st.dx)>30 && Math.sign(v)===Math.sign(st.dx)));
+      if(!go){ busy=true; put(0,220); after(220,reset); return; }
+      busy=true; const dir=st.dx<0?-1:1;
+      if(calm()){ reset(); setTab(to); return; }
+      const ms=Math.max(120,Math.min(260,(W-Math.abs(st.dx))/Math.max(Math.abs(v),1.2)));
+      put(dir*W,ms,"ease-in");
+      after(ms,()=>{ setTab(to); put(-dir*W,0); void h.offsetWidth; put(0,280); after(280,reset); });
+    };
+    h.addEventListener("touchend",end,{passive:true});
+    h.addEventListener("touchcancel",()=>{ if(s && s.lock){ s=null; busy=true; put(0,220); after(220,reset); } else s=null; },{passive:true});
   })();
   function setTabsOn(on){
     document.body.classList.toggle("tabs",on); $("tabBar").hidden=!on;

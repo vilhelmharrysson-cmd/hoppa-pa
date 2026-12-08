@@ -1309,9 +1309,7 @@ body.ps-open{overflow:hidden}
 .ps-inspo small{opacity:.8;font-size:13px;margin-top:8px}
 .ps-askhere{display:flex;align-items:center;gap:8px;width:100%;margin:10px 0 0;padding:10px 12px;border:1px dashed #7048e8;border-radius:12px;background:transparent;color:color-mix(in srgb,#7048e8 75%,var(--ink));font-size:15px;text-align:left}
 /* svep mellan flikarna */
-@keyframes tabinr{from{opacity:.4;transform:translateX(28px)}to{opacity:1;transform:none}}
-@keyframes tabinl{from{opacity:.4;transform:translateX(-28px)}to{opacity:1;transform:none}}
-#home.tab-in-r{animation:tabinr .22s ease-out}
-#home.tab-in-l{animation:tabinl .22s ease-out}
-@media (prefers-reduced-motion:reduce){#home.tab-in-r,#home.tab-in-l,.ps-ask.in{animation:none}}
+html.swiping,html.swiping body{overflow-x:clip}
+html.swiping #home{will-change:transform}
+@media (prefers-reduced-motion:reduce){.ps-ask.in{animation:none}}
 </style>

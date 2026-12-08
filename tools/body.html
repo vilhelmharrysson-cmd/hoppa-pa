@@ -5702,7 +5702,7 @@
       PS.map.on("moveend",()=>{ const m=PS.map.getCenter(); PS.pos={lat:m.lat,lon:m.lng}; });
     }).catch(()=>{});
   }
-  // ett sätt att berätta i taget; knappen gör saken direkt (spelar in, öppnar kameran, väljer foto). Sedan kan man lägga till:
+  // ett sätt att berätta i taget; knappen gör saken direkt (öppnar kameran, väljer foto; röst startas med en egen knapp). Sedan kan man lägga till:
   // skriv → foto, foto → skriv/prata, prata → skriv. Film klarar sig själv.
   const PS_EL={audio:"psAudioPart",video:"psVideoPart",photo:"psPhotoPart",text:"psTextPart"}, PS_EXTRA={text:["photo"],photo:["text","audio"],audio:["text"],video:[]};
   const psHas=k=>k==="text" ? $("psText").value.trim().length>0 : !!PS.media[k] || !!(PS.rec && PS.rec.kind===k);
@@ -5716,7 +5716,7 @@
     if(k==="photo"){ $("psPhotoGot").hidden=true; $("psPhotoPick").hidden=false; }
   }
   function psAct(k){
-    if(k==="audio"){ if(!PS.media.audio && !PS.rec) psAudioToggle(); }
+    if(k==="audio"){ setTimeout(()=>$("psAudioBtn").focus({preventScroll:true}),250); }   // inspelningen startar först när man trycker på "Börja prata"
     else if(k==="video"){ if(!PS.media.video) psCamOpen(); }
     else if(k==="photo"){ if(!PS.media.photo) $("psPhotoFile").click(); }
     else setTimeout(()=>$("psText").focus(),250);

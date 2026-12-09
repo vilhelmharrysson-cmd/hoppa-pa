@@ -20,6 +20,7 @@ jobs:
       - name: Samla fakta
         run: python3 tools/poi_research.py
       - name: Spara
+        if: always()
         run: |
           git config user.name "hoppa-pa faktainsamling"
           git config user.email "actions@users.noreply.github.com"

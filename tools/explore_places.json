@@ -1919,6 +1919,126 @@
    "story": "Enligt sägnen lät helgonet Sankt Sigfrid på 1000-talet bygga den första kristna kyrkan här, där Örgryte gamla kyrka står i dag. Sägnen bygger dock troligen bara på en 1700-talsbiskops spekulation. I den lilla parken står Carl Milles bronsstaty Genius, som stals 2001 men nu är tillbaka på sin plats.",
    "story_en": "According to legend, Saint Sigfrid had the first Christian church built here in the 1000s, where Örgryte Old Church stands today. The legend, however, probably rests only on the speculation of an 18th-century bishop. In the small park stands Carl Milles' bronze statue Genius, which was stolen in 2001 but is now back in its place.",
    "src": "Sankt Sigfrids plan"
+  },
+  {
+   "name": "Lee Jaeyhos träring",
+   "lat": 57.68133,
+   "lon": 11.95223,
+   "story": "Den stora ringen här består av hundratals sammanfogade bitar polerad kastanj. Konstnären Lee Jaeyho gjorde den 2016 för projektet Gothenburg Green World, och verket är tänkt att med tiden brytas ner och bli en del av naturens kretslopp.",
+   "story_en": "The large ring here is made of hundreds of joined pieces of polished chestnut wood. The artist Lee Jaeyho made it in 2016 for the Gothenburg Green World project, and the work is meant to break down over time and become part of nature's cycle.",
+   "src": "Offentlig konst: 0121-1110=116045"
+  },
+  {
+   "name": "Acceleration",
+   "lat": 57.6975,
+   "lon": 11.97139,
+   "story": "Skulpturen heter Acceleration, och titeln syns om du följer spåret runt den. Inskärningen i bronsdelen börjar nertill bred och grund, och ju högre upp den går, desto smalare, djupare och tätare blir varven – spiralen liksom ökar farten. Den manshöga cylindern av sten och brons gjordes av Ida Isaksson-Sillén och kom till Vasaparken år 2000.",
+   "story_en": "The sculpture is called Acceleration, and you can see why if you follow the groove around it. The cut in the bronze section starts out wide and shallow at the bottom, and the higher it climbs, the narrower, deeper and tighter the turns become – the spiral seems to pick up speed. The man-high cylinder of stone and bronze was made by Ida Isaksson-Sillén and arrived in Vasaparken in 2000.",
+   "src": "Offentlig konst: Acceleration"
+  },
+  {
+   "name": "Bältespännarna",
+   "lat": 57.70287,
+   "lon": 11.97167,
+   "story": "Parken heter Bältesspännarparken, och här står Bältespännarna av skulptören Johan Peter Molin. Verket är från 1859, och den här gjutningen från 1914.",
+   "story_en": "The park is called Bältesspännarparken, and here stand the Belt Duellists by the sculptor Johan Peter Molin. The work dates from 1859, and this cast from 1914.",
+   "src": "Offentlig konst: Bältespännarna"
+  },
+  {
+   "name": "Emil och Emilia",
+   "lat": 57.68931,
+   "lon": 11.97556,
+   "story": "Skulpturen vid Olgas trappor heter Emil och Emilia, chalmeristernas smeknamn. Enligt sägnen fanns det i början av 1900-talet en Chalmersstudent vid namn Emil som var ovanligt populär bland kvinnor, så andra började också presentera sig som Emil. Emilias mamma sägs vara Olga Boberg, städerska och sedan portvakt på Chalmers, som fick vykort från hela världen adresserade bara till Olga, Sweden.",
+   "story_en": "The sculpture by Olga's steps is called Emil and Emilia, the nickname for Chalmers students. Legend has it that in the early 1900s a student named Emil was unusually popular with women, so others began introducing themselves as Emil too. Emilia's mother is said to be Olga Boberg, a cleaner and later doorkeeper at Chalmers, who received postcards from all over the world addressed simply to Olga, Sweden.",
+   "src": "Offentlig konst: Emil och Emilia"
+  },
+  {
+   "name": "Genomkämpat",
+   "lat": 57.69848,
+   "lon": 11.99671,
+   "story": "Kvinnan i brons till höger om kyrkans huvudentré heter Genomkämpat. Hon gjordes av Stephan Walters i Berlin, och originalet står på en av Berlins kyrkogårdar under det tyska namnet Durchgerungen. Titta runt sockeln – där finns fyra ansikten.",
+   "story_en": "The bronze woman to the right of the church's main entrance is called Genomkämpat, roughly 'struggled through'. She was made by Stephan Walters in Berlin, and the original stands in one of Berlin's cemeteries under the German name Durchgerungen. Look around the pedestal – there are four faces.",
+   "src": "Offentlig konst: Genomkämpat"
+  },
+  {
+   "name": "Hjalmar Branting",
+   "lat": 57.70072,
+   "lon": 11.95355,
+   "story": "Bysten av Hjalmar Branting gjordes av Carl Eldh 1926, året efter att Branting dött. Den står här på Olof Palmes plats vid Järntorget, och intill finns en byst av Charles Lindley från 1952. Branting har också fått en av Göteborgs längsta gator, Hjalmar Brantingsgatan på Hisingen.",
+   "story_en": "This bust of Hjalmar Branting was made by Carl Eldh in 1926, the year after Branting died. It stands here on Olof Palmes plats by Järntorget, next to a bust of Charles Lindley from 1952. Branting also lent his name to one of Gothenburg's longest streets, Hjalmar Brantingsgatan on Hisingen.",
+   "src": "Offentlig konst: Hjalmar Branting"
+  },
+  {
+   "name": "Järntorgsbrunnen",
+   "lat": 57.69973,
+   "lon": 11.95305,
+   "story": "Järntorgsbrunnen kallas också De fem världsdelarna. Den skapades av Tore Strindberg 1927 i granit, gjutjärn och brons.",
+   "story_en": "The Järntorget fountain is also known as The Five Continents. It was created by Tore Strindberg in 1927 in granite, cast iron and bronze.",
+   "src": "Offentlig konst: Järntorgsbrunnen (\"De fem världsdelarna\")"
+  },
+  {
+   "name": "Karl Gerhard",
+   "lat": 57.69852,
+   "lon": 11.97968,
+   "story": "Mittemot entrén till Lorensbergsteatern, på Karl Gerhards plats, står en byst av Karl Gerhard. Den gjordes av Carina Ari och avtäcktes 1968. Läs inskriptionen på sockeln: och skönt allt snillrikt är.",
+   "story_en": "Opposite the entrance to the Lorensberg Theatre, on Karl Gerhard's square, stands a bust of Karl Gerhard. It was made by Carina Ari and unveiled in 1968. Read the inscription on the pedestal, which roughly says: and all that is ingenious is beautiful.",
+   "src": "Offentlig konst: Karl Gerhard"
+  },
+  {
+   "name": "Källan",
+   "lat": 57.71162,
+   "lon": 11.96379,
+   "story": "Här rinner vattnet ner för stenen. Skulpturen heter Källan och gjordes av Bård Breivik 1994, alldeles intill Göteborgsoperan vid Lilla Bommens hamn.",
+   "story_en": "Here water runs down the stone. The sculpture is called The Spring and was made by Bård Breivik in 1994, right next to the Gothenburg Opera by Lilla Bommen harbour.",
+   "src": "Offentlig konst: Källan"
+  },
+  {
+   "name": "Millenniemonumentet",
+   "lat": 57.70303,
+   "lon": 11.97056,
+   "story": "Det här är Sveriges nationella minnesmärke för millennieskiftet, Tidsdokumentet, invigt av kungen i december 1999. Konen, masten och kuben byggdes av Chalmers och skulle visa ljud-, ljus- och bildspel. Men monumentet förföll, Chalmers stängde av tekniken i väntan på att kommunen skulle ta över skötseln, och domännamnet togs 2003 över av en amerikansk porrsajt.",
+   "story_en": "This is Sweden's national monument to the turn of the millennium, the Time Document, inaugurated by the King in December 1999. The cone, mast and cube were built by Chalmers and were meant to show sound, light and image shows. But the monument fell into disrepair, Chalmers switched off the technology, wanting the city to take over its upkeep, and in 2003 its domain name was taken over by an American porn site.",
+   "src": "Offentlig konst: Millenniemonumentet"
+  },
+  {
+   "name": "Oraklet",
+   "lat": 57.70493,
+   "lon": 11.96613,
+   "story": "På stenen sitter Oraklet, en människolik gestalt sammansatt av havets varelser. Ansiktet är byggt av snäckor och musslor, huvudet och håret är en bläckfisk, ena foten är en fiskstjärt och en hand är en sjöstjärna. Tilda Lovell gjorde skulpturen 2015.",
+   "story_en": "On the stone sits the Oracle, a human-like figure assembled from creatures of the sea. The face is built of shells and mussels, the head and hair are an octopus, one foot is a fish tail and one hand is a starfish. Tilda Lovell made the sculpture in 2015.",
+   "src": "Offentlig konst: Oraklet"
+  },
+  {
+   "name": "Sagan om ringen",
+   "lat": 57.7017,
+   "lon": 11.91863,
+   "story": "Den här granitskulpturen har en ovanlig bakgrund. Den hette först Puck, men blev påkörd och skadad av snöröjningen. Pål Svensson skapade då om den 2007, och den fick det nya namnet Sagan om ringen.",
+   "story_en": "This granite sculpture has an unusual past. It was first called Puck, but it was hit and damaged by a snowplough. Pål Svensson then reworked it in 2007, and it got a new name: The Lord of the Rings.",
+   "src": "Offentlig konst: Sagan om ringen"
+  },
+  {
+   "name": "Veras laboratorium",
+   "lat": 57.69227,
+   "lon": 11.97431,
+   "story": "Vera Sandberg var den första kvinnan i Sverige som tog ingenjörsexamen, och här på allén som bär hennes namn står Veras laboratorium, en bronsstaty med ljus och rörelse. Jan Cardell skapade den 2019.",
+   "story_en": "Vera Sandberg was the first woman in Sweden to earn an engineering degree, and here on the avenue named after her stands Vera's Laboratory, a bronze statue with light and movement. Jan Cardell created it in 2019.",
+   "src": "Offentlig konst: Veras laboratorium"
+  },
+  {
+   "name": "Vågens tjusning",
+   "lat": 57.69721,
+   "lon": 11.97439,
+   "story": "En flicka som omedvetet spelar på näckens harpa – så beskrivs Vågens tjusning, Per Hasselbergs bronsskulptur i parken vid Vasakyrkan.",
+   "story_en": "A girl unknowingly playing the water sprite's harp – that is how The Charm of the Wave is described, Per Hasselberg's bronze sculpture in the park by Vasa Church.",
+   "src": "Offentlig konst: Vågens tjusning ( Attrait de la Vague )"
+  },
+  {
+   "name": "Ägget av Egon Möller-Nielsen",
+   "lat": 57.70066,
+   "lon": 11.96777,
+   "story": "Ägget i konststen är en lekskulptur, gjord för att barn ska leka på den. Egon Möller-Nielsen skapade den 1952.",
+   "story_en": "The Egg, in cast stone, is a play sculpture, made for children to play on. Egon Möller-Nielsen created it in 1952.",
+   "src": "Offentlig konst: Ägget"
   }
  ],
  "Stockholm": [
@@ -10033,6 +10153,886 @@
    "story": "I huset på Bergsunds strand 31 bor kommissarie Martin Beck, i alla fall på film. Lägenheten med utsikt över vattnet mot Långholmen syns i Beckfilmerna med Peter Haber, och de berömda balkongsamtalen mellan Beck och grannen spelades in här. Kuriosa: Becks och grannens balkonger hör i själva verket till samma lägenhet. I romanerna bodde Beck däremot på Köpmangatan i Gamla stan.",
    "story_en": "In the building at Bergsunds strand 31 lives Detective Chief Inspector Martin Beck, at least on screen. The flat overlooking the water towards Långholmen appears in the Beck films starring Peter Haber, and the famous balcony chats between Beck and his neighbour were filmed here. A fun detail: Beck's balcony and the neighbour's actually belong to the same flat. In the original novels, though, Beck lived on Köpmangatan in the Old Town.",
    "src": "Martin Beck"
+  },
+  {
+   "name": "Tantolundens koloniträdgårdar",
+   "lat": 59.3117,
+   "lon": 18.0385,
+   "story": "Kolonilotterna i sluttningen mot Årstaviken föddes ur nöd. Under första världskriget var det ont om mat, och staden lät odlare bruka marken här, många av dem arbetare från sockerbruket i grannskapet. Söderläget gav goda skördar, men det var brant, så de byggde stödmurar och terrasser. På 1920-talet kom stugorna, och två av dem står i dag på Skansen som minnen av koloniliv på 1920- och 1940-talen.",
+   "story_en": "The allotment gardens on the slope down to Årstaviken were born out of hardship. During the First World War food was scarce, and the city let growers farm the land here, many of them workers from the nearby sugar refinery. The south-facing slope gave good harvests, but it was steep, so they built retaining walls and terraces. The little cottages arrived in the 1920s, and two of them now stand at Skansen, showing allotment life in the 1920s and 1940s.",
+   "src": "Tantolunden"
+  },
+  {
+   "name": "Segel – industriminnesmärket på Reimersholme",
+   "lat": 59.31717,
+   "lon": 18.01928,
+   "story": "Plåten i de här seglen har en gång rymt sprit. Konstnären Bertil Johnson gjorde industriminnesmärket 1980–82 av plåtar från cisternerna hos Reymersholms Spritförädlings AB, spritfabriken som präglade ön innan bostäderna kom. Cisternerna blev konst, ett minne av Reimersholmes industriepok här vid kajen.",
+   "story_en": "The steel in these sails once held spirits. Artist Bertil Johnson made this industrial memorial in 1980–82 from plates taken from the tanks of Reymersholms Spritförädlings AB, the distillery that shaped the island before the housing came. The tanks became art, a reminder of Reimersholme's industrial era here on the quay.",
+   "src": "Offentlig konst: Segel (Industrimonumentet Bränneriet)"
+  },
+  {
+   "name": "Reimers malmgård",
+   "lat": 59.31889,
+   "lon": 18.02444,
+   "story": "Hattmakaren Anders Reimers arrenderade östra delen av ön 1782, byggde sitt timrade hus två år senare, och ön fick hans namn. Han sprängde och fyllde ut för en engelsk park, och runt 270 växtarter här tros vara ett arv från hans trädgård. I testamentet stod att gården aldrig fick bli värdshus. Senare kom spritfabriken, och portalbyggnaden mot Reimersholmsgatan är från den tiden. Sedan 1940-talet är malmgården förskola.",
+   "story_en": "Hatmaker Anders Reimers leased the eastern part of this island in 1782, built his timber house two years later, and the island took his name. He blasted rock and brought in soil for an English park, and around 270 plant species here are thought to be a legacy of his garden. His will said the estate must never become an inn. Later came the distillery, and the gateway building facing Reimersholmsgatan dates from that era. Since the 1940s the manor has been a preschool.",
+   "src": "Reimers malmgård"
+  },
+  {
+   "name": "Lasse i parken",
+   "lat": 59.3191,
+   "lon": 18.0365,
+   "story": "Det här huset är från 1730-talet, ett gammalt torp där det drevs krog på bottenvåningen redan 1740 medan en tegeldräng bodde med sin familj en trappa upp. Sedan har det varit ölkafé, daghem och parklek. På 1980-talet stod det tomt i flera år, tills en Lars, kallad Lasse, rustade upp det och öppnade kafé 1987. Det är honom stället är uppkallat efter.",
+   "story_en": "This house dates from the 1730s, an old croft where an inn was run on the ground floor as early as 1740 while a brickworks hand lived upstairs with his family. Since then it has been a beer café, a daycare and a park playground. In the 1980s it stood empty for years, until a man named Lars, known as Lasse, restored it and opened a café in 1987. The place is named after him.",
+   "src": "Lasse i parken (lasseiparken.se, trippa.se)"
+  },
+  {
+   "name": "Axel Oxenstiernas staty",
+   "lat": 59.3262,
+   "lon": 18.06531,
+   "story": "Här på Riddarhusets gård, vänd mot Riddarfjärden, står rikskanslern Axel Oxenstierna i brons. Han bär en dräkt från mitten av 1600-talet och en värja i ett gehäng över höger axel. Statyn gjordes av bildhuggaren John Börjeson och avtäcktes 1890, och på granitsockeln står bara hans namn.",
+   "story_en": "Here in the Riddarhuset garden, facing Riddarfjärden, stands Lord High Chancellor Axel Oxenstierna in bronze. He wears mid-17th-century dress and a sword on a baldric over his right shoulder. The statue was made by the sculptor John Börjeson and unveiled in 1890, and the granite pedestal simply bears his name.",
+   "src": "Offentlig konst: Axel Oxenstierna"
+  },
+  {
+   "name": "Riddarholmsbroarna",
+   "lat": 59.32478,
+   "lon": 18.06694,
+   "story": "Den här långsmala bronsskulpturen berättar historien om alla broar som bundit ihop Gamla stan med Riddarholmen. Först två träbroar på 1700-talet, sedan en stenbro som var en hyllning till Gustav III, därefter en gjutjärnsviadukt för järnvägen och till sist dagens betongbro. Varje bro bär sin samtida kungs monogram. Konstnären Bengt Inge Lundkvist arbetade med verket i fem år.",
+   "story_en": "This long, narrow bronze tells the story of every bridge that has linked Gamla stan with Riddarholmen. First two wooden bridges in the 1700s, then a stone bridge built as a tribute to Gustav III, then a cast-iron viaduct for the railway, and finally today's concrete bridge. Each bridge carries the monogram of the king of its day. The artist Bengt Inge Lundkvist spent five years on the work.",
+   "src": "Offentlig konst: Riddarholmsbroarna"
+  },
+  {
+   "name": "Moder Svea",
+   "lat": 59.32351,
+   "lon": 18.0703,
+   "story": "Titta upp ovanför porten till det som tidigare var Enskilda Banken på Stora Nygatan. Där står Moder Svea, en staty av Rolf Adlersparre från 1890-talet.",
+   "story_en": "Look up above the doorway of what used to be Enskilda Banken on Stora Nygatan. Up there stands Mother Svea, a statue by Rolf Adlersparre from the 1890s.",
+   "src": "Offentlig konst: Moder Svea"
+  },
+  {
+   "name": "Hammurábi",
+   "lat": 59.32601,
+   "lon": 18.07383,
+   "story": "Vid Österlånggatan 1 håller en tupp i brons till, och den har fått det ståtliga namnet Hammurábi. Konstnären Hertha Hillfon gjorde den 1999.",
+   "story_en": "At Österlånggatan 1 lives a bronze rooster with the grand name Hammurábi. The artist Hertha Hillfon made it in 1999.",
+   "src": "Offentlig konst: Hammurábi"
+  },
+  {
+   "name": "Stortorgsbrunnen",
+   "lat": 59.32499,
+   "lon": 18.07092,
+   "story": "Brunnen mitt på Stortorget är från 1778 och ritades av Erik Palmstedt. År 1854 sinade den, och några år senare flyttades den till Brunkebergstorg, där den blev stående i nästan hundra år. Först 1953 kom den tillbaka hit till Stortorget – men nu som ett rent monument, utan någon pump som ger vatten.",
+   "story_en": "The well in the middle of Stortorget dates from 1778 and was designed by Erik Palmstedt. In 1854 it ran dry, and a few years later it was moved to Brunkebergstorg, where it stayed for almost a hundred years. Only in 1953 did it return here to Stortorget – but now purely as a monument, with no pump giving water.",
+   "src": "Offentlig konst: Stortorgsbrunnen"
+  },
+  {
+   "name": "Carl Larssons födelsehus",
+   "lat": 59.32317,
+   "lon": 18.07263,
+   "story": "Huset på Prästgatan 78 är Carl Larssons födelsehus. Det markeras av en minnestavla, en relief i brons som Karl Hultström gjorde 1920.",
+   "story_en": "The house at Prästgatan 78 is where Carl Larsson was born. It is marked by a memorial plaque, a bronze relief made by Karl Hultström in 1920.",
+   "src": "Offentlig konst: Minnestavla på Carl Larssons födelsehus"
+  },
+  {
+   "name": "Järntorgsbrunnen",
+   "lat": 59.32272,
+   "lon": 18.0731,
+   "story": "Pumphuset mitt på Järntorget är gjutet i järn 1829 och format som en grekisk kolonn i korintisk ordning – en brunn klädd som en antik pelare.",
+   "story_en": "The pump house in the middle of Järntorget was cast in iron in 1829 and shaped like a Greek column of the Corinthian order – a well dressed up as an ancient pillar.",
+   "src": "Offentlig konst: Järntorgsbrunnen"
+  },
+  {
+   "name": "Evert Taube på Järntorget",
+   "lat": 59.32271,
+   "lon": 18.0733,
+   "story": "Här på Järntorget står Evert Taube i brons, gjord av skulptören Karl Göte Bejemark och rest 1985.",
+   "story_en": "Here on Järntorget stands Evert Taube in bronze, made by the sculptor Karl Göte Bejemark and put up in 1985.",
+   "src": "Offentlig konst: Evert Taube"
+  },
+  {
+   "name": "Hanrejen",
+   "lat": 59.32235,
+   "lon": 18.07432,
+   "story": "Titta upp en bit ovanför entrén på Skeppsbron 44. Under burspråket sitter en maskaron, ett skulpterat ansikte, med antydningar till horn – och hornen antyder att han är en hanrej, alltså en bedragen äkta man. Han har suttit där sedan omkring 1910.",
+   "story_en": "Look up a little above the entrance at Skeppsbron 44. Beneath the oriel window sits a mascaron, a carved face, with hints of horns – and the horns suggest he is a cuckold, a deceived husband. He has been sitting there since around 1910.",
+   "src": "Offentlig konst: Hanrejen"
+  },
+  {
+   "name": "Flickor av Lena Cronqvist",
+   "lat": 59.32187,
+   "lon": 18.07301,
+   "story": "Fem flickor i brons – det är Flickor, en skulpturgrupp av konstnären Lena Cronqvist från 1998. De stod tidigare på Södermalmstorg men har nu fått sin plats här vid Slussplan.",
+   "story_en": "Five girls in bronze – this is Girls, a sculpture group by the artist Lena Cronqvist from 1998. They used to stand on Södermalmstorg but now have their place here at Slussplan.",
+   "src": "Offentlig konst: Flickor"
+  },
+  {
+   "name": "Kronkorg",
+   "lat": 59.32744,
+   "lon": 18.07098,
+   "story": "Vid slottets norra sida, mot Norrbro, finns en skulptur omgiven av ett räcke, och i den står en modell av det gamla slottet Tre kronor. Den formgavs av Ove Hidemark, och bronsmodellen av slottet gjordes av Hasselberg.",
+   "story_en": "On the north side of the palace, facing Norrbro, there is a sculpture surrounded by a railing, holding a model of the old Tre Kronor castle. It was designed by Ove Hidemark, and the bronze model of the castle was made by Hasselberg.",
+   "src": "Offentlig konst: Kronkorg"
+  },
+  {
+   "name": "Kom som du är!",
+   "lat": 59.32817,
+   "lon": 18.06922,
+   "story": "Bronsstatyn Kom som du är! står på en mosaikstig framför Riksdagshuset och uppmärksammar de fem första kvinnliga ledamöterna i Sveriges riksdag: Kerstin Hesselgren, Elisabeth Tamm, Nelly Thüring, Bertha Wellin och Agda Östlund. Konstnären Astrid Göransson skapade verket 2021.",
+   "story_en": "The bronze statue Come as you are! stands on a mosaic path in front of the Parliament House and honours the first five women members of the Swedish parliament: Kerstin Hesselgren, Elisabeth Tamm, Nelly Thüring, Bertha Wellin and Agda Östlund. The artist Astrid Göransson created the work in 2021.",
+   "src": "Offentlig konst: Kom som du är!"
+  },
+  {
+   "name": "Pilt-Carin",
+   "lat": 59.30414,
+   "lon": 18.15327,
+   "story": "Framför Järla gård står Pilt-Carin i målad brons, kallad världens vackraste kulla. Peter Linde gjorde henne 2005.",
+   "story_en": "In front of Järla gård stands Pilt-Carin in painted bronze, called the world's most beautiful Dalecarlian girl. Peter Linde made her in 2005.",
+   "src": "Offentlig konst: Pilt-Carin"
+  },
+  {
+   "name": "Saltsjöbadsodjuret",
+   "lat": 59.2805,
+   "lon": 18.3105,
+   "story": "I entréparken vid Vår Gård bor Saltsjöbadsodjuret, ett odjur i keramik av Lisa Larson från 1993.",
+   "story_en": "In the entrance park at Vår Gård lives the Saltsjöbaden Monster, a ceramic creature by Lisa Larson from 1993.",
+   "src": "Offentlig konst: Saltsjöbadsodjuret"
+  },
+  {
+   "name": "Alice Babs-bysten",
+   "lat": 59.27698,
+   "lon": 18.31554,
+   "story": "På Restaurangholmen står en byst av Alice Babs. Den heter Sång över vattnet och är gjord av Peter Linde 2008.",
+   "story_en": "On Restaurangholmen stands a bust of Alice Babs. It is called Song over the Water and was made by Peter Linde in 2008.",
+   "src": "Offentlig konst: Sång över vattnet"
+  },
+  {
+   "name": "Kristallvertikalaccent",
+   "lat": 59.2802,
+   "lon": 18.31164,
+   "story": "Det här glasverket av Edvin Öhrström är prototypen till den kända obelisken på Sergels torg i Stockholm – den som i folkmun kallas pinnen. Här vid Vår Gård kan du se förlagan.",
+   "story_en": "This glass work by Edvin Öhrström is the prototype for the famous obelisk on Sergels torg in Stockholm – the one locals simply call the stick. Here at Vår Gård you can see the original model.",
+   "src": "Offentlig konst: Kristallvertikalaccent"
+  },
+  {
+   "name": "Rochdalemonumentet",
+   "lat": 59.28456,
+   "lon": 18.30716,
+   "story": "Den portliknande graniten restes 1944 av Kooperativa Förbundet till hundraårsminnet av konsumentkooperationen: den första konsumentföreningen bildades i den engelska staden Rochdale 1844. På monumentet av Nils Sjögren syns fyra pionjärer, en från varje nordiskt land: Martin Sundell, Ole Dehli, Hannes Gebhard och Severin Jørgensen.",
+   "story_en": "This gate-like granite was raised in 1944 by the Swedish Cooperative Union to mark a hundred years of consumer cooperation: the first consumer society was founded in the English town of Rochdale in 1844. Nils Sjögren's monument shows four pioneers, one from each Nordic country: Martin Sundell, Ole Dehli, Hannes Gebhard and Severin Jørgensen.",
+   "src": "Offentlig konst: Rochdalemonumentet"
+  },
+  {
+   "name": "Förste orienteraren",
+   "lat": 59.28574,
+   "lon": 18.27628,
+   "story": "Den spegelblanka stålsiluetten av en sprintande orienterare är två och en halv meter hög och syns väl från vägen. Förste orienteraren gjordes av Olle Carlström 1975.",
+   "story_en": "The mirror-bright steel silhouette of a sprinting orienteer is two and a half metres tall and easy to spot from the road. The First Orienteer was made by Olle Carlström in 1975.",
+   "src": "Offentlig konst: Förste orienteraren"
+  },
+  {
+   "name": "Astrid Lindgren",
+   "lat": 59.35337,
+   "lon": 18.03438,
+   "story": "Utanför entrén till Astrid Lindgrens barnsjukhus står Astrid Lindgren själv i brons, gjord av konstnären Hertha Hillfon.",
+   "story_en": "Outside the entrance to Astrid Lindgren Children's Hospital stands Astrid Lindgren herself in bronze, made by the artist Hertha Hillfon.",
+   "src": "Offentlig konst: Astrid Lindgren"
+  },
+  {
+   "name": "Två vildsvin",
+   "lat": 59.38972,
+   "lon": 18.01336,
+   "story": "Titta noga på de två sittande vildsvinen: det ena har en skalbagge på benet, det andra en ödla. Carl Milles gjorde dem 1929 för den engelske baronen Alfred Mond, men i dag sitter de här i Ulriksdals slottspark.",
+   "story_en": "Take a close look at the two sitting wild boars: one has a beetle on its leg, the other a lizard. Carl Milles made them in 1929 for the English baron Alfred Mond, but today they sit here in the Ulriksdal Palace park.",
+   "src": "Offentlig konst: Två vildsvin"
+  },
+  {
+   "name": "Diving seagull",
+   "lat": 59.38246,
+   "lon": 18.02539,
+   "story": "I Bergshamra finns en dykande mås i betong med en överraskande upphovsman: Diving seagull står som ett verk av Pablo Picasso.",
+   "story_en": "In Bergshamra there is a diving gull in concrete with a surprising maker: Diving Seagull is credited to Pablo Picasso.",
+   "src": "Offentlig konst: Diving seagull"
+  },
+  {
+   "name": "Korv-Ingvar",
+   "lat": 59.35859,
+   "lon": 17.99924,
+   "story": "Vid busstorget står Korv-Ingvar i rostfritt stål, till minne av korvförsäljaren Ingvar Rogell som levde mellan 1920 och 1999. Thomas Qvarsebo gjorde statyn 2001.",
+   "story_en": "By the bus square stands Sausage Ingvar in stainless steel, in memory of the hot-dog seller Ingvar Rogell, who lived from 1920 to 1999. Thomas Qvarsebo made the statue in 2001.",
+   "src": "Offentlig konst: Korv-Ingvar"
+  },
+  {
+   "name": "Greta Garbo",
+   "lat": 59.3675,
+   "lon": 17.98174,
+   "story": "Vid Filmstaden i Råsunda finns ett minnesmärke över Greta Garbo i rostfritt stål, gjort av Thomas Qvarsebo 2005.",
+   "story_en": "At Filmstaden in Råsunda there is a memorial to Greta Garbo in stainless steel, made by Thomas Qvarsebo in 2005.",
+   "src": "Offentlig konst: Greta Garbo"
+  },
+  {
+   "name": "Dandy",
+   "lat": 59.37647,
+   "lon": 18.01388,
+   "story": "Den färgglada, randiga bågen vid E4 kan påminna om ett par jättelika byxor eller en abstrakt portal. Verket heter Dandy och gjordes 2014 av den berlinska konstnärsgruppen Inges Idee, på beställning av Vasakronan.",
+   "story_en": "The colourful striped arch by the E4 motorway may remind you of a giant pair of trousers or an abstract gateway. The work is called Dandy and was made in 2014 by the Berlin artist group Inges Idee, commissioned by Vasakronan.",
+   "src": "Offentlig konst: Dandy"
+  },
+  {
+   "name": "La storia della terra",
+   "lat": 59.31,
+   "lon": 18.02817,
+   "story": "En trave jättelika böcker i sten – Jordens historia. Böckerna är uthuggna i sten från fem kontinenter: ljusblå från Brasilien, ljusgrå från Indien, gul från Vietnam, svart från Afrika, röd bohusgranit från Sverige och grå från Australien. Hela verket väger tolv ton, och det tyska konstnärsparet Kubach-Wilmsen har gjort mindre varianter bland annat utanför Trump Tower i New York.",
+   "story_en": "A stack of giant stone books – The History of the Earth. The books are carved from stone from five continents: pale blue from Brazil, light grey from India, yellow from Vietnam, black from Africa, red Bohus granite from Sweden and grey from Australia. The whole work weighs twelve tonnes, and the German artist couple Kubach-Wilmsen have made smaller versions, including one outside Trump Tower in New York.",
+   "src": "Offentlig konst: La storia della terra"
+  },
+  {
+   "name": "Kamälgen",
+   "lat": 59.29653,
+   "lon": 18.00035,
+   "story": "Är det en kamel eller en älg? Både och. Kamälgen, egentligen Älg i Postformulerat tillstånd, vann 2009 en tävling på Konstfack om en sorts överdimensionerad rondellhund till rondellen vid LM Ericsson-byggnaden. Konstfackeleven Linda Shamma Östrand gjorde den i bemålad glasfiberplast, 2,6 meter hög. År 2015 köpte Vasakronan den och flyttade den till sitt område vid Telefonplan.",
+   "story_en": "Is it a camel or a moose? Both. The Camoose, officially Moose in a Post-Formulated State, won a competition at Konstfack in 2009 for a kind of oversized roundabout dog for the roundabout by the LM Ericsson building. The student Linda Shamma Östrand made it in painted fibreglass, 2.6 metres tall. In 2015 Vasakronan bought it and moved it to its area at Telefonplan.",
+   "src": "Offentlig konst: Älg i Postformulerat tillstånd"
+  },
+  {
+   "name": "Billie on my mind",
+   "lat": 59.28457,
+   "lon": 17.9195,
+   "story": "Längs promenadvägen står Billie on my mind, ett verk i stålplåt av Veikko Keränen tillägnat Billie Holiday.",
+   "story_en": "Along the footpath stands Billie on My Mind, a steel-plate work by Veikko Keränen dedicated to Billie Holiday.",
+   "src": "Offentlig konst: Billie on my mind"
+  },
+  {
+   "name": "Henry Moores Inre och yttre form",
+   "lat": 59.29281,
+   "lon": 17.96858,
+   "story": "Runt torget i Västertorps centrum står en hel samling skulpturer, alla från 1955. Här finns Inre och yttre form av Henry Moore, och nära den verk av Eric Grate, Bror Marklund, Asmund Arle, Palle Pernevi och Arne Jones.",
+   "story_en": "Around the square in Västertorp centre stands a whole collection of sculptures, all from 1955. Here is Internal and External Forms by Henry Moore, and close by, works by Eric Grate, Bror Marklund, Asmund Arle, Palle Pernevi and Arne Jones.",
+   "src": "Offentlig konst: Inre och yttre form"
+  },
+  {
+   "name": "Smärtans kristall",
+   "lat": 59.24614,
+   "lon": 18.08841,
+   "story": "Smärtans kristall är en staty över Selma Lagerlöf, gjord i brons av Willy Gordon 2001.",
+   "story_en": "The Crystal of Pain is a statue of Selma Lagerlöf, made in bronze by Willy Gordon in 2001.",
+   "src": "Offentlig konst: Smärtans kristall"
+  },
+  {
+   "name": "Bästa svängen i Hökarängen",
+   "lat": 59.25719,
+   "lon": 18.07867,
+   "story": "Georg Haupt kör ut världens hjärta med sitt tvåspann – så beskrivs Bästa svängen i Hökarängen, i brons och aluminium av Roland Haeberlein från 2008. Verket bär också Hjärtats sång: kulturen går före, sen kommer maten.",
+   "story_en": "Georg Haupt drives out the heart of the world with his two-horse team – that is how The Best Turn in Hökarängen is described, made in bronze and aluminium by Roland Haeberlein in 2008. The work also carries the Song of the Heart: culture comes first, then food.",
+   "src": "Offentlig konst: Bästa svängen i Hökarängen"
+  },
+  {
+   "name": "Djurhuvud från Centralsaluhallen",
+   "lat": 59.29202,
+   "lon": 18.07657,
+   "story": "Djurhuvudet här kommer från Centralsaluhallen och har fått en ny plats i Slakthusområdet. Fler huvuden från saluhallen finns utspridda i området.",
+   "story_en": "The animal head here comes from the old Central Market Hall and has found a new home in the Slaughterhouse District. More heads from the market hall are scattered around the area.",
+   "src": "Offentlig konst: djurhuvud från Centralsaluhallen"
+  },
+  {
+   "name": "Åkare Lundgrens begravning",
+   "lat": 59.28133,
+   "lon": 18.02488,
+   "story": "Åkare Lundgrens begravning är ett minnesmärke över Ruben Nilson, i brons, trä och granit av Bitte Jonason Åkerlund från 1993.",
+   "story_en": "Carter Lundgren's Funeral is a memorial to Ruben Nilson, in bronze, wood and granite by Bitte Jonason Åkerlund from 1993.",
+   "src": "Offentlig konst: Åkare Lundgrens begravning"
+  },
+  {
+   "name": "Moderskap av Baltasar Lobo",
+   "lat": 59.29185,
+   "lon": 18.11641,
+   "story": "Moderskap av Baltasar Lobo ligger fritt på en sockel av röd bohusgranit, i en liten park mellan tunnelbanan och Markuskyrkan. Titta på äppelträdet bakom: sorten heter Lobo, precis som konstnären. Skulpturen skänktes av Liss Erikssons Vänförening.",
+   "story_en": "Motherhood by Baltasar Lobo rests freely on a plinth of red Bohus granite, in a small park between the metro station and St Mark's Church. Look at the apple tree behind it: the variety is called Lobo, just like the artist. The sculpture was donated by the Liss Eriksson Friends' Association.",
+   "src": "Offentlig konst: Moderskap"
+  },
+  {
+   "name": "Konkret transcendens",
+   "lat": 59.36672,
+   "lon": 17.94843,
+   "story": "Bron över Bällstaån här är också ett konstverk. Den heter Konkret transcendens och är byggd i lackerat, svetsat stål av Ebba Bohlin 2012.",
+   "story_en": "This bridge over the Bällsta stream is also an artwork. It is called Concrete Transcendence and was built in lacquered, welded steel by Ebba Bohlin in 2012.",
+   "src": "Offentlig konst: Konkret transcendens"
+  },
+  {
+   "name": "Brunnsvikens små najader",
+   "lat": 59.3478,
+   "lon": 17.97279,
+   "story": "Titeln på den här bronsskulpturen är ett citat ur Bellmans sång nummer 64, Fjäriln vingad syns på Haga: Se Brunnsvikens små najader höja sina gyllne horn. Kerstin Kjellberg-Jacobsson gjorde verket i början av 2000-talet, och det sattes upp när Stiftelsen Arbetarebostadsfonden fyllde 150 år.",
+   "story_en": "The title of this bronze is a quotation from Bellman's song number 64, 'Fjäriln vingad syns på Haga': see the little naiads of Brunnsviken raise their golden horns. Kerstin Kjellberg-Jacobsson made the work in the early 2000s, and it was put up when the Arbetarebostadsfonden foundation turned 150.",
+   "src": "Offentlig konst: \"Se Brunnsvikens små najader, höja sina gyllne horn och de frusande kaskader sprutas över Solna torn...\""
+  },
+  {
+   "name": "Omtanke",
+   "lat": 59.33217,
+   "lon": 17.98465,
+   "story": "Det här förälskade paret har retat upp folk. Kvinnan är påklädd, mannen är helt naken – och just den ojämlikheten har väckt indignation sedan Bo Åke Adamsson ställde upp bronsskulpturen Omtanke här nära Alviks torg 1998.",
+   "story_en": "This couple in love has managed to upset people. The woman is fully dressed, the man completely naked, and that imbalance has caused indignation ever since Bo Åke Adamsson's bronze, called Omtanke, meaning Consideration, was placed here near Alvik square in 1998.",
+   "src": "Offentlig konst: Omtanke"
+  },
+  {
+   "name": "Ekvilibria",
+   "lat": 59.33285,
+   "lon": 17.98155,
+   "story": "Den graciösa hinden i bronsparken framför Alviks gamla kommunalhus heter Ekvilibria och restes 2003. Hon är inte ensam: konstnären Ragnhild Alexandersson har gjort släktingar till henne som står i Hammarby sjöstad och i Gubbängen.",
+   "story_en": "The graceful bronze hind in the park in front of Alvik's old municipal hall is called Ekvilibria and was put up in 2003. She is not alone: the artist Ragnhild Alexandersson has made relatives of hers that stand in Hammarby Sjöstad and in Gubbängen.",
+   "src": "Offentlig konst: Ekvilibria , en graciös hind."
+  },
+  {
+   "name": "Den unge Strindberg i skärgården",
+   "lat": 59.32992,
+   "lon": 17.98537,
+   "story": "Tre meter hög står en ung August Strindberg här vid stranden. Carl Eldh modellerade skulpturen till Strindbergs 60-årsdag 1909. Det här är en avgjutning som avtäcktes år 2000 – samma figur finns även utanför Carl Eldhs ateljémuseum i Bellevueparken vid Roslagstull.",
+   "story_en": "Three metres tall, a young August Strindberg stands here by the shore. Carl Eldh modelled the sculpture for Strindberg's sixtieth birthday in 1909. This is a cast unveiled in the year 2000; the same figure also stands outside Carl Eldh's studio museum in Bellevue Park near Roslagstull.",
+   "src": "Offentlig konst: Den unge Strindberg i skärgården , skulptur, tre meter hög."
+  },
+  {
+   "name": "Dropp från fjärran",
+   "lat": 59.33339,
+   "lon": 17.98095,
+   "story": "Räcket vid västra änden av perrongen är inte bara ett räcke. De sexton metrarna i cortenstål är ett konstverk av Henjasaj Koda, med titeln Dropp från fjärran, uppsatt 1999.",
+   "story_en": "The railing at the western end of the platform is not just a railing. These sixteen metres of weathering steel are an artwork by Henjasaj Koda, called Drops from Afar, put up in 1999.",
+   "src": "Offentlig konst: Dropp från fjärran"
+  },
+  {
+   "name": "Au feu!",
+   "lat": 59.32389,
+   "lon": 17.96717,
+   "story": "Den lilla skorstenen som står direkt på marken är ett konstverk. Den är murad av hundra tegelstenar, en del med reliefmönster, och heter Au feu! – franska för Det brinner! Elvire Soyez gjorde den 2011.",
+   "story_en": "The little chimney standing right on the ground is an artwork. It is built from a hundred bricks, some with relief patterns, and is called Au feu!, French for Fire! Elvire Soyez made it in 2011.",
+   "src": "Offentlig konst: Au feu!"
+  },
+  {
+   "name": "Barnängens björn",
+   "lat": 59.33041,
+   "lon": 17.98502,
+   "story": "Björnen i röd granit som stöter med en mortelstöt i en mortel var varumärket för Barnängens Tekniska Fabrik. Grundaren Johan Wilhelm Holmström beställde den, och 1885 registrerades björnen som fabrikens märke. Det sägs att den en gång satt i ett skyltfönster och stötte tandpasta.",
+   "story_en": "This red granite bear, pounding a pestle into a mortar, was the trademark of the Barnängen technical factory. The founder, Johan Wilhelm Holmström, commissioned it, and in 1885 the bear was registered as the company's mark. It is said that it once sat in a shop window pounding toothpaste.",
+   "src": "Offentlig konst: Barnängens Björn"
+  },
+  {
+   "name": "Ett stort tack till alla som hjälpt mig",
+   "lat": 59.33251,
+   "lon": 17.97998,
+   "story": "Den stora stiliserade tennisbollen vid tennishallens terrass har en ovanligt lång titel: Ett stort tack till alla som hjälpt mig. Den är gjord i betong och stål av Camilla Svedborg och sattes upp 1994.",
+   "story_en": "The large stylised tennis ball by the tennis hall's terrace has an unusually long title: A big thank you to everyone who helped me. Camilla Svedborg made it in concrete and steel, and it was put up in 1994.",
+   "src": "Offentlig konst: Ett stort tack till alla som hjälpt mig"
+  },
+  {
+   "name": "Industribrunnen",
+   "lat": 59.3626,
+   "lon": 17.9705,
+   "story": "Fontänen på Sundbybergs torg kallas Industribrunnen, och bronsreliefernas motiv avslöjar varför: de skildrar stadens dåtida fabriker, bland dem Marabou, Sieverts Kabelverk, knäckebrödsfabriken och Bryggeriet Kronan. Carl Fagerberg gjorde brunnen med gruppen Den lyckliga familjen. Den uppfördes 1933 och invigdes första maj året därpå av landshövdingen.",
+   "story_en": "The fountain on Sundbyberg's square is called the Industry Fountain, and its bronze reliefs show why: they depict the town's factories of the day, among them Marabou, Sieverts cable works, the crispbread factory and the Kronan brewery. Carl Fagerberg made the fountain with its group The Happy Family. It was built in 1933 and inaugurated on the first of May the following year by the county governor.",
+   "src": "Offentlig konst: Industribrunnen med Den lyckliga familjen"
+  },
+  {
+   "name": "Spjutkastaren",
+   "lat": 59.36778,
+   "lon": 17.96619,
+   "story": "Den här spjutkastaren var egentligen Carl Eldhs uppdrag. Han skulle göra en till Stockholms Olympiastadions 25-årsjubileum 1937, men blev aldrig färdig. Uppdraget gick i stället till Carl Fagerberg, och 1940 ställdes hans Spjutkastaren upp på sockeln här i Sundbyberg.",
+   "story_en": "This javelin thrower was really Carl Eldh's commission. He was to make one for the 25th anniversary of Stockholm's Olympic Stadium in 1937, but never finished it. The job went instead to Carl Fagerberg, and in 1940 his Javelin Thrower was set up on its plinth here in Sundbyberg.",
+   "src": "Offentlig konst: Spjutkastaren"
+  },
+  {
+   "name": "A. P. Löfström",
+   "lat": 59.36431,
+   "lon": 17.96737,
+   "story": "Bysten i svart granit föreställer Anders Petter Löfström, mannen som grundade Sundbyberg. Skulptören Carl Fagerberg gjorde den 1944, och sedan 1946 har grundaren blickat ut över Tornparken.",
+   "story_en": "This black granite bust shows Anders Petter Löfström, the man who founded Sundbyberg. The sculptor Carl Fagerberg made it in 1944, and since 1946 the founder has looked out over Tornparken.",
+   "src": "Offentlig konst: A.P. Löfström, Sundbybergs grundare"
+  },
+  {
+   "name": "Sundbybergs zoo",
+   "lat": 59.3607,
+   "lon": 17.9709,
+   "story": "Titta på pelarna vid huset: de är fulla av djur. Raden av reliefer i rostfritt stål, koppar och brons heter Sundbybergs zoo och gjordes av Sivert Rapp 1965.",
+   "story_en": "Look at the pillars by the building: they are full of animals. This row of reliefs in stainless steel, copper and bronze is called Sundbyberg Zoo and was made by Sivert Rapp in 1965.",
+   "src": "Offentlig konst: Sundbybergs zoo"
+  },
+  {
+   "name": "Lekande björnar av Gustav Vigeland",
+   "lat": 59.36465,
+   "lon": 17.9553,
+   "story": "De lekande björnarna i brons här i Marabouparken är gjorda av Gustav Vigeland. Parken har flera internationella skulpturer, bland dem verk av Marino Marini och Henri Laurens.",
+   "story_en": "The playing bronze bears here in Marabou Park are by Gustav Vigeland. The park holds several international sculptures, among them works by Marino Marini and Henri Laurens.",
+   "src": "Offentlig konst: Lekande björnar"
+  },
+  {
+   "name": "Den stora hästen av Marino Marini",
+   "lat": 59.36372,
+   "lon": 17.95812,
+   "story": "Hästen i brons heter Grande Cavallo, Den stora hästen, och gjordes 1951 av Marino Marini. Den är en av flera internationella skulpturer i Marabouparken.",
+   "story_en": "This bronze horse is called Grande Cavallo, the Great Horse, and was made in 1951 by Marino Marini. It is one of several international sculptures in Marabou Park.",
+   "src": "Offentlig konst: Grande Cavallo"
+  },
+  {
+   "name": "Ägget av Egon Möller-Nielsen",
+   "lat": 59.34368,
+   "lon": 18.09576,
+   "story": "Det stora ägget i betong mitt i Tessinparken är ett konstverk. Det heter helt enkelt Ägget och gjordes 1951 av Egon Möller-Nielsen.",
+   "story_en": "The big concrete egg in the middle of Tessin Park is an artwork. It is simply called The Egg and was made in 1951 by Egon Möller-Nielsen.",
+   "src": "Offentlig konst: Ägget"
+  },
+  {
+   "name": "Greta Johansson",
+   "lat": 59.33233,
+   "lon": 18.11193,
+   "story": "Statyn i sten och brons hyllar Greta Johansson, Sveriges första olympiska guldmedaljör. Skulptören Peter Linde gjorde den, och den står här vid Djurgårdsbrunnsvägen sedan 2026.",
+   "story_en": "This statue in stone and bronze honours Greta Johansson, Sweden's first Olympic gold medallist. The sculptor Peter Linde made it, and it has stood here on Djurgårdsbrunnsvägen since 2026.",
+   "src": "Offentlig konst: Greta Johansson"
+  },
+  {
+   "name": "Sjömannen",
+   "lat": 59.33167,
+   "lon": 18.11583,
+   "story": "De gåvo sina liv för oss, står det på sockeln. Bronssjömannen utanför Sjöhistoriska museet gjordes av Nils Sjögren och restes 1953 på en granitsockel med reliefer på alla fyra sidor.",
+   "story_en": "They gave their lives for us, reads the plinth. This bronze sailor outside the Maritime Museum was made by Nils Sjögren and erected in 1953 on a granite plinth with reliefs on all four sides.",
+   "src": "Offentlig konst: Sjömannen"
+  },
+  {
+   "name": "Farkost",
+   "lat": 59.33084,
+   "lon": 18.13291,
+   "story": "En liten flicka sjösätter sin barkbåt. Peter Lindes staty i brons och sten heter Farkost, eller Liten flickas sjösättning, och kom hit till Djurgårdsbrunn 2025.",
+   "story_en": "A little girl launches her bark boat. Peter Linde's statue in bronze and stone is called Vessel, or A Little Girl's Launching, and arrived here at Djurgårdsbrunn in 2025.",
+   "src": "Offentlig konst: Farkost"
+  },
+  {
+   "name": "Moby Dick",
+   "lat": 59.36209,
+   "lon": 18.05808,
+   "story": "Den vita valen vid Studenthuset är Moby Dick, gjord i polyester och aluminium av Johan Paalzow 2004.",
+   "story_en": "The white whale by the student building is Moby Dick, made in polyester and aluminium by Johan Paalzow in 2004.",
+   "src": "Offentlig konst: Moby Dick"
+  },
+  {
+   "name": "Bellmanstatyn",
+   "lat": 59.35635,
+   "lon": 18.05154,
+   "story": "Det är egentligen August Strindberg som sitter här. Han satt modell när Alfred Nyström gjorde sin Bellmanstaty i bronserad zink 1872 – Nyströms debutverk. De två umgicks, och Nyström dyker upp som Albert i Strindbergs Tjänstekvinnans son. Originalet står på Hasselbacken; den här kopian låter Bellman blicka ut över Brunnsviken.",
+   "story_en": "It is really August Strindberg sitting here. He posed when Alfred Nyström made his Bellman statue in bronzed zinc in 1872, Nyström's debut work. The two were friends, and Nyström appears as Albert in Strindberg's autobiographical novel The Son of a Servant. The original stands at Hasselbacken; this copy lets Bellman gaze out over Brunnsviken.",
+   "src": "Offentlig konst: Carl Michael Bellman"
+  },
+  {
+   "name": "Millespottan",
+   "lat": 59.34636,
+   "lon": 18.07292,
+   "story": "Soppskål, spottkopp, ful klump – Carl Milles fontän fick höra mycket i pressen. Äh, snälle herr Milles, låt oss slippa, skrev Aftonbladet. Den var tänkt som en hyllning till svensk industri men blev en skål inspirerad av antika dryckeskärl, med amasoner och kentaurer. Den kom på plats 1926, och KTH-studenterna kallar den Millespottan.",
+   "story_en": "Soup bowl, spittoon, ugly lump: Carl Milles' fountain took a beating in the press. 'Oh, dear Mr Milles, spare us,' wrote Aftonbladet. It was meant to honour Swedish industry but became a bowl inspired by ancient Greek drinking vessels, with Amazons and centaurs. It was finally installed in 1926, and KTH students call it the Milles Spittoon.",
+   "src": "Offentlig konst: Industribrunnen"
+  },
+  {
+   "name": "Spjutkastaren",
+   "lat": 59.34444,
+   "lon": 18.07789,
+   "story": "Till Stadions 25-årsjubileum 1937 skulle Carl Eldh göra en spjutkastare, men han blev aldrig klar. Uppdraget gick i stället till Carl Fagerberg. Hans Spjutkastaren står i Sundbyberg, och den här avgjutningen från 1998 har till slut hamnat här vid Stadion.",
+   "story_en": "For the Olympic Stadium's 25th anniversary in 1937, Carl Eldh was to make a javelin thrower, but he never finished it. The job went instead to Carl Fagerberg. His Javelin Thrower stands in Sundbyberg, and this cast from 1998 has finally ended up here at the stadium.",
+   "src": "Offentlig konst: Spjutkastaren"
+  },
+  {
+   "name": "Tänkaren av Auguste Rodin",
+   "lat": 59.31977,
+   "lon": 18.11318,
+   "story": "Här i Waldemarsuddes park sitter en av konsthistoriens mest kända figurer: Tänkaren av Auguste Rodin, i brons.",
+   "story_en": "Here in the Waldemarsudde park sits one of art history's most famous figures: The Thinker by Auguste Rodin, in bronze.",
+   "src": "Offentlig konst: Tänkaren"
+  },
+  {
+   "name": "Bågskytten",
+   "lat": 59.32004,
+   "lon": 18.11498,
+   "story": "En atlet i brons spänner bågen, stående på en örn. Carl Milles stora Bågskytten står på en tolv meter hög kolonn vid Liljevalchs konsthall, men en mindre variant sattes upp här på Waldemarsudde redan 1913. Örnen, en urgammal symbol för kraft, var ett av Milles favoritmotiv.",
+   "story_en": "A bronze athlete draws his bow, standing on an eagle. Carl Milles' great Archer stands on a twelve-metre column by the Liljevalchs art gallery, but a smaller version was put up here at Waldemarsudde as early as 1913. The eagle, an ancient symbol of strength, was one of Milles' favourite motifs.",
+   "src": "Offentlig konst: Bågskytten"
+  },
+  {
+   "name": "Carl von Linné på Skansen",
+   "lat": 59.32688,
+   "lon": 18.10034,
+   "story": "I Rosengården knäböjer Carl von Linné. Statyn av Arne Bergh gjordes först i trä 1992; den här bronsavgjutningen kom 2007.",
+   "story_en": "In the rose garden, Carl Linnaeus kneels. Arne Bergh's statue was first made in wood in 1992; this bronze cast arrived in 2007.",
+   "src": "Offentlig konst: Carl von Linné"
+  },
+  {
+   "name": "Kvinnan i fredsarbetet",
+   "lat": 59.32955,
+   "lon": 18.10514,
+   "story": "Statyn på Kärleksudden påminner om alla kända och okända kvinnors kamp för freden. Den kom till på initiativ av föreningen Svenska läkare mot kärnvapen och gjordes av Peter Linde 2016.",
+   "story_en": "This statue on Kärleksudden is a reminder of the struggle for peace by all women, known and unknown. It was created on the initiative of the Swedish Physicians against Nuclear Weapons and made by Peter Linde in 2016.",
+   "src": "Offentlig konst: Kvinnan i fredsarbetet"
+  },
+  {
+   "name": "Damerna på taket",
+   "lat": 59.32026,
+   "lon": 18.12317,
+   "story": "De fyra cirka tre meter höga damerna kallas Damerna på taket – och det är där de hörde hemma. Figurerna föreställer måleri, arkitektur, skulptur och grafik och formgavs 1847 av Carl Gustaf Qvarnström för Konstakademiens tak. Nu står de här på Biskopsudden.",
+   "story_en": "These four ladies, each about three metres tall, are known as the Ladies on the Roof, because that is where they belonged. They represent painting, architecture, sculpture and printmaking, and were designed in 1847 by Carl Gustaf Qvarnström for the roof of the Royal Academy of Fine Arts. Now they stand here on Biskopsudden.",
+   "src": "Offentlig konst: De fyra konstarterna: måleri, arkitektur, skulptur och grafik"
+  },
+  {
+   "name": "Fyra statyer på Stadshusets fasad",
+   "lat": 59.32751,
+   "lon": 18.05478,
+   "story": "Uppe på västra borggårdsfasaden står fyra gestalter ur svensk historia i brons: Sten Sture den äldre, Johannes Rudbeckius, Olaus Petri och Olof Skötkonung. De är gjorda av Ansgar Almquist.",
+   "story_en": "Up on the western courtyard facade stand four figures from Swedish history in bronze: Sten Sture the Elder, Johannes Rudbeckius, Olaus Petri and Olof Skötkonung. They were made by Ansgar Almquist.",
+   "src": "Offentlig konst: Sten Sture d.ä., Johannes Rudbeckius, Olaus Petri och Olof Skötkonung"
+  },
+  {
+   "name": "Diktaren, Poeten och Målaren",
+   "lat": 59.32691,
+   "lon": 18.05416,
+   "story": "Carl Eldhs marmorgrupp i Stadshusträdgården samlar tre konstnärer: August Strindberg är Diktaren, Gustaf Fröding Poeten och Ernst Josephson Målaren.",
+   "story_en": "Carl Eldh's marble group in the City Hall garden brings together three artists: August Strindberg is the Writer, Gustaf Fröding the Poet and Ernst Josephson the Painter.",
+   "src": "Offentlig konst: Diktaren, Poeten och Målaren"
+  },
+  {
+   "name": "Drottning Kristina",
+   "lat": 59.32769,
+   "lon": 18.05345,
+   "story": "Titta upp mot nordvästra hörnet: högt upp står drottning Kristina i sandsten, gjord av Aron Sandberg 1923.",
+   "story_en": "Look up at the north-west corner: high up stands Queen Christina in sandstone, made by Aron Sandberg in 1923.",
+   "src": "Offentlig konst: Drottning Kristina"
+  },
+  {
+   "name": "Tre kronor på Stadshustornet",
+   "lat": 59.32729,
+   "lon": 18.05556,
+   "story": "Högst upp på Stadshustornet glänser tre kronor i förgylld koppar, gjorda av Gustaf Sandberg.",
+   "story_en": "At the very top of the City Hall tower shine three crowns in gilded copper, made by Gustaf Sandberg.",
+   "src": "Offentlig konst: Tre kronor"
+  },
+  {
+   "name": "Fabeldjur",
+   "lat": 59.32796,
+   "lon": 18.03085,
+   "story": "Två fantasidjur i grönpatinerad brons leker på den röda granitsockeln. Det ena, med lång hals, sitter ner, medan det andra, ett något hundliknande djur med utsträckt svans, verkar hoppa upp på det första. Margot Hedeman gjorde Fabeldjur 1975 för strandpromenaden längs Norr Mälarstrand.",
+   "story_en": "Two fantasy creatures in green-patinated bronze play on the red granite plinth. One, with a long neck, sits down, while the other, a rather dog-like animal with an outstretched tail, seems to be jumping up onto the first. Margot Hedeman made these Fabled Beasts in 1975 for the Norr Mälarstrand promenade.",
+   "src": "Offentlig konst: Fabeldjur"
+  },
+  {
+   "name": "Ventilationstrummorna",
+   "lat": 59.331,
+   "lon": 18.03717,
+   "story": "Ventilationstrummorna på husets fasad är inte bara teknik. De är ett konstverk i aluminium av Lars Englund, utfört på 1970-talet.",
+   "story_en": "The ventilation ducts on this building's facade are not just engineering. They are an aluminium artwork by Lars Englund, made in the 1970s.",
+   "src": "Offentlig konst: ventilationstrummor"
+  },
+  {
+   "name": "Dödssynderna vid Rådhuset",
+   "lat": 59.33074,
+   "lon": 18.04398,
+   "story": "Porten till Rådhuset vaktas av de sju dödssynderna. Gustaf Sandbergs granitreliefer från 1915 visar dem, tillsammans med en man bakom galler.",
+   "story_en": "The doorway of the courthouse is guarded by the seven deadly sins. Gustaf Sandberg's granite reliefs from 1915 show them, together with a man behind bars.",
+   "src": "Offentlig konst: reliefer föreställande de sju dödssynderna samt man bakom galler"
+  },
+  {
+   "name": "Fiskfossil",
+   "lat": 59.32472,
+   "lon": 18.02194,
+   "story": "Ute i vattnet vid Smedsuddsbadet ligger en fisk på en pelare. Ebba Hedqvists genombrutna metallfisk från 1985 är gjord i rostfritt stål som speglar sig i Riddarfjärden. Strax intill står en annan skulptur, Smalspårig växel av Inga Bagge.",
+   "story_en": "Out in the water by the Smedsudden beach, a fish lies on a pillar. Ebba Hedqvist's openwork metal fish from 1985 is made of stainless steel that is mirrored in Riddarfjärden. Close by stands another sculpture, Narrow-Gauge Switch by Inga Bagge.",
+   "src": "Offentlig konst: Fiskfossil"
+  },
+  {
+   "name": "Smalspårig växel",
+   "lat": 59.3252,
+   "lon": 18.02285,
+   "story": "Det här är en riktig järnvägsväxel – en original högerväxel för smalspår – rest på högkant med förgreningen uppåt, ungefär fyra meter hög. Inga Bagge skapade verket men dog 1988, och skulpturen restes året därpå som en gåva från Eva Bonniers donationsnämnd.",
+   "story_en": "This is a real railway switch, an original right-hand switch for narrow-gauge track, stood on end with the branch pointing upwards, about four metres tall. Inga Bagge created the work but died in 1988, and the sculpture was raised the following year as a gift from the Eva Bonnier foundation.",
+   "src": "Offentlig konst: Smalspårig växel"
+  },
+  {
+   "name": "Dianafontänen",
+   "lat": 59.33182,
+   "lon": 18.0693,
+   "story": "Gården i Tändstickspalatset, byggt för finansmannen Ivar Kreuger, är så trång att Carl Milles lät sin Diana ta ett danssteg upp i luften, med huvudet lätt bakåt, så att hon kan ses från alla håll. Gården och brunnen hör så ihop att man inte vet vilken som skapades för vilken. Från hörnen betraktar en hjort och ett vildsvin henne.",
+   "story_en": "The courtyard of the Match Palace, built for the financier Ivar Kreuger, is so cramped that Carl Milles had his Diana take a dance step up into the air, head tilted slightly back, so she can be seen from every side. Courtyard and fountain belong together so completely that no one can tell which was made for which. From the corners, a deer and a wild boar watch her.",
+   "src": "Offentlig konst: Dianafontänen"
+  },
+  {
+   "name": "Nils Ericsons staty",
+   "lat": 59.33047,
+   "lon": 18.05895,
+   "story": "Mannen utanför Centralstationen är Nils Ericson, järnvägsbyggaren vars förslag avgjorde var stationen skulle ligga. På piedestalen bredvid honom ligger en karta över Sveriges järnvägar. Statyn av John Börjeson avtäcktes 1893 på Ericsons dödsdag, i närvaro av kung Oscar den andre.",
+   "story_en": "The man outside Central Station is Nils Ericson, the railway builder whose proposal decided where the station would be. On the pedestal beside him lies a map of Sweden's railways. John Börjeson's statue was unveiled in 1893 on the anniversary of Ericson's death, with King Oscar II present.",
+   "src": "Offentlig konst: Nils Eriksson"
+  },
+  {
+   "name": "Strindbergcitaten på Drottninggatan",
+   "lat": 59.33588,
+   "lon": 18.05935,
+   "story": "Titta ner i gatan. Längs Drottninggatan, mellan Apelbergsgatan och Tegnérgatan, är citat av August Strindberg infällda i rostfritt stål i gatubeläggningen. Verket gjordes av Ingrid Falk 1998.",
+   "story_en": "Look down at the street. Along Drottninggatan, between Apelbergsgatan and Tegnérgatan, quotations by August Strindberg are set in stainless steel into the paving. The work was made by Ingrid Falk in 1998.",
+   "src": "Offentlig konst: Strindbergcitat"
+  },
+  {
+   "name": "Till Raoul Wallenberg",
+   "lat": 59.33194,
+   "lon": 18.07556,
+   "story": "Tolv låga bronsskulpturer på marken utgör minnesmärket över Raoul Wallenberg. Kirsten Ortwed vann tävlingen, där uppdraget var att skapa en spännande kontrast mot det traditionella John Ericsson-monumentet på samma torg. Bronserna göts i Toscana och invigdes 2001 – och har kritiserats för att vara för abstrakta och respektlösa.",
+   "story_en": "Twelve low bronze sculptures on the ground form the memorial to Raoul Wallenberg. Kirsten Ortwed won the competition, whose brief was to create an exciting contrast with the traditional John Ericsson monument on the same square. The bronzes were cast in Tuscany and unveiled in 2001, and have been criticised as too abstract and disrespectful.",
+   "src": "Offentlig konst: Till Raoul Wallenberg"
+  },
+  {
+   "name": "Hemlös räv",
+   "lat": 59.32847,
+   "lon": 18.0668,
+   "story": "I hörnet sitter en räv insvept i en filt. Laura Fords patinerade brons från 2009 heter Hemlös räv, på engelska Rag and Bone with Blanket.",
+   "story_en": "On the corner sits a fox wrapped in a blanket. Laura Ford's patinated bronze from 2009 is called Homeless Fox, or in English, Rag and Bone with Blanket.",
+   "src": "Offentlig konst: Hemlös räv"
+  },
+  {
+   "name": "Flykten med Toran",
+   "lat": 59.33185,
+   "lon": 18.07432,
+   "story": "Utanför synagogan står Willy Gordons skulptur Flykten med Toran i brons. Den gjordes ursprungligen 1945, i mindre format.",
+   "story_en": "Outside the synagogue stands Willy Gordon's bronze sculpture Flight with the Torah. It was originally made in 1945, in a smaller format.",
+   "src": "Offentlig konst: Flykten med Toran"
+  },
+  {
+   "name": "De bysantinska hästarna",
+   "lat": 59.33053,
+   "lon": 18.07567,
+   "story": "De två bronshästarna på Blasieholmstorg är kopior av två hästar i Markuskyrkan i Venedig, placerade här av Sivert Lindblom 1989.",
+   "story_en": "The two bronze horses on Blasieholmstorg are copies of two horses in Saint Mark's Basilica in Venice, placed here by Sivert Lindblom in 1989.",
+   "src": "Offentlig konst: De bysantinska hästarna"
+  },
+  {
+   "name": "Arch av Ai Weiwei",
+   "lat": 59.32822,
+   "lon": 18.07748,
+   "story": "Den tolv meter höga bågen i polerat rostfritt stål är Arch av Ai Weiwei, från 2017. Den placerades här utanför Nationalmuseum 2022.",
+   "story_en": "The twelve-metre arch in polished stainless steel is Arch by Ai Weiwei, from 2017. It was placed here outside the Nationalmuseum in 2022.",
+   "src": "Offentlig konst: Arch"
+  },
+  {
+   "name": "Poesi och förtrollning",
+   "lat": 59.33827,
+   "lon": 18.05397,
+   "story": "Bronsverket Poesi och förtrollning är tillägnat Astrid Lindgren. Majalisa Alexanderson gjorde det 1996 för Tegnérlunden.",
+   "story_en": "The bronze work Poetry and Enchantment is dedicated to Astrid Lindgren. Majalisa Alexanderson made it in 1996 for Tegnérlunden.",
+   "src": "Offentlig konst: Poesi och förtrollning - till Astrid Lindgren"
+  },
+  {
+   "name": "Fyra konstnärsporträtt i mosaik",
+   "lat": 59.33975,
+   "lon": 18.04607,
+   "story": "Husfasaden här bär fyra porträtt i mosaik: Ernst Josephson, August Strindberg, Helene Schjerfbeck och Carl Fredrik Hill. Fredrik Landergren gjorde dem 2009.",
+   "story_en": "This facade carries four mosaic portraits: Ernst Josephson, August Strindberg, Helene Schjerfbeck and Carl Fredrik Hill. Fredrik Landergren made them in 2009.",
+   "src": "Offentlig konst: Porträtt av Ernst Josephson"
+  },
+  {
+   "name": "Den unge Strindberg i skärgården",
+   "lat": 59.3384,
+   "lon": 18.04753,
+   "story": "Carl Eldh modellerade sin unge Strindberg i skärgården till August Strindbergs 60-årsdag 1909. Den här bronsen står i Bellevueparken, utanför Eldhs eget ateljémuseum.",
+   "story_en": "Carl Eldh modelled his Young Strindberg in the Archipelago for August Strindberg's sixtieth birthday in 1909. This bronze stands in Bellevue Park, outside Eldh's own studio museum.",
+   "src": "Offentlig konst: Den unge Strindberg i skärgården"
+  },
+  {
+   "name": "Zetterlunden",
+   "lat": 59.34632,
+   "lon": 18.0603,
+   "story": "Soffan i Monica Zetterlunds park är ett konstverk: en träsoffa med ljud, gjord av Fredrik Wretman 2010 och döpt till Zetterlunden.",
+   "story_en": "The bench in Monica Zetterlund Park is an artwork: a wooden bench with sound, made by Fredrik Wretman in 2010 and named Zetterlunden.",
+   "src": "Offentlig konst: Zetterlunden"
+  },
+  {
+   "name": "En sten i fyra delar",
+   "lat": 59.34057,
+   "lon": 18.05749,
+   "story": "Ulrich Rückriems verk vid trappan har en titel som säger precis vad man ser: Ein Stein in vier Teile gespalten, en sten kluven i fyra delar. Det kom hit 1990.",
+   "story_en": "Ulrich Rückriem's work by the steps has a title that says exactly what you see: Ein Stein in vier Teile gespalten, a stone split into four parts. It arrived in 1990.",
+   "src": "Offentlig konst: Ein Stein in vier Teile gespalten"
+  },
+  {
+   "name": "Tufsen av Egon Möller-Nielsen",
+   "lat": 59.31833,
+   "lon": 18.01938,
+   "story": "Den runda betongfiguren här är Tufsen, Egon Möller-Nielsens lekskulptur, i det här exemplaret från 1950.",
+   "story_en": "The rounded concrete figure here is Tufsen, Egon Möller-Nielsen's play sculpture, in this example from 1950.",
+   "src": "Offentlig konst: Tufsen"
+  },
+  {
+   "name": "Stridstuppar",
+   "lat": 59.31891,
+   "lon": 18.03255,
+   "story": "Två stridstuppar går till anfall mot varandra. Eric Elfwéns bronsskulptur har flyttat runt: den stod först utanför Sverigehuset i Kungsträdgården, flyttades efter omdaningen där år 2000 till Sjöbergsplan, och fick ge sig av igen när Slussen byggdes om. Nu har tupparna landat här.",
+   "story_en": "Two fighting cocks fly at each other. Eric Elfwén's bronze has moved around: it first stood outside the Sweden House in Kungsträdgården, was moved to Sjöbergsplan after that park was redesigned in 2000, and had to move again when Slussen was rebuilt. Now the cocks have landed here.",
+   "src": "Offentlig konst: Stridstuppar"
+  },
+  {
+   "name": "Obelisken i kvarteret Svärdet",
+   "lat": 59.31369,
+   "lon": 18.05365,
+   "story": "Den vridna obelisken i tegel kröns av en siluett av konstnären själv. Sivert Lindblom gestaltade gårdarna när kvarteret Svärdet byggdes 1987 till 1990, med bronsklot på marken och stora bronsurnor med blomsterarrangemang.",
+   "story_en": "The twisted brick obelisk is topped with a silhouette of the artist himself. Sivert Lindblom designed the courtyards when the Svärdet block was built between 1987 and 1990, with bronze spheres on the ground and large bronze urns with flower arrangements.",
+   "src": "Offentlig konst: Obelisken"
+  },
+  {
+   "name": "Nana-fontänen av Niki de Saint Phalle",
+   "lat": 59.31494,
+   "lon": 18.07002,
+   "story": "Vid Söder torn finns De badande nymferna, även kallad Nana fontaine, av Niki de Saint Phalle från 1997.",
+   "story_en": "By the Söder Torn tower you will find The Bathing Nymphs, also known as Nana fontaine, by Niki de Saint Phalle, from 1997.",
+   "src": "Offentlig konst: De badande nymferna"
+  },
+  {
+   "name": "Söder Bröder Glöder",
+   "lat": 59.31485,
+   "lon": 18.06874,
+   "story": "Bronsverket i Fatbursparken heter Söder Bröder Glöder – Hammarbys hejarop. Arne Högsander gjorde det 1995.",
+   "story_en": "This bronze in Fatbursparken is called Söder Bröder Glöder, the Hammarby football chant. Arne Högsander made it in 1995.",
+   "src": "Offentlig konst: Söder Bröder Glöder"
+  },
+  {
+   "name": "Gäckande satyr",
+   "lat": 59.31485,
+   "lon": 18.06874,
+   "story": "Roland Haeberleins satyr i brons har en satirisk tidningstext och ett päron med ett porträtt av Göran Persson.",
+   "story_en": "Roland Haeberlein's bronze satyr carries a satirical newspaper text and a pear with a portrait of Göran Persson.",
+   "src": "Offentlig konst: Gäckande satyr"
+  },
+  {
+   "name": "Poeten",
+   "lat": 59.31443,
+   "lon": 18.06823,
+   "story": "Roland Haeberleins Poeten skildrar nobelpristagaren Nelly Sachs, med en dikt och en bok i naturlig storlek, i brons.",
+   "story_en": "Roland Haeberlein's The Poet depicts Nobel laureate Nelly Sachs, with a poem and a life-size book, in bronze.",
+   "src": "Offentlig konst: Poeten"
+  },
+  {
+   "name": "Garbos minne",
+   "lat": 59.31018,
+   "lon": 18.07285,
+   "story": "Här i hörnet finns ett minnesmärke över Greta Garbo, som bodde på Blekingegatan 32 som barn. Det är gjort av Julia Eble.",
+   "story_en": "Here on the corner is a memorial to Greta Garbo, who lived at Blekingegatan 32 as a child. It was made by Julia Eble.",
+   "src": "Offentlig konst: Garbos minne"
+  },
+  {
+   "name": "Lilla elefanten drömmer",
+   "lat": 59.31127,
+   "lon": 18.08198,
+   "story": "På Greta Garbos torg drömmer en liten elefant i betong. Torsten Renqvists skulptur har stått här sedan 1978.",
+   "story_en": "On Greta Garbo Square, a little concrete elephant is dreaming. Torsten Renqvist's sculpture has stood here since 1978.",
+   "src": "Offentlig konst: Lilla elefanten drömmer"
+  },
+  {
+   "name": "Salamandern som försvann",
+   "lat": 59.31695,
+   "lon": 18.08599,
+   "story": "Fågelbadet heter Salamandern, men salamandern saknas. Djuret i brons på karet i konststen har varit försvunnet sedan åtminstone 2013. En liknande skulptur av Yngve Andersson finns i Pålsundsparken.",
+   "story_en": "This birdbath is called The Salamander, but the salamander is missing. The bronze creature on the artificial stone basin has been gone since at least 2013. A similar sculpture by Yngve Andersson stands in Pålsundsparken.",
+   "src": "Offentlig konst: Salamandern (fågelbad)"
+  },
+  {
+   "name": "Kronprinsessan Märtha",
+   "lat": 59.31667,
+   "lon": 18.08431,
+   "story": "Utanför Kronprinsesse Märthas kirke står en staty i brons över den norska kronprinsessan Märtha, gjord av Kirsten Kokkin.",
+   "story_en": "Outside Crown Princess Märtha's Church stands a bronze statue of the Norwegian Crown Princess Märtha, made by Kirsten Kokkin.",
+   "src": "Offentlig konst: Norska kronprinsessan Märtha"
+  },
+  {
+   "name": "Undret",
+   "lat": 59.313,
+   "lon": 18.08736,
+   "story": "Granitskulpturen kallas Undret, men också Skvallertanterna. Den restes 1976 av Astrid Rietz som ett minnesmärke över Elsa Borg och hennes bibelkvinnor.",
+   "story_en": "This granite sculpture is called The Wonder, but is also known as the Gossiping Old Ladies. Astrid Rietz raised it in 1976 as a memorial to Elsa Borg and her Bible women.",
+   "src": "Offentlig konst: Undret"
+  },
+  {
+   "name": "Instabil",
+   "lat": 59.30689,
+   "lon": 18.10684,
+   "story": "Den gröna vingen på den orangea pelaren är helt obalanserad – med avsikt. Lars Englunds mobil heter Instabil och rör sig med vinden. Vingen är åtta meter lång, och i sitt högsta läge når skulpturen omkring tolv meters höjd.",
+   "story_en": "The green wing on the orange pillar is completely unbalanced, on purpose. Lars Englund's mobile is called Unstable and moves with the wind. The wing is eight metres long, and at its highest point the sculpture reaches about twelve metres.",
+   "src": "Offentlig konst: Instabil"
+  },
+  {
+   "name": "Fält",
+   "lat": 59.30333,
+   "lon": 18.10333,
+   "story": "Hundra kvadratmeter vattenkonst: sexton gröna betongrutor med ett halvklot av polerad diabas i varje. En dator styr vattnet från stillsamt porlande till häftigt gejserutbrott, och det belyses underifrån. På sommaren är Thomas Nordströms Fält en populär lekplats; på vintern får kloten genomskinliga huvar.",
+   "story_en": "A hundred square metres of water art: sixteen green concrete squares, each with a half-sphere of polished diabase. A computer controls the water, from a gentle ripple to a violent geyser, lit from below. In summer, Thomas Nordström's Field is a popular playground; in winter the spheres get transparent covers.",
+   "src": "Offentlig konst: Fält"
+  },
+  {
+   "name": "Nymphaea Luminis",
+   "lat": 59.31029,
+   "lon": 18.10447,
+   "story": "De nio svarta betongbänkarna har formen av näckrosblad, och tre näckrosknoppar på höga skaft lyser på kvällen. Verket gjordes av Nikolina Ställborn 2014.",
+   "story_en": "The nine black concrete benches are shaped like water lily leaves, and three lily buds on tall stems light up in the evening. The work was made by Nikolina Ställborn in 2014.",
+   "src": "Offentlig konst: Nymphaea Luminis [gigantea]"
+  },
+  {
+   "name": "Mushrooms illuminated",
+   "lat": 59.31023,
+   "lon": 18.10431,
+   "story": "De åtta glasfiberskulpturerna som lyser inifrån på kvällen har formen av mögelsvampen Aspergillus fumigatus. Nikolina Ställborn gjorde dem 2014.",
+   "story_en": "The eight fibreglass sculptures, lit from within in the evening, are shaped like the mould Aspergillus fumigatus. Nikolina Ställborn made them in 2014.",
+   "src": "Offentlig konst: Mushrooms illuminated"
+  },
+  {
+   "name": "Fallande äpplen",
+   "lat": 59.30535,
+   "lon": 18.10795,
+   "story": "Bigert och Bergström har gjort tre blanka plåtäpplen i olika stadier av kunskap för Lugnets skola. Två finns inomhus, ett här ute.",
+   "story_en": "Bigert and Bergström made three shiny metal apples in different stages of knowledge for Lugnet school. Two are indoors, one out here.",
+   "src": "Offentlig konst: Fallande äpplen"
+  },
+  {
+   "name": "Gryning",
+   "lat": 59.35005,
+   "lon": 18.0587,
+   "story": "Över två tusen bitar metallskrot svetsade Stefan Thorén ihop under sju år, och konstruktionen rasade flera gånger. Gryning fungerar som ett egyptiskt solur, riktad exakt nord–syd. Den stod på Medborgarplatsen, där Thorén hävdade att skuggorna var en del av verket, flyttades till Brunkebergstorg och magasinerades – innan den 2026 kom hit.",
+   "story_en": "Stefan Thorén welded together more than two thousand pieces of scrap metal over seven years, and the structure collapsed several times. Dawn works as an Egyptian sundial, aligned exactly north to south. It stood on Medborgarplatsen, where Thorén insisted its shadows were part of the work, moved to Brunkebergstorg and went into storage, before arriving here in 2026.",
+   "src": "Offentlig konst: Gryning"
+  },
+  {
+   "name": "Fordon",
+   "lat": 59.34109,
+   "lon": 18.06571,
+   "story": "En stor vagn rusar fram i cortenstål, och bredvid står några människoliknande figurer och en hund i veckad plåt. Karl Göte Bejemarks Fordon restes här på Eriksbergsplan 1973.",
+   "story_en": "A large carriage rushes forward in weathering steel, and beside it stand a few human-like figures and a dog in folded sheet metal. Karl Göte Bejemark's Vehicle was raised here on Eriksbergsplan in 1973.",
+   "src": "Offentlig konst: Fordon"
+  },
+  {
+   "name": "Tufsen av Egon Möller-Nielsen",
+   "lat": 59.34115,
+   "lon": 18.07166,
+   "story": "Vid lekplatsen Humlan står Tufsen, Egon Möller-Nielsens lekskulptur i betong, i det här exemplaret från 1949.",
+   "story_en": "At the Humlan playground stands Tufsen, Egon Möller-Nielsen's concrete play sculpture, in this example from 1949.",
+   "src": "Offentlig konst: Tuffsen"
+  },
+  {
+   "name": "Älgen",
+   "lat": 59.34189,
+   "lon": 18.07071,
+   "story": "Över ingången till det före detta Apoteket Älgen står förstås en älg, i metall, gjord av Carl Fagerberg 1903.",
+   "story_en": "Above the entrance to the former Elk Pharmacy stands, naturally, an elk, in metal, made by Carl Fagerberg in 1903.",
+   "src": "Offentlig konst: Älg"
+  },
+  {
+   "name": "Apoteos till Norrland",
+   "lat": 59.34073,
+   "lon": 18.07607,
+   "story": "Fasaden på LKAB:s före detta kontorshus bär Eric Grates Apoteos till Norrland, i röd älvdalssandsten från 1970.",
+   "story_en": "The facade of the former LKAB mining company office bears Eric Grate's Apotheosis to Norrland, in red Älvdalen sandstone, from 1970.",
+   "src": "Offentlig konst: Apoteos till Norrland"
+  },
+  {
+   "name": "Miljöobeliskerna",
+   "lat": 59.33135,
+   "lon": 18.08081,
+   "story": "De två obeliskerna på Strandvägen visar vattnets respektive luftens kvalitet. De sattes upp 1994.",
+   "story_en": "The two obelisks on Strandvägen show the quality of the water and of the air. They were put up in 1994.",
+   "src": "Offentlig konst: Miljöobelisker"
   }
  ]
 }

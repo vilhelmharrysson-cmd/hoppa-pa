@@ -1,7 +1,6 @@
-name: Faktainsamling: statyer, konst och kuriosa
+name: "Faktainsamling – statyer, konst och kuriosa"
 
-# Hämtar fakta från svenska Wikipedia om områdena kring alla hållplatser som saknar berättelse.
-# Resultatet (tools/research/research.json) används som underlag när nya berättelser skrivs.
+# Hämtar artikeltext och kuriosa från svenska Wikipedia för nya Utforska-platser (tools/poi_research.py).
 
 on:
   workflow_dispatch:

@@ -1,0 +1,30 @@
+name: "Faktainsamling – andra varvet (konstlistor och geosökning)"
+
+# Hämtar artikeltext och kuriosa från svenska Wikipedia för nya Utforska-platser (tools/poi_research2.py).
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Samla fakta
+        run: python3 tools/poi_research2.py
+      - name: Spara
+        if: always()
+        run: |
+          git config user.name "hoppa-pa faktainsamling"
+          git config user.email "actions@users.noreply.github.com"
+          git add tools/research
+          git commit -m "Faktainsamling andra varvet ($(date -u +%Y-%m-%d))" || exit 0
+          git pull --rebase
+          for i in 1 2 3 4; do git pull --rebase --autostash && git push && exit 0; sleep $((i*15)); done; exit 1

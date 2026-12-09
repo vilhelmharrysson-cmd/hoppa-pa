@@ -73,11 +73,17 @@ def main():
     # 3. text för nya artiklar
     todo = [t for c in res["geo"].values() for t, _, _ in c if t not in res["articles"]]
     print(len(todo), "artiklar kvar att hämta", flush=True)
-    for i, t in enumerate(todo):
-        r = get({"action": "query", "prop": "extracts", "explaintext": 1, "redirects": 1, "titles": t})
-        for p in r.get("query", {}).get("pages", []):
+    # inledningar i klump om 20 (fulltext går bara en åt gången)
+    for i in range(0, len(todo), 20):
+        chunk = todo[i:i + 20]
+        r = get({"action": "query", "prop": "extracts", "explaintext": 1, "exintro": 1, "exlimit": 20, "redirects": 1, "titles": "|".join(chunk)})
+        q = r.get("query", {})
+        back = {x["to"]: x["from"] for x in q.get("normalized", []) + q.get("redirects", [])}
+        for p in q.get("pages", []):
+            t = p.get("title"); t = back.get(t, t); t = back.get(t, t)
             res["articles"][t] = {"text": (p.get("extract") or "")[:6000]}
-        if i % 50 == 0: print(" ", i, "/", len(todo), flush=True); save()
+        for t in chunk: res["articles"].setdefault(t, {"text": ""})
+        if i % 200 == 0: print(" ", i, "/", len(todo), flush=True); save()
         if time.time() - t0 > MAX_MIN * 60: print("Tidsgräns – kör igen för att fortsätta"); break
         time.sleep(1.0)
     save()

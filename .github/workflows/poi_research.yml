@@ -1,0 +1,30 @@
+name: Faktainsamling: statyer, konst och kuriosa
+
+# Hämtar fakta från svenska Wikipedia om områdena kring alla hållplatser som saknar berättelse.
+# Resultatet (tools/research/research.json) används som underlag när nya berättelser skrivs.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Samla fakta
+        run: python3 tools/poi_research.py
+      - name: Spara
+        run: |
+          git config user.name "hoppa-pa faktainsamling"
+          git config user.email "actions@users.noreply.github.com"
+          git add tools/research
+          git commit -m "Faktainsamling statyer och kuriosa ($(date -u +%Y-%m-%d))" || exit 0
+          git pull --rebase
+          for i in 1 2 3 4; do git pull --rebase --autostash && git push && exit 0; sleep $((i*15)); done; exit 1

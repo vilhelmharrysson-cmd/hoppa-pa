@@ -258,7 +258,7 @@
         <ol id="stopList"></ol>
       </details>
       <details class="panel" id="dirsPanel">
-        <summary>Byt riktning</summary>
+        <summary id="dirsSum">Alla riktningar</summary>
         <div class="dirs" id="dirs" role="group" aria-label="Välj riktning"></div>
       </details>
     </div>
@@ -943,7 +943,8 @@
     T.stops.forEach((st,i)=>{ st.min=(st.s-T.stops[0].s)/T.v/60 + i*T.dwellSec/60; });
     T.total=T.mode==="walk" && T.minutes ? T.minutes : Math.round(T.stops[T.stops.length-1].min);
     $("stopsSum").textContent = T.mode==="walk" ? tr("Punkter på promenaden") : tr("Alla guidade hållplatser");
-    $("dirsPanel").hidden = T.mode==="walk";
+    // två riktningar sköts av knappen i skylten – listan behövs bara när det finns fler (grenar)
+    $("dirsPanel").hidden = T.mode==="walk" || (groups[T.group]||[]).length<=2;
     if(T.mode==="walk"){
       $("waPitch").textContent=(LANG==="en"?T.pitch_en:T.pitch)||"";
       const ul=$("waHl"); ul.textContent=""; ((LANG==="en"?T.highlights_en:T.highlights)||[]).forEach(h=>{ const li=document.createElement("li"); label(li,"star",h); ul.appendChild(li); });
@@ -3011,7 +3012,7 @@
     ["#lfH","text","The tour couldn't be opened"],
     ["#apH","text","Where are you getting off?"],["#apP","text","I'll let you know and the phone vibrates just before."],["#apCancel","text","Cancel"],
     ["#detectStop","text","Stop detecting"],
-    ["#waH","text","Where are you?"],["#waG1","text","I'm there now"],["#waG2","text","The guide follows your location and tells the story as you approach each place."],
+    ["#waH","text","Where are you?"],["#dirsSum","text","All directions"],["#waG1","text","I'm there now"],["#waG2","text","The guide follows your location and tells the story as you approach each place."],
     ["#waS1","text","Try it from home"],["#waS2","text","A simulation runs along the route at higher speed, so you can listen wherever you are."],
     ["#vaL1","text","Listen"],["#vaL2","text","I have headphones. The guide talks and you look out of the window."],
     ["#vaR1","text","Read"],["#vaR2","text","No sound. The text appears well before each stop."],

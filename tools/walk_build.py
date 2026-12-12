@@ -146,6 +146,43 @@ def more_cards(city, name):
         MORE = json.load(open(mp, encoding="utf8")) if os.path.exists(mp) else {}
     return MORE.get(f"{city}|{name}", [])
 
+# Utforska-platser som ligger precis vid gångvägen läses upp på vägen mellan punkterna, så att promenaden inte blir tyst
+# i flera hundra meter. Bara platser nära vägen och en bit från punkter och andra titta-ut, högst en per 150 m.
+PLACES = None
+def _dm(a, b):
+    return math.hypot((a[0] - b[0]) * 111320, (a[1] - b[1]) * 111320 * math.cos(math.radians(a[0])))
+def _seg(p, a, b):
+    kx = 111320 * math.cos(math.radians(p[0])); ky = 110540
+    ax, ay = (a[1] - p[1]) * kx, (a[0] - p[0]) * ky; bx, by = (b[1] - p[1]) * kx, (b[0] - p[0]) * ky
+    dx, dy = bx - ax, by - ay; L = dx * dx + dy * dy
+    t = 0 if L == 0 else max(0, min(1, -(ax * dx + ay * dy) / L))
+    return math.hypot(ax + t * dx, ay + t * dy)
+def bonus_looks(w, route, stops, looks, near=50, gap=110, maxn=14):
+    global PLACES
+    if PLACES is None:
+        pp = os.path.join(HERE, "explore_places.json")
+        PLACES = json.load(open(pp, encoding="utf8")) if os.path.exists(pp) else {}
+    have = [(x["lat"], x["lon"]) for x in stops] + [(x["lat"], x["lon"]) for x in looks]
+    names = {re.sub(r"\W", "", x["name"].lower()) for x in stops}
+    cand = []
+    for p in PLACES.get(w["city"], []):
+        q = (p["lat"], p["lon"])
+        if not p.get("story") or re.sub(r"\W", "", p["name"].lower()) in names: continue
+        if any(_dm(q, h) < 70 for h in have): continue
+        d = min(_seg(q, route[i], route[i + 1]) for i in range(len(route) - 1))
+        if d <= near: cand.append((d, p))
+    cand.sort(key=lambda x: x[0])
+    out = []
+    for d, p in cand:
+        q = (p["lat"], p["lon"])
+        if any(_dm(q, (o["lat"], o["lon"])) < gap for o in out): continue
+        x = {"id": w["id"] + "-x-" + re.sub(r"\W+", "-", p["name"].lower()).strip("-")[:40], "lat": p["lat"], "lon": p["lon"], "r": 50,
+             "title": p["name"], "bonus": True, "text": p["name"] + ". " + p["story"].strip(), "dur": round((len(p["name"]) + len(p["story"])) / 14, 1)}
+        if p.get("story_en"): x["text_en"] = p["name"] + ". " + p["story_en"].strip()
+        out.append(x)
+        if len(out) >= maxn: break
+    return out
+
 def build(w, cache):
     pts = w["points"]
     ll = [(p["lat"], p["lon"]) for p in pts]
@@ -183,6 +220,7 @@ def build(w, cache):
         imgs = [im for t_ in L.get("src", []) for im in cache["images"].get(t_, [])]
         if imgs: x["images"] = imgs[:1]
         looks.append(x)
+    if not w.get("ghost") and not w.get("season"): looks += bonus_looks(w, route, stops, looks)
     color = JUL_COLOR if w.get("season") == "jul" else GHOST_COLOR if w.get("ghost") else COLOR
     # start och mål: en hållplats om promenaden börjar vid en, annars första och sista punkten
     start = w.get("start", {}).get("stop") or w.get("start", {}).get("name") or pts[0]["name"]

@@ -218,6 +218,10 @@ body[data-view="home"] #tourView{display:none}
 .tips li a span:nth-child(2){color:var(--muted);font-size:12.5px;white-space:nowrap}
 .tips li a span:nth-child(2)::before{content:"";display:inline-block;width:1em;height:1em;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='13.5' cy='4.3' r='1.9' fill='black' stroke='none'/%3E%3Cpath d='m10.5 21 2-5.5 2.5 2.4V21'/%3E%3Cpath d='m12.5 15.5-.9-5.7 3.2 2.5 3 .7'/%3E%3Cpath d='M11.6 9.8 8.2 11.5 7.5 15'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='13.5' cy='4.3' r='1.9' fill='black' stroke='none'/%3E%3Cpath d='m10.5 21 2-5.5 2.5 2.4V21'/%3E%3Cpath d='m12.5 15.5-.9-5.7 3.2 2.5 3 .7'/%3E%3Cpath d='M11.6 9.8 8.2 11.5 7.5 15'/%3E%3C/svg%3E") center/contain no-repeat;vertical-align:-.15em;margin-right:3px}
 .tips li a .go{flex-basis:100%;font-size:12.5px;font-weight:600;color:var(--sea)}
+.home-intro{margin:4px 2px 14px;font-size:15px;line-height:1.45;color:var(--muted)}
+body:not(.tabs) .home-intro,body.tabs:not([data-tab="home"]) .home-intro{display:none}
+.ap-list{display:flex;flex-direction:column;gap:6px;max-height:55vh;overflow:auto;margin:6px 0 12px}
+.va-btn.ap-row{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
 .lf-saved{display:flex;flex-direction:column;gap:8px;margin:8px 0 14px}
 .gpsmsg{margin:0;padding:10px 14px;border-radius:12px;background:var(--surface);box-shadow:var(--shadow);font-size:13.5px;color:var(--muted)}
 .deps,.trip{display:flex;flex-direction:column;gap:6px;font-size:14px;background:var(--surface);box-shadow:var(--shadow);border-radius:14px;padding:12px 14px}
@@ -1023,8 +1027,9 @@ body.exp-pocket-on{overflow:hidden}
 .exp-me-btn{position:absolute;right:10px;bottom:30px;z-index:2;background:var(--surface);color:#c2255c;box-shadow:var(--shadow)}
 .exp-me{width:16px;height:16px;border-radius:50%;background:#2f7de1;border:3px solid #fff;box-shadow:0 0 0 6px rgba(47,125,225,.22),0 1px 4px rgba(0,0,0,.3)}
 .exp-view.map-mode .exp-list,.exp-view.map-mode .exp-lh{display:none}
-.exp-status{margin:0;color:#fff;font-size:13px;font-weight:600;text-shadow:0 1px 3px rgba(0,0,0,.2)}
+.exp-status{margin:0;align-self:flex-start;color:#fff;font-size:13px;font-weight:600;background:rgba(20,24,28,.62);padding:5px 11px;border-radius:999px;backdrop-filter:blur(6px)}
 .exp-status:empty{display:none}
+.exp-thx{flex-basis:100%;font-size:13px;color:var(--muted);margin-top:4px}
 .exp-now{background:var(--surface);border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
 .exp-img{height:170px;background:#d6336c center/cover no-repeat}
 .exp-img[hidden]{display:none}
@@ -1370,6 +1375,14 @@ body.ps-open{overflow:hidden}
 html.swiping,html.swiping body{overflow-x:clip}
 html.swiping #home{will-change:transform}
 @media (prefers-reduced-motion:reduce){.ps-ask.in{animation:none}.ps-ask.out{transition:none}}
+
+/* tryckytor: minst 44 px för fingrar (Apple/WCAG) */
+.btn{min-height:44px}
+.iconbtn{width:44px;height:44px}
+.seg button{min-height:40px}
+.bell{min-width:44px;min-height:44px;display:inline-grid;place-items:center}
+.maplibregl-ctrl-group button{width:40px!important;height:40px!important}
+.maplibregl-ctrl-attrib-button{width:32px!important;height:32px!important}
 </style>
 <script>try{var t=localStorage.getItem("hp_theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l10.6-6.8a.8.8 0 0 0 0-1.4L9.2 4.5A.8.8 0 0 0 8 5.2z" fill="currentColor" stroke="none"/></symbol><symbol id="i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="5" width="4" height="14" rx="1.2" fill="currentColor" stroke="none"/><rect x="13.5" y="5" width="4" height="14" rx="1.2" fill="currentColor" stroke="none"/></symbol><symbol id="i-stop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2.5" fill="currentColor" stroke="none"/></symbol><symbol id="i-rotate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 4.5v4h4"/></symbol><symbol id="i-volume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5.5 6.8 9H4v6h2.8l4.2 3.5z"/><path d="M15.3 9a4.5 4.5 0 0 1 0 6"/><path d="M18.2 6.2a8.5 8.5 0 0 1 0 11.6"/></symbol><symbol id="i-mute" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5.5 6.8 9H4v6h2.8l4.2 3.5z"/><path d="m15.5 9.5 5 5m0-5-5 5"/></symbol><symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.2 16.5V11a5.8 5.8 0 0 1 11.6 0v5.5l1.7 1.8h-15z"/><path d="M10 20.8a2.2 2.2 0 0 0 4 0"/></symbol><symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19.5h3.8L19 8.8a2.7 2.7 0 0 0-3.8-3.8L4.5 15.7z"/><path d="m13.8 6.4 3.8 3.8"/></symbol><symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9.3 4v16M14.7 4v16M4 9.3h16M4 14.7h16"/></symbol><symbol id="i-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18.80 10.34 L21.10 10.63 L21.10 13.37 L18.80 13.66 L17.98 15.63 L19.40 17.46 L17.46 19.40 L15.63 17.98 L13.66 18.80 L13.37 21.10 L10.63 21.10 L10.34 18.80 L8.37 17.98 L6.54 19.40 L4.60 17.46 L6.02 15.63 L5.20 13.66 L2.90 13.37 L2.90 10.63 L5.20 10.34 L6.02 8.37 L4.60 6.54 L6.54 4.60 L8.37 6.02 L10.34 5.20 L10.63 2.90 L13.37 2.90 L13.66 5.20 L15.63 6.02 L17.46 4.60 L19.40 6.54 L17.98 8.37Z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol><symbol id="i-back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5.5"/><path d="m11 6-6 6 6 6"/></symbol><symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h14"/><path d="m14.5 5 3.5 3.5-3.5 3.5"/><path d="M20 15.5H6"/><path d="m9.5 12-3.5 3.5L9.5 19"/></symbol><symbol id="i-locate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/></symbol><symbol id="i-radar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1.8" fill="currentColor"/><path d="M8.3 8.3a5.2 5.2 0 0 0 0 7.4M15.7 8.3a5.2 5.2 0 0 1 0 7.4"/><path d="M5.4 5.4a9.3 9.3 0 0 0 0 13.2M18.6 5.4a9.3 9.3 0 0 1 0 13.2"/></symbol><symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 0 1 13 0c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol><symbol id="i-headphones" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 15.5V12a7.5 7.5 0 0 1 15 0v3.5"/><rect x="3.5" y="13.5" width="4.5" height="7" rx="1.8"/><rect x="16" y="13.5" width="4.5" height="7" rx="1.8"/></symbol><symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.8C10 5.2 7 4.7 4 5.1v13.2c3-.4 6 .1 8 1.7 2-1.6 5-2.1 8-1.7V5.1c-3-.4-6 .1-8 1.7z"/><path d="M12 6.8V20"/></symbol><symbol id="i-battery" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7.5" width="16" height="9" rx="2.5"/><path d="M21.5 10.5v3"/><path d="M6.5 10.5v3M9.7 10.5v3"/></symbol><symbol id="i-smile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M8.7 14.2a4 4 0 0 0 6.6 0"/><path d="M9.3 9.8h.01M14.7 9.8h.01" stroke-width="2.6"/></symbol><symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15.5v-1.7l-7.5-4.8V4.6a1.5 1.5 0 0 0-3 0V9L3 13.8v1.7l7.5-2.3v4.7l-2.2 1.6v1.4l3.7-1 3.7 1v-1.4l-2.2-1.6v-4.7z" fill="currentColor" stroke="none"/></symbol><symbol id="i-train" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="3" width="13" height="13.5" rx="3.5"/><path d="M5.5 10h13"/><path d="M9 13.4h.01M15 13.4h.01" stroke-width="2.6"/><path d="m8.5 16.5-2.5 4.5M15.5 16.5l2.5 4.5"/></symbol><symbol id="i-walk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="4.3" r="1.9" fill="currentColor" stroke="none"/><path d="m10.5 21 2-5.5 2.5 2.4V21"/><path d="m12.5 15.5-.9-5.7 3.2 2.5 3 .7"/><path d="M11.6 9.8 8.2 11.5 7.5 15"/></symbol><symbol id="i-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5a2 2 0 0 1-2 2H9.5L5 20V6a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2z"/></symbol><symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></symbol><symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" fill="currentColor"/></symbol><symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 4.5 2.9 17.4A2 2 0 0 0 4.6 20.4h14.8a2 2 0 0 0 1.7-3L13.7 4.5a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4.5"/><path d="M12 17h.01" stroke-width="2.6"/></symbol><symbol id="i-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/></symbol><symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14.5V4"/><path d="m7.8 8 4.2-4.2L16.2 8"/><path d="M5 12.5V18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5.5"/></symbol><symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.8"/><path d="M12 11v5.3"/><path d="M12 7.8h.01" stroke-width="2.6"/></symbol><symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></symbol><symbol id="i-ghost" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 20.5V11a6.5 6.5 0 0 1 13 0v9.5l-2.2-1.7-2.1 1.7-2.2-1.7-2.2 1.7-2.1-1.7z"/><path d="M9.6 10.6h.01M14.4 10.6h.01" stroke-width="2.6"/></symbol><symbol id="i-live" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none"/></symbol></defs></svg>
@@ -1393,6 +1406,7 @@ html.swiping #home{will-change:transform}
   <div class="hero2" id="hero2" data-tab="home">
     <div class="hero2-txt"><small class="hero2-wx" id="hero2Wx"></small><h1 id="hero2H"></h1><p id="hero2P"></p></div><a class="hero2-credit" id="hero2Credit" target="_blank" rel="noopener" hidden></a>
   </div>
+  <p class="home-intro" id="homeIntro" data-tab="home" hidden><span data-tr>Hoppa på är en ljudguide. Välj en linje eller en promenad, så berättar guiden om det du åker eller går förbi. Den följer din position, så du kan titta ut i stället för på skärmen.</span></p>
   <div class="home-go" data-tab="home">
     <button type="button" class="go-card" data-go="ride"><span class="go-ic"><svg class="ic" aria-hidden="true"><use href="#i-train"/></svg></span><b data-tr>Åk med guide</b><small data-tr>Spårvagn, buss och båt</small><span class="go-meta" id="goRideMeta"></span><span class="go-arrow" aria-hidden="true">›</span></button>
     <button type="button" class="go-card" data-go="walk"><span class="go-ic"><svg class="ic" aria-hidden="true"><use href="#i-walk"/></svg></span><b data-tr>Gå en promenad</b><small data-tr>Guidat i din egen takt</small><span class="go-meta" id="goWalkMeta"></span><span class="go-arrow" aria-hidden="true">›</span></button>
@@ -1425,7 +1439,7 @@ html.swiping #home{will-change:transform}
       <div id="detect" hidden aria-live="polite">
         <p class="muted" id="detectInfo"></p>
         <div class="near-list" id="detectList"></div>
-        <div style="padding:4px 12px 10px"><button class="btn" id="detectStop" type="button">Avbryt</button></div>
+        <div style="padding:4px 12px 10px"><button class="btn" id="detectStop" type="button">Sluta känna av</button></div>
       </div>
     </div>
   </section>
@@ -1504,6 +1518,7 @@ html.swiping #home{will-change:transform}
   <section class="sec" aria-labelledby="allH" data-tab="ride">
     <div class="filters"><h2 id="allH" style="font-size:18px">Alla linjer</h2><div class="seg" role="group" aria-label="Färdmedel" id="modePick"></div></div>
     <nav class="tours" id="tours" aria-label="Linjer"></nav>
+    <p class="muted small metro-note" id="metroNote" hidden>Tunnelbanan finns inte med, eftersom den mest går under jord där det inte finns något att titta på. Spårvagnar, lokalbanor, bussar och båtar finns med.</p>
   </section>
   <p class="foot" data-tab="me">Prototyp · <button type="button" data-about>Så fungerar guiden</button> · <a href="/bidra.html" id="footBidra">Bli lokal berättare</a></p>
 </main>
@@ -1674,7 +1689,6 @@ html.swiping #home{will-change:transform}
     <button type="button" class="btn exp-pocket-btn ps-add" id="psAddBtn"><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg><span data-tr>Berätta om en plats – röst, film, foto eller text</span></button>
     <p class="exp-status" id="expStatus"></p>
     <button type="button" class="ps-herebox" id="psHereBox" hidden><svg class="ic" aria-hidden="true"><use href="#i-message"/></svg><span id="psHereT"></span><b aria-hidden="true">›</b></button>
-    <div class="exp-map" id="expMap" hidden><div class="exp-mapgl" id="expMapGL"></div><button type="button" class="iconbtn exp-me-btn" id="expMe" aria-label="Visa var jag är" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-nav"/></svg></button><p class="exp-map-msg" id="expMapMsg" hidden></p></div>
     <article class="exp-now" id="expNow" hidden>
       <div class="exp-img" id="expImg"></div>
       <div class="exp-now-t">
@@ -1691,6 +1705,7 @@ html.swiping #home{will-change:transform}
         <button type="button" class="ps-askhere" id="psAskHere" hidden><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg><span></span></button>
       </div>
     </article>
+    <div class="exp-map" id="expMap" hidden><div class="exp-mapgl" id="expMapGL"></div><button type="button" class="iconbtn exp-me-btn" id="expMe" aria-label="Visa var jag är" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-nav"/></svg></button><p class="exp-map-msg" id="expMapMsg" hidden></p></div>
     <div class="exp-round" id="expRound">
       <div class="exp-round-pick" id="expRoundPick"><b data-tr>Gå en runda härifrån</b><div class="seg"><button type="button" data-min="30">30 min</button><button type="button" data-min="60">60 min</button><button type="button" data-min="90">90 min</button></div></div>
       <div class="exp-round-on" id="expRoundOn" hidden><p id="expRoundInfo"></p><button type="button" class="btn" id="expRoundEnd" data-tr>Avsluta rundan</button></div>
@@ -2077,6 +2092,14 @@ html.swiping #home{will-change:transform}
     <form method="dialog"><button class="btn primary" id="lfOk">OK</button></form>
   </div>
 </dialog>
+<dialog id="alightPick" aria-labelledby="apH">
+  <div class="dlg va">
+    <h2 id="apH">Var ska du kliva av?</h2>
+    <p class="muted small" id="apP">Jag säger till och telefonen vibrerar strax före.</p>
+    <div class="ap-list" id="alightList"></div>
+    <form method="dialog"><button class="btn" id="apCancel">Avbryt</button></form>
+  </div>
+</dialog>
 <dialog id="voiceAsk" aria-labelledby="vaH">
   <div class="dlg va">
     <h2 id="vaH">Hur vill du följa guiden?</h2>
@@ -2203,7 +2226,8 @@ html.swiping #home{will-change:transform}
     <div class="how">
       <div><h3>Position, inte tid</h3><p>Allt utgår från var fordonet är längs den riktiga linjen. Berättelsen om en hållplats börjar så att den är klar ungefär vid ankomst.</p></div>
       <div><h3>Titta ut</h3><p>Sevärdheter har en punkt och en radie. Tipset kommer när du är innanför radien, även om du är försenad.</p></div>
-      <div><h3>Simulera eller åk på riktigt</h3><p>Simuleringen kör en låtsasbuss längs linjen. Med "Min position" följer guiden telefonens GPS när du åker.</p></div>
+      <div><h3>Simulera eller åk på riktigt</h3><p>När du trycker på Starta väljer du "Jag är på plats", så följer guiden telefonens GPS, eller "Prova hemifrån", så kör en simulering längs sträckan. Du kan byta under kugghjulet i turen.</p></div>
+      <div><h3>Statistik</h3><p>Appen sparar ett slumpmässigt id i telefonen, utan namn eller konto, för att räkna lyssningar och röster och se vilka berättelser som uppskattas. Vi sparar inte var du befinner dig, utom i promenader du själv spelar in och skickar.</p></div>
       <div><h3>Bilder och fakta</h3><p>Berättelserna bygger på Wikipedia. Bilderna kommer från Wikimedia Commons och museernas samlingar via K-samsök, med fotograf och licens angivna.</p></div>
       <p class="src" id="source"></p>
     </div>
@@ -2215,7 +2239,7 @@ html.swiping #home{will-change:transform}
   "use strict";
   // ---- Språk: svenska eller engelska (väljs automatiskt efter telefonens språk, kan ändras) ----
   const LANG=(()=>{ try{ const s=localStorage.getItem("hp_lang"); if(s==="sv"||s==="en") return s; }catch(e){} return /^(sv|nb|nn|no|da)/i.test(navigator.language||"sv")?"sv":"en"; })();
-  const EN_UI={"Vill du lämna? Det du har gjort i berättelsen sparas inte.": "Leave now? What you have done in your story will not be saved.", "Du är utan nät, och den här turen är inte sparad offline. Anslut till nätet, eller välj en tur du har sparat.": "You are offline and this tour is not saved for offline use. Connect to the internet, or pick a tour you have saved.", "Kunde inte ladda turen. Kontrollera nätet och försök igen.": "Couldn't load the tour. Check your connection and try again.", "Sparad offline – ": "Saved offline – ", " bilder kunde inte hämtas": " images couldn't be downloaded", "Appen får inte använda din position. ": "The app isn't allowed to use your location. ", "Slå på den i Inställningar → Integritet och säkerhet → Platstjänster → Safari-webbplatser (eller appen Hoppa på), och ladda om sidan.": "Turn it on in Settings → Privacy & Security → Location Services → Safari Websites (or the Hoppa på app), then reload the page.", "Tryck på ikonen till vänster om adressen, välj Behörigheter → Plats → Tillåt, och ladda om sidan.": "Tap the icon to the left of the address, choose Permissions → Location → Allow, then reload the page.", "Tillåt plats för den här sidan i webbläsarens inställningar och ladda om sidan.": "Allow location for this page in your browser settings, then reload the page.", "Du kan också trycka på Starta och prova turen som simulering.": "You can also tap Start and try the tour as a simulation.", "Simulering ": "Simulation ", "Följer din position": "Following your location", "Söker position…": "Finding position…", "Barnläge": "Kids mode", "Byta färdriktning till ": "Switch direction to ", "Nästa: ": "Next: ", "ca ": "approx. ", "Ungefär ": "About ", " min kvar till ": " min to ", "Snart framme.": "Almost there.", "Härnäst: ": "Coming up: ", "något att titta på": "something to look at", " om ca ": " in about ", "På väg mot ": "On the way to ", "Snart framme": "Almost there", "På väg": "On the way", "Det guiden berättat": "What the guide has told you", "Lyssna igen": "Listen again", "flygbussen": "the airport coach", "flygbuss": "airport coach", "linje ": "line ", "Fordonet bredvid dig enligt SL:s realtid": "The vehicle next to you, according to SL real-time data", "Flygbuss": "Airport coach", "Nästa flygbussar från ": "Next airport coaches from ", "Alla rundor": "All routes", " om ": " in ", " nu": " now", "Sitter du på någon av de här?": "Are you on one of these?", "Det ser ut som någon av de här. Välj rätt: ": "It looks like one of these. Pick the right one: ", " möjliga": " possible", " – åk vidare så blir de färre.": " – keep riding and the list gets shorter.", "Ingen linje går precis här. Väntar på att du ska åka…": "No line runs right here. Waiting for you to start moving…", "Snart till höger": "Coming up on your right", "Snart till vänster": "Coming up on your left", "Snett framåt till höger": "Ahead to the right", "Snett framåt till vänster": "Ahead to the left", "Snett bakåt till höger": "Behind you to the right", "Snett bakåt till vänster": "Behind you to the left", "Titta rakt fram": "Look straight ahead", "Titta bakåt": "Look behind you", "Titta åt höger": "Look right", "Titta åt vänster": "Look left", "Du sitter baklänges": "You're facing backwards", "Du sitter i sidled": "You're sitting sideways", "Tryck om du åker med det här tåget": "Tap if you are on this train", "Tryck på ditt tåg så följer guiden det och visar förseningar.": "Tap your train and the guide follows it and shows delays.", "Inställt vid ": "Cancelled at ", "Ankomst ": "Arriving ", " (i tid)": " (on time)", "Från ": "From ", ", ny tid ": ", now ", "Om tåget": "About the train", "Om ditt tåg": "About your train", "Du verkar åka åt andra hållet, så jag bytte till turen mot ": "You seem to be travelling the other way, so I switched to the tour towards ", "Nästa tåg från ": "Next trains from ", "Inga avgångar de närmaste timmarna.": "No departures in the next few hours.", " · spår ": " · track ", "ny tid ": "now ", "Tåg": "Train", "Dagstur": "Day trip", "Tema": "Theme", "Temarunda": "Themed route", " · linje ": " · line ", "Starta ›": "Start ›", "Kliv på vid ": "Board at ", ". Jag säger till före ": ". I'll alert you before ", ", där du ska kliva av.": ", where you get off.", " till ": " to ", "Guiden": "Guide", "Bara text": "Text only", "Sparad offline": "Saved offline", "titta ut": "look out", "mot ": "to ", " mot ": " to ", "Kunde inte läsa positionen just nu.": "Couldn't read your position right now.", "Kopierad": "Copied", "Hoppa på finns i Göteborg och Stockholm. Du är ": "Hoppa på is available in Gothenburg and Stockholm. You are ", "Guiden ": "Guide ", "Den här enheten saknar platstjänster.": "This device has no location services.", " km från närmaste stad.": " km from the nearest city.", "Säger till före ": "Alerting before ", "Säg till före": "Alert me before", "Jag säger till när vi närmar oss ": "I'll alert you when we approach ", "Medan vi åker: läs mer om ": "While we ride: read more about ", "Spara offline": "Save offline", "Paus": "Pause", "Sparad offline – fungerar utan nät": "Saved offline – works without internet", "Sparad (": "Saved (", "Starta": "Start", "Starta GPS": "Start GPS", "Fortsätt": "Continue", "Stoppa": "Stop", "Igen": "Again", "Åk en bit så känner jag av linjen… ": "Ride a little and I'll detect the line… ", "startar guiden med GPS": "starts the guide with GPS", "okänd": "unknown", "Väntas vid ": "Expected at ", "Väntar på bättre GPS-signal (±": "Waiting for a better GPS signal (±", "Väntar på GPS": "Waiting for GPS", "Vid ": "At ", "Tryck på Starta med GPS när du är vid en hållplats längs linjen.": "Tap Start GPS when you're at a stop along the line.", "Trafikstörningar på linje ": "Service disruptions on line ", "Titta ut: ": "Look out: ", "Titta ut": "Look out", "Se dig om": "Look around", "Tips från en resenär": "Tip from a traveller", "Tillåt platsåtkomst för att se linjer nära dig.": "Allow location access to see lines near you.", "Tillåt platsåtkomst för att känna av linjen.": "Allow location access to detect the line.", "Tack! Vi läser allt som kommer in.": "Thank you! We read everything that comes in.", "Söker resa till ": "Searching for a trip to ", "Söker din position…": "Finding your position…", "Söker din position… Ha telefonen framme, så hålls skärmen tänd.": "Finding your position… Keep the phone out and the screen stays on.", "Säg till före ": "Alert me before ", "Sparar… ": "Saving… ", "Skriv lite mer först.": "Please write a little more first.", "Skickar…": "Sending…", "Reseplaneraren finns i webbappen.": "The journey planner is available in the web app.", "Redo att åka": "Ready to ride", "Platsåtkomst nekades. Den här förhandsvisningen får inte läsa din position, men webbappen kan det. Där tillåter du platsåtkomst när webbläsaren frågar.": "Location access was denied. Allow location access when your browser asks.", "Om du kliver av vid ": "If you get off at ", "Nästa hållplats: ": "Next stop: ", "Närmast: ": "Nearest: ", "Mot ": "Towards ", "Läs mer om ": "Read more about ", "Linjedragning och hållplatser: © OpenStreetMaps bidragsgivare (ODbL), ": "Routes and stops: © OpenStreetMap contributors (ODbL), ", "Letar efter linjer som stämmer… ": "Looking for matching lines… ", "Laddar linjerna i ": "Loading the lines in ", "Kunde inte söka resa just nu.": "Couldn't search for a trip right now.", "Kunde inte spara – försök igen": "Couldn't save – try again", "Kunde inte skicka just nu (": "Couldn't send right now (", "Kunde inte läsa din position just nu.": "Couldn't read your position right now.", "Kunde inte ladda turerna. Ladda om sidan.": "Couldn't load the tours. Reload the page.", "Kunde inte ladda turen. Försök igen.": "Couldn't load the tour. Try again.", "Kunde inte ladda linjerna. Försök igen.": "Couldn't load the lines. Try again.", "Kunde inte hämta avgångar just nu.": "Couldn't fetch departures right now.", "Kunde inte hämta avgångar just nu. Funktionen fungerar i webbappen, inte i förhandsvisningen.": "Couldn't fetch departures right now.", "Kopiera länk": "Copy link", "Karta över ": "Map of ", "Inställd": "Cancelled", "Ingen röst än": "No voice yet", "Ingen position ännu. Gå gärna utomhus eller närmare ett fönster.": "No position yet. Try going outside or closer to a window.", "Ingen linje matchar.": "No line matches.", "Inga turer avgår från hållplatserna nära dig den närmaste halvtimmen.": "No tours leave from stops near you in the next half hour.", "Inga avgångar den närmaste timmen.": "No departures in the next hour.", "Hämtar avgångar nära dig…": "Fetching departures near you…", "Hämtar avgångar från ": "Fetching departures from ", "Hoppa på: ": "Hoppa på: ", "Hoppa på igen": "Hop back on", "Hoppa av här": "Hop off here", "Hittar ingen linje som stämmer med sträckan. Fortsätter att lyssna…": "No line matches the route yet. Still listening…", "Hittade ingen resa just nu.": "No trip found right now.", "Guidad hållplats ": "Guided stop ", " av ": " of ", "GPS aktiv · noggrannhet ±": "GPS active · accuracy ±", "Förr": "Then", "Foto: ": "Photo: ", "Framme ": "Arrive ", "Framme": "Arrived", "Avstigen": "Hopped off", "Du är ": "You are ", "Du har klivit av vid ": "You got off at ", "Det ser ut som någon av de här. Välj rätt:": "It looks like one of these. Pick the right one:", "Det ser ut som att du åker med:": "It looks like you're riding:", "Datorröst (": "Computer voice (", "Dags att kliva av": "Time to get off", "Avgångar i realtid finns i webbappen.": "Real-time departures are available in the web app.", ". Tryck på en linje för att starta turen.": ". Tap a line to start the tour.", ". Telefonen vibrerar och guiden säger till.": ". The phone vibrates and the guide tells you.", ". Ta dig till en hållplats längs linjen och kliv på mot ": ". Go to a stop on the line and board towards ", ". Nästa ": ". The next ", ". Kontrollera mot ": ". Check with ", ". Kliv på linje ": ". Board line ", ". Dags att kliva av.": ". Time to get off.", " – en guidad tur med ": " – a guided tour with ", " · läge ": " · stand ", " tips": " tips", " på linje ": " on line ", " m hittills.": " m so far.", " kommer om några minuter. Tryck på Hoppa på igen när du vill fortsätta.": " comes in a few minutes. Tap Hop back on when you want to continue.", " före lansering.": " before launch.", " från linje ": " from line ", " filer saknas)": " files missing)", " enligt realtid": " according to real-time data", " där.": " there.", " berättelser.": " stories.", " berättelser · ": " stories · ", " berättelser": " stories", " (tidtabell)": " (timetable)", "Nästa avgångar med ": "Next departures with ", " från ": " from ", "Så kommer du till ": "How to get to ", " och turen": " and the tour", "Inget fordon på väg in enligt ": "No vehicle approaching according to ", "Du har klivit av – passa på": "You've hopped off – make the most of it", "Källa: Wikipedia – ": "Source: Wikipedia (Swedish) – ", "Visa vägen ↗": "Directions ↗", " promenad. Öppna vägbeskrivning i kartan": " walk. Open directions in maps", "Säg till före avstigning": "Alert before getting off", "Läs mer": "Read more", "Hämtar…": "Loading…", "Fel": "Error", "Spårvagn": "Tram", "Buss": "Bus", "Båt": "Boat", "Söker…": "Searching…", "Avbryt": "Cancel", "Kunde inte hämta linjerna just nu.": "Couldn't fetch the lines right now.", "Ingen linje i närheten än.": "No line nearby yet."};
+  const EN_UI={"Tunnelbanan finns inte med, eftersom den mest går under jord där det inte finns något att titta på. Spårvagnar, lokalbanor, bussar och båtar finns med.": "The metro isn't included, since it mostly runs underground where there is nothing to look at. Trams, local railways, buses and boats are.", "Kort promenad": "Short walk", "Vill du lämna rundan? Du kan starta den igen under Färdiga rundor.": "Leave this route? You can start it again under Ready-made routes.", "Vanlig berättelse – barnversion saknas här": "Regular story – no kids version here", "Guiden börjar berätta så fort telefonen vet var du är. Gå gärna ut i det fria om det dröjer.": "The guide starts as soon as your phone knows where you are. If it takes a while, try stepping outside.", "Väntar på din position": "Waiting for your location", " m från vägen": " m from the route", " m från linjen": " m from the line", "Tack! Vi tittar på det.": "Thanks! We will look into it.", "Inga fler hållplatser på den här turen.": "No more stops on this tour.", " från start": " from the start", "Lyssna": "Listen", "Hoppa på är en ljudguide. Välj en linje eller en promenad, så berättar guiden om det du åker eller går förbi. Den följer din position, så du kan titta ut i stället för på skärmen.": "Hoppa på is an audio guide. Pick a line or a walk and the guide tells you about what you ride or walk past. It follows your location, so you can look out instead of at the screen.", "Vill du lämna? Det du har gjort i berättelsen sparas inte.": "Leave now? What you have done in your story will not be saved.", "Du är utan nät, och den här turen är inte sparad offline. Anslut till nätet, eller välj en tur du har sparat.": "You are offline and this tour is not saved for offline use. Connect to the internet, or pick a tour you have saved.", "Kunde inte ladda turen. Kontrollera nätet och försök igen.": "Couldn't load the tour. Check your connection and try again.", "Sparad offline – ": "Saved offline – ", " bilder kunde inte hämtas": " images couldn't be downloaded", "Appen får inte använda din position. ": "The app isn't allowed to use your location. ", "Slå på den i Inställningar → Integritet och säkerhet → Platstjänster → Safari-webbplatser (eller appen Hoppa på), och ladda om sidan.": "Turn it on in Settings → Privacy & Security → Location Services → Safari Websites (or the Hoppa på app), then reload the page.", "Tryck på ikonen till vänster om adressen, välj Behörigheter → Plats → Tillåt, och ladda om sidan.": "Tap the icon to the left of the address, choose Permissions → Location → Allow, then reload the page.", "Tillåt plats för den här sidan i webbläsarens inställningar och ladda om sidan.": "Allow location for this page in your browser settings, then reload the page.", "Du kan också trycka på Starta och prova turen som simulering.": "You can also tap Start and try the tour as a simulation.", "Simulering ": "Simulation ", "Följer din position": "Following your location", "Söker position…": "Finding position…", "Barnläge": "Kids mode", "Byta färdriktning till ": "Switch direction to ", "Nästa: ": "Next: ", "ca ": "approx. ", "Ungefär ": "About ", " min kvar till ": " min to ", "Snart framme.": "Almost there.", "Härnäst: ": "Coming up: ", "något att titta på": "something to look at", " om ca ": " in about ", "På väg mot ": "On the way to ", "Snart framme": "Almost there", "På väg": "On the way", "Det guiden berättat": "What the guide has told you", "Lyssna igen": "Listen again", "flygbussen": "the airport coach", "flygbuss": "airport coach", "linje ": "line ", "Fordonet bredvid dig enligt SL:s realtid": "The vehicle next to you, according to SL real-time data", "Flygbuss": "Airport coach", "Nästa flygbussar från ": "Next airport coaches from ", "Alla rundor": "All routes", " om ": " in ", " nu": " now", "Sitter du på någon av de här?": "Are you on one of these?", "Det ser ut som någon av de här. Välj rätt: ": "It looks like one of these. Pick the right one: ", " möjliga": " possible", " – åk vidare så blir de färre.": " – keep riding and the list gets shorter.", "Ingen linje går precis här. Väntar på att du ska åka…": "No line runs right here. Waiting for you to start moving…", "Snart till höger": "Coming up on your right", "Snart till vänster": "Coming up on your left", "Snett framåt till höger": "Ahead to the right", "Snett framåt till vänster": "Ahead to the left", "Snett bakåt till höger": "Behind you to the right", "Snett bakåt till vänster": "Behind you to the left", "Titta rakt fram": "Look straight ahead", "Titta bakåt": "Look behind you", "Titta åt höger": "Look right", "Titta åt vänster": "Look left", "Du sitter baklänges": "You're facing backwards", "Du sitter i sidled": "You're sitting sideways", "Tryck om du åker med det här tåget": "Tap if you are on this train", "Tryck på ditt tåg så följer guiden det och visar förseningar.": "Tap your train and the guide follows it and shows delays.", "Inställt vid ": "Cancelled at ", "Ankomst ": "Arriving ", " (i tid)": " (on time)", "Från ": "From ", ", ny tid ": ", now ", "Om tåget": "About the train", "Om ditt tåg": "About your train", "Du verkar åka åt andra hållet, så jag bytte till turen mot ": "You seem to be travelling the other way, so I switched to the tour towards ", "Nästa tåg från ": "Next trains from ", "Inga avgångar de närmaste timmarna.": "No departures in the next few hours.", " · spår ": " · track ", "ny tid ": "now ", "Tåg": "Train", "Dagstur": "Day trip", "Tema": "Theme", "Temarunda": "Themed route", " · linje ": " · line ", "Starta ›": "Start ›", "Kliv på vid ": "Board at ", ". Jag säger till före ": ". I'll alert you before ", ", där du ska kliva av.": ", where you get off.", " till ": " to ", "Guiden": "Guide", "Bara text": "Text only", "Sparad offline": "Saved offline", "titta ut": "look out", "mot ": "to ", " mot ": " to ", "Kunde inte läsa positionen just nu.": "Couldn't read your position right now.", "Kopierad": "Copied", "Hoppa på finns i Göteborg och Stockholm. Du är ": "Hoppa på is available in Gothenburg and Stockholm. You are ", "Guiden ": "Guide ", "Den här enheten saknar platstjänster.": "This device has no location services.", " km från närmaste stad.": " km from the nearest city.", "Säger till före ": "Alerting before ", "Säg till före": "Alert me before", "Jag säger till när vi närmar oss ": "I'll alert you when we approach ", "Medan vi åker: läs mer om ": "While we ride: read more about ", "Spara offline": "Save offline", "Paus": "Pause", "Sparad offline – fungerar utan nät": "Saved offline – works without internet", "Sparad (": "Saved (", "Starta": "Start", "Starta GPS": "Start GPS", "Fortsätt": "Continue", "Stoppa": "Stop", "Igen": "Again", "Åk en bit så känner jag av linjen… ": "Ride a little and I'll detect the line… ", "startar guiden med GPS": "starts the guide with GPS", "okänd": "unknown", "Väntas vid ": "Expected at ", "Väntar på bättre GPS-signal (±": "Waiting for a better GPS signal (±", "Väntar på GPS": "Waiting for GPS", "Vid ": "At ", "Tryck på Starta med GPS när du är vid en hållplats längs linjen.": "Tap Start GPS when you're at a stop along the line.", "Trafikstörningar på linje ": "Service disruptions on line ", "Titta ut: ": "Look out: ", "Titta ut": "Look out", "Se dig om": "Look around", "Tips från en resenär": "Tip from a traveller", "Tillåt platsåtkomst för att se linjer nära dig.": "Allow location access to see lines near you.", "Tillåt platsåtkomst för att känna av linjen.": "Allow location access to detect the line.", "Tack! Vi läser allt som kommer in.": "Thank you! We read everything that comes in.", "Söker resa till ": "Searching for a trip to ", "Söker din position…": "Finding your position…", "Söker din position… Ha telefonen framme, så hålls skärmen tänd.": "Finding your position… Keep the phone out and the screen stays on.", "Säg till före ": "Alert me before ", "Sparar… ": "Saving… ", "Skriv lite mer först.": "Please write a little more first.", "Skickar…": "Sending…", "Reseplaneraren finns i webbappen.": "The journey planner is available in the web app.", "Redo att åka": "Ready to ride", "Platsåtkomst nekades. Den här förhandsvisningen får inte läsa din position, men webbappen kan det. Där tillåter du platsåtkomst när webbläsaren frågar.": "Location access was denied. Allow location access when your browser asks.", "Om du kliver av vid ": "If you get off at ", "Nästa hållplats: ": "Next stop: ", "Närmast: ": "Nearest: ", "Mot ": "Towards ", "Läs mer om ": "Read more about ", "Linjedragning och hållplatser: © OpenStreetMaps bidragsgivare (ODbL), ": "Routes and stops: © OpenStreetMap contributors (ODbL), ", "Letar efter linjer som stämmer… ": "Looking for matching lines… ", "Laddar linjerna i ": "Loading the lines in ", "Kunde inte söka resa just nu.": "Couldn't search for a trip right now.", "Kunde inte spara – försök igen": "Couldn't save – try again", "Kunde inte skicka just nu (": "Couldn't send right now (", "Kunde inte läsa din position just nu.": "Couldn't read your position right now.", "Kunde inte ladda turerna. Ladda om sidan.": "Couldn't load the tours. Reload the page.", "Kunde inte ladda turen. Försök igen.": "Couldn't load the tour. Try again.", "Kunde inte ladda linjerna. Försök igen.": "Couldn't load the lines. Try again.", "Kunde inte hämta avgångar just nu.": "Couldn't fetch departures right now.", "Kunde inte hämta avgångar just nu. Funktionen fungerar i webbappen, inte i förhandsvisningen.": "Couldn't fetch departures right now.", "Kopiera länk": "Copy link", "Karta över ": "Map of ", "Inställd": "Cancelled", "Ingen röst än": "No voice yet", "Ingen position ännu. Gå gärna utomhus eller närmare ett fönster.": "No position yet. Try going outside or closer to a window.", "Ingen linje matchar.": "No line matches.", "Inga turer avgår från hållplatserna nära dig den närmaste halvtimmen.": "No tours leave from stops near you in the next half hour.", "Inga avgångar den närmaste timmen.": "No departures in the next hour.", "Hämtar avgångar nära dig…": "Fetching departures near you…", "Hämtar avgångar från ": "Fetching departures from ", "Hoppa på: ": "Hoppa på: ", "Hoppa på igen": "Hop back on", "Hoppa av här": "Hop off here", "Hittar ingen linje som stämmer med sträckan. Fortsätter att lyssna…": "No line matches the route yet. Still listening…", "Hittade ingen resa just nu.": "No trip found right now.", "Guidad hållplats ": "Guided stop ", " av ": " of ", "GPS aktiv · noggrannhet ±": "GPS active · accuracy ±", "Förr": "Then", "Foto: ": "Photo: ", "Framme ": "Arrive ", "Framme": "Arrived", "Avstigen": "Hopped off", "Du är ": "You are ", "Du har klivit av vid ": "You got off at ", "Det ser ut som någon av de här. Välj rätt:": "It looks like one of these. Pick the right one:", "Det ser ut som att du åker med:": "It looks like you're riding:", "Datorröst (": "Computer voice (", "Dags att kliva av": "Time to get off", "Avgångar i realtid finns i webbappen.": "Real-time departures are available in the web app.", ". Tryck på en linje för att starta turen.": ". Tap a line to start the tour.", ". Telefonen vibrerar och guiden säger till.": ". The phone vibrates and the guide tells you.", ". Ta dig till en hållplats längs linjen och kliv på mot ": ". Go to a stop on the line and board towards ", ". Nästa ": ". The next ", ". Kontrollera mot ": ". Check with ", ". Kliv på linje ": ". Board line ", ". Dags att kliva av.": ". Time to get off.", " – en guidad tur med ": " – a guided tour with ", " · läge ": " · stand ", " tips": " tips", " på linje ": " on line ", " m hittills.": " m so far.", " kommer om några minuter. Tryck på Hoppa på igen när du vill fortsätta.": " comes in a few minutes. Tap Hop back on when you want to continue.", " före lansering.": " before launch.", " från linje ": " from line ", " filer saknas)": " files missing)", " enligt realtid": " according to real-time data", " där.": " there.", " berättelser.": " stories.", " berättelser · ": " stories · ", " berättelser": " stories", " (tidtabell)": " (timetable)", "Nästa avgångar med ": "Next departures with ", " från ": " from ", "Så kommer du till ": "How to get to ", " och turen": " and the tour", "Inget fordon på väg in enligt ": "No vehicle approaching according to ", "Du har klivit av – passa på": "You've hopped off – make the most of it", "Källa: Wikipedia – ": "Source: Wikipedia (Swedish) – ", "Visa vägen ↗": "Directions ↗", " promenad. Öppna vägbeskrivning i kartan": " walk. Open directions in maps", "Säg till före avstigning": "Alert before getting off", "Läs mer": "Read more", "Hämtar…": "Loading…", "Fel": "Error", "Spårvagn": "Tram", "Buss": "Bus", "Båt": "Boat", "Söker…": "Searching…", "Avbryt": "Cancel", "Kunde inte hämta linjerna just nu.": "Couldn't fetch the lines right now.", "Ingen linje i närheten än.": "No line nearby yet."};
   Object.assign(EN_UI,{"Steg ":"Step ","Visa var jag är":"Show where I am","Följ fordonet":"Follow the vehicle","runda":"round","rundor":"rounds","Rundor":"Rounds","steg":"steps","Guldstämpel! Du har gjort hela rundan ":"Gold stamp! You completed the whole round ","Samla stämplar för linjer, promenader och rundor":"Collect stamps for lines, walks and rounds","sedan ":"then ","sista steget":"last step","Nästa steg ›":"Next step ›","steg ":"step ","åkning":"ride","åkningar":"rides","promenad":"walk","promenader":"walks"," till fots":" on foot","tillbaka till ":"back to ","till ":"to ","Guidad promenad, ":"Guided walk, ","punkt":"point","punkter":"points","Mer tid? Promenaden ":"More time? The walk "," börjar här":" starts here","Sparläge på. Skärmen blir svart när du inte rör telefonen.":"Battery saver on. The screen goes black when you're not touching the phone.","Batteriet är på ":"Battery at ","Ny stämpel: ":"New stamp: ","Guldstämpel! Du har åkt hela ":"Gold stamp! You've ridden the whole of ","Västra stambanan":"Western Main Line","stämpel":"stamp","stämplar":"stamps","guld":"gold","Samla en stämpel för varje linje du åker":"Collect a stamp for every line you ride","linjer":"lines","linje":"line","runda från ":"loop from ","Runda":"Loop","Start och mål: ":"Start and finish: ","Runda från och till ":"Loop from and back to ","Hit kommer du med ":"Getting there: ","Gå om ":"Leave in ",", går om ":", departs in ","Till ":"To ","Punkter på promenaden":"Points on the walk","Alla guidade hållplatser":"All guided stops","Gå nu":"Go now"," min promenad":" min walk","läge ":"stand ","sen ":"then ","Linje ":"Line ","Starta turen":"Start the tour","Fler hållplatser i närheten":"More stops nearby","Gångtid längs gator och gångvägar. Tryck på en riktning för att starta turen.":"Walking time along streets and paths. Tap a direction to start the tour.","Punkt ":"Stop ","Redo att gå":"Ready to walk","Tack för betyget!":"Thanks for rating!","Kunde inte skicka just nu.":"Couldn't send right now.","så här långt":"so far","Promenad":"Walk","Promenader":"Walks","Spökvandring":"Ghost walk","Promenad härifrån: ":"Walk from here: ","Spökvandring härifrån: ":"Ghost walk from here: ","Start: ":"Start: ","Mål: ":"Finish: ","Nära ":"Near ","promenaden":"the walk"," från promenaden. Den börjar vid ":" from the walk. It starts at ","från ":"from ","Tryck för att byta riktning":"Tap to switch direction","Byt riktning":"Switch direction","Byt riktning, till ":"Switch direction, to ","Sök på linjenummer, hållplats eller en plats du vill till. Prova:":"Search for a line number, a stop or a place you want to go. Try:","Hållplats":"Stop","Sevärdhet":"Sight","åk med:":"take:","Inga träffar för ”":"No results for “","”. Prova ett linjenummer eller en plats, till exempel ":"”. Try a line number or a place, for example ","Sparläge":"Battery saver","på":"on","är på. Öppna inställningar":"is on. Open settings","Den här turen har ingen inläst röst än, så texten visas.":"This tour has no recorded voice yet, so the text is shown.","Texten kommer i god tid före varje hållplats.":"The text appears well before each stop.","Med hörlurar kan du titta ut medan guiden berättar.":"With headphones you can look out while the guide talks.","tåget":"the train","Berättelsen":"Your story","Ditt meddelande":"Your message","Berättelsen behöver vara minst 80 tecken.":"The story needs at least 80 characters.","Fyll i rubrik och vem som berättar.":"Add a headline and who is telling it.","Kryssa i rutan om att texten får visas.":"Tick the box to agree that the text may be shown.","Lokal berättare":"Local storyteller","Berättat av ":"Told by ","Läs mer hos ":"Read more at ","I dag":"Today","Pågår till ":"On until ","Källa: ":"Source: ","hållplatser":"stops","Spårvagnar":"Trams","Båtar":"Boats","Flygbussarna":"Flygbussarna airport coaches","Tåg":"Train","Bussar":"Buses","i":"in","hela sträckan":"the whole way","en bit":"part of the way"});
   Object.assign(EN_UI,{"Du verkar ha gått av vägen":"You seem to have left the route","Pilen visar vägen tillbaka":"The arrow points back to the route","Vägen ligger åt ":"The route is to the ","norr":"north","nordost":"northeast","öster":"east","sydost":"southeast","söder":"south","sydväst":"southwest","väster":"west","nordväst":"northwest","Fortsätt rakt fram":"Continue straight ahead","Sedan: ":"Then: ","Nu":"Now"});
   const tr=s=>LANG==="en" && EN_UI[s]!==undefined ? EN_UI[s] : s;
@@ -2345,6 +2369,7 @@ html.swiping #home{will-change:transform}
   }
   function buildTabs(){
     const cities=[...new Set(DATA.tours.map(e=>e.city))];
+    { const mn=$("metroNote"); if(mn){ mn.hidden=pick.city!=="Stockholm"; mn.textContent=tr("Tunnelbanan finns inte med, eftersom den mest går under jord där det inte finns något att titta på. Spårvagnar, lokalbanor, bussar och båtar finns med."); } }
     segButtons($("cityPick"),cities.map(c=>[c,LANG==="en"&&c==="Göteborg"?"Gothenburg":c]),pick.city,c=>{ pick.city=c; pick.mode=null; saveCity(c); buildTabs(); });
     const inCity=DATA.tours.filter(e=>e.city===pick.city || (e.cities||[]).includes(pick.city));
     $("cityName").textContent=LANG==="en"&&pick.city==="Göteborg"?"Gothenburg":pick.city; buildSuggest(); buildFeatured(); buildWalks(); buildRounds(); buildStamps(); try{ hlEntryMeta(); }catch(e){}
@@ -2830,7 +2855,7 @@ html.swiping #home{will-change:transform}
         const p=document.createElement("p"); p.textContent=s.description||"";
         li.append(b,p); ul.appendChild(li);
       });
-      $("alertsTitle").textContent=tr("Trafikstörningar på linje ")+T.line;
+      $("alertsTitle").textContent=tr("Trafikstörningar på linje ")+T.line+(LANG==="en"?" (in Swedish)":"");
       box.hidden=j.situations.length===0;
     }).catch(()=>{});
   }
@@ -2994,10 +3019,11 @@ html.swiping #home{will-change:transform}
     // tips, "säg till" och "Läs mer" gäller hållplatsen kortet visar – annars nästa hållplats
     const D = V.kind==="stop" ? V.i : (ng0>=0 ? ng0 : last);
     const st=T.stops[D]; S.curD=D;
+    { const again=S.played.size>0||S.cur; if(listenBtn._again!==again){ listenBtn._again=again; label(listenBtn,"volume",tr(again?"Lyssna igen":"Lyssna")); } }
     showCard(V);
-    const ab=$("alightBtn"), on=S.alight===D && !S.alightDone;
+    const ab=$("alightBtn"), on=S.alight>=0 && !S.alightDone;
     ab.setAttribute("aria-pressed",on?"true":"false");
-    label(ab,"bell", on ? tr("Säger till före ")+st.name : tr("Säg till före"));
+    label(ab,"bell", on ? tr("Säger till före ")+T.stops[S.alight].name : tr("Säg till före"));
     ab.hidden = T.mode==="walk" || S.hopped || (S.started && st.s - S.s < 450 && !on);
     if(S.started && !S.hopped && ng0>=0){
       const m=T.stops[ng0].s-S.s, mins=Math.max(1,Math.round(m/T.v/60));
@@ -3297,7 +3323,18 @@ html.swiping #home{will-change:transform}
     }catch(e){}
     render();
   }
-  $("alightBtn").addEventListener("click",()=>setAlight(S.curD));
+  // Säg till före: välj hållplats i en lista (förut valdes den som visades, ofta den du står vid)
+  $("alightBtn").addEventListener("click",()=>{
+    if(S.alight>=0 && !S.alightDone){ setAlight(S.alight); return; }   // på: stäng av
+    const d=$("alightPick"), box=$("alightList"); box.textContent="";
+    T.stops.forEach((st,i)=>{ if(i===0 || st.s<=S.s+20) return;
+      const b=document.createElement("button"); b.type="button"; b.className="va-btn ap-row";
+      const n=document.createElement("b"); n.textContent=st.name; const m=document.createElement("small"); m.textContent=Math.max(1,Math.round((st.min||0)-(S.simTime/60||0)))+" min";
+      if(S.mode!=="sim") m.textContent=Math.round(st.min||0)+" min"+tr(" från start");
+      b.append(n,m); b.onclick=()=>{ d.close(); setAlight(i); }; box.appendChild(b); });
+    if(!box.children.length){ gpsMsg(tr("Inga fler hållplatser på den här turen.")); return; }
+    d.showModal();
+  });
   function setAlight(D){
     if(D<0) return;
     if(S.alight===D && !S.alightDone){ S.alight=-1; alightClear(); gpsMsg(""); render(); return; }
@@ -3548,6 +3585,12 @@ html.swiping #home{will-change:transform}
   }
   const lookTitle=L=>(L.title||"").replace(/\s*\(.*?\)/g,"").replace(/,.*$/,"");
   function showCard(V){
+    if(V.kind==="way" && S.mode==="gps" && !S.gpsSeen){
+      // ingen position än: låtsas inte att vi rör oss
+      const key="wait|gps"; if(S.shownKey===key) return; S.shownKey=key;
+      const txt=tr("Guiden börjar berätta så fort telefonen vet var du är. Gå gärna ut i det fria om det dröjer.");
+      fillStage("way",-1,tr("Väntar på din position"),txt,[],tr("GPS")); $("story").dataset.t=txt; return;
+    }
     if(V.kind==="way"){
       // "på väg": nästa hållplats och vad som kommer härnäst (uppdateras löpande)
       const ng=nextGuided(), key="way|"+ng;
@@ -3569,7 +3612,7 @@ html.swiping #home{will-change:transform}
       fillStage("look",V.i,lookTitle(L)||lookLbl(),V.text||lookText(L),L.images||[],lookLbl()+(kidsOf(L)?" · "+tr("Barnläge"):""));
     } else {
       const st=T.stops[V.i];
-      const so=storyOf(st); fillStage("story",V.i,st.name,so.text,st.images||[],so.kids?tr("Barnläge"):"");
+      const so=storyOf(st); fillStage("story",V.i,st.name,so.text,st.images||[],so.kids?tr("Barnläge"):KIDS?tr("Vanlig berättelse – barnversion saknas här"):"");
     }
   }
   function showStop(D){ showCard({kind:"stop",i:D}); }
@@ -3768,7 +3811,7 @@ html.swiping #home{will-change:transform}
     if(!("geolocation" in navigator)){ gpsMsg(tr("Den här enheten saknar platstjänster.")); return; }
     unlockAudio(); navUnlock(); enableCompass();
     try{ navigator.wakeLock && navigator.wakeLock.request("screen").then(l=>{ wakeLock=l; }).catch(()=>{}); }catch(e){}
-    gpsMsg(tr("Söker din position… Ha telefonen framme, så hålls skärmen tänd.")); hit("gps",T.id);
+    gpsMsg(tr("Söker din position… Ha telefonen framme, så hålls skärmen tänd.")); hit("gps",T.id); markStarted();
     S.gpsSeen=false; S.started=true; S.gpsOn=true; S.lastFix=0; if(rideOf!==T.id){ rideT0=Date.now(); rideOf=T.id; }
     lsEnsure();
     gpsWatchOn(); batteryCheck(); dimArm();
@@ -3834,7 +3877,7 @@ html.swiping #home{will-change:transform}
     S.s = Math.max(S.s - 40, pr.s);   // tål lite GPS-brus bakåt
     navHist();
     if(Date.now()<dirNoteUntil) gpsMsg(dirNote); else
-    gpsMsg(tr("GPS aktiv · noggrannhet ±")+acc+" m · "+Math.round(pr.d)+" m från linjen");
+    gpsMsg(tr("GPS aktiv · noggrannhet ±")+acc+" m · "+Math.round(pr.d)+(T.mode==="walk"?tr(" m från vägen"):tr(" m från linjen")));
     triggers(pos); stampTick(); drawPosition(); render(); dimUpdate();
     gpsPace(p);
   }
@@ -4016,7 +4059,7 @@ html.swiping #home{will-change:transform}
   // ---- Knappar -------------------------------------------------------------
   function resetRide(){
     stopNarr(); showLook("");
-    Object.assign(S,{ s:T.stops[0].s, playing:false, hopped:false, started:false, dwellUntil:0, simTime:0, topic:-1, pendingLook:null });
+    Object.assign(S,{ s:T.stops[0].s, playing:false, hopped:false, started:false, dwellUntil:0, simTime:0, topic:-1, pendingLook:null, legFrom:null });
     S.played=new Set(); S.looked=new Set(); S.alight=-1; S.alightDone=false; S.cur=null; S.hist=[]; S.shownKey="";
     $("histList").textContent=""; $("histPanel").hidden=true;
     navPrep();
@@ -4037,7 +4080,10 @@ html.swiping #home{will-change:transform}
     if(S.mode==="gps"){ if(S.gpsOn){ stopGps(); maybeAskRating(); } else startGps(); return; }
     const last=guided[guided.length-1];
     if(S.started && S.s>=T.stops[last].s-10 && !S.playing){ resetRide(); }
-    if(!S.started){ hit("start",T.id); rideT0=Date.now(); rideOf=T.id; S.started=true; S.playing=true; S.dwellUntil=T.dwellSec; startStory(guided[0]); drawPosition(); render(); return; }
+    if(!S.started){ markStarted(); hit("start",T.id); rideT0=Date.now(); rideOf=T.id; S.started=true; S.playing=true;
+      const first = S.legFrom!=null ? (guided.find(g=>g>=S.legFrom && !S.played.has(g)) ?? guided[0]) : guided[0];
+      if(S.legFrom==null) S.dwellUntil=T.dwellSec;
+      startStory(first); drawPosition(); render(); return; }
     S.playing=!S.playing; if(!S.playing) stopNarr();
     render();
   });
@@ -4089,6 +4135,7 @@ html.swiping #home{will-change:transform}
     d.showModal();
   }
   // Första Starta: på plats (GPS) eller simulering. Utan frågan körde nya användare en låtsasresa utan att förstå det.
+  function markStarted(){ try{ localStorage.setItem("hp_started","1"); }catch(e){} const h=$("homeIntro"); if(h) h.hidden=true; }
   function whereAsk(){
     const d=$("whereAsk");
     $("waGps").onclick=()=>{ d.close(); S.whereAsked=true; hit("where_gps",T.id);
@@ -4140,7 +4187,7 @@ html.swiping #home{will-change:transform}
     putBadge($("signNum"),badgeOf(T));
     $("signTitle").textContent=T.mode==="walk" ? nameOf(T) : nameOf(T)+(T.label?" · "+T.label:(T.tab?" · "+tabL(T.tab):""));
     if(T.mode==="walk"){
-      label($("signText"),T.season==="jul"?"tree":T.ghost?"ghost":"walk",(T.season==="jul"?tr("Julvandring"):T.ghost?tr("Spökvandring"):isLoop(T)?tr("Runda"):tr("Promenad"))+" · "+walkMeta(T));
+      label($("signText"),T.season==="jul"?"tree":T.ghost?"ghost":"walk",(T.season==="jul"?tr("Julvandring"):T.ghost?tr("Spökvandring"):(T.km||0)<0.5?tr("Kort promenad"):isLoop(T)?tr("Runda"):tr("Promenad"))+" · "+walkMeta(T));
       $("signMeta").textContent=(isLoop(T) ? tr("Start och mål: ")+T.from : tr("Start: ")+T.from+" · "+tr("Mål: ")+T.to)
         +((LANG==="en"?T.best_time_en:T.best_time)?" · "+(LANG==="en"?T.best_time_en:T.best_time):"");
     } else {
@@ -4334,7 +4381,7 @@ html.swiping #home{will-change:transform}
     [".hero p","text","A guide that tells you about what you pass – on ordinary trams, buses and boats. Hop off wherever it sounds exciting."],
     ["#detH","text","On board already?"],
     ["#detectPrompt p","text","Ride a little and the app detects which bus, tram or boat you're on."],
-    ["#detectBtn","ico","radar|Detect"],["#detectStop","text","Cancel"],
+    ["#detectBtn","ico","radar|Detect"],
     ["#nearH","text","Near you"],["#nearClose","text","Hide"],
     ["#nearPrompt p","text","See which lines leave from the stops around you right now."],["#nearBtn","ico","pin|Show"],
     ["#featH","text","With a recorded guide"],["#allH","text","All lines"],
@@ -4348,6 +4395,8 @@ html.swiping #home{will-change:transform}
     ["#homeSettings","aria-label","Settings"],["#settingsBtn","aria-label","Settings"],
     ["#vaH","text","How would you like to follow the guide?"],
     ["#lfH","text","The tour couldn't be opened"],
+    ["#apH","text","Where are you getting off?"],["#apP","text","I'll let you know and the phone vibrates just before."],["#apCancel","text","Cancel"],
+    ["#detectStop","text","Stop detecting"],
     ["#waH","text","Where are you?"],["#waG1","text","I'm there now"],["#waG2","text","The guide follows your location and tells the story as you approach each place."],
     ["#waS1","text","Try it from home"],["#waS2","text","A simulation runs along the route at higher speed, so you can listen wherever you are."],
     ["#vaL1","text","Listen"],["#vaL2","text","I have headphones. The guide talks and you look out of the window."],
@@ -4426,7 +4475,8 @@ html.swiping #home{will-change:transform}
     const how=document.querySelectorAll("#about .how > div");
     const HOW=[["Position, not time","Everything is based on where the vehicle is along the real line. The story about a stop starts so that it ends around arrival."],
       ["Look out","Sights have a point and a radius. The tip comes when you're inside the radius, even if you're running late."],
-      ["Simulate or ride for real","The simulation drives a pretend bus along the line. With \"My position\" the guide follows the phone's GPS as you ride."],
+      ["Simulate or ride for real","When you press Start, choose \"I'm there now\" and the guide follows the phone's GPS, or \"Try from home\" and a simulation runs along the route. You can switch under the cog in the tour."],
+      ["Statistics","The app stores a random id on the phone, with no name or account, to count listens and votes and see which stories people like. We don't store where you are, except in walks you record and send yourself."],
       ["Images and facts","The stories are based on Swedish Wikipedia, rewritten in English. Images come from Wikimedia Commons and Swedish museum collections via K-samsök, with photographer and licence shown."]];
     how.forEach((d,k)=>{ if(HOW[k]){ d.querySelector("h3").textContent=HOW[k][0]; d.querySelector("p").textContent=HOW[k][1]; } });
     document.querySelectorAll("[aria-label='Stäng']").forEach(b=>b.setAttribute("aria-label","Close"));
@@ -4506,12 +4556,12 @@ html.swiping #home{will-change:transform}
     bar.hidden=!on; if(!on) return;
     $("roundBarTitle").textContent=rf(r,"title");
     const nx=r.steps[RND.i+1], nb=$("roundBarNext");
-    $("roundBarStep").textContent=tr("Steg ")+(RND.i+1)+tr(" av ")+r.steps.length+(nx ? " · "+tr("sedan ")+stepTitle(nx).toLowerCase() : " · "+tr("sista steget"));
+    $("roundBarStep").textContent=tr("Steg ")+(RND.i+1)+tr(" av ")+r.steps.length+(nx ? " · "+tr("sedan ")+(t=>t.charAt(0).toLowerCase()+t.slice(1))(stepTitle(nx)) : " · "+tr("sista steget"));
     nb.hidden=!nx; if(nx){ nb.textContent=tr("Nästa steg ›"); nb.title=stepTitle(nx); }
   }
   $("roundBarOpen").addEventListener("click",()=>{ const r=RND&&roundById(RND.id); if(r) openRound(r,RND.i); });
   $("roundBarNext").addEventListener("click",()=>{ const r=RND&&roundById(RND.id); if(r) startStep(r,RND.i+1); });
-  $("roundBarX").addEventListener("click",()=>{ RND=null; saveRnd(); updateRoundBar(); });
+  $("roundBarX").addEventListener("click",()=>{ if(!confirm(tr("Vill du lämna rundan? Du kan starta den igen under Färdiga rundor."))) return; RND=null; saveRnd(); updateRoundBar(); });
   function drawRoundMap(r){
     const box=$("roundMap");
     if(RM){ try{ RM.remove(); }catch(e){} RM=null; }
@@ -4576,7 +4626,7 @@ html.swiping #home{will-change:transform}
         if(st.wid && byId[st.wid]){
           const b=document.createElement("button"); b.type="button"; b.className="leg-btn ws-go";
           const n=document.createElement("span"); n.className="badge walkb"; putBadge(n,"🚶");
-          const w=document.createElement("span"); w.className="what"; w.textContent=tr("Guidad promenad, ")+st.pts.length+" "+(st.pts.length===1?tr("punkt"):tr("punkter"));
+          const w=document.createElement("span"); w.className="what"; w.textContent=st.pts.length<2||(st.m||0)<400 ? tr("Kort promenad")+(st.min?" · "+tr("ca ")+st.min+" min":"") : tr("Guidad promenad, ")+st.pts.length+" "+tr("punkter");
           const go=document.createElement("span"); go.className="go"; go.textContent=tr("Starta ›");
           b.append(n,w,go); b.addEventListener("click",()=>startStep(r,i)); card.append(b);
         }
@@ -4602,11 +4652,15 @@ html.swiping #home{will-change:transform}
     const fi=names.indexOf(L0.from), ti=names.lastIndexOf(L0.to);
     if(fi<0 || ti<=fi) return;
     if(S.mode==="sim"){
+      // ställ simuleringen vid påstigningen men starta inte: Starta frågar först om du är på plats
       const st=T.stops[fi];
-      S.started=true; S.playing=false; S.hopped=false; S.s=st.s; S.simTime=st.min*60; S.dwellUntil=S.simTime+T.dwellSec;
+      S.playing=false; S.hopped=false; S.s=st.s; S.simTime=st.min*60; S.dwellUntil=S.simTime+T.dwellSec; S.legFrom=fi;
       guided.forEach(g=>{ if(T.stops[g].s<st.s-5) S.played.add(g); });
       T.looks.forEach((x,k)=>{ if(x.s<st.s) S.looked.add(k); });
     }
+    // restiden för den här delsträckan, inte hela linjens
+    const legMin=Math.max(1,Math.round((T.stops[ti].min||0)-(T.stops[fi].min||0)));
+    $("signMeta").textContent=tr("från ")+L0.from+tr(" till ")+L0.to+" · "+tr("ca ")+legMin+" min";
     setAlight(ti);
     gpsMsg(tr("Kliv på vid ")+L0.from+tr(". Jag säger till före ")+L0.to+tr(", där du ska kliva av."));
     drawPosition(); render();
@@ -4731,7 +4785,7 @@ html.swiping #home{will-change:transform}
         const n=document.createElement("span"); n.className="badge"; putBadge(n,badgeOf(e)); paintNum(n,e.color);
         const t=document.createElement("span"); t.className="sd-t"; const bb=document.createElement("b"); bb.textContent=nameOf(e);
         const sm=document.createElement("small"); sm.textContent=(e.season==="jul"?tr("Julvandring"):e.ghost?tr("Spökvandring"):tr("Promenad"))+" · "+walkMeta(e)+(e.city!==city?" · "+cityLbl(e.city):""); t.append(bb,sm);
-        b.append(n,t); b.addEventListener("click",()=>{ $("searchDlg").close(); hit("search",e.id); location.hash=e.id; }); rows.push(b); });
+        b.append(n,t); b.addEventListener("click",()=>{ $("searchDlg").close(); hit("search",e.id); location.hash=e.id; }); b._other=e.city!==city; rows.push(b); });
     lineHits.forEach(e=>{ if(seenG.has(e.group) || seenG.size>=6) return; seenG.add(e.group);
       const first=byId[groups[e.group].find(id=>!byId[id].guide)||groups[e.group][0]];
       const b=document.createElement("button"); b.type="button"; b.className="sd-row sd-line";
@@ -4739,7 +4793,7 @@ html.swiping #home{will-change:transform}
       const t=document.createElement("span"); t.className="sd-t"; const bb=document.createElement("b"); bb.textContent=nameOf(first)+(first.label?" · "+first.label:"");
       const sm=document.createElement("small"); sm.textContent=first.from+" – "+first.to+(first.city!==city?" · "+cityLbl(first.city):""); t.append(bb,sm);
       b.append(n,t); b.addEventListener("click",()=>{ $("searchDlg").close(); hit("search",first.id); location.hash=first.id; });
-      rows.push(b); });
+      b._other=first.city!==city; rows.push(b); });
     // platser
     if(SIDX && q.length>=2){
       const re=new RegExp("(^|[\\s/\\-–(])"+q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));
@@ -4758,14 +4812,14 @@ html.swiping #home{will-change:transform}
         const sm=document.createElement("small"); sm.textContent=(p[1]===0?tr("Hållplats"):tr("Sevärdhet"))+(c!==city?" · "+cityLbl(c):"")+" · "+tr("åk med:");
         const chips=document.createElement("div"); chips.className="sd-chips";
         const seen=new Set(); refs.forEach(([id,si])=>{ const g=byId[id].group; if(seen.has(g)||seen.size>=4) return; seen.add(g); chips.appendChild(tourChip(id,si)); });
-        t.append(bb,sm,chips); r.append(ic,t); rows.push(r); });
+        t.append(bb,sm,chips); r.append(ic,t); r._other=c!==city; rows.push(r); });
     }
     if(!rows.length){
       const h=document.createElement("p"); h.className="muted sd-hint";
       h.textContent = !SIDX && q.length>=2 ? tr("Laddar…") : tr("Inga träffar för ”")+raw.trim()+tr("”. Prova ett linjenummer eller en plats, till exempel ")+((EX[city]||[])[0]||"Skansen")+".";
       box.appendChild(h); return;
     }
-    rows.forEach(r=>box.appendChild(r));
+    rows.sort((a,b)=>(a._other?1:0)-(b._other?1:0)).forEach(r=>box.appendChild(r));   // vald stad först, den andra staden sist
   }
   // sökträff på en plats: öppna turen och säg till före hållplatsen där man kliver av
   let pendingTo=null;
@@ -6815,7 +6869,9 @@ html.swiping #home{will-change:transform}
   }
   $("expUp").addEventListener("click",()=>{ const p=$("expNow")._p; if(p) expVote(expVotes[expKey(p)]===1?0:1); });
   $("expDown").addEventListener("click",()=>{ const p=$("expNow")._p; if(p) expVote(expVotes[expKey(p)]===-1?0:-1); });
-  $("expWhy").addEventListener("click",e=>{ const c=e.target.closest(".chip"); if(c) expVote(-1,c.dataset.why); });
+  $("expWhy").addEventListener("click",e=>{ const c=e.target.closest(".chip"); if(!c) return; expVote(-1,c.dataset.why);
+    let t=$("expWhyThx"); if(!t){ t=document.createElement("span"); t.id="expWhyThx"; t.className="exp-thx"; $("expWhy").appendChild(t); }
+    t.textContent=tr("Tack! Vi tittar på det."); });
   // ---- spara området offline: platserna inom 1,5 km, deras turdata, ljud (båda språken) och bilder ----
   const EXP_OFF_R=1500;
   function expOffAreas(){ try{ return JSON.parse(localStorage.getItem("hp_offline_areas")||"[]"); }catch(e){ return []; } }
@@ -7845,7 +7901,9 @@ html.swiping #home{will-change:transform}
     $("plPicNote").hidden=!PL.imgs.length;
     const w=res&&res.wiki;
     const so=o.st ? (o.explore?freeOf(o.st):storyOf(o.st)) : null;
-    $("plIntro").textContent = w && w.intro ? w.intro.split(/\n+/)[0] : (so&&so.text)||"";
+    // påstignings- och sluthälsningen ("Välkommen ombord …", "Snart är vi framme …") hör inte hemma på en platssida
+    const soT=(so&&so.text||"").replace(/^(Välkommen ombord|Welcome aboard)[^.!]*[.!]\s*(Resan tar[^.]*\.\s*|The (trip|journey) takes[^.]*\.\s*)?(Luta dig[^.]*\.\s*|Sit back[^.]*\.\s*)?/,"").replace(/^(Snart är vi framme|We're almost)[^.!]*[.!]\s*(Tack för att du åkte med!?|Thanks for riding[^.!]*[.!])?\s*/,"");
+    $("plIntro").textContent = w && w.intro ? w.intro.split(/\n+/)[0] : soT;
     const box=$("plWiki"); box.textContent="";
     const F=w ? plFacts(w,res.cur) : {tiles:[],teasers:[]}, marks=[];
     F.tiles.concat(F.teasers.map(t=>({ref:t.s, tz:t}))).forEach((x,i)=>{ x.id="plm"+i; marks.push({s:x.ref, id:x.id}); });
@@ -8391,8 +8449,10 @@ html.swiping #home{will-change:transform}
   Object.assign(EN_UI,{"Åk med guide":"Ride with the guide","Spårvagn, buss och båt":"Tram, bus and boat","Gå en promenad":"Take a walk","Guidat i din egen takt":"Guided, at your own pace",
     "Mina sidor":"My page","Inställningar":"Settings","Röst, språk, barnläge och tema":"Voice, language, kids mode and theme","Så fungerar guiden":"How the guide works","GPS, ljud och offline":"GPS, sound and offline",
     "Bli lokal berättare":"Become a local storyteller","Skriv om din stadsdel":"Write about your neighbourhood","Gamla startsidan":"Old home screen","Stäng av testet med flikar":"Turn off the tabs test",
-    "Hem":"Home","Åk":"Ride","Gå":"Walk","Mina":"Mine","Huvudmeny":"Main menu"});
-  document.querySelectorAll(".home-go [data-tr],.me-sec [data-tr],#tabBar [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
+    "Hem":"Home","Åk":"Ride","Gå":"Walk","Mina":"Me","Huvudmeny":"Main menu"});
+  document.querySelectorAll(".home-go [data-tr],.me-sec [data-tr],#tabBar [data-tr],.tab-hero [data-tr],#homeIntro [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
+  // kort förklaring på Hem tills man har startat sin första tur
+  try{ $("homeIntro").hidden=!!localStorage.getItem("hp_started"); }catch(e){ $("homeIntro").hidden=false; }
   $("tabBar").setAttribute("aria-label",tr("Huvudmeny"));
   // ---- Bakåtknappen: stäng dialoger och överlägg, och gå tillbaka mellan flikar, i stället för att lämna appen ----
   (function(){

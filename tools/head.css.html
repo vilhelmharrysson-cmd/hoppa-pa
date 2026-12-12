@@ -200,6 +200,10 @@ body[data-view="home"] #tourView{display:none}
 .tips li a span:nth-child(2){color:var(--muted);font-size:12.5px;white-space:nowrap}
 .tips li a span:nth-child(2)::before{content:"";display:inline-block;width:1em;height:1em;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='13.5' cy='4.3' r='1.9' fill='black' stroke='none'/%3E%3Cpath d='m10.5 21 2-5.5 2.5 2.4V21'/%3E%3Cpath d='m12.5 15.5-.9-5.7 3.2 2.5 3 .7'/%3E%3Cpath d='M11.6 9.8 8.2 11.5 7.5 15'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='13.5' cy='4.3' r='1.9' fill='black' stroke='none'/%3E%3Cpath d='m10.5 21 2-5.5 2.5 2.4V21'/%3E%3Cpath d='m12.5 15.5-.9-5.7 3.2 2.5 3 .7'/%3E%3Cpath d='M11.6 9.8 8.2 11.5 7.5 15'/%3E%3C/svg%3E") center/contain no-repeat;vertical-align:-.15em;margin-right:3px}
 .tips li a .go{flex-basis:100%;font-size:12.5px;font-weight:600;color:var(--sea)}
+.home-intro{margin:4px 2px 14px;font-size:15px;line-height:1.45;color:var(--muted)}
+body:not(.tabs) .home-intro,body.tabs:not([data-tab="home"]) .home-intro{display:none}
+.ap-list{display:flex;flex-direction:column;gap:6px;max-height:55vh;overflow:auto;margin:6px 0 12px}
+.va-btn.ap-row{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
 .lf-saved{display:flex;flex-direction:column;gap:8px;margin:8px 0 14px}
 .gpsmsg{margin:0;padding:10px 14px;border-radius:12px;background:var(--surface);box-shadow:var(--shadow);font-size:13.5px;color:var(--muted)}
 .deps,.trip{display:flex;flex-direction:column;gap:6px;font-size:14px;background:var(--surface);box-shadow:var(--shadow);border-radius:14px;padding:12px 14px}
@@ -1005,8 +1009,9 @@ body.exp-pocket-on{overflow:hidden}
 .exp-me-btn{position:absolute;right:10px;bottom:30px;z-index:2;background:var(--surface);color:#c2255c;box-shadow:var(--shadow)}
 .exp-me{width:16px;height:16px;border-radius:50%;background:#2f7de1;border:3px solid #fff;box-shadow:0 0 0 6px rgba(47,125,225,.22),0 1px 4px rgba(0,0,0,.3)}
 .exp-view.map-mode .exp-list,.exp-view.map-mode .exp-lh{display:none}
-.exp-status{margin:0;color:#fff;font-size:13px;font-weight:600;text-shadow:0 1px 3px rgba(0,0,0,.2)}
+.exp-status{margin:0;align-self:flex-start;color:#fff;font-size:13px;font-weight:600;background:rgba(20,24,28,.62);padding:5px 11px;border-radius:999px;backdrop-filter:blur(6px)}
 .exp-status:empty{display:none}
+.exp-thx{flex-basis:100%;font-size:13px;color:var(--muted);margin-top:4px}
 .exp-now{background:var(--surface);border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
 .exp-img{height:170px;background:#d6336c center/cover no-repeat}
 .exp-img[hidden]{display:none}
@@ -1352,4 +1357,12 @@ body.ps-open{overflow:hidden}
 html.swiping,html.swiping body{overflow-x:clip}
 html.swiping #home{will-change:transform}
 @media (prefers-reduced-motion:reduce){.ps-ask.in{animation:none}.ps-ask.out{transition:none}}
+
+/* tryckytor: minst 44 px för fingrar (Apple/WCAG) */
+.btn{min-height:44px}
+.iconbtn{width:44px;height:44px}
+.seg button{min-height:40px}
+.bell{min-width:44px;min-height:44px;display:inline-grid;place-items:center}
+.maplibregl-ctrl-group button{width:40px!important;height:40px!important}
+.maplibregl-ctrl-attrib-button{width:32px!important;height:32px!important}
 </style>

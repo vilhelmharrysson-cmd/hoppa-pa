@@ -11,8 +11,13 @@ För varje runda:
     (public/data/tours/round-<runda>-<steg>.json, mode "walk", "round": rundans id) med uppläsning och GPS,
     precis som de vanliga promenaderna – men den listas inte bland promenaderna, bara i rundan
   - vanliga promenader som börjar nära gångdelen föreslås ("near")
+  - varje steg får "min": åkdelens egen restid (inte hela linjens) eller gångdelens gångtid; korta gångdelar
+    (under 400 m, eller bara en punkt och under 700 m) får "short": true så att appen kan kalla dem "Kort promenad"
+  - minuter i gångtexten, t.ex. "(10 min)", tas bort när de inte stämmer med den beräknade gångtiden
+  - rundan får "move_min" (åk- och gångtid sammanlagt, utan besök och väntan) och "ticket"/"ticket_en" om
+    tools/rounds.json inte redan anger biljettinfo
 """
-import json, math, os, sys
+import json, math, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(os.path.dirname(HERE), "public", "data")
@@ -59,9 +64,41 @@ def leg_line(t, frm, to):
     fi = names.index(frm); ti = len(names) - 1 - names[::-1].index(to)
     a, b = t["stops"][fi], t["stops"][ti]
     i = nearest(t["route"], a["lat"], a["lon"])
-    j = nearest(t["route"], b["lat"], b["lon"], i)
+    j = i      # hållplats för hållplats framåt längs linjen, så att ringlinjer (Saltholmen → Saltholmen) blir rätt
+    for st in t["stops"][fi + 1:ti + 1]: j = nearest(t["route"], st["lat"], st["lon"], j)
     seg = t["route"][i:j + 1] or [[a["lat"], a["lon"]], [b["lat"], b["lon"]]]
-    return [[round(p[0], 5), round(p[1], 5)] for p in simplify(seg)], (a["lat"], a["lon"]), (b["lat"], b["lon"])
+    # restid för just den här biten, på samma sätt som turens egen tid (gtfs_build: fart + uppehåll per hållplats)
+    mins = max(1, round(length_m(seg) / (t.get("speedKmh", 20) / 3.6) / 60 + (ti - fi) * t.get("dwellSec", 15) / 60))
+    return [[round(p[0], 5), round(p[1], 5)] for p in simplify(seg)], (a["lat"], a["lon"]), (b["lat"], b["lon"]), mins
+
+MIN_PAREN = re.compile(r"\s*\(((?:ca |about )?(\d+) min(?:uter|utes)?( totalt| in total)?)(?:, ([^)]*))?\)")
+
+def fix_walk_minutes(s):
+    """Minuterna i gångtexten ("(2 min)", "(ca 10 min)") ska inte säga emot gångdelens beräknade tid ("min").
+    Blir de sammanlagt mer än den (eller en "totalt"-uppgift mer), tas minuterna bort ur texten på båda språken;
+    tillägg som "brant men kort" står kvar."""
+    sv = s.get("walk", "")
+    ms = MIN_PAREN.findall(sv)
+    if not ms or "min" not in s: return
+    tot = [int(m[1]) for m in ms if m[2]]
+    total = max(tot) if tot else sum(int(m[1]) for m in ms)
+    if total <= s["min"] + 1: return
+    for f in ("walk", "walk_en"):
+        if s.get(f):
+            s[f] = MIN_PAREN.sub(lambda m: f" ({m.group(4)})" if m.group(4) else "", s[f])
+
+def ticket(r):
+    """Biljettinfo för rundan (om tools/rounds.json inte redan har en egen)."""
+    modes = {load_tour(s["tour"])["mode"] for s in r["steps"] if s.get("tour") and load_tour(s["tour"])}
+    if r["city"] == "Göteborg":
+        return ("Västtrafiks biljett gäller på alla spårvagnar, bussar och båtar i rundan.",
+                "A Västtrafik ticket is valid on all the trams, buses and boats in this round.")
+    sv = "SL-biljett gäller på alla bussar och spårvagnar i rundan." if "tram" in modes else "SL-biljett gäller på alla bussar i rundan."
+    en = "An SL ticket is valid on all the buses and trams in this round." if "tram" in modes else "An SL ticket is valid on all the buses in this round."
+    if "boat" in modes:   # pendelbåtarna (80, 82 Djurgårdsfärjan) – osäkert om SL-biljetten alltid gäller, så hellre en uppmaning
+        sv += " Kontrollera biljett för båten."; en += " Check which ticket is valid on the boat."
+    if modes == {"boat"}: sv, en = "Kontrollera biljett för båten.", "Check which ticket is valid on the boat."
+    return sv, en
 
 def stop_ll(city, name, tours):
     """Koordinater för en hållplats: först i rundans egna turer, sedan i alla turer i staden."""
@@ -135,7 +172,7 @@ def main():
         for s in steps:
             if s.get("tour"):
                 t = load_tour(s["tour"]); L = leg_line(t, s["from"], s["to"]) if t else None
-                if L: s["line"] = L[0]; ends.append((L[1], L[2]))
+                if L: s["line"] = L[0]; s["min"] = L[3]; ends.append((L[1], L[2]))
                 else: ends.append((None, None))
             else:
                 ll = stop_ll(r["city"], s.get("at", ""), used)
@@ -170,6 +207,9 @@ def main():
             s["min"] = max(1, round(m / 1000 / SPEED_KMH * 60))
             s["line"] = [[round(p[0], 5), round(p[1], 5)] for p in simplify(route, 6)]
             s["end"] = end_name
+            if m < 400 or (len(pts) < 2 and m < 700): s["short"] = True
+            else: s.pop("short", None)
+            fix_walk_minutes(s)
             s["near"] = [e["id"] for e in walks if e["city"] == r["city"] and e["_ll"] and min(dist(e["_ll"], p) for p in route[::3] + [route[-1]]) < 350][:2]
             n_w += 1
             if not pts: continue
@@ -208,6 +248,9 @@ def main():
                                   | {"guided": len(stops), "img": next((x["images"][0]["src"] for x in stops if x.get("images")), "")})
             s["wid"] = wid; s["pts"] = [p["name"] for p in pts]
             n_mini += 1
+    for r in rounds:
+        r["move_min"] = sum(s.get("min", 0) for s in r["steps"])
+        if not r.get("ticket"): r["ticket"], r["ticket_en"] = ticket(r)
     for e in walks: e.pop("_ll", None)
     pick_covers(rounds, minis, cache["images"])
     json.dump(cache, open(CACHE, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))

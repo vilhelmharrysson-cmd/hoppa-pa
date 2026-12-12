@@ -35,6 +35,9 @@ MODES = {0: "tram", 900: "tram", 901: "tram", 902: "tram", 3: "bus", 700: "bus",
          704: "bus", 705: "bus", 711: "bus", 712: "bus", 715: "bus", 717: "bus", 4: "boat", 1000: "boat",
          1200: "boat"}
 MODE_SV = {"tram": ("spårvagn", "vagn"), "bus": ("buss", "buss"), "boat": ("båt", "båt")}
+# Roslagsbanan och Saltsjöbanan är lokaltåg, men SL:s data klassar dem som spårväg (läget "tram" behålls för
+# id:n och filter). I titeln ("Roslagsbanan 29") och välkomstfrasen används banans namn i stället för "spårvagn".
+SL_RAIL_NAMES = {"25": "Saltsjöbanan", "26": "Saltsjöbanan", "27": "Roslagsbanan", "28": "Roslagsbanan", "29": "Roslagsbanan"}
 SPEED = {"tram": 22, "bus": 18, "boat": 20}   # km/h i rörelse
 DWELL = {"tram": 15, "bus": 15, "boat": 60}   # sekunder per hållplats
 # Västtrafiks linjefärger (spårvagnar och stombussar, linjekartan juni 2026). [bakgrund, text]
@@ -122,12 +125,81 @@ def place_story(lib, name, nxt, first):
     p = lib.get(norm(name))
     if not p: return None
     imgs = p.get("images", [])
+    src = (p.get("sources") or [None])[0]   # vad texten främst handlar om (kunskapsbanken), för dubblettkollen
     if first and p.get("asFirst"): return {"story": p["asFirst"], "tips": p.get("tips", []), "images": imgs}
     for v in p.get("variants", []):
         if nxt in v["ifNext"]:
             return {"story": v["story"], "tips": p.get("tips", []), "images": imgs}
     if "story" not in p: return None
-    return {"story": p["story"], "tips": p.get("tips", []), "images": imgs}
+    return {"story": p["story"], "tips": p.get("tips", []), "images": imgs, "src": src}
+
+# --- samma ämne bara en gång per tur -------------------------------------------------------------
+# Platsbiblioteket har en text per hållplatsnamn, och närliggande hållplatser har ofta fått texter om samma sak
+# (Lövgärdets kyrka vid tre hållplatser i rad). På ringlinjer kommer dessutom samma hållplats två gånger.
+# Två texter räknas som samma ämne om kunskapsbanken anger samma huvudkälla, eller om de delar mer än 15 % av
+# sina ordfyrlingar (räknat på den kortare texten). Texten behålls vid den hållplats som ligger närmast ämnet
+# (tools/tip_places.json, annars hållplatsen som texten själv nämner), vid lika avstånd den första; övriga
+# hållplatser blir tysta. Välkomst- och slutfraserna läggs på efteråt och påverkas inte.
+_TIP_POS = None
+def tip_pos():
+    global _TIP_POS
+    if _TIP_POS is None:
+        p = os.path.join(HERE, "tip_places.json")
+        _TIP_POS = json.load(open(p, encoding="utf8")) if os.path.exists(p) else {}
+    return _TIP_POS
+
+def grams4(text):
+    w = re.findall(r"\w+", (text or "").lower())
+    return {tuple(w[i:i + 4]) for i in range(len(w) - 3)}
+
+def same_subject(a, b):
+    if a["story"] == b["story"]: return True
+    if a.get("src") and b.get("src") and norm(a["src"]) == norm(b["src"]): return True
+    ga, gb = a["_g"], b["_g"]
+    return bool(ga and gb) and len(ga & gb) / min(len(ga), len(gb)) > 0.15
+
+def _m(a, b):
+    k = math.cos(math.radians(a[0]))
+    return math.hypot((a[0] - b[0]) * 111320, (a[1] - b[1]) * 111320 * k)
+
+def subject_pos(city, pl):
+    """Var ämnet ligger: huvudkällan eller första tipset i tools/tip_places.json."""
+    tp = tip_pos()
+    for n in [pl.get("src")] + [t[0] for t in pl.get("tips", [])[:1]]:
+        if n and f"{city}|{n}" in tp: return tp[f"{city}|{n}"][:2]
+    return None
+
+def mentions(name, text):
+    ws = [w for w in re.findall(r"[A-Za-zÅÄÖåäöéÉü]+", re.sub(r"\(.*?\)", "", name)) if len(w) >= 4]
+    return any(re.search(r"(?<![\wåäö])" + re.escape(w) + r"(?![\wåäö])", text, re.I) for w in ws)
+
+def dedupe_subjects(pls, stops, city):
+    """pls[k] = place_story för hållplats k (eller None), stops[k] = (namn, lat, lon). Sätter dubbletter till None.
+    Grupperna byggs så att alla texter i en grupp handlar om samma sak parvis (ingen kedja A~B~C där A och C
+    handlar om olika saker); överlapp som ändå blir kvar mellan grupperna rensas efteråt. Returnerar antalet borttagna."""
+    idx = [k for k, pl in enumerate(pls) if pl]
+    for k in idx: pls[k]["_g"] = grams4(pls[k]["story"])
+    groups = []
+    for k in idx:
+        g = next((g for g in groups if all(same_subject(pls[k], pls[j]) for j in g)), None)
+        if g is None: groups.append([k])
+        else: g.append(k)
+    def best(g):
+        pos = next((p for p in (subject_pos(city, pls[k]) for k in g) if p), None)
+        def cost(k):
+            if pos: return (round(_m(stops[k][1:3], pos) / 50), k)      # 50 m-steg: nästan lika nära = första
+            return (0 if mentions(stops[k][0], pls[k]["story"]) else 1, k)
+        return min(g, key=cost)
+    keep = sorted(best(g) for g in groups)
+    while True:
+        pair = next(((a, b) for i, a in enumerate(keep) for b in keep[i + 1:] if same_subject(pls[a], pls[b])), None)
+        if not pair: break
+        keep.remove(next(k for k in pair if k != best(list(pair))))
+    dropped = 0
+    for k in idx:
+        pls[k].pop("_g", None)
+        if k not in keep: pls[k] = None; dropped += 1
+    return dropped
 
 def sl_line_groups():
     """SL:s linjelista (öppet API, ingen nyckel): linjegrupp per linjenummer, t.ex. Blåbuss."""
@@ -191,10 +263,21 @@ def build_feed(op, z):
                     "head": heads[k].most_common(1)[0][0] or (shead[k][1] if k in shead else ""), "trips": pat[k], "stops": names, "geo": geo})
     return out
 
+def welcome(long_, line, to, mins, named=None):
+    veh = named if named else f"{long_} {line}"
+    return f"Välkommen ombord på {veh} mot {to}! Resan tar ungefär {mins} minuter."
+
+def bare_story(story):
+    """Bara välkomst- eller slutfrasen, utan berättelse om platsen (t.ex. när texten redan berättats tidigare på turen)."""
+    return bool(re.fullmatch(r"Välkommen ombord på .+? Resan tar ungefär \d+ minuter\. Luta dig tillbaka och titta ut genom fönstret\."
+                             r"|Snart är vi framme vid ändhållplatsen [^.]+\. Tack för att du åkte med!", story or ""))
+
 def make_tour(p):
     op, F = p["op"], FEEDS[p["op"]]
     mode, line = p["mode"], p["line"]
     long_, short_ = MODE_SV[mode]
+    named = SL_RAIL_NAMES.get(line) if op == "sl" and mode == "tram" else None
+    if named: long_, short_ = named, "tåg"
     lib = GBG_PLACES if op == "vt" else STH_PLACES
     looks = GBG_LOOKS if op == "vt" else STH_LOOKS
     geo = p["geo"]; lat0 = geo[0][0]
@@ -208,13 +291,14 @@ def make_tour(p):
     to = p["head"] or last
     length = max(1, proj[-1][3] - proj[0][3])
     mins = round(length / (SPEED[mode] / 3.6) / 60 + len(proj) * DWELL[mode] / 60)
+    pls = [place_story(lib, nm, proj[k + 1][0] if k + 1 < len(proj) else None, k == 0) for k, (nm, *_) in enumerate(proj)]
+    dedupe_subjects(pls, [q[:3] for q in proj], F["city"])
     stops_out = []
     for k, (nm, la, lo, s) in enumerate(proj):
         st = {"name": nm, "lat": round(la, 6), "lon": round(lo, 6)}
-        nxt = proj[k + 1][0] if k + 1 < len(proj) else None
-        pl = place_story(lib, nm, nxt, k == 0)
+        pl = pls[k]
         if k == 0:
-            intro = f"Välkommen ombord på {long_} {line} mot {to}! Resan tar ungefär {mins} minuter."
+            intro = welcome(long_, line, to, mins, named)
             pl = {"story": intro + (" " + pl["story"] if pl else " Luta dig tillbaka och titta ut genom fönstret."),
                   "tips": pl["tips"] if pl else [], "images": pl.get("images", []) if pl else []}
         elif k == len(proj) - 1:
@@ -298,7 +382,7 @@ def main():
     for t in tours:
         for st in t["stops"]:
             m = more.get(f"{t['city']}|{st['name']}")
-            if st.get("story") and m: st["more"] = m
+            if st.get("story") and m and not bare_story(st["story"]): st["more"] = m
     tp_path = os.path.join(HERE, "tip_places.json")
     tip_pos = json.load(open(tp_path, encoding="utf8")) if os.path.exists(tp_path) else {}
     for t in tours:

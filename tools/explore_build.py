@@ -187,6 +187,40 @@ def subject(s, city, text, cache, wiki=True):
     if near is not None: cache[key] = res and list(res); USED.add(key)   # sparas bara när Wikipedia svarade
     return res
 
+def _starts(a, b):
+    """Namnet b börjar med hela namnet a ("capitol" / "capitol vid skanstorget", "röda sten" / "röda sten konsthall")."""
+    return len(a) >= 4 and a != b and b.startswith(a + " ")
+
+def drop_contained(keep, m=25):
+    """Samma plats från olika turer under olika namn: ligger två platser inom 25 m, är minst den ena från en promenad
+    eller runda (handskriven punkt) och den andra inte fristående, och börjar det ena namnet med det andra, behålls
+    bara den högst rankade (promenad före runda före spårvagn …). Fristående platser (tools/explore_places.json)
+    jämförs inte här – dubbletter där rensas i filen för hand."""
+    out = []
+    for p in keep:
+        a = norm(p[1])
+        if any(dist(p[2:4], q[2:4]) < m and "place" not in (p[6], q[6]) and "walk" in (p[6], q[6])
+               and (_starts(a, norm(q[1])) or _starts(norm(q[1]), a)) for q in out): continue
+        out.append(p)
+    return out
+
+def spread(keep, near=3.0, r=8.0):
+    """Olika platser på exakt samma punkt (t.ex. två saker i samma hus) flyttas isär några meter i en liten ring,
+    så att nålarna på kartan inte hamnar ovanpå varandra. Ger [lat, lon] per plats."""
+    pos = [[p[2], p[3]] for p in keep]
+    done = set()
+    for i in range(len(keep)):
+        if i in done: continue
+        grp = [i] + [j for j in range(i + 1, len(keep)) if j not in done and dist(keep[i][2:4], keep[j][2:4]) < near]
+        if len(grp) < 2: continue
+        la0, lo0 = keep[i][2], keep[i][3]
+        for k, j in enumerate(grp):
+            ang = 2 * math.pi * k / len(grp)
+            pos[j] = [round(la0 + r * math.cos(ang) / 111320, 5),
+                      round(lo0 + r * math.sin(ang) / (111320 * math.cos(math.radians(la0))), 5)]
+            done.add(j)
+    return pos
+
 def main():
     cache = json.load(open(GEO_CACHE, encoding="utf8")) if os.path.exists(GEO_CACHE) else {}
     index = json.load(open(os.path.join(DATA, "index.json"), encoding="utf8"))
@@ -251,11 +285,12 @@ def main():
                 if dist(p[2:4], q[2:4]) < 300 or (a and inside(a["poly"], *p[2:4]) and inside(a["poly"], *q[2:4])): dup = True; break
             if dup: continue
             byname.setdefault(k, []).append(p); keep.append(p)
+        keep = drop_contained(keep)
         apply_deep(keep, city)
         out = []
-        for p in keep:
+        for p, (la, lo) in zip(keep, spread(keep)):
             a = areas.get(p[1])
-            row = [p[1], p[2], p[3], p[4], p[5], p[6], p[7]]
+            row = [p[1], la, lo, p[4], p[5], p[6], p[7]]
             if a and near_poly(a["poly"], p[2], p[3]): row.append(a["poly"])
             out.append(row)
         json.dump(out, open(os.path.join(DATA, "explore-" + SLUG[city] + ".json"), "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))

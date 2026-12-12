@@ -13,6 +13,7 @@ samt public/data/rounds.json.
 """
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from gtfs_build import bare_story  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(os.path.dirname(HERE), "public", "data")
@@ -23,18 +24,34 @@ def jload(name, default):
     return json.load(open(p, encoding="utf8")) if os.path.exists(p) else default
 
 VEH_EN = {"buss": "bus", "spårvagn": "tram", "båt": "boat", "tåg": "train", "flygbuss": "airport coach"}
+WELCOME = re.compile(r"Välkommen ombord på (?:(\S+) (\S+)|(Roslagsbanan|Saltsjöbanan)) mot (.+?)! Resan tar ungefär (\d+) minuter\.(?: (.*))?$", re.S)
+_BODY_EN = None
+
+def body_en(body, EN):
+    """Engelsk brödtext: direkt ur en.json, annars ur en översatt välkomsttext med samma brödtext
+    (t.ex. när linjens namn i välkomstfrasen har ändrats)."""
+    global _BODY_EN
+    if body in EN: return EN[body]
+    if _BODY_EN is None:
+        _BODY_EN = {}
+        for sv, en in EN.items():
+            m = WELCOME.match(sv)
+            e = re.match(r"Welcome aboard .+?! The journey takes about \d+ minutes\. (.*)$", en or "", re.S)
+            if m and m.group(6) and e: _BODY_EN.setdefault(m.group(6), e.group(1))
+    return _BODY_EN.get(body)
 
 def story_en(sv, EN):
     """Engelsk text för en berättelse. Inledningen och avslutningen som gtfs_build lägger på
     översätts med fast mall, så att en rättad brödtext bara behöver översättas en gång."""
     if sv in EN: return EN[sv]
-    m = re.match(r"Välkommen ombord på (\S+) (\S+) mot (.+?)! Resan tar ungefär (\d+) minuter\.(?: (.*))?$", sv, re.S)
+    m = WELCOME.match(sv)
     if m:
-        body = m.group(5) or ""
-        b = "Sit back, relax and enjoy the view." if body.startswith("Luta dig tillbaka") else (EN.get(body) if body else "")
+        body = m.group(6) or ""
+        b = "Sit back, relax and enjoy the view." if body.startswith("Luta dig tillbaka") else (body_en(body, EN) if body else "")
         if b is None: return None
-        return (f"Welcome aboard {VEH_EN.get(m.group(1), m.group(1))} {m.group(2)} towards {m.group(3)}! "
-                f"The journey takes about {m.group(4)} minutes. {b}").strip()
+        veh = f"the {m.group(3)} local train" if m.group(3) else f"{VEH_EN.get(m.group(1), m.group(1))} {m.group(2)}"
+        return (f"Welcome aboard {veh} towards {m.group(4)}! "
+                f"The journey takes about {m.group(5)} minutes. {b}").strip()
     m = re.match(r"Snart är vi framme vid ändhållplatsen (.+?)\.(?: (.*?))? Tack för att du åkte med!$", sv, re.S)
     if m:
         body = m.group(2) or ""
@@ -66,7 +83,7 @@ def main():
                 en = story_en(st["story"], EN)
                 if en: st["story_en"] = en; got += 1
                 kid = KIDS.get(f"{t['city']}|{st['name']}")
-                if kid and kid.get("t"): st["kids"] = {"t": kid["t"], "q": kid.get("q", "")}
+                if kid and kid.get("t") and not bare_story(st["story"]): st["kids"] = {"t": kid["t"], "q": kid.get("q", "")}
                 if st.get("kids"): n_kids += 1
             for c in st.get("more", []):
                 for f in ("h", "t"):

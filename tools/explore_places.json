@@ -633,14 +633,6 @@
    "src": "Kung Rings grav"
   },
   {
-   "name": "Kungsladugårds mangårdsbyggnad",
-   "lat": 57.69011,
-   "lon": 11.9104,
-   "story": "Det här huset har varit allt från prästbostad till bondgård. Mangårdsbyggnaden uppfördes 1863 efter ritningar av stadsarkitekten Hans Jacob Strömberg. Först bodde Sankta Birgittas kapells predikant här, sedan höll lantbrukare djur på gården ända in på 1920-talet. Sedan 1975 ingår huset i Klippans kulturreservat.",
-   "story_en": "This house has been everything from a preacher's home to a working farm. The manor house was built in 1863 to designs by city architect Hans Jacob Strömberg. First the preacher of Sankta Birgitta's chapel lived here, then farmers kept animals on the property into the 1920s. Since 1975 it has been part of the Klippan cultural reserve.",
-   "src": "Kungsladugårds mangårdsbyggnad"
-  },
-  {
    "name": "Kungälvs rådhus",
    "lat": 57.86478,
    "lon": 11.99448,
@@ -1993,14 +1985,6 @@
    "src": "Offentlig konst: Källan"
   },
   {
-   "name": "Millenniemonumentet",
-   "lat": 57.70303,
-   "lon": 11.97056,
-   "story": "Det här är Sveriges nationella minnesmärke för millennieskiftet, Tidsdokumentet, invigt av kungen i december 1999. Konen, masten och kuben byggdes av Chalmers och skulle visa ljud-, ljus- och bildspel. Men monumentet förföll, Chalmers stängde av tekniken i väntan på att kommunen skulle ta över skötseln, och domännamnet togs 2003 över av en amerikansk porrsajt.",
-   "story_en": "This is Sweden's national monument to the turn of the millennium, the Time Document, inaugurated by the King in December 1999. The cone, mast and cube were built by Chalmers and were meant to show sound, light and image shows. But the monument fell into disrepair, Chalmers switched off the technology, wanting the city to take over its upkeep, and in 2003 its domain name was taken over by an American porn site.",
-   "src": "Offentlig konst: Millenniemonumentet"
-  },
-  {
    "name": "Oraklet",
    "lat": 57.70493,
    "lon": 11.96613,
@@ -2052,8 +2036,8 @@
    "name": "Älvsborgs Kungsladugård",
    "lat": 57.69012,
    "lon": 11.91038,
-   "story": "Härifrån försågs Älvsborgs slott med mat. Kungsladugården blev 1571 en jordegendom under slottet, med fiskevatten, jordbruk och boskap, och hade sin storhetstid fram till 1612. När Nya Älvsborg omkring 1660 tog över som fästning fick landshövdingarna gården som löneförmån och sommarresidens. I dag ingår gården i Klippans kulturreservat.",
-   "story_en": "This is where Älvsborg Castle got its food. From 1571 the royal farm was an estate belonging to the castle, with fishing waters, fields and livestock, and its heyday lasted until 1612. When the new Älvsborg fortress took over around 1660, the county governors were given the farm as a perk of office and a summer residence. Today it is part of the Klippan heritage reserve.",
+   "story": "Härifrån försågs Älvsborgs slott med mat. Kungsladugården blev 1571 en jordegendom under slottet, med fiskevatten, jordbruk och boskap, och hade sin storhetstid fram till 1612. När Nya Älvsborg omkring 1660 tog över som fästning fick landshövdingarna gården som löneförmån och sommarresidens. Mangårdsbyggnaden, som står här i dag, uppfördes 1863 efter ritningar av stadsarkitekten Hans Jacob Strömberg och var först bostad åt Sankta Birgittas kapells predikant. Lantbrukare höll djur på gården ända in på 1920-talet, och sedan 1975 ingår den i Klippans kulturreservat.",
+   "story_en": "This is where Älvsborg Castle got its food. From 1571 the royal farm was an estate belonging to the castle, with fishing waters, fields and livestock, and its heyday lasted until 1612. When the new Älvsborg fortress took over around 1660, the county governors were given the farm as a perk of office and a summer residence. The manor house standing here today was built in 1863 to designs by city architect Hans Jacob Strömberg and was first home to the preacher of Sankta Birgitta's chapel. Farmers kept animals on the property into the 1920s, and since 1975 it has been part of the Klippan heritage reserve.",
    "src": "Älvsborgs Kungsladugård"
   },
   {
@@ -2559,14 +2543,6 @@
    "story": "Här kör man till vänster. Trots högertrafiken i Sverige har den här gatan vänstertrafik, eftersom spårvagnshallen intill är byggd så att vagnarna måste köra i vänstertrafik för att komma rätt in i hallen. Vanliga bilar får inte köra här. Gatan är uppkallad efter den första direktören för Göteborgs spårvägar, Sigfrid Edström.",
    "story_en": "Here, traffic keeps left. Although Sweden drives on the right, this street has left-hand traffic, because the tram depot next door is built so that trams must drive on the left to enter it correctly. Ordinary cars are not allowed. The street is named after the first director of Gothenburg's tramways, Sigfrid Edström.",
    "src": "J. Sigfrid Edströms gata"
-  },
-  {
-   "name": "Gamla judiska begravningsplatsen vid Svingeln",
-   "lat": 57.71248,
-   "lon": 11.98958,
-   "story": "Den här judiska begravningsplatsen invigdes 1793. Kapellet från 1864 är byggt i morisk stil, med en interiör och mönster från spanska synagogor. Vibrationerna från järnvägen intill tog så hårt på det att stora delar av teglet fick bytas vid en renovering. Både kapellet och begravningsplatsen är i dag byggnadsminnen.",
-   "story_en": "This Jewish cemetery was consecrated in 1793. The chapel from 1864 is built in Moorish style, with an interior and patterns taken from Spanish synagogues. Vibrations from the nearby railway took such a toll that much of its brickwork had to be replaced in a renovation. Today both the chapel and the cemetery are listed heritage sites.",
-   "src": "Gamla Mosaiska begravningsplatsen vid Svingeln"
   },
   {
    "name": "Bunkeberget skatepark",
@@ -5654,8 +5630,8 @@
    "name": "Stadsvillan på Valhallavägen 64",
    "lat": 59.34614,
    "lon": 18.06808,
-   "story": "Den här stadsvillan i hörnet av Valhallavägen och Sköldungagatan ritades 1909 av arkitekten Erik Hahr. Genom åren har flera konstnärer haft sina ateljéer här, bland andra Nils Asplund, Arthur Sjögren och Endre Nemes. Huset har fått Stadsmuseets allra högsta kulturhistoriska klassning, vilket betyder synnerligen höga kulturhistoriska värden.",
-   "story_en": "This town villa on the corner of Valhallavägen and Sköldungagatan was designed in 1909 by the architect Erik Hahr. Over the years several artists have had their studios here, among them Nils Asplund, Arthur Sjögren and Endre Nemes. The house has the City Museum's very highest heritage rating.",
+   "story": "I den här villan på hörnet av Valhallavägen hade flera konstnärer sina ateljéer, bland dem Nils Asplund, Arthur Sjögren och Endre Nemes. Villan ritades 1909 av arkitekten Erik Hahr och har Stadsmuseets högsta kulturhistoriska klassning. Sedan 2003 äger schweiziska staten huset och har sin ambassad här.",
+   "story_en": "Several artists had their studios in this villa on the corner of Valhallavägen, among them Nils Asplund, Arthur Sjögren and Endre Nemes. The villa was designed in 1909 by architect Erik Hahr and has the City Museum's highest heritage rating. Since 2003 it has been owned by the Swiss state and houses Switzerland's embassy.",
    "src": "Trädlärkan 6"
   },
   {
@@ -8931,14 +8907,6 @@
    "src": "Östra Real"
   },
   {
-   "name": "Anna Lindhagens lusthus",
-   "lat": 59.31691,
-   "lon": 18.08663,
-   "story": "Det lilla lusthuset bär årtalet 1776 på sin vindflöjel. Det står i en täppa som Anna Lindhagen anlade på en brant backe i början av 1930-talet. Hon kämpade för att bevara Södermalms gamla idylliska stadspartier och bodde sina sista år på Fjällgatan nedanför. Hon planterade vild skärgårdsflora här, och runt den mäktiga lönnens stam finns en soffa.",
-   "story_en": "This little summerhouse bears the year 1776 on its weathervane. It stands in a garden that Anna Lindhagen created on a steep slope in the early 1930s. She fought to preserve Södermalm's old idyllic corners and spent her last years on Fjällgatan just below. She planted wild archipelago flowers here, and a bench wraps around the trunk of the mighty maple.",
-   "src": "Anna Lindhagens lusthus"
-  },
-  {
    "name": "Anna Sterkys minne",
    "lat": 59.33528,
    "lon": 18.05444,
@@ -10795,14 +10763,6 @@
    "src": "Offentlig konst: Evert Taube"
   },
   {
-   "name": "Hanrejen",
-   "lat": 59.32235,
-   "lon": 18.07432,
-   "story": "Titta upp en bit ovanför entrén på Skeppsbron 44. Under burspråket sitter en maskaron, ett skulpterat ansikte, med antydningar till horn – och hornen antyder att han är en hanrej, alltså en bedragen äkta man. Han har suttit där sedan omkring 1910.",
-   "story_en": "Look up a little above the entrance at Skeppsbron 44. Beneath the oriel window sits a mascaron, a carved face, with hints of horns – and the horns suggest he is a cuckold, a deceived husband. He has been sitting there since around 1910.",
-   "src": "Offentlig konst: Hanrejen"
-  },
-  {
    "name": "Flickor av Lena Cronqvist",
    "lat": 59.32187,
    "lon": 18.07301,
@@ -11163,14 +11123,6 @@
    "src": "Offentlig konst: Carl Michael Bellman"
   },
   {
-   "name": "Millespottan",
-   "lat": 59.34636,
-   "lon": 18.07292,
-   "story": "Soppskål, spottkopp, ful klump – Carl Milles fontän fick höra mycket i pressen. Äh, snälle herr Milles, låt oss slippa, skrev Aftonbladet. Den var tänkt som en hyllning till svensk industri men blev en skål inspirerad av antika dryckeskärl, med amasoner och kentaurer. Den kom på plats 1926, och KTH-studenterna kallar den Millespottan.",
-   "story_en": "Soup bowl, spittoon, ugly lump: Carl Milles' fountain took a beating in the press. 'Oh, dear Mr Milles, spare us,' wrote Aftonbladet. It was meant to honour Swedish industry but became a bowl inspired by ancient Greek drinking vessels, with Amazons and centaurs. It was finally installed in 1926, and KTH students call it the Milles Spittoon.",
-   "src": "Offentlig konst: Industribrunnen"
-  },
-  {
    "name": "Spjutkastaren",
    "lat": 59.34444,
    "lon": 18.07789,
@@ -11291,14 +11243,6 @@
    "src": "Offentlig konst: Smalspårig växel"
   },
   {
-   "name": "Dianafontänen",
-   "lat": 59.33182,
-   "lon": 18.0693,
-   "story": "Gården i Tändstickspalatset, byggt för finansmannen Ivar Kreuger, är så trång att Carl Milles lät sin Diana ta ett danssteg upp i luften, med huvudet lätt bakåt, så att hon kan ses från alla håll. Gården och brunnen hör så ihop att man inte vet vilken som skapades för vilken. Från hörnen betraktar en hjort och ett vildsvin henne.",
-   "story_en": "The courtyard of the Match Palace, built for the financier Ivar Kreuger, is so cramped that Carl Milles had his Diana take a dance step up into the air, head tilted slightly back, so she can be seen from every side. Courtyard and fountain belong together so completely that no one can tell which was made for which. From the corners, a deer and a wild boar watch her.",
-   "src": "Offentlig konst: Dianafontänen"
-  },
-  {
    "name": "Nils Ericsons staty",
    "lat": 59.33047,
    "lon": 18.05895,
@@ -11313,14 +11257,6 @@
    "story": "Titta ner i gatan. Längs Drottninggatan, mellan Apelbergsgatan och Tegnérgatan, är citat av August Strindberg infällda i rostfritt stål i gatubeläggningen. Verket gjordes av Ingrid Falk 1998.",
    "story_en": "Look down at the street. Along Drottninggatan, between Apelbergsgatan and Tegnérgatan, quotations by August Strindberg are set in stainless steel into the paving. The work was made by Ingrid Falk in 1998.",
    "src": "Offentlig konst: Strindbergcitat"
-  },
-  {
-   "name": "Till Raoul Wallenberg",
-   "lat": 59.33194,
-   "lon": 18.07556,
-   "story": "Tolv låga bronsskulpturer på marken utgör minnesmärket över Raoul Wallenberg. Kirsten Ortwed vann tävlingen, där uppdraget var att skapa en spännande kontrast mot det traditionella John Ericsson-monumentet på samma torg. Bronserna göts i Toscana och invigdes 2001 – och har kritiserats för att vara för abstrakta och respektlösa.",
-   "story_en": "Twelve low bronze sculptures on the ground form the memorial to Raoul Wallenberg. Kirsten Ortwed won the competition, whose brief was to create an exciting contrast with the traditional John Ericsson monument on the same square. The bronzes were cast in Tuscany and unveiled in 2001, and have been criticised as too abstract and disrespectful.",
-   "src": "Offentlig konst: Till Raoul Wallenberg"
   },
   {
    "name": "Hemlös räv",
@@ -11569,14 +11505,6 @@
    "story": "Fasaden på LKAB:s före detta kontorshus bär Eric Grates Apoteos till Norrland, i röd älvdalssandsten från 1970.",
    "story_en": "The facade of the former LKAB mining company office bears Eric Grate's Apotheosis to Norrland, in red Älvdalen sandstone, from 1970.",
    "src": "Offentlig konst: Apoteos till Norrland"
-  },
-  {
-   "name": "Miljöobeliskerna",
-   "lat": 59.33135,
-   "lon": 18.08081,
-   "story": "De två obeliskerna på Strandvägen visar vattnets respektive luftens kvalitet. De sattes upp 1994.",
-   "story_en": "The two obelisks on Strandvägen show the quality of the water and of the air. They were put up in 1994.",
-   "src": "Offentlig konst: Miljöobelisker"
   },
   {
    "name": "Bergholmstorpet",
@@ -13635,14 +13563,6 @@
    "src": "Wallquistska huset"
   },
   {
-   "name": "Teater Pero",
-   "lat": 59.34386,
-   "lon": 18.05594,
-   "story": "Här låg biografen Rialto, en av Sveriges första biosalonger, med ett musikcafé i hörnet av Sveavägen och Odengatan. Den öppnade 1921 och blev starten för biografkedjan Ri-Teatrarna. Bion stängde 1986, och sedan 1993 spelas barnteater i den gamla salongen, först av Teater Pero.",
-   "story_en": "This was the site of the Rialto cinema, one of Sweden's first cinema halls, with a music café on the corner of Sveavägen and Odengatan. It opened in 1921 and became the start of the Ri-Teatrarna cinema chain. The cinema closed in 1986, and since 1993 the old auditorium has been used for children's theatre, first by Teater Pero.",
-   "src": "Teater Pero"
-  },
-  {
    "name": "Olssons Skor-skylten",
    "lat": 59.34458,
    "lon": 18.05833,
@@ -13761,14 +13681,6 @@
    "story": "I det här hörnhuset vid Odengatan bodde under olika perioder två människor med stora öden: kärnfysikern Lise Meitner och diplomaten Raoul Wallenberg. Huset byggdes mellan 1915 och 1917 efter ritningar av Hjalmar Westerlund och ingår i ett område av riksintresse för kulturmiljövården.",
    "story_en": "In this corner building on Odengatan, at different times, lived two people with remarkable destinies: the nuclear physicist Lise Meitner and the diplomat Raoul Wallenberg. The building was constructed between 1915 and 1917 to designs by Hjalmar Westerlund, and is part of an area of national heritage interest.",
    "src": "Flugsnapparen 8"
-  },
-  {
-   "name": "Trädlärkan 6",
-   "lat": 59.34614,
-   "lon": 18.06808,
-   "story": "I den här villan på hörnet av Valhallavägen hade flera konstnärer sina ateljéer, bland dem Nils Asplund, Arthur Sjögren och Endre Nemes. Villan ritades 1909 av arkitekten Erik Hahr och har Stadsmuseets högsta kulturhistoriska klassning. Sedan 2003 äger schweiziska staten huset och har sin ambassad här.",
-   "story_en": "Several artists had their studios in this villa on the corner of Valhallavägen, among them Nils Asplund, Arthur Sjögren and Endre Nemes. The villa was designed in 1909 by architect Erik Hahr and has the City Museum's highest heritage rating. Since 2003 it has been owned by the Swiss state and houses Switzerland's embassy.",
-   "src": "Trädlärkan 6"
   },
   {
    "name": "Karl Staaffs villa",

@@ -903,12 +903,56 @@
       "t": "Kungen ville bygga en hel stad här, men det blev bara en lång rad hus. Hur många hus kan du räkna?",
       "t_en": "The king wanted to build a whole town here, but it ended up as one long row of houses. How many houses can you count?"
      }
+    },
+    {
+     "name": "Drottningholms slottsteater",
+     "lat": 59.32307,
+     "lon": 17.885,
+     "story": "Det här är världens bäst bevarade 1700-talsteater, med ett maskineri som byter dekor inför öppen ridå, rörliga vågor och apparater för vind och åska. Teatern före denna brann ned 1762 mitt under en föreställning på drottning Lovisa Ulrikas namnsdag. När en skådespelerska rusade in på scenen och slog larm trodde publiken först att det hörde till pjäsen. Den nya teatern invigdes 1766.",
+     "story_en": "This is the best-preserved 18th-century theatre in the world, with machinery that changes the scenery in full view of the audience, moving waves and devices for wind and thunder. The theatre before this one burned down in 1762 in the middle of a performance on Queen Lovisa Ulrika's name day. When an actress ran onto the stage to raise the alarm, the audience at first thought it was part of the play. The new theatre opened in 1766.",
+     "src": [
+      "Drottningholms slottsteater"
+     ]
+    },
+    {
+     "name": "Drottningholms slott",
+     "lat": 59.32169,
+     "lon": 17.88638,
+     "story": "Slottet har fått sitt namn efter en drottning: Johan den tredje byggde här ett stenhus åt sin drottning Katarina redan 1579. Det nuvarande slottet tog form på initiativ av änkedrottning Hedvig Eleonora från 1660-talet. Sedan 1981 är det kungaparets officiella bostad, och 1991 blev slottsområdet Sveriges allra första världsarv.",
+     "story_en": "The palace is named after a queen: King John the Third built a stone house here for his queen Catherine as early as 1579. The present palace took shape from the 1660s at the initiative of the dowager queen Hedvig Eleonora. Since 1981 it has been the royal couple's official residence, and in 1991 the palace grounds became Sweden's very first World Heritage Site.",
+     "src": [
+      "Drottningholms slott"
+     ]
     }
    ]
   }
  },
  "sthlm-dag-lidingo": {
   "2": {
+   "pts": [
+    {
+     "name": "Millesgården",
+     "lat": 59.35861,
+     "lon": 18.12139,
+     "story": "Millesgården var skulptören Carl Milles och hans hustru Olgas bostad, ateljé och trädgård, och är i dag konstnärsmuseum och skulpturpark. Skulpturen Skridskoprinsessan skapade Milles 1949 efter att ha sett en skridskoåkande flicka vid Rockefeller Plaza i New York; han blev så förtjust i hennes rörelser att han försökte fånga dem i brons. Entrén går genom konsthallen, ritad av Johan Celsing.",
+     "story_en": "Millesgården was the home, studio and garden of the sculptor Carl Milles and his wife Olga, and today it's an art museum and sculpture park. Milles made Skridskoprinsessan, the Skating Princess, in 1949, after watching a girl skating at Rockefeller Plaza in New York. He was so taken with the way she moved that he set out to capture it in bronze. You enter through the art gallery, designed by Johan Celsing.",
+     "src": [
+      "Millesgården"
+     ]
+    },
+    {
+     "name": "Annes hus",
+     "lat": 59.35861,
+     "lon": 18.12222,
+     "story": "Det lilla envåningshuset på Millesgården blev klart 1951 och byggdes åt gårdens sekreterare och intendent Anne Hedmark, som bodde här ända till 1986. Carl och Olga Milles bodde också i huset när de besökte Sverige somrarna i början av 1950-talet. Estrid Ericsson och Josef Frank inredde det med möbler från Svenskt Tenn, och i dag är huset museum med 1950-talsmiljön bevarad.",
+     "story_en": "This small single-storey house at Millesgården was finished in 1951 for the estate's secretary and curator Anne Hedmark, who lived here until 1986. Carl and Olga Milles also stayed in the house when they visited Sweden in the summers of the early 1950s. Estrid Ericsson and Josef Frank furnished it with pieces from Svenskt Tenn, and today it is a museum with its 1950s interiors preserved.",
+     "src": [
+      "Annes hus"
+     ]
+    }
+   ]
+  },
+  "4": {
    "pts": [
     {
      "name": "AGA:s optiktorn",

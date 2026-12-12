@@ -16,10 +16,21 @@
       "t": "Kranen är lika hög som ett hus med över tjugo våningar. Tänk dig att lyfta en bit av en båt med den!",
       "t_en": "The crane is as tall as a building with more than twenty floors. Imagine lifting part of a ship with it!"
      }
+    },
+    {
+     "name": "Eriksbergshallen",
+     "lat": 57.70134,
+     "lon": 11.91443,
+     "story": "Den stora hallen framför dig är Eriksbergshallen. Här låg Eriksbergs Mekaniska Verkstad, och i dag rymmer hallen evenemang för omkring 2 000 personer. Allt började 1850 med en liten verkstad som galvaniserade järn åt skeppsredare. 1873 levererades det första fartyget, bogserångslupen Aktiv. På 1950- och 60-talen var Eriksberg landets mest lönsamma varv. Folk kallade det Torpet, medan konkurrenten Götaverken kallades Herrgårn. När staten tog över 1975 arbetade 6 000 personer här. Den 15 juni 1979 levererades det sista fartyget, produkttankern Atland. Titta upp mot det höga huset bakom hallen. Det står där kvarnen Tre Lejons silo en gång stod.",
+     "story_en": "The huge hall in front of you is Eriksbergshallen. This was the Eriksberg engineering works, and today the hall hosts events for around 2,000 people. It all began in 1850 with a small workshop galvanising iron for shipowners. In 1873 it delivered its first vessel, a steam tug called Aktiv. In the 1950s and 60s Eriksberg was the most profitable shipyard in the country. People called it Torpet, the Cottage, while its rival Götaverken was known as Herrgårn, the Manor. When the state took over in 1975, 6,000 people worked here. On 15 June 1979 the last ship was delivered, the product tanker Atland. Now look up at the tall building behind the hall. It stands where the silo of the Three Lions mill once rose.",
+     "src": [
+      "Eriksbergshallen",
+      "Eriksbergs Mekaniska Verkstad"
+     ]
     }
    ],
-   "walk": "Gå längs kajen västerut till Eriksbergskranen vid den gamla dockan (ca 8 min) och samma väg tillbaka. Bockkranen från 1969 är drygt 70 meter hög och nästan 110 meter bred, byggnadsminne och en symbol för den svunna varvsepoken.",
-   "walk_en": "Walk west along the quay to the Eriksberg crane by the old dry dock (about 8 min) and back the same way. The 1969 gantry crane is just over 70 metres tall and almost 110 metres wide, a listed monument and a symbol of the lost shipbuilding era."
+   "walk": "Gå längs kajen västerut till Eriksbergskranen vid den gamla dockan (ca 8 min) och tillbaka förbi Eriksbergshallen, där Eriksbergs Mekaniska Verkstad låg. Bockkranen från 1969 är drygt 70 meter hög och nästan 110 meter bred, byggnadsminne och en symbol för den svunna varvsepoken.",
+   "walk_en": "Walk west along the quay to the Eriksberg crane by the old dry dock (about 8 min) and back past Eriksbergshallen, where the Eriksberg engineering works stood. The 1969 gantry crane is just over 70 metres tall and almost 110 metres wide, a listed monument and a symbol of the lost shipbuilding era."
   },
   "4": {
    "pts": [
@@ -202,6 +213,16 @@
   "1": {
    "pts": [
     {
+     "name": "Gullbergsbrohemmet",
+     "lat": 57.71319,
+     "lon": 11.99194,
+     "story": "De här husen från 1740-talet var tukt- och spinnhus, där lösdrivande kvinnor fick sitta inspärrade och spinna garn. Det byggdes med pengar ur en nationell fond som fylldes med avgifter på överflödsvaror som te, kaffe och ostron. Fängelsedörrar från den tiden finns fortfarande kvar. Sedan 1909 kallas husen Gullbergsbrohemmet, och de hör till Göteborgs äldsta.",
+     "story_en": "These buildings from the 1740s were a house of correction and spinning house, where vagrant women were locked up and made to spin yarn. It was built with money from a national fund filled by fees on luxury goods such as tea, coffee and oysters. Prison doors from that time still survive. Since 1909 the buildings have been called Gullbergsbrohemmet, and they are among the oldest in Gothenburg.",
+     "src": [
+      "Gullbergsbrohemmet"
+     ]
+    },
+    {
      "name": "Skansen Lejonet",
      "lat": 57.714306,
      "lon": 11.989444,
@@ -215,10 +236,22 @@
       "t_en": "Look up at the top. A shiny golden lion stands there. What do you think it's guarding?"
      }
     }
-   ]
+   ],
+   "walk": "Gå upp till Skansen Lejonet (8 min), försvarsborgen från 1600-talet med ett förgyllt lejon på toppen. Den skulle skydda staden mot angrepp österifrån. På vägen passerar du Gullbergsbrohemmet, tukt- och spinnhus från 1740-talet och ett av Göteborgs äldsta hus.",
+   "walk_en": "Walk up to Skansen Lejonet (8 min), the 17th-century redoubt with a gilded lion on top, built to protect the city from attack from the east. On the way you pass Gullbergsbrohemmet, a house of correction and spinning house from the 1740s and one of the oldest buildings in Gothenburg."
   },
   "4": {
    "pts": [
+    {
+     "name": "Hagakyrkan",
+     "lat": 57.69903,
+     "lon": 11.96221,
+     "story": "Framför dig står Hagakyrkan. Den invigdes första advent 1859 och är en av Sveriges första kyrkor i nygotisk stil. Ritningarna kom från England. Det var David Carnegie som skaffade dem, och arkitekten Adolf Edelsvärd arbetade om dem. Titta på portalerna och fönstren. De är gjorda av sandsten från Edinburgh. Tornet är 49 meter högt. Viktor Rydberg skrev att det var lägre än Tyska kyrkans och domkyrkans torn, men ”kraftigare, bestämdare, andäktigare än de”. Platsen kallas Sprängkullen, efter stenbrytningen här i början av 1800-talet.",
+     "story_en": "In front of you is Hagakyrkan, the Haga Church. It was consecrated on Advent Sunday in 1859, and it's one of the very first Gothic Revival churches in Sweden. The plans came from England. David Carnegie, the merchant, got hold of them, and the architect Adolf Edelsvärd reworked them. Take a look at the doorways and windows: that's sandstone shipped from Edinburgh. The tower is 49 metres tall. The writer Viktor Rydberg admitted it was lower than the towers of the German Church and the cathedral, but called it sturdier, more resolute and more devout than both. The plot it stands on is known as Blasting Hill, after the quarrying done here in the early 1800s.",
+     "src": [
+      "Hagakyrkan, Göteborg"
+     ]
+    },
     {
      "name": "Skansen Kronan",
      "lat": 57.69602,
@@ -233,7 +266,9 @@
       "t_en": "The crown on the roof is so big that fourteen people could fit inside it. How many of you are there today?"
      }
     }
-   ]
+   ],
+   "walk": "Börja vid Hagakyrkan från 1859, en av Sveriges första kyrkor i nygotisk stil. Gå sedan uppför till Skansen Kronan (10 min) och njut av utsikten över staden.",
+   "walk_en": "Start at Hagakyrkan from 1859, one of Sweden's first Gothic Revival churches. Then walk up to Skansen Kronan (10 min) and enjoy the view over the city."
   },
   "6": {
    "pts": [

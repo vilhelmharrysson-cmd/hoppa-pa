@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Fritt läge ("Utforska"): samlar alla platser med berättelse per stad i en lätt fil.
 
-public/data/explore-<stad>.json = [[namn, lat, lon, tur-id, stoppindex, läge, bild], ...]
+public/data/explore-<stad>.json = [[namn, lat, lon, tur-id, stoppindex, läge, bild, områdespolygon|null, fotograf · licens], ...]
+(de två sista bara när de finns; bilder till punkter som saknar bild läggs till av explore_images.py)
 Samma plats som finns i flera turer tas bara med en gång (promenad > runda > spårvagn/båt/tåg > buss).
 Själva texten och ljudet hämtas från turen när man lyssnar, så filen hålls liten och alltid aktuell.
 
@@ -270,8 +271,10 @@ def main():
             name, la, lo = sub
         # bilden ska föreställa platsen: hållplatsens bild bara om den heter som platsen (eller platsen är hållplatsen)
         imgs = s.get("images") or []
-        img = next((im.get("src", "") for im in imgs if name == s["name"] or own_name(name, im.get("title", "") + " " + im.get("page", ""))), "")
-        per[city].append((rank, name, round(la, 5), round(lo, 5), tid, i, mode, img))
+        im = next((im for im in imgs if im.get("src") and (name == s["name"] or own_name(name, im.get("title", "") + " " + im.get("page", "")))), None)
+        img = im["src"] if im else ""
+        credit = " · ".join(x for x in ((im or {}).get("credit", ""), (im or {}).get("license", "")) if x)[:120]
+        per[city].append((rank, name, round(la, 5), round(lo, 5), tid, i, mode, img, credit))
     for city, pts in per.items():
         fix, areas = FIX.get(city, {}), AREAS.get(city, {})
         pts = [(p[0], p[1], *fix[p[1]], *p[4:]) if p[1] in fix and dist(p[2:4], fix[p[1]]) < 3000 else p for p in pts]
@@ -291,7 +294,9 @@ def main():
         for p, (la, lo) in zip(keep, spread(keep)):
             a = areas.get(p[1])
             row = [p[1], la, lo, p[4], p[5], p[6], p[7]]
-            if a and near_poly(a["poly"], p[2], p[3]): row.append(a["poly"])
+            poly = a["poly"] if a and near_poly(a["poly"], p[2], p[3]) else None
+            if poly or p[8]: row.append(poly)
+            if p[8]: row.append(p[8])   # fotograf · licens
             out.append(row)
         json.dump(out, open(os.path.join(DATA, "explore-" + SLUG[city] + ".json"), "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
         print("Utforska", city, len(out), "platser av", len(pts))

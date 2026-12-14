@@ -1367,4 +1367,78 @@ html.swiping #home{will-change:transform}
 .bell{min-width:44px;min-height:44px;display:inline-grid;place-items:center}
 .maplibregl-ctrl-group button{width:40px!important;height:40px!important}
 .maplibregl-ctrl-attrib-button{width:32px!important;height:32px!important}
+/* ===== Gemensamt platskort ===== */
+.stage,.stage.has-img{min-height:0;justify-content:flex-start;background:var(--surface);padding:0;gap:0}
+.stage.has-img::after{display:none}
+.stage.has-img h2,.stage.has-img .story{color:var(--ink);text-shadow:none}
+.stage-media{position:relative;display:none}
+.stage.has-img .stage-media{display:block}
+.stage-img{display:block;position:relative;width:100%;height:clamp(170px,30dvh,230px);border:0;padding:0;overflow:hidden;background:#0b1214;cursor:pointer}
+.stage-img:disabled{cursor:default}
+.stage .credit{top:auto;bottom:8px;left:auto;right:8px;max-width:calc(100% - 16px);font-size:10.5px;padding:2px 8px;background:rgba(0,0,0,.5)}
+.stage .credit.old{border-radius:999px;white-space:nowrap;font-size:10.5px}
+.stage-text{padding:14px 16px 0;gap:6px}
+.stage-label{background:none;color:var(--muted);padding:0;border-radius:0;font-size:12px;letter-spacing:.06em}
+.stage[data-kind="story"] .stage-label{color:#b7791f}
+.story.clamp{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.pc-showmore{align-self:flex-start;border:0;background:none;padding:2px 0;font-weight:700;font-size:14px;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.pc-showmore[hidden]{display:none}
+.pc-acts{display:flex;gap:8px;align-items:center;padding:12px 16px 0}
+.pc-acts .btn{min-height:42px}
+.pc-acts [hidden]{display:none}
+.pc-more{flex:1;justify-content:center}
+.pc-dots{width:42px;height:42px}
+.pc-foot{display:flex;align-items:center;gap:8px;padding:10px 16px 14px;margin-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.pc-foot[hidden]{display:none}
+.pc-ctx{margin-right:auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pc-thumbs{display:flex;gap:4px}
+.pc-thumbs .iconbtn{width:36px;height:36px;background:none;color:var(--muted)}
+.pc-thumbs .iconbtn[aria-pressed="true"]{background:var(--faint);color:var(--ink)}
+.ic.flip{transform:scaleY(-1)}
+.stage[data-kind="way"] .pc-acts{padding-bottom:14px}
+#morePanel{display:none!important}
+@media (max-width:560px){.stage.has-img{min-height:0}}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .stage[data-kind="story"] .stage-label,:root:not([data-theme="light"]) .lp-t small{color:#f2c14e}}
+:root[data-theme="dark"] .stage[data-kind="story"] .stage-label,:root[data-theme="dark"] .lp-t small{color:#f2c14e}
+/* ⋯-meny */
+.pc-menu .dlg{gap:10px}
+.pc-menu-list{display:flex;flex-direction:column;gap:4px}
+.pc-menu-it{display:flex;align-items:center;gap:12px;border:0;background:none;padding:12px 6px;border-radius:12px;font-size:16px;font-weight:600;color:var(--ink);text-align:left;text-decoration:none}
+.pc-menu-it:hover,.pc-menu-it:focus-visible{background:var(--faint)}
+.pc-menu-it .ic{width:22px;height:22px;color:var(--muted);flex:none}
+.pc-menu-it small{display:block;font-weight:400;font-size:13px;color:var(--muted)}
+/* Titta ut: kompakt kort över kartan */
+.look-peek{position:absolute;z-index:6;left:10px;right:10px;bottom:10px;display:flex;align-items:center;gap:10px;padding:8px 12px 8px 8px;border:0;border-radius:16px;background:var(--surface);color:var(--ink);box-shadow:0 6px 24px rgba(0,0,0,.22);text-align:left;animation:peekIn .35s ease-out}
+.look-peek[hidden]{display:none}
+.lp-img{width:56px;height:56px;border-radius:10px;flex:none;background:var(--faint) center/cover}
+.lp-img[hidden]{display:none}
+.lp-t{display:flex;flex-direction:column;min-width:0;flex:1}
+.lp-t small{font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#b7791f}
+.lp-t b{font-size:15.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lp-t span{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lp-go{font-size:22px;color:var(--muted)}
+@keyframes peekIn{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion: reduce){.look-peek{animation:none}}
+/* Utforska */
+.exp-head{display:flex;align-items:center;gap:8px}
+.exp-head .exp-status{flex:1;margin:0}
+.exp-menu-btn{width:40px;height:40px}
+.exp-now .pc-acts{padding:8px 0 0}
+.exp-now .pc-acts .btn.primary{flex:none}
+.exp-now .pc-more{margin:0;width:auto;background:var(--faint);border-radius:999px;padding:9px 15px}
+.exp-now .pc-foot{padding:10px 0 0;margin-top:8px}
+.exp-now .pc-ctx{border:0;background:none;padding:0;color:var(--muted);font-size:13px;text-align:left;white-space:nowrap}
+.exp-now .pc-thumbs .iconbtn{filter:none;opacity:1;font-size:inherit}
+.exp-hide{display:none!important}
+.exp-now .ps-askhere{display:none!important}
+.pc-acts a.btn{text-decoration:none}
+/* Mer om platsen */
+.pl-hero{position:relative}
+.pl-count{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px}
+.pl-count[hidden]{display:none}
+.pl-acts{padding:4px 0 6px}
+.pl-mem-btn{align-self:flex-start;margin-top:4px}
+.pl-src ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:14px}
+.pl-src a{color:var(--ink)}
+.more-card.deep p{white-space:pre-line}
 </style>

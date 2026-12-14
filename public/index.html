@@ -1454,6 +1454,10 @@ html.swiping #home{will-change:transform}
 .pl-hero{position:relative}
 .pl-count{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px}
 .pl-count[hidden]{display:none}
+.pl-hero{touch-action:pan-y}
+.pl-hero-nav{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;border-radius:50%;background:rgba(0,0,0,.4);color:#fff;font-size:22px;line-height:1;display:none;place-items:center}
+.pl-hero-nav.prev{left:8px}.pl-hero-nav.next{right:8px}
+@media (hover:hover){.pl-hero:hover .pl-hero-nav{display:grid}}
 .pl-acts{padding:4px 0 6px}
 .pl-mem-btn{align-self:flex-start;margin-top:4px}
 .pl-src ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:14px}
@@ -1926,7 +1930,7 @@ html.swiping #home{will-change:transform}
     <div class="pl-h"><small data-tr>Mer om platsen</small><b id="plName"></b></div>
   </header>
   <div class="pl-body">
-    <div class="pl-hero" id="plHero" hidden><img id="plHeroImg" alt=""><span class="pl-count" id="plCount"></span></div>
+    <div class="pl-hero" id="plHero" hidden><img id="plHeroImg" alt=""><button type="button" class="pl-hero-nav prev" data-d="-1" aria-label="Föregående" data-tr-aria>‹</button><button type="button" class="pl-hero-nav next" data-d="1" aria-label="Nästa" data-tr-aria>›</button><span class="pl-count" id="plCount"></span></div>
     <p class="pl-intro" id="plIntro"></p>
     <div class="pc-acts pl-acts"><button class="btn primary" type="button" id="plListen"><svg class="ic" aria-hidden="true"><use href="#i-volume"/></svg><span data-tr>Lyssna</span></button><a class="btn" id="plWay" target="_blank" rel="noopener"><span data-tr>Visa vägen</span> ↗</a><button class="iconbtn pc-dots" id="plDots" type="button" aria-label="Fler val" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-dots"/></svg></button></div>
     <div class="pl-facts" id="plFacts" hidden></div>
@@ -8006,7 +8010,7 @@ html.swiping #home{will-change:transform}
     const now=imgs.filter(x=>!x.old).slice(0,30);
     PL.imgs=[...old,...now];
     const hero=now[0]||old[0];
-    $("plHero").hidden=!hero; if(hero){ $("plHeroImg").src=hero.big; $("plHero").onclick=()=>plLbOpen(PL.imgs.indexOf(hero)); }
+    $("plHero").hidden=!hero; PL.seq=hero?[hero,...PL.imgs.filter(x=>x!==hero)]:[]; PL.hi=0; if(hero) plHeroShow();
     const fill=(box,list,off)=>{ box.textContent=""; list.forEach((x,i)=>box.appendChild(plTile(x,off+i))); };
     fill($("plOld"),old,0); $("plOldSec").hidden=!old.length;
     const rest=now.filter(x=>x!==hero);
@@ -8063,9 +8067,24 @@ html.swiping #home{will-change:transform}
       c.addEventListener("click",()=>{ if(t.s) plJump(id); else { $("plWikiSec").hidden=false; $("plWikiSec").scrollIntoView({behavior:"smooth",block:"start"}); } }); tb.appendChild(c); });
     $("plTzSec").hidden=!F.teasers.length;
     $("plWikiSec").hidden=!(w && (box.childElementCount));
-    { const c=$("plCount"), h=PL.imgs.length; c.textContent = h>1 ? "1 / "+h+(hero&&hero.year?" · "+hero.year:"") : hero&&hero.year ? String(hero.year) : ""; c.hidden=!c.textContent; }
     plSources(o,w);
   }
+  // toppbilden: svep mellan bilderna direkt, tryck för att se den stor
+  function plHeroShow(){
+    const x=PL.seq[PL.hi]; if(!x) return; const n=PL.seq.length;
+    $("plHeroImg").src=x.big; $("plHeroImg").alt=x.desc||x.title||"";
+    const c=$("plCount"); c.textContent=(n>1?(PL.hi+1)+" / "+n:"")+(x.year?(n>1?" · ":"")+x.year:""); c.hidden=!c.textContent;
+    const nx=PL.seq[PL.hi+1]; if(nx){ const im=new Image(); im.src=nx.big; }
+  }
+  function plHeroStep(d){ const n=PL.hi+d; if(n>=0 && n<PL.seq.length){ PL.hi=n; plHeroShow(); } }
+  { const h=$("plHero"); let x0=null, y0=0, moved=false;
+    h.addEventListener("touchstart",e=>{ x0=e.touches[0].clientX; y0=e.touches[0].clientY; moved=false; },{passive:true});
+    h.addEventListener("touchend",e=>{ if(x0===null) return; const dx=e.changedTouches[0].clientX-x0, dy=e.changedTouches[0].clientY-y0; x0=null;
+      if(Math.abs(dx)>40 && Math.abs(dx)>Math.abs(dy)){ moved=true; plHeroStep(dx<0?1:-1); } });
+    h.addEventListener("click",e=>{ if(moved){ moved=false; return; }
+      const r=h.getBoundingClientRect(), fx=(e.clientX-r.left)/r.width;
+      if(e.target.closest(".pl-hero-nav")){ plHeroStep(e.target.closest(".pl-hero-nav").dataset.d|0); return; }
+      const x=PL.seq[PL.hi]; if(x) plLbOpen(PL.imgs.indexOf(x)); }); }
   function plCards(o){
     const box=$("plCards"); box.textContent="";
     { const d=o.st && expDeepOf(o.st); if(d){ const card=document.createElement("article"); card.className="more-card deep";

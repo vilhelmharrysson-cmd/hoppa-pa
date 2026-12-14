@@ -5625,6 +5625,7 @@
   $("expImg").addEventListener("click",()=>$("expMore").click());
   // reserv när bygget inte hittade någon bild: huvudbilden i Wikipedia-artikeln som heter som platsen och ligger nära
   const EXP_IMG=new Map();
+  let EXP_THQ=Promise.resolve();
   function expImgLookup(p){
     const k=expKey(p); if(EXP_IMG.has(k)) return EXP_IMG.get(k);
     const pr=(async()=>{ try{
@@ -5680,6 +5681,8 @@
       list.forEach(x=>{
         const p=x.p, k=expKey(p), row=document.createElement("div"); row.className="exp-row"+(EXP.heard.has(k)?" heard":"");
         const th=document.createElement("span"); th.className="exp-th"; if(p[6]) th.style.backgroundImage=cssUrl(p[6]);
+        // saknas bild från bygget: samma reserv som kortet (Wikipedia), hämtas en i taget
+        else EXP_THQ=EXP_THQ.then(()=>expImgLookup(p)).then(src=>{ if(src && th.isConnected) th.style.backgroundImage=cssUrl(src); }).catch(()=>{});
         const t=document.createElement("button"); t.type="button"; t.className="exp-t";
         const b=document.createElement("b"); b.textContent=p[0];
         const sm=document.createElement("small"); sm.className="exp-d";

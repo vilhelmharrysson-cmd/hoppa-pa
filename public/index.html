@@ -1258,7 +1258,7 @@ mark.pl-hl.flash{animation:plflash 2.6s ease-out}
 .ps-card .rec-ico{background:#7048e8;color:#fff}
 .ps-add{color:color-mix(in srgb,#7048e8 75%,var(--ink))}
 body.ps-open{overflow:hidden}
-.ps-view{position:fixed;inset:0;z-index:60;background:var(--bg);color:var(--ink);overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:calc(30px + env(safe-area-inset-bottom))}
+.ps-view{position:fixed;inset:0;z-index:65;background:var(--bg);color:var(--ink);overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:calc(30px + env(safe-area-inset-bottom))}
 .ps-top{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 14px 10px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px)}
 .ps-top h2{margin:0;font-size:21px}
 .ps-body{padding:4px 16px 0;max-width:620px;margin:0 auto}
@@ -7286,7 +7286,7 @@ html.swiping #home{will-change:transform}
     ["psAudioPart","psVideoPart","psPhotoPart","psTextPart","psAudioGot","psVideoGot","psPhotoGot","psWifiRow","psDone","psExtra"].forEach(i=>{ $(i).hidden=true; });
     $("psVidPick").hidden=$("psPhotoPick").hidden=false; $("psAudioBtn").querySelector("span").textContent=tr("Börja prata");
     $("psForm").hidden=false; $("psView").hidden=false; document.body.classList.add("ps-open"); $("psView").scrollTop=0;
-    try{ history.pushState({ps:1, tab:history.state&&history.state.tab},""); }catch(e){}
+    try{ const h=history.state||{}; history[h.done?"replaceState":"pushState"]({ps:1, tab:h.tab},""); }catch(e){}
     psMineRender();
     const start=at && at.lat ? {lat:at.lat,lon:at.lon} : EXP.pos ? {...EXP.pos} : null;
     psAskStart(at && at.name);
@@ -8128,7 +8128,8 @@ html.swiping #home{will-change:transform}
   function plBack(){ if(PL.depth>0) history.back(); else if(!$("plLb").hidden) plLbHide(); else plClose(); }
   window.addEventListener("popstate",()=>{
     if(!$("plLb").hidden){ plLbHide(); PL.depth=1; return; }
-    if(!$("plView").hidden){ plClose(); PL.depth=0; }
+    if(!$("psView").hidden || document.querySelector("dialog[open]")) return;   // Bakåt stänger det som ligger överst först
+    if(!$("plView").hidden && !(history.state && history.state.pl)){ plClose(); PL.depth=0; }
   });
   $("plClose").addEventListener("click",plBack);
   $("plLbClose").addEventListener("click",plBack);
@@ -8703,21 +8704,21 @@ html.swiping #home{will-change:transform}
     const proto=HTMLDialogElement.prototype, show=proto.showModal;
     proto.showModal=function(){
       show.call(this);
-      if(this.id){ try{ history.pushState({dlg:this.id, tab:history.state&&history.state.tab},""); }catch(e){} }
+      if(this.id){ const h=history.state||{}; try{ history[h.done?"replaceState":"pushState"]({dlg:this.id, tab:h.tab, pl:h.pl, hl:h.hl},""); }catch(e){} }
       if(!this._hpBack){ this._hpBack=1; this.addEventListener("close",()=>{
         // stängd på annat sätt än med bakåt: gör posten "tom" så att nästa Bakåt inte stänger något annat
-        if(history.state && history.state.dlg===this.id){ try{ history.replaceState({tab:history.state.tab, done:1},""); }catch(e){} }
+        const h=history.state; if(h && h.dlg===this.id){ try{ history.replaceState({tab:h.tab, done:1},""); }catch(e){} }
       }); }
     };
     window.addEventListener("popstate",e=>{
       const st=e.state||{};
-      if(st.pl||st.hl) return;
       const open=[...document.querySelectorAll("dialog[open]")].filter(d=>d.id!==st.dlg);
       if(open.length){ open.forEach(d=>d.close()); return; }
       if(!$("psView").hidden && !st.ps){
         if(psDirty() && !confirm(tr("Vill du lämna? Det du har gjort i berättelsen sparas inte."))){ try{ history.pushState({ps:1,tab:st.tab},""); }catch(_){} return; }
         psClose(true); return;
       }
+      if(st.pl||st.hl) return;
       setTimeout(()=>{ if(document.body.classList.contains("tabs") && document.body.dataset.view==="home") setTab(st.tab||"home",false,true); },0);
     });
   })();

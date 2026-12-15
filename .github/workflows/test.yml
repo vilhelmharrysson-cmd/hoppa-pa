@@ -1,0 +1,59 @@
+name: Tester
+
+# Kör appens automatiska tester vid varje push och pull request som rör appen:
+#  1. att public/index.html är byggd från tools/ (python3 tools/make_index.py)
+#  2. huvudflödena i en mobilwebbläsare (Playwright): startsidan, turen, Utforska, Blindbiljett, spelet, engelska
+#  3. tillgänglighet med axe (WCAG 2.2 AA) i ljust och mörkt läge
+#  4. Lighthouse med gränser för layoutskift, blockerad tid, tillgänglighet, god praxis och SEO
+# Allt körs mot en lokal server (tests/serve.mjs) med påhittade API-svar – inga riktiga trafik-API:er och ingen statistik.
+
+on:
+  push:
+    paths: ["tools/body.html", "tools/head.css.html", "tools/make_index.py", "public/**", "lib/**", "worker.mjs", "tests/**", ".github/workflows/test.yml",
+            "!public/data/**", "!public/audio/**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: tests
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: tests/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Är index.html byggd från tools/?
+        working-directory: .
+        run: |
+          python3 tools/make_index.py
+          git diff --exit-code public/index.html || { echo "::error::public/index.html är inte ombyggd. Kör python3 tools/make_index.py och committa."; exit 1; }
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Huvudflöden och tillgänglighet
+        run: npx playwright test
+      - name: Lighthouse
+        run: node lighthouse.mjs
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: testrapport
+          path: |
+            tests/playwright-report
+            tests/test-results
+          retention-days: 14

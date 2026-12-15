@@ -1601,6 +1601,8 @@ body.tabs.hem2[data-tab="walk"] #walkSub{font-size:16px;line-height:1.5;margin-t
 body.hp-started #homeIntro{display:none}
 #cityPick:empty{min-height:46px;min-width:150px}
 h1.logo{margin:0;line-height:inherit}
+/* dagens berättelse får sin plats direkt, så att korten under inte hoppar när den laddats */
+.daily-sec.daily-wait{min-height:324px;visibility:hidden}
 </style>
 <script>try{var t=localStorage.getItem("hp_theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <script>/* sätter startsidans klasser innan sidan ritas, så att innehållet inte hoppar när appen startar */(function(){try{var b=document.body,s=sessionStorage,q=new URLSearchParams(location.search);
@@ -1637,7 +1639,7 @@ if(localStorage.getItem("hp_started"))b.classList.add("hp-started");}catch(e){}}
 
   <div class="tab-hero" data-tab="ride" data-th="ride"><div class="th-txt"><h1 data-tr>Åk med guide</h1><p data-tr>Spårvagn, buss och båt – med berättelser om det du åker förbi</p></div></div>
   <div class="tab-hero" data-tab="walk" data-th="walk"><div class="th-txt"><h1 data-tr>Gå en promenad</h1><p data-tr>Guidade promenader i din egen takt</p></div></div>
-  <section class="sec daily-sec" data-tab="home" id="dailySec" hidden aria-labelledby="dailyK">
+  <section class="sec daily-sec daily-wait" data-tab="home" id="dailySec" aria-labelledby="dailyK">
     <div class="daily" id="daily">
       <div class="daily-img" id="dailyImg"><button type="button" class="daily-play" id="dailyPlay" aria-label="Lyssna"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg></button></div>
       <div class="daily-body">
@@ -6905,19 +6907,19 @@ if(localStorage.getItem("hp_started"))b.classList.add("hp-started");}catch(e){}}
     const city=pick.city; if(!city) return;
     const key=city+"|"+LANG+"|"+doyNow()+"|"+(KIDS?1:0); if(DAILY.key===key) return; DAILY.key=key;
     const cands=DATA.tours.filter(e=>e.city===city && !e.round && inSeason(e) && (e.mode==="walk" || e.guide));
-    if(!cands.length){ $("dailySec").hidden=true; return; }
+    if(!cands.length){ $("dailySec").hidden=true; $("dailySec").classList.remove("daily-wait"); return; }
     const d=doyNow(), e=cands[(d*7)%cands.length];
     let t; try{ t=await fetchTour(e.id); }catch(x){ return; }
     if(DAILY.key!==key) return;
     const ok=t.stops.map((st,i)=>({st,i})).filter(o=>o.st.story && o.st.images && o.st.images.length && storyOf(o.st).audio);
-    if(!ok.length){ $("dailySec").hidden=true; return; }
+    if(!ok.length){ $("dailySec").hidden=true; $("dailySec").classList.remove("daily-wait"); return; }
     const o=ok[(d*3)%ok.length], so=storyOf(o.st);
     DAILY.e=e; DAILY.i=o.i; DAILY.src=so.audio;
     $("dailyImg").style.backgroundImage=cssUrl(o.st.images[0].src);
     $("dailyT").textContent=o.st.name;
     $("dailyX").textContent=so.text;
     $("dailyMore").textContent=(e.mode==="walk" ? tr("Gå hela promenaden: ") : tr("Åk hela turen: "))+nameOf(e)+" ›";
-    dailyBtn(false); $("dailySec").hidden=false;
+    dailyBtn(false); $("dailySec").hidden=false; $("dailySec").classList.remove("daily-wait");
   }
   function dailyBtn(on){ $("dailyPlay").querySelector("use").setAttribute("href",on?"#i-pause":"#i-play"); $("dailyPlay").setAttribute("aria-label",tr(on?"Paus":"Lyssna")); $("daily").classList.toggle("on",on); }
   function dailyStop(){ if(DAILY.audio){ DAILY.audio.pause(); } dailyBtn(false); }

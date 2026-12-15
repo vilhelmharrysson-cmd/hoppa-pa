@@ -1,12 +1,17 @@
 <title>Hoppa på</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Caveat:wght@700&display=swap">
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Typsnitten ligger på egen domän (snabbare första bild än Google Fonts). Inter är variabelt: en fil för alla vikter. Caveat hämtas först när något använder det. */
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Caveat";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/caveat-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+FEFF,U+FFFD}
+@font-face{font-family:"Caveat";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/caveat-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+2020,U+20A0-20AB,U+2113,U+A720-A7FF}
+</style>
 <style>
 /* Hoppa på – två lägen: startsidan (välj linje) och turen (karta + guide). */
 :root{
-  --bg:#f5f6f7; --surface:#ffffff; --raised:#ffffff; --ink:#111b1f; --muted:#66757b; --faint:#eef0f2;
+  --bg:#f5f6f7; --surface:#ffffff; --raised:#ffffff; --ink:#111b1f; --muted:#5f6e74; --faint:#eef0f2;
   --line:#e3e7ea; --accent:#ffcc33; --accent-ink:#2b2100; --brand:#0d2a33; --danger:#e5484d; --ok:#2f9e5b;
   --water:#e4eff3; --land:#f6f8f6; --route:#111b1f; --sea:#1f6f85;
   --shadow:0 1px 2px rgba(16,24,28,.06),0 4px 16px rgba(16,24,28,.06);
@@ -87,7 +92,7 @@ body[data-view="home"] #tourView{display:none}
 .near-row[disabled]{opacity:.55;cursor:default}
 .top-right{display:flex;align-items:center;gap:6px;flex-wrap:nowrap;justify-content:flex-end;min-width:0}
 .home-top .seg button{padding:7px 11px}
-@media (max-width:430px){.home-top .logo-t{display:none}}
+@media (max-width:430px){.home-top .logo-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}}
 .home-top .logo{flex-shrink:0}
 @media (max-width:360px){.home-top .seg button{padding:6px 8px;font-size:13px}.home-top .iconbtn{width:40px;height:40px}.top-right{gap:4px}}
 .seg.lang button{padding-left:10px;padding-right:10px;font-size:12.5px}
@@ -1005,7 +1010,7 @@ body.exp-pocket-on{overflow:hidden}
 .exp-mapgl{position:absolute;inset:0}
 .exp-map-msg{position:absolute;inset:auto 12px 12px;margin:0;padding:8px 12px;border-radius:12px;background:var(--surface);color:var(--muted);font-size:13px}
 .exp-map-msg[hidden]{display:none}
-.exp-me-btn{position:absolute;right:10px;bottom:30px;z-index:2;background:var(--surface);color:#c2255c;box-shadow:var(--shadow)}
+.exp-me-btn{position:absolute;right:10px;bottom:52px;z-index:2;background:var(--surface);color:#c2255c;box-shadow:var(--shadow)}
 .exp-me{width:16px;height:16px;border-radius:50%;background:#2f7de1;border:3px solid #fff;box-shadow:0 0 0 6px rgba(47,125,225,.22),0 1px 4px rgba(0,0,0,.3)}
 .exp-view.map-mode .exp-list,.exp-view.map-mode .exp-lh{display:none}
 .exp-status{margin:0;align-self:flex-start;color:#fff;font-size:13px;font-weight:600;background:rgba(20,24,28,.62);padding:5px 11px;border-radius:999px;backdrop-filter:blur(6px)}
@@ -1085,7 +1090,7 @@ body.exp-pocket-on{overflow:hidden}
 .hl-curmore{display:flex;flex-direction:column;gap:4px;border-top:1px solid #e3e7ea;margin-top:6px;padding-top:10px;width:100%}
 .hl-curmore p{margin:0;font-size:15px;line-height:1.45;color:#111b1f}
 .hl-curmore .hl-more{align-self:flex-start;color:#6b4fbb;padding:6px 0}
-.hl-nb{font-size:11.5px;color:#66757b}
+.hl-nb{font-size:11.5px;color:var(--muted)}
 .hl-ghost .hl-curmore,.hl-ghost .hl-tap{display:none}
 .hl-ghost{position:fixed!important;left:0;top:0;transform-origin:50% 0;transition:transform .06s linear;z-index:80;margin:0;pointer-events:none;animation:none!important;cursor:grabbing;box-shadow:0 18px 40px rgba(0,0,0,.28)!important}
 .hl-view.dragging .hl-gap{border-style:solid}
@@ -1097,7 +1102,7 @@ body.exp-pocket-on{overflow:hidden}
 .hl-tile.cur .hl-h{font-size:clamp(19px,5.4vw,23px);font-weight:800;letter-spacing:-.02em;line-height:1.22}
 .hl-tile.cur .hl-k{color:#6b4fbb}
 .hl-pl{font-size:12.5px;color:var(--muted)}
-.hl-tile.cur .hl-pl{color:#66757b}
+.hl-tile.cur .hl-pl{color:var(--muted)}
 .hl-tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
 .hl-yr{flex:none;width:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;align-self:stretch;border-radius:12px;background:var(--hl-soft);color:var(--hl)}
 .hl-yr b{font-size:18px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
@@ -1567,4 +1572,15 @@ body.tabs.hem2[data-tab="walk"] #walkSub{font-size:16px;line-height:1.5;margin-t
 .bb-gift-dlg h2{margin:0}
 .bb-gift-dlg label{display:flex;flex-direction:column;gap:4px;font-weight:600}
 .bb-gift-dlg input,.bb-gift-dlg textarea{font:inherit;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+
+/* ===== Tillgänglighet (granskning med axe, december 2026) ===== */
+:root{--pink:#c2255c}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--pink:#f06595}}
+:root[data-theme="dark"]{--pink:#f06595}
+.exp-k,.exp-arrow,.exp-me-btn{color:var(--pink)}
+.credit{min-height:24px;display:inline-flex;align-items:center}
+.maplibregl-ctrl-attrib-button{min-width:24px;min-height:24px}
+body.hp-started #homeIntro{display:none}
+#cityPick:empty{min-height:46px;min-width:150px}
+h1.logo{margin:0;line-height:inherit}
 </style>

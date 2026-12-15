@@ -34,7 +34,7 @@ self.addEventListener("fetch", (e) => {
       e.respondWith(caches.match(e.request.url).then((hit) => hit || fetch(e.request)));
     return;
   }
-  if (/\.(mp3|png)$/.test(url.pathname)) {
+  if (/\.(mp3|png|woff2)$/.test(url.pathname)) {
     // ljud och ikoner: från telefonen om de finns, annars nätet (hela filen sparas, inte bara en bit).
     // Ljudspelare frågar efter delar av filen (Range); iPhone kräver då svar 206 med rätt del.
     e.respondWith((async () => {

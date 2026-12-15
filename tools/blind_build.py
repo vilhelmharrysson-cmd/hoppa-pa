@@ -155,6 +155,10 @@ WEEKS = {
 }
 
 
+from blind_more import MORE  # noqa: E402
+for _c, _w in MORE.items():
+    WEEKS[_c].extend(_w)
+
 def main():
     os.makedirs(os.path.join(ROOT, "public", "blind"), exist_ok=True)
     for city, weeks in WEEKS.items():

@@ -1518,6 +1518,13 @@ body.tabs.hem2[data-tab="walk"] #walkSub{font-size:16px;line-height:1.5;margin-t
 .bb-t-perf::before{left:-30px}.bb-t-perf::after{right:-30px}
 .bb-t-dl{margin:0;padding:14px 20px 18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px}
 .bb-t-dl:empty{display:none}
+.bb-ticket.tearing{background:none;overflow:visible}
+.bb-ticket.tearing .bb-t-top{background:#ffcc33;border-radius:20px 20px 0 0;padding-bottom:22px;transform-origin:12% 100%;animation:bbTearTop 1s cubic-bezier(.45,0,.7,.2) forwards;position:relative;z-index:2;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.bb-ticket.tearing .bb-t-perf{border-top-color:transparent}
+.bb-ticket.tearing .bb-t-dl{background:#ffcc33;border-radius:0 0 20px 20px;animation:bbTearStub 1s ease forwards}
+@keyframes bbTearTop{0%{transform:none}12%{transform:rotate(-1.5deg) translateY(-2px)}24%{transform:rotate(1deg) translateY(-3px)}40%{transform:rotate(-7deg) translate(6px,-10px)}100%{transform:rotate(-28deg) translate(60px,-160%);opacity:0}}
+@keyframes bbTearStub{0%,10%{transform:none}20%{transform:translateY(3px)}32%{transform:translateY(-1px)}60%{transform:none;opacity:1}100%{transform:translateY(16px);opacity:0}}
+
 .bb-t-dl dt{font-size:12px;font-weight:700;opacity:.75}
 .bb-t-dl dd{margin:2px 0 0;font-size:16px;font-weight:800}
 .bb-modes{display:flex;gap:6px;flex-wrap:wrap}
@@ -8685,7 +8692,8 @@ body.tabs.hem2[data-tab="walk"] #walkSub{font-size:16px;line-height:1.5;margin-t
   // instruktionerna kommer ett steg i taget, ledtrådarna bygger spänning och målet avslöjas först när du är framme.
   // Målen och ledtrådarna väljs för hand i tools/blind_build.py -> public/blind/<stad>.json. Bara Stockholm än så länge.
   const BB={data:{}, prom:{}, len:"mid", plan:null, planning:0, run:null, watch:null, pos:null, map:null, audio:null, gift:null, tick:0};
-  const BB_CITY={"Stockholm":{slug:"stockholm",api:"/api/sl",lat:59.3293,lon:18.0686}};
+  const BB_CITY={"Stockholm":{slug:"stockholm",api:"/api/sl",lat:59.3293,lon:18.0686,ticket:"En SL-biljett räcker",valid:72},
+    "Göteborg":{slug:"goteborg",api:"/api/vt",lat:57.7089,lon:11.9746,ticket:"En Västtrafik-biljett räcker",valid:88}};
   const BB_LEN={short:{lo:40,hi:85,mid:65,label:"ca 1 h"},mid:{lo:90,hi:190,mid:150,label:"2–3 h"},long:{lo:180,hi:330,mid:240,label:"Halvdag"}};
   const bbEsc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const bbLS=(k,v)=>{ try{ if(v===undefined){ const x=localStorage.getItem(k); return x?JSON.parse(x):null; } if(v===null) localStorage.removeItem(k); else localStorage.setItem(k,JSON.stringify(v)); }catch(e){ return null; } };
@@ -8843,7 +8851,7 @@ body.tabs.hem2[data-tab="walk"] #walkSub{font-size:16px;line-height:1.5;margin-t
     BB.plan={city,week:wk.week,t:best.t,j:best.j,tot:best.tot,me,at:Date.now(),len:BB.len,stay:stay(best.t)};
     const back=Date.now()+best.tot*60000, rides=best.j.legs.filter(l=>l.type==="ride"), modes=[...new Set(rides.map(l=>l.mode))];
     set(tr("Tillbaka hos dig efter"),tr("ca ")+bbDur(best.tot));
-    const ticket=!rides.length ? tr("Ingen biljett behövs") : best.tot-2*((best.j.legs[0].type==="walk"?best.j.legs[0].seconds:0)/60)<=72 ? tr("En SL-biljett räcker") : tr("Två enkelbiljetter eller ett periodkort");
+    const ticket=!rides.length ? tr("Ingen biljett behövs") : best.tot-2*((best.j.legs[0].type==="walk"?best.j.legs[0].seconds:0)/60)<=c.valid ? tr(c.ticket) : tr("Två enkelbiljetter eller ett periodkort");
     $("bbDl").innerHTML='<div><dt>'+bbEsc(tr("Du går"))+'</dt><dd>'+bbEsc(tr("ca ")+bbKm(2*bbWalkM(best.j)))+'</dd></div>'
       +'<div><dt>'+bbEsc(tr("Resor"))+'</dt><dd class="bb-modes">'+(modes.length?modes.map(m=>'<span role="img" aria-label="'+bbEsc(tr(BB_MODE[m]))+'">'+bbIc(m)+'</span>').join(""):bbEsc(tr("Bara promenad")))+'</dd></div>'
       +'<div><dt>'+bbEsc(tr("Biljett"))+'</dt><dd>'+bbEsc(ticket)+'</dd></div>'
@@ -8861,10 +8869,25 @@ body.tabs.hem2[data-tab="walk"] #walkSub{font-size:16px;line-height:1.5;margin-t
   async function bbStart(city){
     let p=BB.plan; if(!p) return;
     $("bbStart").disabled=true;
+    const tear=bbTear();
     if(Date.now()-p.at>4*60000){ try{ const me=await bbHere(); p.j=await bbTrip(city,me,p.t); p.me=me; }catch(e){} }
+    await tear;
     try{ enableCompass(); }catch(e){}
     BB.run={v:1,city,week:p.week,tid:p.t.id,t:p.t,len:p.len,origin:p.me,started:Date.now(),phase:"out",legs:p.j.legs,i:0,clues:1,early:0,walked:0,modes:[],warn:{}};
     bbSave(); hit("blind_start",p.t.id); bbGpsOn(); bbRender(); bbEntrySync();
+  }
+
+  // Biljetten rivs: överdelen slits loss längs perforeringen (taggig kant), vickar till och faller bort; stubben skakar till.
+  function bbTear(){
+    const tk=$("bbTicket"); if(!tk) return Promise.resolve();
+    try{ navigator.vibrate && navigator.vibrate([18,30,18,30,18,30,40]); }catch(e){}
+    if(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches){ tk.style.opacity=".4"; return new Promise(r=>setTimeout(r,250)); }
+    const top=tk.querySelector(".bb-t-top"), n=18, pts=["0% 0%","100% 0%"];
+    for(let i=n;i>=0;i--) pts.push((i/n*100).toFixed(2)+"% "+(i%2?"calc(100% - 7px)":"100%"));
+    top.style.clipPath="polygon("+pts.join(",")+")";
+    const stub=tk.querySelector(".bb-t-dl"); if(stub){ const q=[]; for(let i=0;i<=n;i++) q.push((i/n*100).toFixed(2)+"% "+(i%2?"0px":"7px")); q.push("100% 100%","0% 100%"); stub.style.clipPath="polygon("+q.join(",")+")"; stub.style.marginTop="-7px"; }
+    tk.classList.add("tearing");
+    return new Promise(r=>setTimeout(r,1050));
   }
 
   // ---- 2–3. Ett steg i taget ----
@@ -8936,7 +8959,7 @@ body.tabs.hem2[data-tab="walk"] #walkSub{font-size:16px;line-height:1.5;margin-t
     } else {
       const hide=out && bbHides(leg.to.name,t.name);
       h+='<span class="bb-step-k ride">'+bbEsc(kick)+'</span>'
-        +'<div class="bb-step-row"><span class="bb-mode bb-m-'+leg.mode+'">'+bbIc(leg.mode)+'</span><div><h2 class="bb-step-h">'+bbEsc(tr(BB_MODE[leg.mode])+" "+leg.line)+'</h2><p class="bb-step-s">'+bbEsc(tr("från ")+leg.from.name+(leg.from.platform?tr(", läge ")+leg.from.platform:"")+tr(" mot ")+leg.direction)+'</p></div></div>'
+        +'<div class="bb-step-row"><span class="bb-mode bb-m-'+leg.mode+'"'+(leg.colors&&/^#[0-9a-f]{3,8}$/i.test(leg.colors.bg||"")&&/^#[0-9a-f]{3,8}$/i.test(leg.colors.fg||"")?' style="background:'+leg.colors.bg+';color:'+leg.colors.fg+'"':"")+'>'+bbIc(leg.mode)+'</span><div><h2 class="bb-step-h">'+bbEsc(tr(BB_MODE[leg.mode])+" "+leg.line)+'</h2><p class="bb-step-s">'+bbEsc(tr("från ")+leg.from.name+(leg.from.platform?tr(", läge ")+leg.from.platform:"")+tr(" mot ")+leg.direction)+'</p></div></div>'
         +'<div class="bb-boxes"><div class="bb-box ok"><small>'+bbEsc(tr("Avgår"))+'</small><b id="bbDep"></b><small id="bbDepT"></small></div>'
         +'<div class="bb-box"><small>'+bbEsc(tr("Kliv av"))+'</small><b>'+bbEsc(hide?tr("om ")+leg.stops+" "+(leg.stops===1?tr("hållplats"):tr("hållplatser")):leg.to.name)+'</b><small id="bbLeft">'+bbEsc(hide?tr("Vi säger till"):leg.stops+" "+(leg.stops===1?tr("hållplats"):tr("hållplatser")))+'</small></div></div>'
         +'<p class="bb-step-x">'+bbEsc(tr("Luta dig tillbaka. Appen säger till när det är dags att kliva av."))+'</p>'
@@ -9115,7 +9138,7 @@ body.tabs.hem2[data-tab="walk"] #walkSub{font-size:16px;line-height:1.5;margin-t
     "Blindbiljetten utgår från där du står, och du verkar inte vara i ":"The mystery ticket starts from where you are, and you don't seem to be in "," just nu.":" right now.",
     "Du står nästan vid veckans mål redan! Gå en bit bort och försök igen.":"You're practically at this week's destination already! Walk a bit further away and try again.",
     "Reseplaneraren svarar inte just nu. Försök igen om en stund.":"The journey planner isn't answering right now. Try again in a while.","Tillbaka hos dig efter":"Back where you started after","ca ":"about ",
-    "Ingen biljett behövs":"No ticket needed","En SL-biljett räcker":"One SL ticket is enough","Två enkelbiljetter eller ett periodkort":"Two single tickets or a travel pass","Du går":"You walk","Resor":"Rides","Biljett":"Ticket","Tillbaka":"Back","Terräng":"Terrain","Bara promenad":"Walking only","Räknat med ca ":"Allowing about "," min på plats":" min there"," – tid för fika eller lunch.":" – time for a coffee or lunch.",
+    "Ingen biljett behövs":"No ticket needed","En SL-biljett räcker":"One SL ticket is enough","En Västtrafik-biljett räcker":"One Västtrafik ticket is enough","Två enkelbiljetter eller ett periodkort":"Two single tickets or a travel pass","Du går":"You walk","Resor":"Rides","Biljett":"Ticket","Tillbaka":"Back","Terräng":"Terrain","Bara promenad":"Walking only","Räknat med ca ":"Allowing about "," min på plats":" min there"," – tid för fika eller lunch.":" – time for a coffee or lunch.",
     "Det här är veckans mål som passar bäst härifrån.":"This is the destination this week that fits best from here.",
     "Det är mörkt när du är framme, och vägen dit går genom en park. Ta gärna med en ficklampa – eller vänta till i morgon.":"It will be dark when you arrive, and the way there goes through a park. Bring a torch – or wait until tomorrow.",
     "Det blir mörkt ca ":"It gets dark around ",". Börja senast ":". Start by "," om du vill vara ute medan det är ljust.":" if you want to be out while it's light.","Provgången av Hoppa på ":"Tested on foot by Hoppa på on ",

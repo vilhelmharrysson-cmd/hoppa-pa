@@ -1,16 +1,38 @@
-"""Bygger public/index.html av tools/head.css.html + tools/body.html.
+"""Bygger public/index.html av tools/head.css.html + tools/body.html, och appens skript av tools/js/.
+
+tools/js/main.js är appens huvudskript. Övriga filer i tools/js/ är moduler som laddas först när de behövs
+(Utforska, Din berättelse, Mer om platsen, spelet, Blindbiljett). De kopieras till public/js/ med ett
+versionsnummer i namnet (innehållets hash), så att telefonen aldrig blandar gamla och nya filer.
 
 head.css.html och body.html är samma källa som används för förhandsvisningen på claude.ai.
 Här läggs ett fullständigt HTML-dokument runt (teckenkodning, viewport, manifest och
 service worker för offline).  Kör:  python3 tools/make_index.py
 """
-import os, re
+import hashlib, glob, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 head = open(os.path.join(HERE, "head.css.html"), encoding="utf8").read()
 body = open(os.path.join(HERE, "body.html"), encoding="utf8").read()
 src = head + body
+
+# appens skript: public/js/<namn>.<hash>.js
+JS = os.path.join(HERE, "js"); OUTJS = os.path.join(ROOT, "public", "js")
+os.makedirs(OUTJS, exist_ok=True)
+names = {}
+for f in sorted(glob.glob(os.path.join(JS, "*.js"))):
+    code = open(f, encoding="utf8").read()
+    n = os.path.basename(f)[:-3]
+    out = f"{n}.{hashlib.sha1(code.encode()).hexdigest()[:10]}.js"
+    open(os.path.join(OUTJS, out), "w", encoding="utf8").write(code)
+    names[n] = out
+for f in glob.glob(os.path.join(OUTJS, "*.js")):
+    if os.path.basename(f) not in names.values():
+        os.remove(f)
+mods = ",".join(f'{n}:"js/{f}"' for n, f in names.items() if n != "main")
+tags = f'<script>window.HP_MODS={{{mods}}};</script>\n<script src="js/{names["main"]}" defer></script>'
+assert "<!--APP-SCRIPTS-->" in src
+src = src.replace("<!--APP-SCRIPTS-->", tags)
 
 title = re.search(r"<title>(.*?)</title>", src).group(1)
 src = re.sub(r"<title>.*?</title>\n?", "", src, count=1)

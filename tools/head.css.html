@@ -1552,7 +1552,10 @@ body.tabs.hem2[data-tab="walk"] #walkSub{font-size:16px;line-height:1.5;margin-t
 .bb-done-h{margin:0;font-size:28px;font-weight:800;line-height:1.15}
 .bb-msg{margin:0;background:var(--surface);border-radius:20px 20px 20px 6px;padding:14px 16px;font-size:16px;line-height:1.45;box-shadow:var(--shadow)}
 .bb-msg small{display:block;margin-top:6px;color:var(--muted)}
-.bb-gift-dlg form{display:flex;flex-direction:column;gap:12px}
+.bb-gift-dlg form{display:flex;flex-direction:column;gap:12px;padding:22px 20px calc(20px + env(safe-area-inset-bottom,0px))}
+.bb-gift-dlg h2{font-size:22px}
+.bb-gift-dlg p{margin:0}
+.bb-gift-dlg textarea{resize:vertical}
 .bb-gift-dlg h2{margin:0}
 .bb-gift-dlg label{display:flex;flex-direction:column;gap:4px;font-weight:600}
 .bb-gift-dlg input,.bb-gift-dlg textarea{font:inherit;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}

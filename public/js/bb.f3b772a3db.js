@@ -153,10 +153,10 @@
   function bbGpsOn(){
     if(BB.watch!=null || !navigator.geolocation) return;
     const dbg=/[?&]debug/.test(location.search);
-    BB.watch=navigator.geolocation.watchPosition(p=>bbFix({lat:p.coords.latitude,lon:p.coords.longitude,acc:p.coords.accuracy,t:Date.now()}),()=>{},{enableHighAccuracy:true,maximumAge:3000,timeout:30000});
+    BB.watch=geoWatch(p=>bbFix({lat:p.coords.latitude,lon:p.coords.longitude,acc:p.coords.accuracy,t:Date.now()}),()=>{},{enableHighAccuracy:true,maximumAge:3000,timeout:30000});
     if(dbg) window.__bb={fix:bbFix,BB};
   }
-  function bbGpsOff(){ if(BB.watch!=null){ try{ navigator.geolocation.clearWatch(BB.watch); }catch(e){} BB.watch=null; } }
+  function bbGpsOff(){ if(BB.watch!=null){ try{ geoClear(BB.watch); }catch(e){} BB.watch=null; } }
   function bbLeg(){ const r=BB.run; return r && r.legs[r.i]; }
   function bbFix(p){
     const r=BB.run, prev=BB.pos; BB.pos=p; if(!r || (r.phase!=="out" && r.phase!=="back")) return;

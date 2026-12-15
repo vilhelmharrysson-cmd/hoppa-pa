@@ -1,0 +1,11 @@
+{
+  "appId": "se.hoppapa.app",
+  "appName": "Hoppa på",
+  "webDir": "www",
+  "server": {
+    "url": "https://hoppa-pa.vilhelm-harrysson.workers.dev/",
+    "errorPath": "offline.html"
+  },
+  "ios": { "contentInset": "never", "limitsNavigationsToAppBoundDomains": false },
+  "android": { "allowMixedContent": false }
+}

@@ -1,4 +1,25 @@
 "use strict";
+  // ---- GPS: i app-skalet (Capacitor, se native/) används bakgrunds-GPS, så att guiden fortsätter med skärmen släckt.
+  // I webbläsaren är det vanliga navigator.geolocation. Samma anrop i båda fallen: geoWatch(ok, fel, val) och geoClear(id).
+  const GEO_BG=(()=>{ try{ const C=window.Capacitor; return C && C.isNativePlatform && C.isNativePlatform() && C.Plugins && C.Plugins.BackgroundGeolocation || null; }catch(e){ return null; } })();
+  const GEO_IDS=new Map(); let geoSeq=0;
+  function geoWatch(ok,err,opts){
+    if(!GEO_BG) return navigator.geolocation.watchPosition(ok,err,opts);
+    const id=--geoSeq;
+    GEO_BG.addWatcher({ backgroundTitle:"Hoppa på guidar dig", backgroundMessage:"Guiden följer var du är och berättar när du kommer fram.", requestPermissions:true, stale:false, distanceFilter:3 },
+      (loc,e)=>{
+        if(e){ if(err) err({ code:e.code==="NOT_AUTHORIZED"?1:2, message:e.message||"" }); return; }
+        if(loc && ok) ok({ timestamp:loc.time||Date.now(), coords:{ latitude:loc.latitude, longitude:loc.longitude, accuracy:loc.accuracy, altitude:loc.altitude, heading:loc.bearing, speed:loc.speed } });
+      }).then(wid=>{ if(GEO_IDS.has(id)) GEO_IDS.set(id,wid); else GEO_BG.removeWatcher({ id:wid }); });
+    GEO_IDS.set(id,null);
+    return id;
+  }
+  function geoClear(id){
+    if(id==null) return;
+    if(!GEO_BG || id>=0){ try{ navigator.geolocation.clearWatch(id); }catch(e){} return; }
+    const wid=GEO_IDS.get(id); GEO_IDS.delete(id); if(wid) GEO_BG.removeWatcher({ id:wid });
+  }
+
   // ---- Moduler: delar av appen som laddas först när de behövs (eller när telefonen har tid över) ----
   // make_index.py lägger in filnamnen (med versionsnummer) i window.HP_MODS. Källorna ligger i tools/js/.
   // Funktionerna i modulerna anropas från resten av appen via små ersättare (nedan): första anropet laddar
@@ -1638,10 +1659,10 @@
   function gpsWatchOn(){
     clearTimeout(S.gpsPoll); S.gpsPoll=null;
     if(S.gpsWatch!==null || !S.gpsOn) return;
-    S.gpsWatch=navigator.geolocation.watchPosition(onGps, gpsErr, {enableHighAccuracy:true, maximumAge:2000, timeout:20000});
+    S.gpsWatch=geoWatch(onGps, gpsErr, {enableHighAccuracy:true, maximumAge:2000, timeout:20000});
   }
   function gpsWatchOff(){
-    if(S.gpsWatch!==null){ try{ navigator.geolocation.clearWatch(S.gpsWatch); }catch(e){} }
+    if(S.gpsWatch!==null){ try{ geoClear(S.gpsWatch); }catch(e){} }
     S.gpsWatch=null;
   }
   // Batterispar: GPS-chippet får vila mellan hållplatserna. Långt till nästa sak guiden ska säga
@@ -2713,7 +2734,7 @@
   function detInfo(t){ $("detectInfo").textContent=t; }
   function detStop(){
     clearTimeout(DET.autoT);
-    if(DET.watch!==null){ navigator.geolocation.clearWatch(DET.watch); DET.watch=null; }
+    if(DET.watch!==null){ geoClear(DET.watch); DET.watch=null; }
     $("detect").hidden=true; $("detectPrompt").hidden=false;
   }
   async function detLines(city){
@@ -2867,7 +2888,7 @@
     clearTimeout(DET.autoT);
     if(auto===true) DET.autoT=setTimeout(()=>{ const P=DET.pts; let m=0; for(let i=1;i<P.length;i++) m+=distM(P[i],P[i-1],P[i].lat); if(DET.watch!==null && m<150) detStop(); },180000);
     else try{ navigator.wakeLock && navigator.wakeLock.request("screen").catch(()=>{}); }catch(e){}
-    DET.watch=navigator.geolocation.watchPosition(async pos=>{
+    DET.watch=geoWatch(async pos=>{
       const p={lat:pos.coords.latitude,lon:pos.coords.longitude,acc:pos.coords.accuracy||30,t:pos.timestamp||Date.now()};
       if(p.acc>80) { detInfo(tr("Väntar på bättre GPS-signal (±")+Math.round(p.acc)+" m)…"); return; }
       if(!DET.city){
@@ -3805,9 +3826,9 @@
     if(REC.watch!==null) return;
     if(!navigator.geolocation){ recGpsMsg(tr("Telefonen saknar GPS."),true); return; }
     if(!REC.last) recGpsMsg(tr("Söker GPS…"));
-    REC.watch=navigator.geolocation.watchPosition(recFix,recGpsErr,{enableHighAccuracy:true,maximumAge:0,timeout:30000});
+    REC.watch=geoWatch(recFix,recGpsErr,{enableHighAccuracy:true,maximumAge:0,timeout:30000});
   }
-  function recUnwatch(){ if(REC.watch!==null){ try{ navigator.geolocation.clearWatch(REC.watch); }catch(e){} } REC.watch=null; }
+  function recUnwatch(){ if(REC.watch!==null){ try{ geoClear(REC.watch); }catch(e){} } REC.watch=null; }
   function recGpsErr(e){
     if(e && e.code===1){ recGpsMsg(tr("Appen får inte använda din position. ")+locDeniedHelp(),true);
       recUnwatch(); if(RD && RD.state==="rec") recPause(); }

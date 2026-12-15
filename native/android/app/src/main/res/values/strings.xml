@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Hoppa på</string>
+    <string name="title_activity_main">Hoppa på</string>
+    <string name="package_name">se.hoppapa.app</string>
+    <string name="custom_url_scheme">se.hoppapa.app</string>
+</resources>

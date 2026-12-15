@@ -16,7 +16,7 @@
     expLoad(pick.city || savedCity() || DATA.tours[0].city);
     psLoad(pick.city || savedCity() || DATA.tours[0].city);
     if(EXP.watch===null && "geolocation" in navigator){
-      EXP.watch=navigator.geolocation.watchPosition(pos=>{
+      EXP.watch=geoWatch(pos=>{
         EXP.pos={lat:pos.coords.latitude,lon:pos.coords.longitude}; EXP.acc=pos.coords.accuracy; EXP.posAt=Date.now();
         if(pos.coords.accuracy<=50){ EXP.track.push({lat:EXP.pos.lat,lon:EXP.pos.lon,t:EXP.posAt}); if(EXP.track.length>40) EXP.track.shift(); }
         const c=CITY_CENTERS.map(c=>({...c,d:distM(EXP.pos,c,EXP.pos.lat)})).sort((a,b)=>a.d-b.d)[0];
@@ -34,7 +34,7 @@
   }
   function expLeave(){
     if(!EXP) return;
-    if(EXP.watch!==null){ try{ navigator.geolocation.clearWatch(EXP.watch); }catch(e){} EXP.watch=null; }
+    if(EXP.watch!==null){ try{ geoClear(EXP.watch); }catch(e){} EXP.watch=null; }
     clearInterval(EXP.tick); EXP.tick=0;
     EXP.audio.pause(); EXP.playing=null;
     try{ EXP.wake && EXP.wake.release(); }catch(e){} EXP.wake=null;

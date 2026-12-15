@@ -7448,8 +7448,11 @@
         const bb=new maplibregl.LngLatBounds(path[0],path[0]); path.forEach(c=>bb.extend(c)); if(BB.pos) bb.extend([BB.pos.lon,BB.pos.lat]);
         M.fitBounds(bb,{padding:{top:40,left:40,right:40,bottom:56},maxZoom:17,duration:0});
         // upphovstexten fälls ihop (i-knappen visar den) så att den inte täcker målet
-        try{ box.querySelectorAll(".maplibregl-compact-show").forEach(e=>e.classList.remove("maplibregl-compact-show")); box.querySelectorAll(".maplibregl-ctrl-attrib-button").forEach(e=>e.setAttribute("aria-expanded","false")); }catch(e){}
+        bbFold(); M.once("idle",bbFold); setTimeout(bbFold,1500);
       });
+      // MapLibre kan fälla ut texten igen när kartdata laddas, så den fälls ihop även efteråt (men inte efter att man själv tryckt på i-knappen)
+      let touched=false; box.addEventListener("click",e=>{ if(e.target.closest(".maplibregl-ctrl-attrib-button")) touched=true; },true);
+      function bbFold(){ if(touched) return; try{ box.querySelectorAll(".maplibregl-compact-show").forEach(e=>e.classList.remove("maplibregl-compact-show")); box.querySelectorAll(".maplibregl-ctrl-attrib-button").forEach(e=>e.setAttribute("aria-expanded","false")); }catch(e){} }
     }).catch(()=>{ box.hidden=true; });
   }
   async function bbGoBack(){

@@ -8805,9 +8805,15 @@ body.tabs.hem2[data-tab="walk"] #walkSub{font-size:16px;line-height:1.5;margin-t
     const j=await r.json(), now=Date.now()-60000;
     const js=(j.journeys||[]).filter(x=>Date.parse(x.departs)>=now-120000);
     if(!js.length) throw new Error("nojourney");
-    // tidigast framme, men en lång promenad räknas som lite längre tid
-    const score=x=>Date.parse(x.arrives)+x.legs.filter(l=>l.type==="walk").reduce((s,l)=>s+(l.meters||0),0)*0.3*1000/60;
-    return js.sort((a,b)=>score(a)-score(b))[0];
+    return js.sort((a,b)=>bbCost(a)-bbCost(b))[0];
+  }
+  // Vad en resa "kostar" i minuter. Att kliva på kostar väntan, krångel och en biljett, så varje åktur räknas som 6 minuter extra
+  // och en åktur på bara en eller två hållplatser som 12 till – då är det nästan alltid bättre att gå. Långa promenader blir tunga:
+  // gång över 3 km räknas dyrare. Promenad hela vägen jämförs på samma sätt (servern lägger till det alternativet).
+  function bbCost(x){
+    const now=Date.now(), min=(Date.parse(x.arrives)-Math.min(now,Date.parse(x.departs)))/60000;
+    const rides=x.legs.filter(l=>l.type==="ride"), walkM=x.legs.filter(l=>l.type==="walk").reduce((s,l)=>s+(l.meters||0),0);
+    return min + rides.length*6 + rides.filter(l=>(l.stops||0)<=2).length*12 + Math.max(0,walkM-3000)/1000*12;
   }
   const bbTripMin=j=>(Date.parse(j.arrives)-Math.min(Date.now(),Date.parse(j.departs)))/60000;
   const bbWalkM=j=>j.legs.filter(l=>l.type==="walk").reduce((s,l)=>s+(l.meters||0),0);
@@ -8879,6 +8885,12 @@ body.tabs.hem2[data-tab="walk"] #walkSub{font-size:16px;line-height:1.5;margin-t
       if(dEnd<(final?45:30)+Math.min(30,p.acc/2)) return bbNext();
     } else {
       const dEnd=bbD(p,leg.to);
+      if(!r.on) r.on={};
+      const span=bbD(leg.from,leg.to);
+      // ombord: du har varit vid påstigningen, eller (om GPS:en missade det) du är en bit ut på sträckan efter avgång – men inte redan vid avstigningen
+      if(!r.on[r.i] && (bbD(p,leg.from)<150 || Date.now()>Date.parse(leg.departs)+60000 && bbD(p,leg.from)>300 && dEnd>150 && dEnd<span-150)){ r.on[r.i]=1; bbSave(); }
+      // än har du inte varit vid påstigningen: säg inget om avstigning (du kan råka stå nära den)
+      if(!r.on[r.i] || Date.now()<Date.parse(leg.departs)-30000){ bbLive(); return; }
       if(dEnd<450 && !r.warn[r.i]){ r.warn[r.i]=1; bbSave(); try{ navigator.vibrate && navigator.vibrate([200,120,200]); }catch(e){} bbSay(tr("Snart framme. Kliv av vid nästa hållplats.")); }
       if(dEnd<70) return bbNext();
     }
@@ -8970,7 +8982,7 @@ body.tabs.hem2[data-tab="walk"] #walkSub{font-size:16px;line-height:1.5;margin-t
       const dep=Date.parse(leg.departs), m=Math.round((dep-Date.now())/60000);
       if($("bbDep")){ $("bbDep").textContent=m>0?tr("om ")+m+" min":m===0?tr("nu"):tr("gick ")+bbHM(dep); $("bbDepT").textContent=bbHM(dep)+(leg.plannedDeparts && Math.abs(Date.parse(leg.plannedDeparts)-dep)>=60000?" · "+tr("ändrad tid"):""); }
       if($("bbMissed")) $("bbMissed").hidden=!(Date.now()>dep+90000 && p && bbD(p,leg.from)<250);
-      if(p && $("bbLeft") && leg.seq && leg.seq.length>1){
+      if(p && $("bbLeft") && leg.seq && leg.seq.length>1 && r.on && r.on[r.i] && Date.now()>dep-30000){
         let bi=-1,bd=1e9; leg.seq.forEach((s,k)=>{ if(s.lat==null) return; const d=bbD(p,s); if(d<bd){bd=d;bi=k;} });
         if(bi>0 && bd<400){ const left=leg.seq.length-1-bi; $("bbLeft").textContent=left<=0?tr("Kliv av nu"):left===1?tr("Kliv av vid nästa"):left+" "+tr("hållplatser kvar"); }
       }

@@ -7228,13 +7228,16 @@
     if(!js.length) throw new Error("nojourney");
     return js.sort((a,b)=>bbCost(a)-bbCost(b))[0];
   }
-  // Vad en resa "kostar" i minuter. Att kliva på kostar väntan, krångel och en biljett, så varje åktur räknas som 6 minuter extra
+  // Vad en resa "kostar" i minuter (lägst vinner). Att kliva på kostar väntan, krångel och en biljett, så varje åktur räknas som 6 minuter extra
   // och en åktur på bara en eller två hållplatser som 12 till – då är det nästan alltid bättre att gå. Långa promenader blir tunga:
   // gång över 3 km räknas dyrare. Promenad hela vägen jämförs på samma sätt (servern lägger till det alternativet).
   function bbCost(x){
     const now=Date.now(), min=(Date.parse(x.arrives)-Math.min(now,Date.parse(x.departs)))/60000;
     const rides=x.legs.filter(l=>l.type==="ride"), walkM=x.legs.filter(l=>l.type==="walk").reduce((s,l)=>s+(l.meters||0),0);
-    return min + rides.length*6 + rides.filter(l=>(l.stops||0)<=2).length*12 + Math.max(0,walkM-3000)/1000*12;
+    // väntan på hållplatsen utöver 5 minuter räknas dubbelt (man står och fryser i stället för att vara på väg)
+    let t=now, wait=0;
+    for(const l of x.legs){ if(l.type==="walk") t+=(l.seconds||0)*1000; else { const d=Date.parse(l.departs); if(d>t) wait+=Math.max(0,(d-t)/60000-5); t=Math.max(t,Date.parse(l.arrives)||d); } }
+    return min + wait + rides.length*6 + rides.filter(l=>(l.stops||0)<=2).length*12 + Math.max(0,walkM-3000)/1000*12;
   }
   const bbTripMin=j=>(Date.parse(j.arrives)-Math.min(Date.now(),Date.parse(j.departs)))/60000;
   const bbWalkM=j=>j.legs.filter(l=>l.type==="walk").reduce((s,l)=>s+(l.meters||0),0);
@@ -7370,11 +7373,14 @@
         +'<div class="bb-map" id="bbMap"></div>'
         +'<p class="bb-step-x">'+bbEsc(final&&out?tr("Följ linjen på kartan till frågetecknet. Där är målet."):tr("Följ linjen på kartan. Appen går vidare av sig själv när du är framme."))+'</p>';
     } else {
-      const hide=out && bbHides(leg.to.name,t.name);
+      // avslöjar avstigningens namn målet: säg i stället "hållplatsen efter X" (X = hållplatsen före), och låt namnet gå att visa
+      const hide=out && bbHides(leg.to.name,t.name) && !(r.shown && r.shown[r.i]);
+      const prev=hide && leg.seq && leg.seq.length>=2 && leg.seq.length-1===leg.stops ? leg.seq[leg.seq.length-2].name : "";
       h+='<span class="bb-step-k ride">'+bbEsc(kick)+'</span>'
         +'<div class="bb-step-row"><span class="bb-mode bb-m-'+leg.mode+'"'+(leg.colors&&/^#[0-9a-f]{3,8}$/i.test(leg.colors.bg||"")&&/^#[0-9a-f]{3,8}$/i.test(leg.colors.fg||"")?' style="background:'+leg.colors.bg+';color:'+leg.colors.fg+'"':"")+'>'+bbIc(leg.mode)+'</span><div><h2 class="bb-step-h">'+bbEsc(tr(BB_MODE[leg.mode])+" "+leg.line)+'</h2><p class="bb-step-s">'+bbEsc(tr("från ")+leg.from.name+(leg.from.platform?tr(", läge ")+leg.from.platform:"")+tr(" mot ")+leg.direction)+'</p></div></div>'
         +'<div class="bb-boxes"><div class="bb-box ok"><small>'+bbEsc(tr("Avgår"))+'</small><b id="bbDep"></b><small id="bbDepT"></small></div>'
-        +'<div class="bb-box"><small>'+bbEsc(tr("Kliv av"))+'</small><b>'+bbEsc(hide?tr("om ")+leg.stops+" "+(leg.stops===1?tr("hållplats"):tr("hållplatser")):leg.to.name)+'</b><small id="bbLeft">'+bbEsc(hide?tr("Vi säger till"):leg.stops+" "+(leg.stops===1?tr("hållplats"):tr("hållplatser")))+'</small></div></div>'
+        +'<div class="bb-box"><small>'+bbEsc(tr("Kliv av"))+'</small><b id="bbAlight">'+bbEsc(hide?(prev?tr("hållplatsen efter ")+prev:tr("om ")+leg.stops+" "+(leg.stops===1?tr("hållplats"):tr("hållplatser"))):leg.to.name)+'</b><small id="bbLeft">'+bbEsc(leg.stops+" "+(leg.stops===1?tr("hållplats"):tr("hållplatser")))+'</small></div></div>'
+        +(hide?'<button type="button" class="bb-more bb-showstop" id="bbShowStop">'+bbEsc(tr("Visa hållplatsens namn (kan avslöja målet)"))+'</button>':"")
         +'<p class="bb-step-x">'+bbEsc(tr("Luta dig tillbaka. Appen säger till när det är dags att kliva av."))+'</p>'
         +'<p class="bb-missed" id="bbMissed" hidden>'+bbEsc(tr("Missade du avgången?"))+'</p>';
     }
@@ -7391,6 +7397,7 @@
     $("bbManual").addEventListener("click",bbNext);
     $("bbReplan").addEventListener("click",bbReplan);
     if($("bbMissed")) $("bbMissed").addEventListener("click",bbReplan);
+    if($("bbShowStop")) $("bbShowStop").addEventListener("click",()=>{ r.shown=r.shown||{}; r.shown[r.i]=1; bbSave(); bbRender(); });
     if($("bbMoreClue")) $("bbMoreClue").addEventListener("click",()=>{ r.clues++; r.early++; bbSave(); bbRender(); });
     if($("bbReveal")) $("bbReveal").addEventListener("click",()=>{ if(!confirm(tr("Vill du se vart du är på väg? Då är överraskningen borta."))) return; r.peek=1; r.phase="there"; bbSave(); bbRender(); });
     if($("bbHome")) $("bbHome").addEventListener("click",()=>{ if(!confirm(tr("Vill du avbryta och ta dig tillbaka dit du började?"))) return; bbGoBack(); });
@@ -7560,7 +7567,7 @@
     "Snart framme. Kliv av vid nästa hållplats.":"Almost there. Get off at the next stop.","Planerar om…":"Re-planning…","Det gick inte. Försök igen":"That didn't work. Try again","På väg tillbaka":"On the way back","Mål: okänt":"Destination: unknown","Till där du började":"To where you started",
     "Steg ":"Step "," av ":" of ","Gå":"Walk","Åk":"Ride","till målet":"to the destination","tillbaka dit du började":"back to where you started","till ":"to ","Gå ":"Walk ",
     "Följ linjen på kartan till frågetecknet. Där är målet.":"Follow the line on the map to the question mark. That's the destination.","Följ linjen på kartan. Appen går vidare av sig själv när du är framme.":"Follow the line on the map. The app moves on by itself when you get there.",
-    "Buss":"Bus","Spårvagn":"Tram","Tunnelbana":"Metro","Båt":"Boat","från ":"from ",", läge ":", stand "," mot ":" towards ","Avgår":"Departs","Kliv av":"Get off","om ":"in ","hållplats":"stop","hållplatser":"stops","Vi säger till":"We'll tell you",
+    "Buss":"Bus","Spårvagn":"Tram","Tunnelbana":"Metro","Båt":"Boat","från ":"from ",", läge ":", stand "," mot ":" towards ","Avgår":"Departs","Kliv av":"Get off","om ":"in ","hållplats":"stop","hållplatser":"stops","Vi säger till":"We'll tell you","hållplatsen efter ":"the stop after ","Visa hållplatsens namn (kan avslöja målet)":"Show the stop name (may give away the destination)",
     "Luta dig tillbaka. Appen säger till när det är dags att kliva av.":"Sit back. The app tells you when it's time to get off.","Missade du avgången?":"Missed the departure?","Jag är framme":"I'm there","Jag är tillbaka":"I'm back","Jag är vid hållplatsen":"I'm at the stop","Jag har klivit av":"I've got off",
     "Planera om härifrån":"Re-plan from here","Ledtrådar":"Clues","Ledtråd ":"Clue ","Tidigare ledtrådar":"Earlier clues","Ge mig nästa ledtråd nu":"Give me the next clue now","Avslöja målet":"Reveal the destination","Ta mig hem":"Take me home","Avsluta här":"End here",
     "Vill du se vart du är på väg? Då är överraskningen borta.":"Do you want to see where you're going? Then the surprise is gone.","Vill du avbryta och ta dig tillbaka dit du började?":"Do you want to stop and head back to where you started?",

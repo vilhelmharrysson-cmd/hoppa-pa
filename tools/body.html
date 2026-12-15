@@ -40,6 +40,7 @@
     </div>
   </section>
   <div class="hl-entry-wrap" id="hlEntryWrap" data-tab="home" hidden><span class="hl-cta" aria-hidden="true"><span class="hl-cta-t" data-tr>Spela ett spel!</span><svg class="hl-cta-arrow" viewBox="0 0 40 40"><path d="M3 6C17 3 30 9 31 21C31.5 27 30 31 28 35" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M22 30.5 28 36.5 33.5 30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><button type="button" class="hl-entry" id="hlEntry"><svg class="hl-art" viewBox="0 0 320 156" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><circle cx="290" cy="8" r="74" fill="#fff" fill-opacity=".08"/><circle cx="196" cy="150" r="46" fill="#fff" fill-opacity=".06"/><path d="M168 112H318" stroke="#fff" stroke-opacity=".45" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 9"/><g fill="#fff"><rect x="178" y="82" width="38" height="26" rx="6"/><rect x="274" y="82" width="38" height="26" rx="6"/><rect class="hl-slot" x="226" y="82" width="38" height="26" rx="6" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.6" stroke-dasharray="3 3"/><g class="hl-drop" style="transform-box:fill-box;transform-origin:center"><rect x="226" y="82" width="38" height="26" rx="6" fill="#ffd23f"/><rect x="232" y="89" width="18" height="3.5" rx="1.7" fill="#6b4fbb"/><rect x="232" y="96" width="26" height="3" rx="1.5" fill="#6b4fbb" fill-opacity=".45"/></g><rect x="184" y="89" width="18" height="3.5" rx="1.7" fill="#6b4fbb"/><rect x="184" y="96" width="26" height="3" rx="1.5" fill="#6b4fbb" fill-opacity=".35"/><rect x="280" y="89" width="18" height="3.5" rx="1.7" fill="#6b4fbb"/><rect x="280" y="96" width="26" height="3" rx="1.5" fill="#6b4fbb" fill-opacity=".35"/><circle cx="197" cy="120" r="3"/><circle cx="245" cy="120" r="3"/><circle cx="293" cy="120" r="3"/></g></svg><span class="hl-entry-t"><span class="hl-entry-k">Headlines</span><b data-tr>Hur väl känner du din stad?</b><small data-tr>Lägg historien i rätt ordning</small><span class="hl-entry-meta" id="hlEntryMeta" data-tr>Dagens tidslinje</span></span><span class="go-arrow" aria-hidden="true">›</span></button></div>
+  <div class="bb-entry-wrap" id="bbEntryWrap" data-tab="home" hidden><button type="button" class="bb-entry" id="bbEntry"><span class="bb-entry-t"><span class="bb-entry-k" id="bbEntryK" data-tr>Veckans blindbiljett</span><b id="bbEntryT" data-tr>Vart ska du? Ingen aning.</b><small id="bbEntryS" data-tr>Ett hemligt äventyr – steg för steg dit och tillbaka</small></span><span class="bb-entry-q" aria-hidden="true">?</span></button></div>
   <section class="sec sugg-sec" aria-labelledby="suggH" id="suggSec" data-tab="home" hidden>
     <div class="sec-head"><h2 id="suggH">Förslag just nu</h2><small class="sugg-wx" id="suggWx"></small></div>
     <div class="near-card"><div class="near-list" id="suggList"></div></div>
@@ -462,6 +463,24 @@
     <ol class="hl-line" id="hlLine"></ol>
   </div>
 </div>
+<div class="bb-view" id="bbView" hidden role="dialog" aria-modal="true" aria-labelledby="bbTitle">
+  <div class="bb-top">
+    <button type="button" class="hl-x" id="bbClose" aria-label="Stäng" data-tr-aria>✕</button>
+    <div class="bb-top-t"><b id="bbTitle" data-tr>Blindbiljett</b><small id="bbSub"></small></div>
+  </div>
+  <div class="bb-prog" id="bbProg" hidden></div>
+  <div class="bb-body" id="bbBody" aria-live="polite"></div>
+</div>
+<dialog class="bb-gift-dlg" id="bbGift" aria-labelledby="bbGiftH">
+  <form method="dialog" id="bbGiftForm">
+    <h2 id="bbGiftH" data-tr>Ge bort biljetten</h2>
+    <p class="muted" data-tr>Den du skickar till får veckans blindbiljett. Vägen räknas ut från där hen står, och målet förblir hemligt.</p>
+    <label><span data-tr>Från (frivilligt)</span><input type="text" id="bbGiftFrom" maxlength="40" autocomplete="given-name"></label>
+    <label><span data-tr>Hälsning (frivilligt)</span><textarea id="bbGiftMsg" maxlength="140" rows="3"></textarea></label>
+    <p class="muted small" data-tr>Hälsningen följer med i länken. Skriv inget du inte vill att andra ska kunna läsa.</p>
+    <div class="bb-row"><button type="button" class="btn" id="bbGiftCancel" data-tr>Avbryt</button><button type="submit" class="btn primary" id="bbGiftSend" data-tr>Skicka länken</button></div>
+  </form>
+</dialog>
 <div class="pl-view" id="plView" hidden role="dialog" aria-modal="true" aria-labelledby="plName">
   <header class="pl-top">
     <button class="iconbtn" type="button" id="plClose" aria-label="Tillbaka" data-tr-aria><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg></button>
@@ -1012,7 +1031,7 @@
     { const mn=$("metroNote"); if(mn){ mn.hidden=pick.city!=="Stockholm"; mn.textContent=tr("Tunnelbanan finns inte med, eftersom den mest går under jord där det inte finns något att titta på. Spårvagnar, lokalbanor, bussar och båtar finns med."); } }
     segButtons($("cityPick"),cities.map(c=>[c,LANG==="en"&&c==="Göteborg"?"Gothenburg":c]),pick.city,c=>{ pick.city=c; pick.mode=null; saveCity(c); buildTabs(); });
     const inCity=DATA.tours.filter(e=>e.city===pick.city || (e.cities||[]).includes(pick.city));
-    $("cityName").textContent=LANG==="en"&&pick.city==="Göteborg"?"Gothenburg":pick.city; buildSuggest(); buildFeatured(); buildWalks(); buildRounds(); buildStamps(); try{ hlEntryMeta(); }catch(e){}
+    $("cityName").textContent=LANG==="en"&&pick.city==="Göteborg"?"Gothenburg":pick.city; buildSuggest(); buildFeatured(); buildWalks(); buildRounds(); buildStamps(); try{ hlEntryMeta(); }catch(e){} try{ bbEntrySync(); }catch(e){}
     const modes=["tram","bus","boat","train","flyg"].filter(m=>inCity.some(e=>e.mode===m));
     if(!modes.includes(pick.mode)) pick.mode=modes[0];
     segButtons($("modePick"),modes.map(m=>[m,MODE_LABEL[m]+" ("+new Set(inCity.filter(e=>e.mode===m).map(e=>e.group)).size+")"]),pick.mode,m=>{ pick.mode=m; buildTabs(); });
@@ -7082,6 +7101,453 @@
   document.querySelectorAll("#hlView [data-tr], #hlEntryWrap [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
   document.querySelectorAll("#hlView [data-tr-aria]").forEach(e=>e.setAttribute("aria-label",tr(e.getAttribute("aria-label"))));
 
+  // ===== Blindbiljett: veckans hemliga mål. Vägen dit räknas ut från där du står (SL:s reseplanerare via /api/sl?op=trip),
+  // instruktionerna kommer ett steg i taget, ledtrådarna bygger spänning och målet avslöjas först när du är framme.
+  // Målen och ledtrådarna väljs för hand i tools/blind_build.py -> public/blind/<stad>.json. Bara Stockholm än så länge.
+  const BB={data:{}, prom:{}, len:"mid", plan:null, planning:0, run:null, watch:null, pos:null, map:null, audio:null, gift:null, tick:0};
+  const BB_CITY={"Stockholm":{slug:"stockholm",api:"/api/sl",lat:59.3293,lon:18.0686}};
+  const BB_LEN={short:{lo:40,hi:85,mid:65,label:"ca 1 h"},mid:{lo:90,hi:190,mid:150,label:"2–3 h"},long:{lo:180,hi:330,mid:240,label:"Halvdag"}};
+  const bbEsc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const bbLS=(k,v)=>{ try{ if(v===undefined){ const x=localStorage.getItem(k); return x?JSON.parse(x):null; } if(v===null) localStorage.removeItem(k); else localStorage.setItem(k,JSON.stringify(v)); }catch(e){ return null; } };
+  const bbD=(a,b)=>distM(a,b,a.lat);
+  const bbHM=t=>new Date(t).toLocaleTimeString(LANG==="en"?"en-GB":"sv-SE",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Stockholm"});
+  function bbDur(min){ min=Math.max(5,Math.round(min/5)*5); const h=Math.floor(min/60), m=min%60; return (h?h+" h"+(m?" ":""):"")+(m?m+" min":""); }
+  function bbKm(m){ return m<950 ? Math.round(m/50)*50+" m" : (Math.round(m/100)/10).toString().replace(".",LANG==="en"?".":",")+" km"; }
+  // ISO-vecka, t.ex. "2026-W51"
+  function bbWeekKey(d){ d=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())); const day=d.getUTCDay()||7; d.setUTCDate(d.getUTCDate()+4-day);
+    const y0=new Date(Date.UTC(d.getUTCFullYear(),0,1)); return d.getUTCFullYear()+"-W"+String(Math.ceil(((d-y0)/864e5+1)/7)).padStart(2,"0"); }
+  // solnedgång (NOAA:s förenklade formel), som tid i ms
+  function bbSunset(date,lat,lon){
+    const rad=Math.PI/180, d0=Date.UTC(date.getUTCFullYear(),date.getUTCMonth(),date.getUTCDate()), n=Math.round((d0-Date.UTC(2000,0,1,12))/864e5)+0.0008;
+    const J=n-lon/360, M=(357.5291+0.98560028*J)%360, C=1.9148*Math.sin(M*rad)+0.02*Math.sin(2*M*rad)+0.0003*Math.sin(3*M*rad);
+    const L=(M+C+180+102.9372)%360, Jt=2451545+J+0.0053*Math.sin(M*rad)-0.0069*Math.sin(2*L*rad);
+    const dec=Math.asin(Math.sin(L*rad)*Math.sin(23.44*rad)), cw=(Math.sin(-0.833*rad)-Math.sin(lat*rad)*Math.sin(dec))/(Math.cos(lat*rad)*Math.cos(dec));
+    if(cw<-1||cw>1) return null; const w=Math.acos(cw)/rad; return (Jt+w/360-2440587.5)*864e5;
+  }
+  const BB_IC={
+    bus:'<path d="M6 4h12a2 2 0 0 1 2 2v10H4V6a2 2 0 0 1 2-2z"/><path d="M4 11h16M7 20v-4M17 20v-4"/><circle cx="8" cy="14" r=".6"/><circle cx="16" cy="14" r=".6"/>',
+    tram:'<rect x="6" y="5" width="12" height="12" rx="2"/><path d="M6 11h12M9 21l1.5-4M15 21l-1.5-4M10 2h4M12 2v3"/>',
+    metro:'<rect x="5" y="3" width="14" height="14" rx="4"/><path d="M5 10h14M8 21l2-4M16 21l-2-4"/>',
+    train:'<rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 10h14M9 21l1.5-4M15 21l-1.5-4"/><circle cx="9" cy="13.5" r=".6"/><circle cx="15" cy="13.5" r=".6"/>',
+    boat:'<path d="M3 17c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0"/><path d="M5 14l1-5h12l1 5"/><path d="M12 9V4"/>',
+    walk:'<circle cx="13" cy="4" r="1.6"/><path d="M10 21l2-6-2-3 1-5 3 3 3 1M8 12l2-5M14 15l2 6"/>'};
+  const bbIc=(m,cls)=>'<svg class="'+(cls||"bb-ic")+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(BB_IC[m]||BB_IC.bus)+'</svg>';
+  const BB_MODE={bus:"Buss",tram:"Spårvagn",metro:"Tunnelbana",train:"Tåg",boat:"Båt",walk:"Promenad"};
+  const bbTx=(t,k)=>LANG==="en" && t[k+"_en"] ? t[k+"_en"] : t[k];
+
+  function bbLoad(city){
+    const c=BB_CITY[city]; if(!c) return Promise.resolve(null);
+    if(BB.prom[city]) return BB.prom[city];
+    return BB.prom[city]=fetch("/blind/"+c.slug+".json").then(r=>r.ok?r.json():null).then(j=>{ BB.data[city]=j; return j; }).catch(()=>{ BB.prom[city]=null; return null; });
+  }
+  // veckans pott: den här veckan, annars den senaste som finns (så att biljetten aldrig försvinner)
+  function bbWeek(d){ if(!d||!d.weeks||!d.weeks.length) return null; const k=bbWeekKey(new Date());
+    return d.weeks.find(w=>w.week===k) || d.weeks.filter(w=>w.week<=k).sort((a,b)=>a.week<b.week?1:-1)[0] || d.weeks[0]; }
+  async function bbEntrySync(){
+    const w=$("bbEntryWrap"); if(!w) return; const city=pick.city;
+    if(!BB_CITY[city]){ w.hidden=true; return; }
+    const d=await bbLoad(city); if(pick.city!==city) return;
+    const wk=bbWeek(d); w.hidden=!wk; if(!wk) return;
+    const run=bbLS("hp_bb_run"), done=(bbLS("hp_bb_done")||{})[wk.week];
+    $("bbEntryK").textContent=tr("Veckans blindbiljett")+" · "+tr("v. ")+(+wk.week.split("W")[1]);
+    if(run && run.phase!=="done" && run.city===city){ $("bbEntryT").textContent=tr("Ditt äventyr pågår"); $("bbEntryS").textContent=tr("Fortsätt där du slutade"); }
+    else if(done){ $("bbEntryT").textContent=tr("Du hittade till ")+done.name; $("bbEntryS").textContent=tr("Ge bort biljetten, eller vänta på nästa – den släpps på måndag"); }
+    else { $("bbEntryT").textContent=tr("Vart ska du? Ingen aning."); $("bbEntryS").textContent=tr("Ett hemligt äventyr – steg för steg dit och tillbaka"); }
+  }
+
+  // ---- vyn ----
+  function bbOpen(){
+    const v=$("bbView");
+    if(v.hidden){ v.hidden=false; document.documentElement.classList.add("pl-open"); try{ history.pushState({bb:1},""); }catch(e){} }
+    try{ hit("blind",""); }catch(e){}
+    BB.run=bbLS("hp_bb_run");
+    if(BB.run && BB.run.phase!=="done" && BB_CITY[BB.run.city]) return bbLoad(BB.run.city).then(()=>{ bbGpsOn(); bbRender(); });
+    if(BB.run && BB.run.phase==="done") return bbRender();
+    BB.run=null; bbLoad(pick.city).then(()=>bbRender());
+  }
+  function bbHide(){ $("bbView").hidden=true; bbGpsOff(); bbMapOff(); bbAudioStop(); clearInterval(BB.tick); BB.tick=0;
+    if($("plView").hidden && $("hlView").hidden) document.documentElement.classList.remove("pl-open");
+    if(BB.run && BB.run.phase==="done"){ bbLS("hp_bb_run",null); BB.run=null; } BB.gift=null; bbEntrySync(); }
+  function bbBack(){ if(history.state && history.state.bb) history.back(); else bbHide(); }
+  window.addEventListener("popstate",()=>{ if(!$("bbView").hidden && $("plView").hidden && !document.querySelector("dialog[open]") && !(history.state && history.state.bb)) bbHide(); });
+  document.addEventListener("keydown",e=>{ if(!$("bbView").hidden && $("plView").hidden && !document.querySelector("dialog[open]") && e.key==="Escape"){ e.preventDefault(); bbBack(); } });
+  $("bbClose").addEventListener("click",bbBack);
+  $("bbEntry").addEventListener("click",bbOpen);
+
+  function bbSave(){ if(BB.run) bbLS("hp_bb_run",BB.run); }
+  function bbHead(title,sub,prog){
+    $("bbTitle").textContent=title; $("bbSub").textContent=sub||"";
+    const p=$("bbProg"); p.hidden=!prog; if(prog){ p.innerHTML=""; p.setAttribute("aria-label",tr("Steg ")+prog[0]+tr(" av ")+prog[1]);
+      for(let i=1;i<=prog[1];i++){ const s=document.createElement("i"); if(i<=prog[0]) s.className="on"; p.appendChild(s); } }
+  }
+  function bbRender(){
+    bbMapOff(); clearInterval(BB.tick); BB.tick=0;
+    const r=BB.run;
+    if(BB.gift && !r) return bbRenderGift();
+    if(!r) return bbRenderPick();
+    if(r.phase==="out" || r.phase==="back") return bbRenderStep();
+    if(r.phase==="there") return bbRenderThere();
+    return bbRenderDone();
+  }
+  function bbTarget(r){ const d=BB.data[r.city]; const all=(d && d.weeks||[]).flatMap(w=>w.targets); return all.find(t=>t.id===r.tid) || r.t; }
+
+  // ---- 1. Välj längd och riv biljetten ----
+  function bbRenderPick(){
+    const city=BB_CITY[pick.city] ? pick.city : "Stockholm", d=BB.data[city], wk=bbWeek(d);
+    bbHead(tr("Veckans blindbiljett"), city+(wk?" · "+tr("v. ")+(+wk.week.split("W")[1]):""));
+    const b=$("bbBody");
+    b.innerHTML='<p class="bb-lead">'+bbEsc(tr("Du vet inte vart du ska. Följ instruktionerna ett steg i taget – till fots, med buss, spårvagn eller båt – och kom tillbaka dit du började. En ny biljett varje måndag."))+'</p>'
+      +'<div class="seg bb-len" role="group" aria-label="'+bbEsc(tr("Hur lång tid har du?"))+'">'+Object.entries(BB_LEN).map(([k,v])=>'<button type="button" data-len="'+k+'" aria-pressed="'+(BB.len===k)+'">'+bbEsc(tr(v.label))+'</button>').join("")+'</div>'
+      +'<article class="bb-ticket" id="bbTicket"><div class="bb-t-top"><span class="bb-t-k">'+bbEsc(tr("Start: där du står"))+'</span><b class="bb-t-h">'+bbEsc(tr("Okänt mål"))+'</b><span class="bb-t-s" id="bbTotS">'+bbEsc(tr("Räknar ut din resa…"))+'</span><b class="bb-t-big" id="bbTot"></b></div>'
+      +'<div class="bb-t-perf" aria-hidden="true"></div><dl class="bb-t-dl" id="bbDl"></dl></article>'
+      +'<p class="bb-note" id="bbNote" hidden></p>'
+      +'<div class="bb-acts"><button type="button" class="btn primary bb-go" id="bbStart" disabled>'+bbEsc(tr("Riv biljetten och börja"))+'</button>'
+      +'<button type="button" class="btn bb-link" id="bbGiveBtn">'+bbEsc(tr("Ge bort biljetten"))+'</button></div>';
+    b.querySelectorAll("[data-len]").forEach(x=>x.addEventListener("click",()=>{ BB.len=x.dataset.len; b.querySelectorAll("[data-len]").forEach(y=>y.setAttribute("aria-pressed",y===x)); BB.plan=null; bbPlan(city); }));
+    $("bbStart").addEventListener("click",()=>bbStart(city));
+    $("bbGiveBtn").addEventListener("click",bbGiftOpen);
+    if(!wk){ $("bbTotS").textContent=tr("Det finns ingen blindbiljett här än."); return; }
+    bbPlan(city);
+  }
+  function bbHere(){
+    return new Promise((res,rej)=>{
+      const dbg=/[?&]debug/.test(location.search) && (location.search.match(/[?&]bbfrom=([\d.]+),([\d.]+)/)||null);
+      if(dbg) return res({lat:+dbg[1],lon:+dbg[2],acc:5});
+      if(BB.pos && Date.now()-BB.pos.t<60000) return res(BB.pos);
+      if(!navigator.geolocation) return rej(new Error("nogeo"));
+      navigator.geolocation.getCurrentPosition(p=>{ BB.pos={lat:p.coords.latitude,lon:p.coords.longitude,acc:p.coords.accuracy,t:Date.now()}; res(BB.pos); },
+        e=>rej(e),{enableHighAccuracy:true,timeout:15000,maximumAge:30000});
+    });
+  }
+  async function bbTrip(city,from,to,at){
+    const q="op=trip&fromLat="+from.lat.toFixed(5)+"&fromLon="+from.lon.toFixed(5)+"&toLat="+to.lat.toFixed(5)+"&toLon="+to.lon.toFixed(5)+(at?"&at="+encodeURIComponent(new Date(at).toISOString()):"");
+    const r=await fetch(BB_CITY[city].api+"?"+q); if(!r.ok) throw new Error("trip "+r.status);
+    const j=await r.json(), now=Date.now()-60000;
+    const js=(j.journeys||[]).filter(x=>Date.parse(x.departs)>=now-120000);
+    if(!js.length) throw new Error("nojourney");
+    // tidigast framme, men en lång promenad räknas som lite längre tid
+    const score=x=>Date.parse(x.arrives)+x.legs.filter(l=>l.type==="walk").reduce((s,l)=>s+(l.meters||0),0)*0.3*1000/60;
+    return js.sort((a,b)=>score(a)-score(b))[0];
+  }
+  const bbTripMin=j=>(Date.parse(j.arrives)-Math.min(Date.now(),Date.parse(j.departs)))/60000;
+  const bbWalkM=j=>j.legs.filter(l=>l.type==="walk").reduce((s,l)=>s+(l.meters||0),0);
+  async function bbPlan(city){
+    const my=++BB.planning, d=BB.data[city], wk=bbWeek(d), L=BB_LEN[BB.len];
+    const set=(s,big)=>{ if(my!==BB.planning || !$("bbTotS")) return; $("bbTotS").textContent=s; $("bbTot").textContent=big||""; };
+    $("bbStart").disabled=true; $("bbDl").innerHTML=""; $("bbNote").hidden=true; set(tr("Räknar ut din resa…"));
+    let me; try{ me=await bbHere(); }catch(e){ set(tr("Blindbiljetten behöver veta var du står för att kunna räkna ut vägen dit och tillbaka. Slå på platstjänster och försök igen.")); return; }
+    if(my!==BB.planning) return;
+    const c=BB_CITY[city];
+    if(bbD(me,c)>45000){ set(tr("Blindbiljetten utgår från där du står, och du verkar inte vara i ")+city+tr(" just nu.")); return; }
+    const done=Object.values(bbLS("hp_bb_done")||{}).map(x=>x.id);
+    const stay=t=>BB.len==="long" ? (t.stay||30)+45 : BB.len==="short" ? Math.min(20,t.stay||30) : (t.stay||30);
+    const est=t=>{ const km=bbD(me,t)/1000; return 2*(km*7+12)+stay(t); };
+    let cands=wk.targets.filter(t=>bbD(me,t)>400);
+    if(cands.some(t=>!done.includes(t.id))) cands=cands.filter(t=>!done.includes(t.id));
+    if(!cands.length){ set(tr("Du står nästan vid veckans mål redan! Gå en bit bort och försök igen.")); return; }
+    cands.sort((a,b)=>Math.abs(est(a)-L.mid)-Math.abs(est(b)-L.mid));
+    let best=null;
+    for(const t of cands.slice(0,3)){
+      try{ const j=await bbTrip(city,me,t); if(my!==BB.planning) return; const tot=2*bbTripMin(j)+stay(t);
+        const sc=tot<L.lo ? L.lo-tot : tot>L.hi ? tot-L.hi : Math.abs(tot-L.mid)/10;
+        if(!best || sc<best.sc) best={t,j,tot,sc}; }catch(e){}
+    }
+    if(my!==BB.planning) return;
+    if(!best){ set(tr("Reseplaneraren svarar inte just nu. Försök igen om en stund.")); return; }
+    BB.plan={city,week:wk.week,t:best.t,j:best.j,tot:best.tot,me,at:Date.now(),len:BB.len,stay:stay(best.t)};
+    const back=Date.now()+best.tot*60000, rides=best.j.legs.filter(l=>l.type==="ride"), modes=[...new Set(rides.map(l=>l.mode))];
+    set(tr("Tillbaka hos dig efter"),tr("ca ")+bbDur(best.tot));
+    const ticket=!rides.length ? tr("Ingen biljett behövs") : best.tot-2*((best.j.legs[0].type==="walk"?best.j.legs[0].seconds:0)/60)<=72 ? tr("En SL-biljett räcker") : tr("Två enkelbiljetter eller ett periodkort");
+    $("bbDl").innerHTML='<div><dt>'+bbEsc(tr("Du går"))+'</dt><dd>'+bbEsc(tr("ca ")+bbKm(2*bbWalkM(best.j)))+'</dd></div>'
+      +'<div><dt>'+bbEsc(tr("Resor"))+'</dt><dd class="bb-modes">'+(modes.length?modes.map(m=>'<span role="img" aria-label="'+bbEsc(tr(BB_MODE[m]))+'">'+bbIc(m)+'</span>').join(""):bbEsc(tr("Bara promenad")))+'</dd></div>'
+      +'<div><dt>'+bbEsc(tr("Biljett"))+'</dt><dd>'+bbEsc(ticket)+'</dd></div>'
+      +'<div><dt>'+bbEsc(tr("Tillbaka"))+'</dt><dd>'+bbEsc(tr("ca ")+bbHM(back))+'</dd></div>'
+      +(best.t.terrain?'<div><dt>'+bbEsc(tr("Terräng"))+'</dt><dd>'+bbEsc(bbTx(best.t,"terrain"))+'</dd></div>':"");
+    const notes=[]; const ss=bbSunset(new Date(),best.t.lat,best.t.lon);
+    if(best.tot<L.lo-10 || best.tot>L.hi+20) notes.push(tr("Det här är veckans mål som passar bäst härifrån."));
+    notes.push(tr("Räknat med ca ")+stay(best.t)+tr(" min på plats")+(BB.len==="long"?tr(" – tid för fika eller lunch."):"."));
+    if(ss && best.t.park){ if(Date.now()+bbTripMin(best.j)*60000>ss) notes.push(tr("Det är mörkt när du är framme, och vägen dit går genom en park. Ta gärna med en ficklampa – eller vänta till i morgon."));
+      else if(back>ss) notes.push(tr("Det blir mörkt ca ")+bbHM(ss)+tr(". Börja senast ")+bbHM(ss-best.tot*60000)+tr(" om du vill vara ute medan det är ljust.")); }
+    if(best.t.tested) notes.push(tr("Provgången av Hoppa på ")+best.t.tested+".");
+    if(notes.length){ $("bbNote").hidden=false; $("bbNote").textContent=notes.join(" "); }
+    $("bbStart").disabled=false;
+  }
+  async function bbStart(city){
+    let p=BB.plan; if(!p) return;
+    $("bbStart").disabled=true;
+    if(Date.now()-p.at>4*60000){ try{ const me=await bbHere(); p.j=await bbTrip(city,me,p.t); p.me=me; }catch(e){} }
+    try{ enableCompass(); }catch(e){}
+    BB.run={v:1,city,week:p.week,tid:p.t.id,t:p.t,len:p.len,origin:p.me,started:Date.now(),phase:"out",legs:p.j.legs,i:0,clues:1,early:0,walked:0,modes:[],warn:{}};
+    bbSave(); hit("blind_start",p.t.id); bbGpsOn(); bbRender(); bbEntrySync();
+  }
+
+  // ---- 2–3. Ett steg i taget ----
+  function bbGpsOn(){
+    if(BB.watch!=null || !navigator.geolocation) return;
+    const dbg=/[?&]debug/.test(location.search);
+    BB.watch=navigator.geolocation.watchPosition(p=>bbFix({lat:p.coords.latitude,lon:p.coords.longitude,acc:p.coords.accuracy,t:Date.now()}),()=>{},{enableHighAccuracy:true,maximumAge:3000,timeout:30000});
+    if(dbg) window.__bb={fix:bbFix,BB};
+  }
+  function bbGpsOff(){ if(BB.watch!=null){ try{ navigator.geolocation.clearWatch(BB.watch); }catch(e){} BB.watch=null; } }
+  function bbLeg(){ const r=BB.run; return r && r.legs[r.i]; }
+  function bbFix(p){
+    const r=BB.run, prev=BB.pos; BB.pos=p; if(!r || (r.phase!=="out" && r.phase!=="back")) return;
+    const leg=bbLeg(); if(!leg) return;
+    if(leg.type==="walk" && prev && p.acc<35){ const d=bbD(prev,p); if(d>6 && d<120) r.legW=(r.legW||0)+d; }
+    if(leg.type==="walk"){
+      const final=r.i===r.legs.length-1, dEnd=bbD(p,leg.to);
+      if(dEnd<(final?45:30)+Math.min(30,p.acc/2)) return bbNext();
+    } else {
+      const dEnd=bbD(p,leg.to);
+      if(dEnd<450 && !r.warn[r.i]){ r.warn[r.i]=1; bbSave(); try{ navigator.vibrate && navigator.vibrate([200,120,200]); }catch(e){} bbSay(tr("Snart framme. Kliv av vid nästa hållplats.")); }
+      if(dEnd<70) return bbNext();
+    }
+    if(r.phase==="out" && r.clues<3 && bbD(p,bbTarget(r))<900){ r.clues=3; bbSave(); }
+    bbLive();
+  }
+  function bbSay(msg){ if(S.voice==="off" || !("speechSynthesis" in window)) return; try{ const u=new SpeechSynthesisUtterance(msg); u.lang=LANG==="en"?"en-GB":"sv-SE"; speechSynthesis.speak(u); }catch(e){} }
+  function bbNext(){
+    const r=BB.run; if(!r) return;
+    const leg=bbLeg(); if(leg && leg.type==="ride") r.modes.push(leg.mode);
+    // promenaden: det GPS:en mätt under steget, men minst den planerade sträckan (GPS:en hoppar och tappar bitar)
+    if(leg && leg.type==="walk") r.walked+=Math.max(r.legW||0,leg.meters||0);
+    r.legW=0;
+    r.i++;
+    if(r.phase==="out"){ const n=r.legs.length, want=1+Math.floor(r.i*3/Math.max(1,n)); if(want>r.clues) r.clues=Math.min(3,want); }
+    if(r.i>=r.legs.length){
+      if(r.phase==="out"){ r.phase="there"; r.arrived=Date.now(); hit("blind_there",r.tid); try{ navigator.vibrate && navigator.vibrate([100,80,100,80,300]); }catch(e){} }
+      else { r.phase="done"; r.ended=Date.now(); bbFinish(); }
+    }
+    bbSave(); bbRender();
+  }
+  function bbFinish(){ const r=BB.run, t=bbTarget(r); const all=bbLS("hp_bb_done")||{}; all[r.week]={id:r.tid,name:t.name,at:Date.now()}; bbLS("hp_bb_done",all); hit("blind_done",r.tid); }
+  async function bbReplan(){
+    const r=BB.run; if(!r) return; const btn=$("bbReplan"); if(btn){ btn.disabled=true; btn.textContent=tr("Planerar om…"); }
+    try{ const me=await bbHere(); const to=r.phase==="out"?bbTarget(r):r.origin; const j=await bbTrip(r.city,me,to);
+      r.legs=r.legs.slice(0,r.i).concat(j.legs); bbSave(); bbRender(); }
+    catch(e){ if(btn){ btn.disabled=false; btn.textContent=tr("Det gick inte. Försök igen"); } }
+  }
+  function bbSteps(r){ return r.phase==="out" ? [r.i+1,r.legs.length+2] : null; }
+  function bbRenderStep(){
+    const r=BB.run, leg=bbLeg(), t=bbTarget(r), out=r.phase==="out", final=r.i===r.legs.length-1;
+    bbHead(out?tr("Veckans blindbiljett"):tr("På väg tillbaka"), out?tr("Mål: okänt"):tr("Till där du började"), out?bbSteps(r):null);
+    const b=$("bbBody"); if(!leg) return bbNext();
+    let h='<article class="bb-step">';
+    const kick=(out?tr("Steg ")+(r.i+1)+tr(" av ")+(r.legs.length+2)+" · ":"")+(leg.type==="walk"?tr("Gå"):tr("Åk"));
+    if(leg.type==="walk"){
+      const to=final ? (out?tr("till målet"):tr("tillbaka dit du började")) : tr("till ")+leg.to.name;
+      h+='<span class="bb-step-k walk">'+bbEsc(kick)+'</span>'
+        +'<div class="bb-step-row"><span class="bb-arrow" id="bbArrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M6 11l6-6 6 6"/></svg></span>'
+        +'<div><b class="bb-big" id="bbDist">'+bbEsc(bbKm(leg.meters||0))+'</b><h2 class="bb-step-h">'+bbEsc(tr("Gå ")+to)+'</h2></div></div>'
+        +'<div class="bb-map" id="bbMap"></div>'
+        +'<p class="bb-step-x">'+bbEsc(final&&out?tr("Följ linjen på kartan till frågetecknet. Där är målet."):tr("Följ linjen på kartan. Appen går vidare av sig själv när du är framme."))+'</p>';
+    } else {
+      const hide=out && bbHides(leg.to.name,t.name);
+      h+='<span class="bb-step-k ride">'+bbEsc(kick)+'</span>'
+        +'<div class="bb-step-row"><span class="bb-mode bb-m-'+leg.mode+'">'+bbIc(leg.mode)+'</span><div><h2 class="bb-step-h">'+bbEsc(tr(BB_MODE[leg.mode])+" "+leg.line)+'</h2><p class="bb-step-s">'+bbEsc(tr("från ")+leg.from.name+(leg.from.platform?tr(", läge ")+leg.from.platform:"")+tr(" mot ")+leg.direction)+'</p></div></div>'
+        +'<div class="bb-boxes"><div class="bb-box ok"><small>'+bbEsc(tr("Avgår"))+'</small><b id="bbDep"></b><small id="bbDepT"></small></div>'
+        +'<div class="bb-box"><small>'+bbEsc(tr("Kliv av"))+'</small><b>'+bbEsc(hide?tr("om ")+leg.stops+" "+(leg.stops===1?tr("hållplats"):tr("hållplatser")):leg.to.name)+'</b><small id="bbLeft">'+bbEsc(hide?tr("Vi säger till"):leg.stops+" "+(leg.stops===1?tr("hållplats"):tr("hållplatser")))+'</small></div></div>'
+        +'<p class="bb-step-x">'+bbEsc(tr("Luta dig tillbaka. Appen säger till när det är dags att kliva av."))+'</p>'
+        +'<p class="bb-missed" id="bbMissed" hidden>'+bbEsc(tr("Missade du avgången?"))+'</p>';
+    }
+    h+='<div class="bb-row"><button type="button" class="btn" id="bbManual">'+bbEsc(leg.type==="walk"?(final?(out?tr("Jag är framme"):tr("Jag är tillbaka")):tr("Jag är vid hållplatsen")):tr("Jag har klivit av"))+'</button>'
+      +'<button type="button" class="btn" id="bbReplan">'+bbEsc(tr("Planera om härifrån"))+'</button></div></article>';
+    if(out){
+      const cl=bbTx(t,"clues")||[];
+      h+='<section class="bb-clue" aria-label="'+bbEsc(tr("Ledtrådar"))+'"><span class="bb-clue-k">'+bbEsc(tr("Ledtråd ")+r.clues+tr(" av ")+cl.length)+'</span><p>'+bbEsc(cl[r.clues-1]||"")+'</p>'
+        +(r.clues>1?'<details><summary>'+bbEsc(tr("Tidigare ledtrådar"))+'</summary><ol>'+cl.slice(0,r.clues-1).map(x=>'<li>'+bbEsc(x)+'</li>').join("")+'</ol></details>':"")
+        +(r.clues<cl.length?'<button type="button" class="bb-more" id="bbMoreClue">'+bbEsc(tr("Ge mig nästa ledtråd nu"))+'</button>':"")+'</section>';
+      h+='<div class="bb-escape"><button type="button" class="btn" id="bbReveal">'+bbEsc(tr("Avslöja målet"))+'</button><button type="button" class="btn" id="bbHome">'+bbEsc(tr("Ta mig hem"))+'</button></div>';
+    } else h+='<div class="bb-escape"><button type="button" class="btn" id="bbEnd">'+bbEsc(tr("Avsluta här"))+'</button></div>';
+    b.innerHTML=h; b.scrollTop=0;
+    $("bbManual").addEventListener("click",bbNext);
+    $("bbReplan").addEventListener("click",bbReplan);
+    if($("bbMissed")) $("bbMissed").addEventListener("click",bbReplan);
+    if($("bbMoreClue")) $("bbMoreClue").addEventListener("click",()=>{ r.clues++; r.early++; bbSave(); bbRender(); });
+    if($("bbReveal")) $("bbReveal").addEventListener("click",()=>{ if(!confirm(tr("Vill du se vart du är på väg? Då är överraskningen borta."))) return; r.peek=1; r.phase="there"; bbSave(); bbRender(); });
+    if($("bbHome")) $("bbHome").addEventListener("click",()=>{ if(!confirm(tr("Vill du avbryta och ta dig tillbaka dit du började?"))) return; bbGoBack(); });
+    if($("bbEnd")) $("bbEnd").addEventListener("click",()=>{ r.phase="done"; r.ended=Date.now(); bbFinish(); bbSave(); bbRender(); });
+    if(leg.type==="walk") bbMapOn(leg, final&&out);
+    bbLive(); BB.tick=setInterval(bbLive,5000);
+  }
+  // visa inte avstigningens namn om det avslöjar målet (t.ex. "Rosendals trädgård" på väg till Rosendals slott)
+  function bbHides(stop,target){ const w=s=>bbNorm(s).split(/\s+/).filter(x=>x.length>=4).map(x=>x.slice(0,6)); const a=w(target); return w(stop).some(x=>a.includes(x)); }
+  function bbNorm(s){ return (s||"").toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9 ]/g," "); }
+  function bbLive(){
+    const r=BB.run, leg=bbLeg(); if(!leg || $("bbView").hidden) return; const p=BB.pos;
+    if(leg.type==="walk"){
+      if(p && $("bbDist")){
+        // återstående väg längs linjen: från närmaste punkt på linjen till slutet
+        const path=(leg.path||[]).map(c=>({lat:c[0],lon:c[1]})); let rest=bbD(p,leg.to);
+        if(path.length>1){ let bi=0,bd=1e9; path.forEach((q,k)=>{ const d=bbD(p,q); if(d<bd){bd=d;bi=k;} }); rest=bd; for(let k=bi;k<path.length-1;k++) rest+=bbD(path[k],path[k+1]); rest+=bbD(path[path.length-1],leg.to); }
+        $("bbDist").textContent=bbKm(rest);
+        const ahead=path.find(q=>bbD(p,q)>35 && bbD(q,leg.to)<bbD(p,leg.to)) || leg.to;
+        const br=bearing(p,ahead), hd=HEAD.deg!=null && Date.now()-HEAD.at<5000 ? HEAD.deg : null;
+        const a=$("bbArrow"); if(a){ a.style.transform="rotate("+((hd==null?br:br-hd)+360)%360+"deg)"; a.classList.toggle("abs",hd==null); }
+        if(BB.me) BB.me.setLngLat([p.lon,p.lat]);
+      }
+    } else {
+      const dep=Date.parse(leg.departs), m=Math.round((dep-Date.now())/60000);
+      if($("bbDep")){ $("bbDep").textContent=m>0?tr("om ")+m+" min":m===0?tr("nu"):tr("gick ")+bbHM(dep); $("bbDepT").textContent=bbHM(dep)+(leg.plannedDeparts && Math.abs(Date.parse(leg.plannedDeparts)-dep)>=60000?" · "+tr("ändrad tid"):""); }
+      if($("bbMissed")) $("bbMissed").hidden=!(Date.now()>dep+90000 && p && bbD(p,leg.from)<250);
+      if(p && $("bbLeft") && leg.seq && leg.seq.length>1){
+        let bi=-1,bd=1e9; leg.seq.forEach((s,k)=>{ if(s.lat==null) return; const d=bbD(p,s); if(d<bd){bd=d;bi=k;} });
+        if(bi>0 && bd<400){ const left=leg.seq.length-1-bi; $("bbLeft").textContent=left<=0?tr("Kliv av nu"):left===1?tr("Kliv av vid nästa"):left+" "+tr("hållplatser kvar"); }
+      }
+    }
+  }
+  function bbMapOff(){ if(BB.map){ try{ BB.map.remove(); }catch(e){} BB.map=null; BB.me=null; } }
+  function bbMapOn(leg,secret){
+    const box=$("bbMap"); if(!box) return;
+    loadGL().then(()=>{
+      if(!$("bbMap") || bbLeg()!==leg) return;
+      const path=(leg.path||[]).map(c=>[c[1],c[0]]); if(!path.length) path.push([leg.to.lon,leg.to.lat]);
+      let M; try{ M=new maplibregl.Map({container:box,style:"https://tiles.openfreemap.org/styles/"+(isDark()?"dark":"positron"),center:path[0],zoom:15,attributionControl:{compact:true}}); }catch(e){ box.hidden=true; return; }
+      BB.map=M;
+      M.on("load",()=>{
+        M.addSource("bbp",{type:"geojson",data:{type:"Feature",geometry:{type:"LineString",coordinates:path}}});
+        M.addLayer({id:"bbp",type:"line",source:"bbp",paint:{"line-color":"#d6336c","line-width":6,"line-opacity":.9},layout:{"line-cap":"round","line-join":"round"}});
+        const end=document.createElement("div"); end.className="bb-end"+(secret?" q":""); end.textContent=secret?"?":"";
+        new maplibregl.Marker({element:end}).setLngLat([leg.to.lon,leg.to.lat]).addTo(M);
+        const me=document.createElement("div"); me.className="exp-me"; BB.me=new maplibregl.Marker({element:me}).setLngLat(BB.pos?[BB.pos.lon,BB.pos.lat]:path[0]).addTo(M);
+        const bb=new maplibregl.LngLatBounds(path[0],path[0]); path.forEach(c=>bb.extend(c)); if(BB.pos) bb.extend([BB.pos.lon,BB.pos.lat]);
+        M.fitBounds(bb,{padding:36,maxZoom:17,duration:0});
+      });
+    }).catch(()=>{ box.hidden=true; });
+  }
+  async function bbGoBack(){
+    const r=BB.run; $("bbBody").innerHTML='<p class="bb-lead">'+bbEsc(tr("Räknar ut vägen tillbaka…"))+'</p>';
+    try{ const me=await bbHere(); const j=await bbTrip(r.city,me,r.origin); r.legs=j.legs; r.i=0; r.phase="back"; r.backAt=Date.now(); bbSave(); bbGpsOn(); bbRender(); }
+    catch(e){ $("bbBody").innerHTML='<p class="bb-lead">'+bbEsc(tr("Det gick inte att räkna ut vägen tillbaka just nu."))+'</p><div class="bb-acts"><button type="button" class="btn primary" id="bbRetry">'+bbEsc(tr("Försök igen"))+'</button></div>'; $("bbRetry").addEventListener("click",bbGoBack); }
+  }
+
+  // ---- 4. Avslöjandet ----
+  function bbAudioStop(){ if(BB.audio){ try{ BB.audio.pause(); }catch(e){} BB.audio=null; } try{ window.speechSynthesis && speechSynthesis.cancel(); }catch(e){} }
+  function bbRenderThere(){
+    const r=BB.run, t=bbTarget(r), early=r.peek && r.i<r.legs.length;
+    bbHead(tr("Veckans blindbiljett"),early?tr("Målet avslöjat"):tr("Framme!"),early?null:[r.legs.length+1,r.legs.length+2]);
+    const b=$("bbBody");
+    b.innerHTML=(t.image?'<figure class="bb-hero"><img alt="" src="'+bbEsc(t.image)+'" onerror="this.parentNode.hidden=true"><figcaption>'+bbEsc(tr("Foto: ")+(t.credit||""))+'</figcaption></figure>':"")
+      +'<div class="bb-reveal"><span class="bb-rev-k">'+bbEsc(early?tr("Du är på väg till"):tr("Du har kommit fram till"))+'</span><h2>'+bbEsc(t.name)+'</h2>'
+      +'<p>'+bbEsc(bbTx(t,"story"))+'</p>'
+      +'<div class="bb-row"><button type="button" class="btn primary" id="bbListen"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>'+bbEsc(tr("Lyssna"))+'</button><button type="button" class="btn" id="bbMorePl">'+bbEsc(tr("Mer om platsen"))+'</button></div></div>'
+      +'<p class="bb-note" id="bbBackNote">'+bbEsc(early?"":tr("Stanna så länge du vill."))+'</p>'
+      +'<div class="bb-acts">'+(early?'<button type="button" class="btn primary bb-go" id="bbCont">'+bbEsc(tr("Fortsätt dit"))+'</button>':"")
+      +'<button type="button" class="btn '+(early?"":"primary ")+'bb-go" id="bbBackBtn">'+bbEsc(tr("Ta mig tillbaka"))+'</button>'
+      +'<button type="button" class="btn bb-link" id="bbStay">'+bbEsc(tr("Avsluta här – jag tar mig hem själv"))+'</button></div>';
+    $("bbListen").addEventListener("click",()=>{
+      const btn=$("bbListen");
+      if(BB.audio || (window.speechSynthesis && speechSynthesis.speaking)){ bbAudioStop(); btn.lastChild.textContent=tr("Lyssna"); return; }
+      const src=LANG==="en"?t.audio_en:t.audio; btn.lastChild.textContent=tr("Pausa");
+      if(src && S.voice!=="off"){ BB.audio=new Audio(src); BB.audio.onended=()=>{ BB.audio=null; if($("bbListen")) $("bbListen").lastChild.textContent=tr("Lyssna"); }; BB.audio.play().catch(()=>{ BB.audio=null; }); }
+      else bbSay(bbTx(t,"story"));
+    });
+    $("bbMorePl").addEventListener("click",()=>{ bbAudioStop(); openPlace({name:t.name,lat:t.lat,lon:t.lon,st:{name:t.name,story:t.story,story_en:t.story_en,audio:t.audio,audio_en:t.audio_en},explore:true,tour:"blind"}); });
+    if($("bbCont")) $("bbCont").addEventListener("click",()=>{ r.phase="out"; r.peek=1; bbSave(); bbRender(); });
+    $("bbBackBtn").addEventListener("click",()=>{ bbAudioStop(); bbGoBack(); });
+    $("bbStay").addEventListener("click",()=>{ bbAudioStop(); r.phase="done"; r.ended=Date.now(); bbFinish(); bbSave(); bbRender(); });
+    if(!early) bbHere().then(me=>bbTrip(r.city,me,r.origin)).then(j=>{ const n=$("bbBackNote"); if(n) n.textContent=tr("Stanna så länge du vill. Hemresan tar ca ")+bbDur(bbTripMin(j))+"."; }).catch(()=>{});
+  }
+
+  // ---- 5. Tillbaka: sammanfattning ----
+  function bbRenderDone(){
+    const r=BB.run, t=bbTarget(r); bbGpsOff();
+    bbHead(tr("Veckans blindbiljett"),tr("Äventyret är klart"));
+    const mins=((r.ended||Date.now())-r.started)/60000, modes=[...new Set(r.modes)], cl=(bbTx(t,"clues")||[]).length;
+    const b=$("bbBody");
+    b.innerHTML='<h2 class="bb-done-h">'+bbEsc(r.peek?tr("Bra kämpat!"):tr("Snyggt jobbat!"))+'</h2>'
+      +'<article class="bb-ticket done"><div class="bb-t-top"><span class="bb-t-k">'+bbEsc(tr("Veckans blindbiljett")+" · "+tr("v. ")+(+r.week.split("W")[1]))+'</span><b class="bb-t-h">'+bbEsc(t.name)+'</b><span class="bb-t-s">'+bbEsc(tr("Där du stod → ")+t.name+(r.phase==="done"&&r.backAt?tr(" → tillbaka"):""))+'</span></div>'
+      +'<div class="bb-t-perf" aria-hidden="true"></div><dl class="bb-t-dl">'
+      +'<div><dt>'+bbEsc(tr("Tid"))+'</dt><dd>'+bbEsc(bbDur(mins))+'</dd></div>'
+      +'<div><dt>'+bbEsc(tr("Promenad"))+'</dt><dd>'+bbEsc(bbKm(r.walked||0))+'</dd></div>'
+      +'<div><dt>'+bbEsc(tr("Resor"))+'</dt><dd class="bb-modes">'+(modes.length?modes.map(m=>'<span role="img" aria-label="'+bbEsc(tr(BB_MODE[m]))+'">'+bbIc(m)+'</span>').join(""):bbEsc(tr("Bara promenad")))+'</dd></div>'
+      +'<div><dt>'+bbEsc(tr("Ledtrådar"))+'</dt><dd>'+bbEsc(r.clues+tr(" av ")+cl)+'</dd></div></dl></article>'
+      +'<p class="bb-note">'+bbEsc(tr("Nästa blindbiljett släpps på måndag."))+'</p>'
+      +'<div class="bb-acts"><button type="button" class="btn primary bb-go" id="bbGiveBtn">'+bbEsc(tr("Ge bort biljetten till någon"))+'</button>'
+      +'<button type="button" class="btn bb-go" id="bbShare"><svg class="ic" aria-hidden="true"><use href="#i-share"/></svg>'+bbEsc(tr("Dela hur det gick"))+'</button>'
+      +'<button type="button" class="btn bb-link" id="bbDoneClose">'+bbEsc(tr("Stäng"))+'</button></div>';
+    $("bbGiveBtn").addEventListener("click",bbGiftOpen);
+    $("bbShare").addEventListener("click",()=>{
+      const txt=tr("Jag klarade veckans blindbiljett i ")+r.city+tr(" på ")+bbDur(mins)+tr(" – utan att veta vart jag skulle. Vågar du?");
+      const url=location.origin+"/?bb=1";
+      if(navigator.share) navigator.share({title:tr("Blindbiljett"),text:txt,url}).catch(()=>{});
+      else { try{ navigator.clipboard.writeText(txt+" "+url); alert(tr("Kopierat!")); }catch(e){} }
+      hit("blind_share",r.tid);
+    });
+    $("bbDoneClose").addEventListener("click",bbBack);
+  }
+
+  // ---- Ge bort ----
+  function bbGiftOpen(){ $("bbGiftFrom").value=bbLS("hp_bb_from")||""; $("bbGiftMsg").value=""; $("bbGift").showModal(); }
+  $("bbGiftCancel").addEventListener("click",()=>$("bbGift").close());
+  $("bbGiftForm").addEventListener("submit",e=>{
+    e.preventDefault();
+    const fr=$("bbGiftFrom").value.trim().slice(0,40), m=$("bbGiftMsg").value.trim().slice(0,140); if(fr) bbLS("hp_bb_from",fr);
+    const city=(BB.run&&BB.run.city)||(BB_CITY[pick.city]?pick.city:"Stockholm");
+    const u=new URL(location.origin+"/"); u.searchParams.set("bb",BB_CITY[city].slug); if(fr) u.searchParams.set("fr",fr); if(m) u.searchParams.set("m",m);
+    const txt=(fr?fr+tr(" har gett dig"):tr("Du har fått"))+tr(" en blindbiljett i ")+city+tr(" – ett hemligt äventyr där du inte vet vart du ska.");
+    $("bbGift").close(); hit("blind_gift","");
+    if(navigator.share) navigator.share({title:tr("Blindbiljett"),text:txt,url:u.toString()}).catch(()=>{});
+    else { try{ navigator.clipboard.writeText(txt+" "+u.toString()); alert(tr("Länken är kopierad. Klistra in den i ett meddelande.")); }catch(_){ prompt(tr("Kopiera länken"),u.toString()); } }
+  });
+  function bbRenderGift(){
+    const g=BB.gift; bbHead(tr("Blindbiljett"),g.city);
+    const b=$("bbBody");
+    b.innerHTML='<h2 class="bb-done-h">'+bbEsc(g.fr?g.fr+tr(" har gett dig en blindbiljett"):tr("Du har fått en blindbiljett"))+'</h2>'
+      +(g.m?'<blockquote class="bb-msg">'+bbEsc("”"+g.m+"”")+(g.fr?'<small>– '+bbEsc(g.fr)+'</small>':"")+'</blockquote>':"")
+      +'<article class="bb-ticket"><div class="bb-t-top"><span class="bb-t-k">'+bbEsc(tr("Veckans blindbiljett"))+'</span><b class="bb-t-h">'+bbEsc(tr("Okänt mål"))+'</b><span class="bb-t-s">'+bbEsc(tr("Ett hemligt äventyr – steg för steg dit och tillbaka"))+'</span></div></article>'
+      +'<p class="bb-lead">'+bbEsc(tr("Vägen räknas ut från där du står när du river biljetten. Tid, sträcka och resor ser du innan du bestämmer dig."))+'</p>'
+      +'<div class="bb-acts"><button type="button" class="btn primary bb-go" id="bbOpenT">'+bbEsc(tr("Öppna biljetten"))+'</button></div>';
+    $("bbOpenT").addEventListener("click",()=>{ BB.gift=null; bbRender(); });
+  }
+  // delad länk: /?bb=stockholm[&fr=Namn&m=Hälsning]
+  (function(){
+    const q=new URLSearchParams(location.search); let g=null;
+    // språkvalet första gången kan ladda om sidan: då ligger länkens innehåll kvar en stund i sessionStorage
+    if(q.has("bb")){ g={slug:q.get("bb"),fr:(q.get("fr")||"").slice(0,40),m:(q.get("m")||"").slice(0,140),at:Date.now()};
+      try{ sessionStorage.setItem("hp_bb_link",JSON.stringify(g)); }catch(e){}
+      try{ ["bb","fr","m"].forEach(k=>q.delete(k)); history.replaceState(null,"",location.pathname+(q.toString()?"?"+q:"")); }catch(e){} }
+    else { try{ g=JSON.parse(sessionStorage.getItem("hp_bb_link")||"null"); }catch(e){} if(!g || Date.now()-g.at>120000) return; }
+    try{ if(localStorage.getItem("hp_lang")!==null) sessionStorage.removeItem("hp_bb_link"); }catch(e){}
+    const city=Object.keys(BB_CITY).find(c=>BB_CITY[c].slug===g.slug) || "Stockholm";
+    if(g.fr||g.m) BB.gift={city,fr:g.fr,m:g.m};
+    setTimeout(()=>{ if(pick.city!==city && BB_CITY[city]){ pick.city=city; pick.mode=null; try{ saveCity(city); buildTabs(); }catch(e){} } bbOpen(); },500);
+  })();
+  Object.assign(EN_UI,{"Veckans blindbiljett":"This week's mystery ticket","Blindbiljett":"Mystery ticket","v. ":"wk ","Vart ska du? Ingen aning.":"Where are you going? No idea.",
+    "Ett hemligt äventyr – steg för steg dit och tillbaka":"A secret adventure – step by step there and back","Ditt äventyr pågår":"Your adventure is under way","Fortsätt där du slutade":"Pick up where you left off",
+    "Du hittade till ":"You found your way to ","Ge bort biljetten, eller vänta på nästa – den släpps på måndag":"Give the ticket away, or wait for the next one – it's out on Monday",
+    "Du vet inte vart du ska. Följ instruktionerna ett steg i taget – till fots, med buss, spårvagn eller båt – och kom tillbaka dit du började. En ny biljett varje måndag.":"You don't know where you're going. Follow the instructions one step at a time – on foot, by bus, tram or boat – and get back to where you started. A new ticket every Monday.",
+    "Hur lång tid har du?":"How much time do you have?","ca 1 h":"about 1 h","2–3 h":"2–3 h","Halvdag":"Half a day","Start: där du står":"Start: where you are","Okänt mål":"Unknown destination","Räknar ut din resa…":"Working out your trip…",
+    "Riv biljetten och börja":"Tear the ticket and go","Ge bort biljetten":"Give the ticket away","Det finns ingen blindbiljett här än.":"There's no mystery ticket here yet.",
+    "Blindbiljetten behöver veta var du står för att kunna räkna ut vägen dit och tillbaka. Slå på platstjänster och försök igen.":"The mystery ticket needs to know where you are to work out the way there and back. Turn on location services and try again.",
+    "Blindbiljetten utgår från där du står, och du verkar inte vara i ":"The mystery ticket starts from where you are, and you don't seem to be in "," just nu.":" right now.",
+    "Du står nästan vid veckans mål redan! Gå en bit bort och försök igen.":"You're practically at this week's destination already! Walk a bit further away and try again.",
+    "Reseplaneraren svarar inte just nu. Försök igen om en stund.":"The journey planner isn't answering right now. Try again in a while.","Tillbaka hos dig efter":"Back where you started after","ca ":"about ",
+    "Ingen biljett behövs":"No ticket needed","En SL-biljett räcker":"One SL ticket is enough","Två enkelbiljetter eller ett periodkort":"Two single tickets or a travel pass","Du går":"You walk","Resor":"Rides","Biljett":"Ticket","Tillbaka":"Back","Terräng":"Terrain","Bara promenad":"Walking only","Räknat med ca ":"Allowing about "," min på plats":" min there"," – tid för fika eller lunch.":" – time for a coffee or lunch.",
+    "Det här är veckans mål som passar bäst härifrån.":"This is the destination this week that fits best from here.",
+    "Det är mörkt när du är framme, och vägen dit går genom en park. Ta gärna med en ficklampa – eller vänta till i morgon.":"It will be dark when you arrive, and the way there goes through a park. Bring a torch – or wait until tomorrow.",
+    "Det blir mörkt ca ":"It gets dark around ",". Börja senast ":". Start by "," om du vill vara ute medan det är ljust.":" if you want to be out while it's light.","Provgången av Hoppa på ":"Tested on foot by Hoppa på on ",
+    "Snart framme. Kliv av vid nästa hållplats.":"Almost there. Get off at the next stop.","Planerar om…":"Re-planning…","Det gick inte. Försök igen":"That didn't work. Try again","På väg tillbaka":"On the way back","Mål: okänt":"Destination: unknown","Till där du började":"To where you started",
+    "Steg ":"Step "," av ":" of ","Gå":"Walk","Åk":"Ride","till målet":"to the destination","tillbaka dit du började":"back to where you started","till ":"to ","Gå ":"Walk ",
+    "Följ linjen på kartan till frågetecknet. Där är målet.":"Follow the line on the map to the question mark. That's the destination.","Följ linjen på kartan. Appen går vidare av sig själv när du är framme.":"Follow the line on the map. The app moves on by itself when you get there.",
+    "Buss":"Bus","Spårvagn":"Tram","Tunnelbana":"Metro","Båt":"Boat","från ":"from ",", läge ":", stand "," mot ":" towards ","Avgår":"Departs","Kliv av":"Get off","om ":"in ","hållplats":"stop","hållplatser":"stops","Vi säger till":"We'll tell you",
+    "Luta dig tillbaka. Appen säger till när det är dags att kliva av.":"Sit back. The app tells you when it's time to get off.","Missade du avgången?":"Missed the departure?","Jag är framme":"I'm there","Jag är tillbaka":"I'm back","Jag är vid hållplatsen":"I'm at the stop","Jag har klivit av":"I've got off",
+    "Planera om härifrån":"Re-plan from here","Ledtrådar":"Clues","Ledtråd ":"Clue ","Tidigare ledtrådar":"Earlier clues","Ge mig nästa ledtråd nu":"Give me the next clue now","Avslöja målet":"Reveal the destination","Ta mig hem":"Take me home","Avsluta här":"End here",
+    "Vill du se vart du är på väg? Då är överraskningen borta.":"Do you want to see where you're going? Then the surprise is gone.","Vill du avbryta och ta dig tillbaka dit du började?":"Do you want to stop and head back to where you started?",
+    "nu":"now","gick ":"left ","ändrad tid":"new time","Kliv av nu":"Get off now","Kliv av vid nästa":"Get off at the next stop","hållplatser kvar":"stops left","Räknar ut vägen tillbaka…":"Working out the way back…","Det gick inte att räkna ut vägen tillbaka just nu.":"Couldn't work out the way back right now.","Försök igen":"Try again",
+    "Målet avslöjat":"Destination revealed","Framme!":"You're there!","Foto: ":"Photo: ","Du är på väg till":"You're on your way to","Du har kommit fram till":"You've arrived at","Lyssna":"Listen","Pausa":"Pause","Mer om platsen":"More about this place","Stanna så länge du vill.":"Stay as long as you like.",
+    "Fortsätt dit":"Keep going","Ta mig tillbaka":"Take me back","Avsluta här – jag tar mig hem själv":"End here – I'll make my own way home","Stanna så länge du vill. Hemresan tar ca ":"Stay as long as you like. The trip back takes about ",
+    "Äventyret är klart":"Adventure complete","Bra kämpat!":"Well done!","Snyggt jobbat!":"Nicely done!","Där du stod → ":"Where you started → "," → tillbaka":" → back","Tid":"Time","Nästa blindbiljett släpps på måndag.":"The next mystery ticket is out on Monday.",
+    "Ge bort biljetten till någon":"Give the ticket to someone","Dela hur det gick":"Share how it went","Stäng":"Close",
+    "Jag klarade veckans blindbiljett i ":"I completed this week's mystery ticket in "," på ":" in "," – utan att veta vart jag skulle. Vågar du?":" – without knowing where I was going. Dare you?","Kopierat!":"Copied!",
+    " har gett dig":" has given you","Du har fått":"You've got"," en blindbiljett i ":" a mystery ticket in "," – ett hemligt äventyr där du inte vet vart du ska.":" – a secret adventure where you don't know where you're going.",
+    "Länken är kopierad. Klistra in den i ett meddelande.":"The link is copied. Paste it into a message.","Kopiera länken":"Copy the link"," har gett dig en blindbiljett":" has given you a mystery ticket","Du har fått en blindbiljett":"You've got a mystery ticket",
+    "Vägen räknas ut från där du står när du river biljetten. Tid, sträcka och resor ser du innan du bestämmer dig.":"The route is worked out from where you are when you tear the ticket. You see the time, distance and rides before you decide.","Öppna biljetten":"Open the ticket",
+    "Den du skickar till får veckans blindbiljett. Vägen räknas ut från där hen står, och målet förblir hemligt.":"The person you send it to gets this week's mystery ticket. The route is worked out from where they are, and the destination stays secret.",
+    "Från (frivilligt)":"From (optional)","Hälsning (frivilligt)":"Greeting (optional)","Hälsningen följer med i länken. Skriv inget du inte vill att andra ska kunna läsa.":"The greeting travels in the link. Don't write anything you wouldn't want others to read.","Avbryt":"Cancel","Skicka länken":"Send the link"});
+  document.querySelectorAll("#bbView [data-tr], #bbEntryWrap [data-tr], #bbGift [data-tr]").forEach(e=>{ e.textContent=tr(e.textContent); });
+  document.querySelectorAll("#bbView [data-tr-aria]").forEach(e=>e.setAttribute("aria-label",tr(e.getAttribute("aria-label"))));
+
   // ===== Minispelare: en pågående tur/promenad går att återuppta, pausa eller avsluta från startsidan =====
   const MINI={keep:false};
   function miniFinished(){ if(!T || !guided.length) return true; const last=guided[guided.length-1]; return S.s>=T.stops[T.stops.length-1].s-10 && S.played.has(last) && !S.narr; }
@@ -7278,7 +7744,7 @@
         if(psDirty() && !confirm(tr("Vill du lämna? Det du har gjort i berättelsen sparas inte."))){ try{ history.pushState({ps:1,tab:st.tab},""); }catch(_){} return; }
         psClose(true); return;
       }
-      if(st.pl||st.hl) return;
+      if(st.pl||st.hl||st.bb) return;
       setTimeout(()=>{ if(document.body.classList.contains("tabs") && document.body.dataset.view==="home") setTab(st.tab||"home",false,true); },0);
     });
   })();

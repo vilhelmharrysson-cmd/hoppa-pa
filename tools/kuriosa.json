@@ -1,0 +1,543 @@
+[
+ {
+  "id": "gbg-stora-bommens-bro",
+  "city": "Göteborg",
+  "place": "Stora Bommens bro (Osthyveln)",
+  "lat": 57.706469,
+  "lon": 11.958853,
+  "r": 60,
+  "kind": "smeknamn",
+  "certainty": "folkmun",
+  "text": "Nu närmar vi oss Osthyveln – bron vid Stora Bommen som är så låg att Paddan-guiderna i alla år ropat ”huvudet ner!”. Den höjdes lite 2011, och som minne av smeknamnet sägs det sitta en osthyvel under den.",
+  "text_en": "Here comes the Cheese Slicer – the bridge at Stora Bommen, so low that Paddan guides have shouted 'heads down!' for years. It was raised a little in 2011, and in honour of the nickname there's said to be a cheese slicer fixed underneath.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Paddan",
+   "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor"
+  ]
+ },
+ {
+  "id": "gbg-paddan-vid-kungsportsbron",
+  "city": "Göteborg",
+  "place": "Paddan vid Kungsportsbron",
+  "lat": 57.703611,
+  "lon": 11.97035,
+  "r": 80,
+  "kind": "skröna",
+  "certainty": "hörsägen",
+  "text": "Varför heter båtarna Paddan? Ingen vet riktigt säkert. En förklaring som berättats är att den allra första, ombyggda båten liknade en sköldpadda som ligger upp och ner. Titta själv – visst stämmer det lite?",
+  "text_en": "Why are the boats called Paddan, 'the toad'? Nobody knows for sure. One story is that the very first converted boat looked like a turtle lying upside down. Have a look yourself – doesn't it fit a little?",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Paddan"
+  ]
+ },
+ {
+  "id": "gbg-karlatornet",
+  "city": "Göteborg",
+  "place": "Karlatornet",
+  "lat": 57.7098,
+  "lon": 11.9393,
+  "r": 300,
+  "kind": "humor",
+  "certainty": "folkmun",
+  "text": "Officiellt heter det Karlatornet, men när GP:s Nyhetsshow lät göteborgarna rösta vann ”Gylfen” – för att tornet ser ut som ett blixtlås. Bland de andra förslagen fanns Kädjan, Klenäten, Munspelet, Kofoten och Fönsterskrapan. Andra säger Glennpire State Building, efter alla Glenn som spelat i IFK Göteborg.",
+  "text_en": "Officially it's Karlatornet, but when GP's news show let Gothenburgers vote, 'Gylfen' – the zipper fly – won, because the tower looks like a zip. Other suggestions included the Chain, the Skinny Eater, the Harmonica, the Crowbar and the Window Scraper. Others call it the Glennpire State Building, after all the Glenns who have played for IFK Göteborg.",
+  "sources": [
+   "https://www.gp.se/nyheter/goteborg/det-ska-karlatornet-kallas-om-nyhetsshowen-far-bestamma-.c5174993-2a0b-4d6f-8bb7-3c3127f67e89",
+   "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor"
+  ]
+ },
+ {
+  "id": "gbg-jubileumsparken",
+  "city": "Göteborg",
+  "place": "Jubileumsparken",
+  "lat": 57.717929,
+  "lon": 11.961904,
+  "r": 250,
+  "kind": "smeknamn",
+  "certainty": "folkmun",
+  "text": "Här i Frihamnen har göteborgarna fått leka med namn. Bastun heter Svettekörka, som en blinkning till Feskekôrka, och hamnbadet kallas Pöl Harbour. Rullskridskobanan blev förstås Rullevi, och den flytande kolonilotten Flytevi.",
+  "text_en": "Here in Frihamnen, Gothenburgers have had fun with names. The sauna is called Svettekörka, the Sweat Church, a wink at the Fish Church, Feskekôrka. The harbour bath is nicknamed Pöl Harbour, and of course the roller rink became Rullevi and the floating allotment Flytevi.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor",
+   "https://sv.wikipedia.org/wiki/Jubileumsparken",
+   "https://www.goteborg.com/platser/bastun-i-frihamnen",
+   "https://www.gu.se/nyheter/den-marina-kolonilotten-i-frihamnen-har-fatt-sitt-namn"
+  ]
+ },
+ {
+  "id": "gbg-lappstiftet",
+  "city": "Göteborg",
+  "place": "Läppstiftet (Skanskaskrapan)",
+  "lat": 57.713333,
+  "lon": 11.967778,
+  "r": 250,
+  "kind": "smeknamn",
+  "certainty": "folkmun",
+  "text": "Det röd- och vitrandiga höghuset vid Lilla Bommen heter egentligen Skanskaskrapan, men alla säger Läppstiftet. Eftersom det står precis vid vattnet har det också kallats Vattenståndet. Uppe i toppen finns utsiktsplatsen Utkiken.",
+  "text_en": "The red-and-white striped tower at Lilla Bommen is officially Skanskaskrapan, but everyone calls it the Lipstick. Since it stands right at the water's edge it has also been called the Water Level. Up top is the Utkiken viewpoint.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Skanskaskrapan",
+   "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor"
+  ],
+  "add": "Det har också kallats Vattenståndet, eftersom det står precis vid vattnet, och uppe i toppen finns utsiktsplatsen Utkiken.",
+  "add_en": "It has also been called the Water Tower, since it stands right by the water, and at the very top is the Utkiken viewing deck."
+ },
+ {
+  "id": "gbg-stenpiren",
+  "city": "Göteborg",
+  "place": "Stenpiren (Kajalen)",
+  "lat": 57.706419,
+  "lon": 11.957153,
+  "r": 80,
+  "kind": "humor",
+  "certainty": "folkmun",
+  "text": "Färjeläget här vid Stenpiren kallas av Västtrafiks egen personal för Kajalen. Logiken? Det ligger alldeles bredvid Läppstiftet – och vad passar bättre ihop med ett läppstift än en kajalpenna?",
+  "text_en": "Västtrafik's own staff call the ferry quay here at Stenpiren Kajalen – the eyeliner. Why? It sits right next to the Lipstick, and what goes better with lipstick than a kohl pencil?",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor",
+   "https://sv.wikipedia.org/wiki/Stenpiren"
+  ]
+ },
+ {
+  "id": "gbg-poseidon-pa-gotaplatsen",
+  "city": "Göteborg",
+  "place": "Poseidon på Götaplatsen",
+  "lat": 57.697206,
+  "lon": 11.979561,
+  "r": 80,
+  "kind": "skröna",
+  "certainty": "hörsägen",
+  "text": "Göteborgs mest kända skröna: stadens fina damer ska ha tyckt att Poseidons kön var för stort, så Milles fick krympa det. Som hämnd ska han ha format fisken i handen så att den ser … annorlunda ut från Konserthustrappan. Trappan fanns dock inte än.",
+  "text_en": "Gothenburg's favourite tall tale: the city's genteel ladies supposedly found Poseidon too well-endowed, so Milles had to shrink him. In revenge he allegedly shaped the fish in his hand to look… suggestive from the Concert Hall steps. Those steps didn't exist yet, though.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Poseidon_(skulptur)",
+   "https://www.goteborg.com/platser/poseidon"
+  ]
+ },
+ {
+  "id": "gbg-kopparmarra",
+  "city": "Göteborg",
+  "place": "Kopparmärra (Karl IX:s ryttarstaty)",
+  "lat": 57.704509,
+  "lon": 11.969601,
+  "r": 60,
+  "kind": "smeknamn",
+  "certainty": "folkmun",
+  "text": "Här rider Karl IX, stadens förste grundare, men ingen göteborgare säger så – statyn heter Kopparmärra. Lite pinsamt för hästen, för titta noga: det är en hingst. Ändå är det vid ”Kopparmärra” man stämmer träff.",
+  "text_en": "Here rides Charles IX, the city's first founder, but no Gothenburger calls it that – the statue is Kopparmärra, 'the copper mare'. A bit awkward for the horse, because look closely: it's a stallion. Still, 'meet you at Kopparmärra' is what people say.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor",
+   "https://goeteborgs-stad.mynewsdesk.com/pressreleases/nu-aer-haestjobbet-klart-2685193"
+  ]
+ },
+ {
+  "id": "gbg-gustav-ii-adolfs-staty",
+  "city": "Göteborg",
+  "place": "Gustav II Adolfs staty",
+  "lat": 57.707111,
+  "lon": 11.966806,
+  "r": 70,
+  "kind": "fakta",
+  "certainty": "fakta/hörsägen",
+  "text": "Statyn du ser är faktiskt nummer två. Den första göts i München men skeppet gick på grund vid Helgoland. Fiskarna där sålde kungen som vrakgods till Bremen – så Göteborg fick beställa en ny. Och fingret? Enligt sägnen pekar han ut platsen och säger: Här ska staden ligga.",
+  "text_en": "The statue you see is actually number two. The first was cast in Munich, but the ship ran aground off Heligoland. The local fishermen sold the king as salvage to Bremen – so Gothenburg had to order a new one. And the pointing finger? Legend has it he is choosing the spot, saying: Here the city shall stand.",
+  "sources": [
+   "https://kunst-im-oeffentlichen-raum-bremen.de/en/works/denkmal-fuer-gustav-adolf-1856-mitte-art1934kior.html"
+  ]
+ },
+ {
+  "id": "gbg-feskekorka",
+  "city": "Göteborg",
+  "place": "Feskekôrka",
+  "lat": 57.701,
+  "lon": 11.957778,
+  "r": 160,
+  "kind": "smeknamn",
+  "certainty": "fakta",
+  "text": "Det här är en fiskhall, inte en kyrka – men göteborgarna tyckte att den såg ut som en, och redan på 1880-talet kallade tidningarna den Feskekôrka. Smeknamnet vann: i dag är det det officiella namnet.",
+  "text_en": "This is a fish market, not a church – but Gothenburgers thought it looked like one, and by the 1880s the papers were calling it Feskekôrka, the Fish Church. The nickname won: today it's the official name.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Feskek%C3%B4rka",
+   "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor"
+  ]
+ },
+ {
+  "id": "gbg-kuggen",
+  "city": "Göteborg",
+  "place": "Kuggen",
+  "lat": 57.706786,
+  "lon": 11.938908,
+  "r": 100,
+  "kind": "smeknamn",
+  "certainty": "fakta",
+  "text": "Det runda röda huset heter Kuggen, för det ser ut som ett kugghjul. Formen är smart: varje våning sticker ut lite mer mot söder och fungerar som solskärm åt våningen under.",
+  "text_en": "The round red building is called Kuggen, the Cog, because it looks like a cogwheel. The shape is clever: each floor juts out a bit further to the south and shades the floor below.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Kuggen"
+  ]
+ },
+ {
+  "id": "gbg-eriksbergskranen",
+  "city": "Göteborg",
+  "place": "Eriksbergskranen",
+  "lat": 57.6975,
+  "lon": 11.90889,
+  "r": 300,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Den jättelika varvskranen är den sista av sitt slag i Sverige. Malmös motsvarighet, Kockumskranen, såldes 2002 till Sydkorea för en enda dollar. Göteborgs fick stanna – och folk har till och med bungyjumpat från den.",
+  "text_en": "The giant shipyard crane is the last of its kind in Sweden. Malmö's equivalent, the Kockums crane, was sold to South Korea in 2002 for a single dollar. Gothenburg's got to stay – people have even bungee-jumped from it.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Eriksbergskranen"
+  ]
+ },
+ {
+  "id": "gbg-gothia-towers",
+  "city": "Göteborg",
+  "place": "Gothia Towers (Högmässan)",
+  "lat": 57.697479,
+  "lon": 11.989051,
+  "r": 200,
+  "kind": "smeknamn",
+  "certainty": "folkmun",
+  "text": "Hotellet bredvid Svenska Mässan, med sina höga torn, kallas Högmässan. Den som vill vara elak säger Fönsterskraporna, och det östra tornet har fått heta Trekvarten.",
+  "text_en": "The hotel next to the Swedish Exhibition Centre, with its tall towers, is nicknamed Högmässan – 'High Mass', or the high fair. The meaner version is the Window Scrapers, and the eastern tower has been dubbed Trekvarten, 'three quarters'.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor"
+  ]
+ },
+ {
+  "id": "gbg-goteborgsoperan",
+  "city": "Göteborg",
+  "place": "Göteborgsoperan (Ackordcentralen)",
+  "lat": 57.711111,
+  "lon": 11.964166,
+  "r": 120,
+  "kind": "humor",
+  "certainty": "folkmun",
+  "text": "Operan har fått smeknamnet Ackordcentralen. Ordvitsen sitter i att ackord både är musik och det gamla ordet för skuldsanering – och operor har ju alltid varit dyra att driva.",
+  "text_en": "The opera house is nicknamed Ackordcentralen. The pun: 'ackord' means both a musical chord and an old word for a debt settlement – and opera has always been expensive to run.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor"
+  ]
+ },
+ {
+  "id": "gbg-scandinavium",
+  "city": "Göteborg",
+  "place": "Scandinavium (Kålleseum)",
+  "lat": 57.699166,
+  "lon": 11.987777,
+  "r": 150,
+  "kind": "smeknamn",
+  "certainty": "folkmun",
+  "text": "Arenan där Frölunda spelat hockey i årtionden kallas ibland Kålleseum – Colosseum, fast på göteborgska. Gladiatorerna har bara bytt till skridskor.",
+  "text_en": "The arena where Frölunda played hockey for decades is sometimes called the Kålleseum – the Colosseum, Gothenburg style. The gladiators just switched to skates.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor"
+  ]
+ },
+ {
+  "id": "gbg-gamla-ullevi",
+  "city": "Göteborg",
+  "place": "Gamla Ullevi (Stureplan)",
+  "lat": 57.706111,
+  "lon": 11.980555,
+  "r": 150,
+  "kind": "humor",
+  "certainty": "folkmun",
+  "text": "Nya Gamla Ullevi – ja, den heter så – har fått smeknamnet Stureplan, eftersom den ligger vid Sten Sturegatan. En liten göteborgsk pik åt Stockholm på köpet.",
+  "text_en": "The new Gamla Ullevi – yes, the new 'Old Ullevi' – has been nicknamed Stureplan because it sits on Sten Sturegatan. A little Gothenburg jab at Stockholm's posh square thrown in for free.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor"
+  ]
+ },
+ {
+  "id": "gbg-ullevi",
+  "city": "Göteborg",
+  "place": "Ullevi",
+  "lat": 57.705833,
+  "lon": 11.987222,
+  "r": 200,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "När Bruce Springsteen spelade här 1985 hoppade publiken så att hela arenan började gunga på göteborgsleran. Efteråt fick man pila ner stöden ända till berget, så att det inte skulle hända igen.",
+  "text_en": "When Bruce Springsteen played here in 1985 the crowd jumped so much that the whole stadium started swaying on the Gothenburg clay. Afterwards the supports had to be driven all the way down to bedrock so it wouldn't happen again.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Ullevi"
+  ]
+ },
+ {
+  "id": "gbg-valhallabadet",
+  "city": "Göteborg",
+  "place": "Valhallabadet (Kals bad)",
+  "lat": 57.6994,
+  "lon": 11.99,
+  "r": 160,
+  "kind": "smeknamn",
+  "certainty": "folkmun",
+  "text": "Valhallabadet kallas ibland Kals bad – en blinkning till kurorten Karlsbad och till Kal, han i de klassiska göteborgsvitsarna om Kal och Ada.",
+  "text_en": "Valhallabadet is sometimes called Kal's Bath – a nod to the spa town Karlsbad and to Kal, of the classic Gothenburg 'Kal and Ada' jokes.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor"
+  ]
+ },
+ {
+  "id": "gbg-lisebergstornet",
+  "city": "Göteborg",
+  "place": "Lisebergstornet (AtmosFear)",
+  "lat": 57.695333,
+  "lon": 11.990778,
+  "r": 250,
+  "kind": "smeknamn",
+  "certainty": "folkmun",
+  "text": "Det höga tornet var först ett utsiktstorn som fastnade så ofta när det var nytt att göteborgarna döpte det till Stoppnålen. Andra sa Synålen eller Ejfeltornet. I dag är det fritt fall-attraktionen AtmosFear.",
+  "text_en": "The tall tower started life as an observation ride that got stuck so often when new that Gothenburgers named it the Stop Pin. Others called it the Needle or the Eiffel Tower. Today it's the AtmosFear drop ride.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor",
+   "https://sv.wikipedia.org/wiki/Liseberg"
+  ]
+ },
+ {
+  "id": "gbg-skansen-kronan",
+  "city": "Göteborg",
+  "place": "Skansen Kronan",
+  "lat": 57.696024,
+  "lon": 11.955319,
+  "r": 150,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Innan tornet byggdes låg en jordskans här uppe som hade det härliga namnet Juteskrämman – den skulle skrämma danskarna. Senare har tornet hunnit vara både fängelse och bostad.",
+  "text_en": "Before the tower was built, an earthwork stood up here with the lovely name Juteskrämman – the Dane-scarer. Since then the tower has been both a prison and housing.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Skansen_Kronan"
+  ]
+ },
+ {
+  "id": "gbg-skansen-lejonet",
+  "city": "Göteborg",
+  "place": "Skansen Lejonet",
+  "lat": 57.714306,
+  "lon": 11.989444,
+  "r": 150,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "År 1689 klättrade Karl XI upp på taket här med sina gäster och skålade – det tyckte fästningsbyggaren Erik Dahlbergh var värt att föreviga. Lejonet på toppen är fyra meter högt.",
+  "text_en": "In 1689 King Charles XI climbed onto the roof here with his guests and drank a toast – something fortress builder Erik Dahlbergh thought worth recording. The lion on top is four metres tall.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Skansen_Lejonet"
+  ]
+ },
+ {
+  "id": "gbg-kronhuset",
+  "city": "Göteborg",
+  "place": "Kronhuset",
+  "lat": 57.7078,
+  "lon": 11.9636,
+  "r": 80,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "I det här röda tegelhuset satt riksdagen 1660 när Karl X Gustav plötsligt dog. Hans son utropades till kung här inne – Karl XI var då fyra år gammal.",
+  "text_en": "In this red brick building the Swedish parliament was sitting in 1660 when King Charles X Gustav suddenly died. His son was proclaimed king right here – Charles XI was four years old.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Kronhuset"
+  ]
+ },
+ {
+  "id": "gbg-goteborgs-domkyrka",
+  "city": "Göteborg",
+  "place": "Göteborgs domkyrka",
+  "lat": 57.704444,
+  "lon": 11.965278,
+  "r": 100,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Domkyrkan du ser är den tredje på platsen – de två första brann. Men den har en rekordlista: den var första kyrkan i Sverige med centralvärme, och klockorna i tornet väger sammanlagt över 15 ton.",
+  "text_en": "The cathedral you see is the third on this spot – the first two burned down. But it has a record list: it was Sweden's first church with central heating, and the bells in the tower weigh over 15 tonnes combined.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/G%C3%B6teborgs_domkyrka"
+  ]
+ },
+ {
+  "id": "gbg-jarntorgsbrunnen",
+  "city": "Göteborg",
+  "place": "Järntorgsbrunnen",
+  "lat": 57.699733,
+  "lon": 11.953047,
+  "r": 60,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Fontänen heter De fem världsdelarna – fem nakna bronskvinnor, en per kontinent. Den påminner om järnvågen som stod här, och på kanten sitter stämplarna från trettio bruk som skeppade järn via Göteborg.",
+  "text_en": "The fountain is called The Five Continents – five nude bronze women, one per continent. It recalls the iron weighing station that stood here, and the rim carries the stamps of thirty ironworks that shipped iron through Gothenburg.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/J%C3%A4rntorgsbrunnen"
+  ]
+ },
+ {
+  "id": "gbg-baltespannarparken",
+  "city": "Göteborg",
+  "place": "Bältespännarparken (Sponsringen)",
+  "lat": 57.702881,
+  "lon": 11.972206,
+  "r": 80,
+  "kind": "humor",
+  "certainty": "fakta",
+  "text": "Den runda fontänen här, som blir skridskobana på vintern, heter faktiskt Sponsringen – officiellt. Den betalades nämligen av ett byggföretag. Ärligare namn än så får man leta efter.",
+  "text_en": "The round fountain here, which turns into an ice rink in winter, really is called Sponsringen – the Sponsor Ring – officially. It was paid for by a construction company. You'll struggle to find a more honest name.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor"
+  ]
+ },
+ {
+  "id": "gbg-haga",
+  "city": "Göteborg",
+  "place": "Haga (Hagabullen)",
+  "lat": 57.698611,
+  "lon": 11.956389,
+  "r": 150,
+  "kind": "tradition",
+  "certainty": "folkmun",
+  "text": "Här på Haga Nygata säljs Hagabullen, en kanelbulle stor som en tallrik. Café Husaren brukar räknas som originalet. Tips: den räcker gott åt två – eller tre.",
+  "text_en": "Here on Haga Nygata they sell the Hagabulle, a cinnamon bun the size of a plate. Café Husaren is usually credited as the original. Tip: it easily feeds two – or three.",
+  "sources": [
+   "https://www.goteborg.com/guider/kanelbullarna-du-inte-far-missa-i-goteborg",
+   "https://www.goteborg.com/en/places/cafe-husaren"
+  ]
+ },
+ {
+  "id": "gbg-landshovdingehusen-i-haga",
+  "city": "Göteborg",
+  "place": "Landshövdingehusen i Haga",
+  "lat": 57.699,
+  "lon": 11.9525,
+  "r": 150,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Ser du husen med bottenvåning i sten och två våningar trä? Det är landshövdingehus – ett göteborgskt kryphål. Trähus fick bara ha två våningar, så stadsarkitekten räknade helt enkelt stenvåningen som en ”källare ovan jord”.",
+  "text_en": "See the houses with a stone ground floor and two wooden storeys? They're 'governor's houses' – a Gothenburg loophole. Wooden houses could only have two floors, so the city architect simply counted the stone floor as a 'basement above ground'.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Landsh%C3%B6vdingehus"
+  ]
+ },
+ {
+  "id": "gbg-masthuggskyrkan",
+  "city": "Göteborg",
+  "place": "Masthuggskyrkan",
+  "lat": 57.697074,
+  "lon": 11.93745,
+  "r": 250,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Masthugget fick sitt namn av masthuggarna som tillverkade master åt skeppen i hamnen. Och kyrkan på toppen? Dess klockor ringde 2 augusti 1914 – för att kalla in Sverige till mobilisering.",
+  "text_en": "Masthugget got its name from the mast-cutters who made masts for the ships in the harbour. And the church on top? Its bells rang on 2 August 1914 – to call Sweden to mobilisation.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Masthugget",
+   "https://sv.wikipedia.org/wiki/Masthuggskyrkan"
+  ]
+ },
+ {
+  "id": "gbg-sjomanshustrun",
+  "city": "Göteborg",
+  "place": "Sjömanshustrun",
+  "lat": 57.6995,
+  "lon": 11.932527,
+  "r": 150,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Kvinnan högst upp på tornet kallas Sjömanshustrun. Hon tittar ut över havet efter dem som inte kom hem – på sockeln står namnen på 690 sjömän som dog under första världskriget.",
+  "text_en": "The woman on top of the tower is called the Seaman's Wife. She looks out to sea for those who never came home – the base lists the names of 690 sailors who died in the First World War.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Sj%C3%B6manshustrun"
+  ]
+ },
+ {
+  "id": "gbg-gathenhielmska-huset",
+  "city": "Göteborg",
+  "place": "Gathenhielmska huset",
+  "lat": 57.698642,
+  "lon": 11.934097,
+  "r": 60,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Trähuset har fått namn efter Lars Gathenhielm, kaparen som fick kungens tillstånd att plundra fiendens skepp. Huset blev 1943 det allra första i Sverige att skyddas som byggnadsminne.",
+  "text_en": "This wooden house is named after Lars Gathenhielm, the privateer licensed by the king to plunder enemy ships. In 1943 it became the very first building in Sweden to be protected as a listed building.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Gathenhielmska_huset"
+  ]
+ },
+ {
+  "id": "gbg-roda-sten",
+  "city": "Göteborg",
+  "place": "Röda sten",
+  "lat": 57.688964,
+  "lon": 11.900619,
+  "r": 100,
+  "kind": "skröna",
+  "certainty": "hörsägen",
+  "text": "Stenen är röd, men varför? Enligt en sägen färgades den av blodet från en svensk officer som dödades vid en dansk landstigning. Troligare var den ett sjömärke – men röd målas den fortfarande.",
+  "text_en": "The rock is red, but why? Legend says it was stained by the blood of a Swedish officer killed in a Danish landing. More likely it was a navigation mark – but it still gets painted red.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/R%C3%B6da_sten"
+  ]
+ },
+ {
+  "id": "gbg-hisingsbron",
+  "city": "Göteborg",
+  "place": "Hisingsbron (förr Tolvan)",
+  "lat": 57.7149,
+  "lon": 11.9677,
+  "r": 250,
+  "kind": "humor",
+  "certainty": "folkmun",
+  "text": "Före Hisingsbron låg gamla gröna Götaälvbron här, som kallades Tolvan. Göteborgslogik: den gick över Älva – och tolv kommer ju efter elva.",
+  "text_en": "Before Hisingsbron, the old green Götaälvbron stood here, nicknamed Tolvan – 'number twelve'. Gothenburg logic: it crossed the 'Älva', which sounds like 'elva', eleven – and twelve comes after eleven.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor",
+   "https://sv.wikipedia.org/wiki/Hisingsbron"
+  ]
+ },
+ {
+  "id": "gbg-partihallsforbindelsen",
+  "city": "Göteborg",
+  "place": "Partihallsförbindelsen (Röde Orm)",
+  "lat": 57.723592,
+  "lon": 12.004881,
+  "r": 300,
+  "kind": "smeknamn",
+  "certainty": "folkmun",
+  "text": "Den röda, slingrande vägbron här i Gamlestaden kallas Röde Orm – precis som vikingen i Frans G. Bengtssons klassiska roman.",
+  "text_en": "The red, winding road bridge here in Gamlestaden is nicknamed Röde Orm – the Red Serpent – just like the Viking hero of Frans G. Bengtsson's classic novel.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor"
+  ]
+ },
+ {
+  "id": "gbg-kungsportsavenyn",
+  "city": "Göteborg",
+  "place": "Kungsportsavenyn",
+  "lat": 57.7003,
+  "lon": 11.9748,
+  "r": 150,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Avenyn fick sitt namn 1867. När staden 1882 bytte till det mer svenska Kungsportsgatan blev invånarna så sura att det gamla namnet var tillbaka efter bara några månader.",
+  "text_en": "Avenyn got its name in 1867. When the city switched it to the more Swedish 'Kungsportsgatan' in 1882, residents were so annoyed that the old name was back within months.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Kungsportsavenyn"
+  ]
+ },
+ {
+  "id": "gbg-brunnsparken",
+  "city": "Göteborg",
+  "place": "Brunnsparken (Kardassfurstinnan)",
+  "lat": 57.707169,
+  "lon": 11.969457,
+  "r": 80,
+  "kind": "humor",
+  "certainty": "folkmun",
+  "text": "Under Brunnsparken fanns förr de underjordiska toaletterna Kabinettet. Damen som tog betalt fick heta Kardassfurstinnan – efter operetten Czardasfurstinnan. Typisk göteborgsvits: ljudet viktigare än logiken.",
+  "text_en": "Under Brunnsparken there used to be an underground public toilet called Kabinettet. The lady who took the fee was nicknamed Kardassfurstinnan – after the operetta The Csárdás Princess. A classic Gothenburg pun: sound matters more than sense.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor"
+  ]
+ }
+]

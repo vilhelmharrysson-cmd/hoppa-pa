@@ -11,7 +11,8 @@ Allt är idempotent: tidigare tillagd kuriosa tas bort först.
 
 Fälten i kuriosa.json:
   id, city, place, lat, lon, r (meter), kind (smeknamn|skröna|tradition|humor|fakta),
-  certainty (fakta|folkmun|hörsägen), text, text_en, sources, modes (valfritt: ["walk","bus",...])
+  certainty (fakta|folkmun|hörsägen), text, text_en, sources, modes (valfritt: ["walk","bus",...]),
+  add/add_en (valfritt: kortare text när den läggs efter en befintlig "titta ut" om samma plats)
 """
 import json, math, os
 
@@ -21,6 +22,16 @@ MERGE = 90  # meter
 def load():
     p = os.path.join(HERE, "kuriosa.json")
     return json.load(open(p, encoding="utf8")) if os.path.exists(p) else []
+
+def _names(K):
+    """Namnen på platsen, t.ex. "Läppstiftet (Skanskaskrapan)" -> {"läppstiftet", "skanskaskrapan"}."""
+    import re
+    return {w.lower() for w in re.split(r"[()/,]| förr ", K.get("place", "")) for w in [w.strip()] if len(w) > 4}
+
+def _same(L, K):
+    """Handlar en befintlig "titta ut" om samma sak? Nära (MERGE m) eller samma namn inom 350 m."""
+    d = _m(L["lat"], L["lon"], K["lat"], K["lon"])
+    return d <= MERGE or (d <= 350 and any(n in L["text"].lower() for n in _names(K)))
 
 def _m(a, b, c, d):
     k = math.cos(math.radians((a + c) / 2))
@@ -51,13 +62,16 @@ def apply(t, items, dist):
         if K.get("city") != t.get("city"): continue
         if K.get("modes") and t.get("mode") not in K["modes"]: continue
         if dist(t["route"], K["lat"], K["lon"]) > K["r"]: continue
+        # två kuriosa på samma ställe: bara den första (ordningen i kuriosa.json avgör)
+        if any(L.get("kind") == "kuriosa" and _m(L["lat"], L["lon"], K["lat"], K["lon"]) <= MERGE for L in t["looks"]): continue
         near = None if t.get("guide") else min(
-            (L for L in t["looks"] if _m(L["lat"], L["lon"], K["lat"], K["lon"]) <= MERGE),
+            (L for L in t["looks"] if L.get("kind") != "kuriosa" and _same(L, K)),
             key=lambda L: _m(L["lat"], L["lon"], K["lat"], K["lon"]), default=None)
         if near is not None and "k" not in near:
             near["k_base"] = near["text"]; near["k_base_en"] = near.get("text_en")
-            near["text"] = near["text"].rstrip() + " " + K["text"]
-            if near.get("text_en") and K.get("text_en"): near["text_en"] = near["text_en"].rstrip() + " " + K["text_en"]
+            near["text"] = near["text"].rstrip() + " " + K.get("add", K["text"])  # add: kortare text när platsen redan presenterats
+            ke = K.get("add_en", K.get("text_en"))
+            if near.get("text_en") and ke: near["text_en"] = near["text_en"].rstrip() + " " + ke
             else: near.pop("text_en", None)
             for f in ("audio", "dur", "audio_en", "dur_en"): near.pop(f, None)
             near["k"] = K["id"]; n += 1

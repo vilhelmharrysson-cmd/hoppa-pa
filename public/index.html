@@ -1631,12 +1631,12 @@ body.tabs[data-tab="home"] .near-card,.sugg-sec .fcard,.prog-row{border-radius:v
 /* hjältebilden leder till dagens förslag */
 .hero2:has(.hero2-go:not([hidden])){cursor:pointer}
 .hero2-txt{min-width:0;max-width:100%;box-sizing:border-box}
-.hero2-go{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:center;align-self:flex-start;max-width:100%;box-sizing:border-box;margin-top:14px;border:0;border-radius:16px;padding:8px 8px 8px 14px;background:rgba(255,255,255,.95);color:#0d2a33;font:inherit;text-align:left;box-shadow:0 4px 16px rgba(0,0,0,.22)}
+.hero2-go{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;max-width:100%;box-sizing:border-box;margin-top:12px;border:1px solid rgba(255,255,255,.3);border-radius:var(--r-pill);padding:5px 5px 5px 14px;background:rgba(255,255,255,.16);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;font:inherit;text-align:left}
 .hero2-go[hidden]{display:none}
 .hero2-go:active{transform:scale(.98)}
-.hero2-go-k{grid-column:1;grid-row:1;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#5f6e74}
-.hero2-go b{grid-column:1;grid-row:2;font-size:var(--fs-md);font-weight:var(--fw-title);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-body .hero2-go .go-arrow{grid-column:2;grid-row:1/3;position:static;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-size:20px;font-weight:800;line-height:1;padding-bottom:2px;box-sizing:border-box}
+.hero2-go-k{flex:none;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+.hero2-go b{min-width:0;font-size:var(--fs-sm);font-weight:var(--fw-title);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body .hero2-go .go-arrow{position:static;flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-size:18px;font-weight:800;line-height:1;padding-bottom:2px;box-sizing:border-box}
 /* Sitter du på…? som kompakt rad direkt under Åk/Gå */
 .det-sec{margin-top:calc(var(--s-3) - var(--sec-gap))}
 .det-row{padding:12px 12px 12px 14px;gap:12px}
@@ -2567,7 +2567,7 @@ if(localStorage.getItem("hp_started"))b.classList.add("hp-started");}catch(e){}}
 
 <!-- appens skript: tools/js/main.js och modulerna i tools/js/ (make_index.py lägger in dem här) -->
 <script>window.HP_MODS={bb:"js/bb.f3b772a3db.js",exp:"js/exp.06c7497f6e.js",hl:"js/hl.6880f8af91.js",pl:"js/pl.a901a9fa0e.js",ps:"js/ps.5caa885f58.js"};</script>
-<script src="js/main.8ef0265794.js" defer></script>
+<script src="js/main.dd300310d2.js" defer></script>
 
 <script>
 if ("serviceWorker" in navigator) {

@@ -3178,7 +3178,7 @@
     });
     // hjältebilden högst upp leder till det första förslaget, så att det första man ser också går att trycka på
     const hg=$("hero2Go"), first=list.firstElementChild;
-    hg.hidden=!first; if(first){ $("hero2GoT").textContent=items[0].why; hg.onclick=()=>first.click(); }
+    hg.hidden=!first; if(first){ $("hero2GoT").textContent=items[0].r ? rf(items[0].r,"title") : nameOf(items[0].e); hg.onclick=()=>first.click(); }
     $("hero2").onclick=e=>{ if(hg.hidden || e.target.closest("a,button")) return; first.click(); };
   }
   // ett evenemang i dag (inte långa utställningar) nära någon punkt på promenaden nämns under förslaget

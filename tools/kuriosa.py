@@ -4,14 +4,15 @@ Källan är tools/kuriosa.json (en post per plats och stad). enrich.py lägger i
 "titta ut"-punkter (looks) på varje tur vars väg passerar inom postens radie. Ljudet spelas in
 av google_audio.py och piper_audio.py samma natt, utan "Titta ut."-prefix.
 
-Ligger en vanlig "titta ut" redan på samma ställe (inom MERGE m) läggs kuriosan till efter den
-texten i stället, så att guiden inte säger två saker i rad om samma byggnad. Turer med inläst
+Handlar en vanlig "titta ut" redan om samma plats (namnet nämns, inom 350 m) läggs kuriosan till
+efter den texten i stället, så att guiden inte säger två saker i rad om samma byggnad. Turer med inläst
 guide (ElevenLabs) får alltid kuriosan som ett eget instick, så att guidens röst inte byts mitt i.
 Allt är idempotent: tidigare tillagd kuriosa tas bort först.
 
 Fälten i kuriosa.json:
   id, city, place, lat, lon, r (meter), kind (smeknamn|skröna|tradition|humor|fakta),
   certainty (fakta|folkmun|hörsägen), text, text_en, sources, modes (valfritt: ["walk","bus",...]),
+  keys (valfritt: ord som visar att turen redan berättar samma sak, t.ex. ["Gylfen"]),
   add/add_en (valfritt: kortare text när den läggs efter en befintlig "titta ut" om samma plats)
 """
 import json, math, os
@@ -24,14 +25,16 @@ def load():
     return json.load(open(p, encoding="utf8")) if os.path.exists(p) else []
 
 def _names(K):
-    """Namnen på platsen, t.ex. "Läppstiftet (Skanskaskrapan)" -> {"läppstiftet", "skanskaskrapan"}."""
+    """Namnen på platsen, t.ex. "Läppstiftet (Skanskaskrapan)" -> {"läppstiftet", "skanskaskrapan"}.
+    Det som står efter kommatecken är bara ett läge ("Skatteskrapan, Götgatan") och räknas inte.
+    merge: false i posten = slå aldrig ihop (t.ex. hela stadsdelar, som nämns i många texter)."""
     import re
-    return {w.lower() for w in re.split(r"[()/,]| förr ", K.get("place", "")) for w in [w.strip()] if len(w) > 4}
+    if K.get("merge") is False: return set()
+    return {w.lower() for w in re.split(r"[()/]| förr ", K.get("place", "").split(",")[0]) for w in [w.strip()] if len(w) > 4}
 
 def _same(L, K):
-    """Handlar en befintlig "titta ut" om samma sak? Nära (MERGE m) eller samma namn inom 350 m."""
-    d = _m(L["lat"], L["lon"], K["lat"], K["lon"])
-    return d <= MERGE or (d <= 350 and any(n in L["text"].lower() for n in _names(K)))
+    """Handlar en befintlig "titta ut" om samma sak? Samma namn i texten, inom 350 m."""
+    return _m(L["lat"], L["lon"], K["lat"], K["lon"]) <= 350 and any(n in L["text"].lower() for n in _names(K))
 
 def _m(a, b, c, d):
     k = math.cos(math.radians((a + c) / 2))
@@ -58,10 +61,13 @@ def apply(t, items, dist):
     strip(t)
     if t.get("mode") == "place" or not t.get("route"): return 0
     n = 0
+    told = " ".join([st.get("story", "") for st in t.get("stops", [])] + [L.get("text", "") for L in t["looks"]]).lower()
     for K in items:
         if K.get("city") != t.get("city"): continue
         if K.get("modes") and t.get("mode") not in K["modes"]: continue
         if dist(t["route"], K["lat"], K["lon"]) > K["r"]: continue
+        # turen berättar redan samma sak någonstans (t.ex. "Gylfen" i en hållplatsberättelse): hoppa över
+        if K.get("keys") and any(w.lower() in told for w in K["keys"]): continue
         # två kuriosa på samma ställe: bara den första (ordningen i kuriosa.json avgör)
         if any(L.get("kind") == "kuriosa" and _m(L["lat"], L["lon"], K["lat"], K["lon"]) <= MERGE for L in t["looks"]): continue
         near = None if t.get("guide") else min(

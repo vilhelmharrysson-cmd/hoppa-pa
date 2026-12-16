@@ -13,6 +13,9 @@
   "sources": [
    "https://sv.wikipedia.org/wiki/Paddan",
    "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor"
+  ],
+  "keys": [
+   "Osthyveln"
   ]
  },
  {
@@ -44,6 +47,9 @@
   "sources": [
    "https://www.gp.se/nyheter/goteborg/det-ska-karlatornet-kallas-om-nyhetsshowen-far-bestamma-.c5174993-2a0b-4d6f-8bb7-3c3127f67e89",
    "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor"
+  ],
+  "keys": [
+   "Gylfen"
   ]
  },
  {
@@ -62,6 +68,11 @@
    "https://sv.wikipedia.org/wiki/Jubileumsparken",
    "https://www.goteborg.com/platser/bastun-i-frihamnen",
    "https://www.gu.se/nyheter/den-marina-kolonilotten-i-frihamnen-har-fatt-sitt-namn"
+  ],
+  "merge": false,
+  "keys": [
+   "Svettekörka",
+   "Pöl Harbour"
   ]
  },
  {
@@ -112,6 +123,10 @@
   "sources": [
    "https://sv.wikipedia.org/wiki/Poseidon_(skulptur)",
    "https://www.goteborg.com/platser/poseidon"
+  ],
+  "keys": [
+   "Milles hämnd",
+   "krympa"
   ]
  },
  {
@@ -128,6 +143,9 @@
   "sources": [
    "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor",
    "https://goeteborgs-stad.mynewsdesk.com/pressreleases/nu-aer-haestjobbet-klart-2685193"
+  ],
+  "keys": [
+   "hingst"
   ]
  },
  {
@@ -219,6 +237,9 @@
   "text_en": "The opera house is nicknamed Ackordcentralen. The pun: 'ackord' means both a musical chord and an old word for a debt settlement – and opera has always been expensive to run.",
   "sources": [
    "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor"
+  ],
+  "keys": [
+   "Ackordcentralen"
   ]
  },
  {
@@ -234,6 +255,9 @@
   "text_en": "The arena where Frölunda played hockey for decades is sometimes called the Kålleseum – the Colosseum, Gothenburg style. The gladiators just switched to skates.",
   "sources": [
    "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor"
+  ],
+  "keys": [
+   "Kålleseum"
   ]
  },
  {
@@ -295,6 +319,9 @@
   "sources": [
    "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor",
    "https://sv.wikipedia.org/wiki/Liseberg"
+  ],
+  "keys": [
+   "Stoppnålen"
   ]
  },
  {
@@ -385,6 +412,9 @@
   "text_en": "The round fountain here, which turns into an ice rink in winter, really is called Sponsringen – the Sponsor Ring – officially. It was paid for by a construction company. You'll struggle to find a more honest name.",
   "sources": [
    "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor"
+  ],
+  "keys": [
+   "Sponsringen"
   ]
  },
  {
@@ -401,7 +431,8 @@
   "sources": [
    "https://www.goteborg.com/guider/kanelbullarna-du-inte-far-missa-i-goteborg",
    "https://www.goteborg.com/en/places/cafe-husaren"
-  ]
+  ],
+  "merge": false
  },
  {
   "id": "gbg-landshovdingehusen-i-haga",
@@ -493,6 +524,9 @@
   "sources": [
    "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor",
    "https://sv.wikipedia.org/wiki/Hisingsbron"
+  ],
+  "keys": [
+   "Tolvan"
   ]
  },
  {
@@ -508,6 +542,9 @@
   "text_en": "The red, winding road bridge here in Gamlestaden is nicknamed Röde Orm – the Red Serpent – just like the Viking hero of Frans G. Bengtsson's classic novel.",
   "sources": [
    "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor"
+  ],
+  "keys": [
+   "Röde Orm"
   ]
  },
  {
@@ -538,6 +575,668 @@
   "text_en": "Under Brunnsparken there used to be an underground public toilet called Kabinettet. The lady who took the fee was nicknamed Kardassfurstinnan – after the operetta The Csárdás Princess. A classic Gothenburg pun: sound matters more than sense.",
   "sources": [
    "https://sv.wikipedia.org/wiki/G%C3%B6teborgshumor"
+  ]
+ },
+ {
+  "id": "sth-getingmidjan",
+  "city": "Stockholm",
+  "place": "Getingmidjan (Centralbron vid Riddarholmen)",
+  "lat": 59.32556,
+  "lon": 18.06486,
+  "r": 150,
+  "kind": "smeknamn",
+  "certainty": "folkmun",
+  "text": "Här, där tåg och bilar trängs på den smala remsan mellan Gamla stan och Riddarholmen, har stockholmarna ett eget namn: Getingmidjan. Fjärrtågen genom stan måste klämma sig igenom just här.",
+  "text_en": "Here, where trains and cars squeeze through the narrow strip between Gamla stan and Riddarholmen, locals have their own name for it: the Wasp Waist. Long-distance trains through the city all have to squeeze through right here.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Centralbron",
+   "https://sv.wikipedia.org/wiki/Sammanbindningsbanan_(järnväg)"
+  ],
+  "keys": [
+   "Getingmidjan"
+  ]
+ },
+ {
+  "id": "sth-spottkoppen",
+  "city": "Stockholm",
+  "place": "Spottkoppen, Stockholms centralstation",
+  "lat": 59.33,
+  "lon": 18.05611,
+  "r": 120,
+  "kind": "smeknamn",
+  "certainty": "folkmun",
+  "text": "Inne i Centralens stora hall finns ett runt hål ner till våningen under, med ett smidesräcke med figurer för de fyra väderstrecken. Det var en jubileumsgåva till SJ 1956. I folkmun heter det bara Spottkoppen – gissa varför.",
+  "text_en": "Inside the Central Station's main hall there's a round opening down to the floor below, ringed by a wrought-iron railing showing the four points of the compass. It was an anniversary gift to the railways in 1956. Locals simply call it the Spittoon – take a guess why.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Stockholms_centralstation"
+  ],
+  "keys": [
+   "Spottkopp"
+  ]
+ },
+ {
+  "id": "sth-kanonkulan-vid-stortorget",
+  "city": "Stockholm",
+  "place": "Kanonkulan vid Stortorget",
+  "lat": 59.32478,
+  "lon": 18.07067,
+  "r": 50,
+  "kind": "skröna",
+  "certainty": "hörsägen",
+  "text": "Kika upp på hörnhuset vid Skomakargatan – där sitter en kanonkula inmurad. Sägnen säger att den sköts mot Kristian Tyrann 1521 och missade. Sanningen är tråkigare: en möbelhandlare murade in den själv 1795, som en hyllning till Gustav Vasa.",
+  "text_en": "Look up at the corner house by Skomakargatan – there's a cannonball set into the wall. Legend says it was fired at Christian the Tyrant in 1521 and missed. The truth is duller: a furniture dealer had it bricked in himself in 1795, as a nod to Gustav Vasa.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Stortorget,_Stockholm",
+   "https://web.archive.org/web/20111102041729/http://www.stockholmgamlastan.se/lang_sv/se_gora/konstigheter.php"
+  ],
+  "keys": [
+   "kanonkul"
+  ]
+ },
+ {
+  "id": "sth-jarnpojke",
+  "city": "Stockholm",
+  "place": "Järnpojke, Bollhustäppan",
+  "lat": 59.32556,
+  "lon": 18.07222,
+  "r": 40,
+  "kind": "tradition",
+  "certainty": "fakta",
+  "text": "Här på Finska kyrkans bakgård sitter Järnpojken, bara 15 centimeter hög – kallad Sveriges minsta offentliga monument. Folk klappar honom på huvudet för tur och lägger mynt hos honom, och han har till och med fått stickad mössa och halsduk.",
+  "text_en": "In the Finnish Church's backyard sits the Iron Boy, just 15 centimetres tall – called Sweden's smallest public monument. People pat his head for luck and leave coins, and he's even been given a knitted hat and scarf.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Järnpojke",
+   "https://www.swedentips.se/stockholm/jarnpojke-iron-boy/"
+  ]
+ },
+ {
+  "id": "sth-marten-trotzigs-grand",
+  "city": "Stockholm",
+  "place": "Mårten Trotzigs gränd",
+  "lat": 59.32289,
+  "lon": 18.07267,
+  "r": 40,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Stockholms smalaste gränd: Mårten Trotzigs gränd är bara 90 centimeter bred. Möter du någon i trappan får en av er backa. Under ungefär hundra år var den dessutom igenspikad med plank, ända till 1945.",
+  "text_en": "Stockholm's narrowest alley: Mårten Trotzigs gränd is only 90 centimetres wide. Meet someone on the steps and one of you has to back up. For about a hundred years it was even boarded up, until 1945.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Mårten_Trotzigs_gränd"
+  ]
+ },
+ {
+  "id": "sth-berzelii-park",
+  "city": "Stockholm",
+  "place": "Berzelii park",
+  "lat": 59.3325,
+  "lon": 18.07472,
+  "r": 80,
+  "kind": "humor",
+  "certainty": "fakta",
+  "text": "När Berzelius-statyn skulle upp här på 1850-talet fick den stå i en trälåda medan man letade sten till sockeln. Stockholmarna döpte genast lådan till Berzelii skjul. Själva avtäckningen hölls klockan tre på natten – man var rädd för folkmassorna.",
+  "text_en": "When the Berzelius statue was put up here in the 1850s, it waited in a wooden crate while a stone for the plinth was found. Locals promptly named the crate 'Berzelius's Shed'. The unveiling was held at three in the morning, for fear of the crowds.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Berzelii_park"
+  ]
+ },
+ {
+  "id": "sth-karl-xii-s-staty",
+  "city": "Stockholm",
+  "place": "Karl XII:s staty, Kungsträdgården",
+  "lat": 59.33002,
+  "lon": 18.0722,
+  "r": 70,
+  "kind": "skröna",
+  "certainty": "hörsägen",
+  "text": "Karl XII står här med armen utsträckt – och som stockholmarna gärna påpekar pekar han österut, mot Ryssland. Om det var skulptörens tanke kan diskuteras, men det är så historien brukar berättas.",
+  "text_en": "Charles XII stands here with his arm outstretched – and as locals love to point out, he's pointing east, towards Russia. Whether the sculptor meant it is debatable, but that's how the story usually goes.",
+  "sources": [
+   "https://www.hmdb.org/m.asp?m=105772",
+   "https://stockholmskallan.stockholm.se/postfiles/SMF/Julkalender/Kring_Karl_XIIs_staty.pdf"
+  ]
+ },
+ {
+  "id": "sth-almstriden",
+  "city": "Stockholm",
+  "place": "Almstriden, Kungsträdgården",
+  "lat": 59.33194,
+  "lon": 18.07111,
+  "r": 120,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "I maj 1971 skulle almarna här i Kungsträdgården sågas ner för en tunnelbaneuppgång. Stockholmare ockuperade platsen med hängmattor och tält – och vann. Almarna står kvar, och uppgången hamnade på ett annat ställe. Det kallas Almstriden.",
+  "text_en": "In May 1971 the elms here in Kungsträdgården were to be cut down for a metro entrance. Stockholmers occupied the spot with hammocks and tents – and won. The elms are still here, and the entrance went elsewhere. It's known as the Battle of the Elms.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Almstriden",
+   "https://sv.wikipedia.org/wiki/Karl_XII:s_torg"
+  ],
+  "keys": [
+   "Almstrid"
+  ]
+ },
+ {
+  "id": "sth-kristallvertikalaccent",
+  "city": "Stockholm",
+  "place": "Kristallvertikalaccent (glasobelisken), Sergels torg",
+  "lat": 59.33258,
+  "lon": 18.06519,
+  "r": 150,
+  "kind": "humor",
+  "certainty": "fakta",
+  "text": "Glaspelaren mitt i rondellen har kanske stans stelaste namn: Kristallvertikalaccent. Aftonbladets läsare röstade 1974 fram namnet Riksglaset, men staden struntade i det. De flesta säger ändå bara obelisken.",
+  "text_en": "The glass pillar in the middle of the roundabout has perhaps the stiffest name in town: Crystal Vertical Accent. Readers of Aftonbladet voted for 'Riksglaset' in 1974, but the city ignored them. Most people just call it the obelisk.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Kristallvertikalaccent",
+   "https://www.svd.se/a/J1JKGX/hittade-okanda-fakta-om-min-morfars-morfars-far"
+  ],
+  "keys": [
+   "Riksglaset"
+  ]
+ },
+ {
+  "id": "sth-hotorgsskraporna",
+  "city": "Stockholm",
+  "place": "Hötorgsskraporna",
+  "lat": 59.33417,
+  "lon": 18.06361,
+  "r": 150,
+  "kind": "smeknamn",
+  "certainty": "fakta",
+  "text": "De fem höghusen längs Sveavägen kallades av borgarrådet Yngve Larsson för de fem trumpetstötarna. På det första satt en gång DUX-skylten – på sin tid Europas största ljusreklam, med över en kilometer neonrör.",
+  "text_en": "Politician Yngve Larsson dubbed the five tower blocks along Sveavägen 'the five trumpet blasts'. The first once carried the DUX sign – in its day Europe's largest illuminated ad, with over a kilometre of neon tubing.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Hötorgsskraporna",
+   "https://stockholmskallan.stockholm.se/contentfiles/SSM/Texter/Text_0001/SSM_DOK_000083.pdf"
+  ],
+  "keys": [
+   "trumpetstöt"
+  ]
+ },
+ {
+  "id": "sth-spokslottet",
+  "city": "Stockholm",
+  "place": "Spökslottet (Schefflerska palatset), Drottninggatan",
+  "lat": 59.34014,
+  "lon": 18.0555,
+  "r": 70,
+  "kind": "skröna",
+  "certainty": "hörsägen",
+  "text": "Det här palatset heter egentligen Schefflerska palatset, men alla kallar det Spökslottet. Det sägs spöka här, och berättelserna handlar om en försvunnen gravkammare i trädgården. 1907 hittade man faktiskt en okänd grav där.",
+  "text_en": "This palace is properly called the Scheffler Palace, but everyone calls it the Ghost Castle. It's said to be haunted, with tales of a vanished burial vault in the garden – and in 1907 an unknown grave really was found there.",
+  "sources": [
+   "https://www.su.se/english/about-the-university/cultural-heritage-and-history/art-on-campus/spokslottet---the-scheffler-palace",
+   "https://www.visitstockholm.com/meet-the-locals/the-haunting-of-stockholm",
+   "https://sv.wikipedia.org/wiki/Schefflerska_palatset"
+  ],
+  "add": "Det sägs spöka här, och berättelserna handlar om en försvunnen gravkammare i trädgården. 1907 hittade man faktiskt en okänd grav där.",
+  "add_en": "It is said to be haunted, and the stories tell of a lost burial chamber in the garden. In 1907 an unknown grave really was found there."
+ },
+ {
+  "id": "sth-bla-hallen",
+  "city": "Stockholm",
+  "place": "Blå hallen, Stadshuset",
+  "lat": 59.32748,
+  "lon": 18.05418,
+  "r": 120,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Blå hallen i Stadshuset, där Nobelbanketten hålls, är inte blå. Arkitekten Ragnar Östberg tänkte putsa väggarna blå, men när han såg det röda teglet ändrade han sig. Namnet hade redan fastnat. Och uppe i Gyllene salen saknar Sankt Erik huvud – guiderna säger att mosaiken blev högre än tänkt.",
+  "text_en": "The Blue Hall in City Hall, where the Nobel banquet is held, isn't blue. Architect Ragnar Östberg planned to render the walls blue, but changed his mind when he saw the red brick. The name had already stuck. And up in the Golden Hall, Saint Erik has no head – the guides say the mosaic turned out taller than planned.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Stockholms_stadshus"
+  ],
+  "keys": [
+   "inte blå"
+  ]
+ },
+ {
+  "id": "sth-rosenbad",
+  "city": "Stockholm",
+  "place": "Rosenbad",
+  "lat": 59.32847,
+  "lon": 18.06583,
+  "r": 80,
+  "kind": "humor",
+  "certainty": "fakta",
+  "text": "Regeringens hus heter Rosenbad efter en badstuga som låg här redan på 1600-talet. Namnet kommer från tyska badhus där man badade med ros- och liljeoljor. Statsministern jobbar alltså, lite förenklat, på ett gammalt spa.",
+  "text_en": "The government's building is called Rosenbad – 'Rose Bath' – after a bathhouse that stood here in the 1600s. The name comes from German baths that used rose and lily oils. So the prime minister works, roughly speaking, in an old spa.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Rosenbad"
+  ]
+ },
+ {
+  "id": "sth-medeltidsmuseet-och-riksgropen",
+  "city": "Stockholm",
+  "place": "Medeltidsmuseet och Riksgropen, Riksplan",
+  "lat": 59.328,
+  "lon": 18.06953,
+  "r": 100,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Under Riksplan skulle riksdagen få ett stort garage. Men när man grävde i slutet av 70-talet dök en medeltida stadsmur och massor av fynd upp – den så kallade Riksgropen. Garaget ströks och det blev ett museum i stället.",
+  "text_en": "A big car park for parliament was planned under Riksplan. But digging in the late 1970s uncovered a medieval city wall and loads of finds – the so-called 'Parliament Pit'. The garage was scrapped and a museum was built instead.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Medeltidsmuseet",
+   "https://sv.wikipedia.org/wiki/Riksgropen"
+  ],
+  "add": "Utgrävningen fick heta Riksgropen – och garaget blev aldrig av.",
+  "add_en": "The dig became known as the Riksgropen, the Parliament Pit – and the garage was never built."
+ },
+ {
+  "id": "sth-stockholms-slott",
+  "city": "Stockholm",
+  "place": "Stockholms slott",
+  "lat": 59.32694,
+  "lon": 18.07167,
+  "r": 150,
+  "kind": "skröna",
+  "certainty": "hörsägen",
+  "text": "Slottet har över 1 400 rum – och enligt folktron en extra gäst: Vita frun. Det sägs att hon visar sig när någon i kungafamiljen ska dö. Andra menar att det är Birger jarl som går igen här.",
+  "text_en": "The palace has over 1,400 rooms – and, according to folklore, an extra guest: the White Lady. She's said to appear when a member of the royal family is about to die. Others claim it's Birger Jarl who haunts the place.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Stockholms_slott"
+  ],
+  "keys": [
+   "Vita frun"
+  ]
+ },
+ {
+  "id": "sth-vadersolstavlan",
+  "city": "Stockholm",
+  "place": "Vädersolstavlan, Storkyrkan",
+  "lat": 59.32583,
+  "lon": 18.07056,
+  "r": 60,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Inne i Storkyrkan hänger Vädersolstavlan, en av de äldsta kända bilderna av Stockholm. Den visar vädersolar – ett ljusfenomen där extra solar syns på himlen – som sågs över staden 1535.",
+  "text_en": "Inside the Great Church hangs the Sun Dog Painting, one of the oldest known images of Stockholm. It shows sun dogs – a light phenomenon with extra suns in the sky – seen over the city in 1535.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Vädersolstavlan"
+  ],
+  "keys": [
+   "Vädersol"
+  ]
+ },
+ {
+  "id": "sth-kungliga-operan",
+  "city": "Stockholm",
+  "place": "Kungliga Operan",
+  "lat": 59.32972,
+  "lon": 18.07056,
+  "r": 80,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Här stod det gamla operahuset, där Gustav III blev skjuten på en maskeradbal i mars 1792. Han hade fått ett anonymt varningsbrev samma kväll – men gick på balen ändå.",
+  "text_en": "The old opera house stood here, where Gustav III was shot at a masked ball in March 1792. He'd received an anonymous warning letter that same evening – but went to the ball anyway.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Mordet_på_Gustav_III",
+   "https://sv.wikipedia.org/wiki/Kungliga_Operan"
+  ]
+ },
+ {
+  "id": "sth-kastellet",
+  "city": "Stockholm",
+  "place": "Kastellet, Kastellholmen",
+  "lat": 59.32264,
+  "lon": 18.09028,
+  "r": 200,
+  "kind": "tradition",
+  "certainty": "fakta",
+  "text": "Ser du flaggan på Kastellet? Örlogsflaggan hissas där varje morgon som tecken på att Sverige är i fred. När marinen försökte sluta med det 1990 protesterade stockholmarna så mycket att traditionen var tillbaka efter tre dagar.",
+  "text_en": "See the flag on Kastellet? The naval ensign is raised every morning as a sign that Sweden is at peace. When the navy tried to stop in 1990, Stockholmers protested so loudly that the tradition was back within three days.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Kastellet,_Stockholm",
+   "https://assets.atlasobscura.com/places/kastellet-stockholm-kastellholmen"
+  ]
+ },
+ {
+  "id": "sth-vasamuseet",
+  "city": "Stockholm",
+  "place": "Vasamuseet",
+  "lat": 59.32807,
+  "lon": 18.09139,
+  "r": 150,
+  "kind": "humor",
+  "certainty": "fakta",
+  "text": "Vasa sjönk på jungfrufärden 1628, efter ungefär en kilometer – inför ögonen på stockholmarna. Förhör hölls, men ingen kunde dömas: kungen själv hade ju godkänt alla mått.",
+  "text_en": "The Vasa sank on her maiden voyage in 1628, after about one kilometre – in front of a watching city. There was an inquiry, but no one could be convicted: the king himself had approved all the measurements.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Regalskeppet_Vasa"
+  ]
+ },
+ {
+  "id": "sth-abbamuseet",
+  "city": "Stockholm",
+  "place": "Abbamuseet",
+  "lat": 59.325,
+  "lon": 18.09639,
+  "r": 80,
+  "kind": "humor",
+  "certainty": "fakta",
+  "text": "Inne i Abbamuseet står en röd telefon. Bara de fyra Abbamedlemmarna kan ringa den – och ibland gör de det för att prata med besökarna. Så om den ringer: svara!",
+  "text_en": "Inside the ABBA museum there's a red telephone. Only the four members of ABBA can call it – and now and then they do, to chat with visitors. So if it rings: pick up!",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Abbamuseet",
+   "https://www.european-traveler.com/?p=15620"
+  ]
+ },
+ {
+  "id": "sth-globen",
+  "city": "Stockholm",
+  "place": "Globen (Avicii Arena)",
+  "lat": 59.29361,
+  "lon": 18.08333,
+  "r": 300,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Globen heter officiellt Avicii Arena, men alla säger fortfarande Globen. Den är dessutom solen i världens största modell av solsystemet – planeterna är utspridda över Sverige, och modellens yttersta delar ligger ända uppe i Kiruna.",
+  "text_en": "Globen is officially Avicii Arena now, but everyone still says Globen. It's also the Sun in the world's largest scale model of the solar system – the planets are scattered across Sweden, and the outer edge is all the way up in Kiruna.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Globen",
+   "https://sv.wikipedia.org/wiki/Sweden_Solar_System",
+   "https://www.swedensolarsystem.se/en/"
+  ],
+  "add": "Den är dessutom solen i världens största modell av solsystemet – planeterna är utspridda över Sverige, ända upp till Kiruna.",
+  "add_en": "It is also the sun in the world's largest model of the solar system – the planets are spread across Sweden, all the way up to Kiruna."
+ },
+ {
+  "id": "sth-skatteskrapan",
+  "city": "Stockholm",
+  "place": "Skatteskrapan, Götgatan",
+  "lat": 59.31194,
+  "lon": 18.07361,
+  "r": 250,
+  "kind": "smeknamn",
+  "certainty": "folkmun",
+  "text": "Höghuset på Götgatan byggdes för skattemyndigheterna och fick därför heta Skatteskrapan. Numera bor hundratals studenter här, så allt fler kallar det Studentskrapan.",
+  "text_en": "The tower on Götgatan was built for the tax authorities, so it became the 'Tax Scraper'. These days hundreds of students live here, so more and more people call it the 'Student Scraper'.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Skatteskrapan"
+  ],
+  "keys": [
+   "Skatteskrapan"
+  ]
+ },
+ {
+  "id": "sth-soder-torn",
+  "city": "Stockholm",
+  "place": "Söder torn (Pinnen)",
+  "lat": 59.315,
+  "lon": 18.06972,
+  "r": 200,
+  "kind": "smeknamn",
+  "certainty": "folkmun",
+  "text": "Det smala tornet med röd granit kallas i folkmun Pinnen, eller Haglunds pinne, efter borgarrådet som drev igenom bygget. Den danske arkitekten hoppade av i protest – han tyckte att det kompromissades för mycket.",
+  "text_en": "The slim red-granite tower is known locally as 'the Stick', or 'Haglund's Stick', after the city politician who pushed it through. The Danish architect quit in protest – he felt too many compromises were made.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Söder_torn"
+  ],
+  "keys": [
+   "Haglunds pinne"
+  ]
+ },
+ {
+  "id": "sth-fafangan",
+  "city": "Stockholm",
+  "place": "Fåfängan",
+  "lat": 59.31472,
+  "lon": 18.10139,
+  "r": 150,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Fåfängan har fått sitt namn efter ett lusthus som grosshandlaren Fredrik Lundin byggde här på 1770-talet – en fåfänga, alltså ett lyxigt utsiktshus. Han fick inte njuta länge: 1780 gick han i konkurs och flydde landet.",
+  "text_en": "Fåfängan – 'the Vanity' – is named after a summerhouse that merchant Fredrik Lundin built here in the 1770s, a showy lookout folly. He didn't enjoy it for long: in 1780 he went bankrupt and fled the country.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Fåfängan"
+  ]
+ },
+ {
+  "id": "sth-mosebacke-torg",
+  "city": "Stockholm",
+  "place": "Mosebacke torg",
+  "lat": 59.31806,
+  "lon": 18.07444,
+  "r": 80,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Utsikten härifrån har en berömd beundrare: August Strindberg inleder sin genombrottsroman Röda rummet just här på Mosebacke, i kapitlet Stockholm i fågelperspektiv.",
+  "text_en": "The view from here has a famous fan: August Strindberg opens his breakthrough novel The Red Room right here on Mosebacke, in a chapter called 'Stockholm from a bird's-eye view'.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Mosebacke_torg"
+  ]
+ },
+ {
+  "id": "sth-stomatolskylten",
+  "city": "Stockholm",
+  "place": "Stomatolskylten, Slussen",
+  "lat": 59.319,
+  "lon": 18.07195,
+  "r": 150,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Titta efter Stomatolskylten på taket vid Slussen. Den sattes upp 1909 på gamla Katarinahissen – som då kallades Elevatorn – och var Sveriges första rörliga ljusskylt.",
+  "text_en": "Look for the Stomatol sign on the rooftop by Slussen. It went up in 1909 on the old Katarina lift – then known as 'the Elevator' – and was Sweden's first moving illuminated sign.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Stomatolskylten",
+   "https://sv.wikipedia.org/wiki/Katarinahissen"
+  ],
+  "add": "Den var dessutom Sveriges första rörliga ljusskylt.",
+  "add_en": "It was also Sweden's first moving illuminated sign."
+ },
+ {
+  "id": "sth-sofo",
+  "city": "Stockholm",
+  "place": "SoFo, Södermalm",
+  "lat": 59.31361,
+  "lon": 18.08028,
+  "r": 300,
+  "kind": "smeknamn",
+  "certainty": "folkmun",
+  "text": "Kvarteren här kallas SoFo – Söder om Folkungagatan – efter New Yorks SoHo. Området har inga officiella gränser, men brukar räknas från Folkungagatan ner mot Ringvägen.",
+  "text_en": "These blocks are called SoFo – South of Folkungagatan – after New York's SoHo. There are no official boundaries, but it's usually reckoned from Folkungagatan down towards Ringvägen.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/SoFo"
+  ],
+  "merge": false
+ },
+ {
+  "id": "sth-hornsgatspuckeln",
+  "city": "Stockholm",
+  "place": "Hornsgatspuckeln",
+  "lat": 59.31955,
+  "lon": 18.06743,
+  "r": 120,
+  "kind": "smeknamn",
+  "certainty": "folkmun",
+  "text": "Den upphöjda trottoaren här längs Hornsgatan kallas bara Puckeln. Det är en så kallad apparell, en upphöjd del av gatan, och i dag är den känd för sina gallerier och små butiker.",
+  "text_en": "The raised pavement along Hornsgatan here is simply called 'the Hump'. It's a raised section of the street, and today it's known for its galleries and little shops.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Hornsgatspuckeln"
+  ]
+ },
+ {
+  "id": "sth-humlegarden",
+  "city": "Stockholm",
+  "place": "Humlegården",
+  "lat": 59.33944,
+  "lon": 18.07278,
+  "r": 150,
+  "kind": "humor",
+  "certainty": "folkmun",
+  "text": "Humlegården anlades 1619 som kunglig humleodling – därav namnet. Senare fick parken ett mindre smickrande smeknamn: Kexburken. Varför? För att det var så mycket rån här.",
+  "text_en": "Humlegården was laid out as a royal garden in 1619, named after the hops grown here. Later the park got a less flattering nickname: 'the Biscuit Tin' – because there were so many 'rån' here, which in Swedish means both wafers and robberies.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Humlegården"
+  ],
+  "keys": [
+   "Kexburk"
+  ]
+ },
+ {
+  "id": "sth-ostermalmstorg",
+  "city": "Stockholm",
+  "place": "Östermalmstorg (Ladugårdslandet)",
+  "lat": 59.33583,
+  "lon": 18.07917,
+  "r": 150,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Tänk dig: det fina Östermalm hette fram till 1885 Ladugårdslandet, efter kungens ladugårdar här ute. Här bodde hantverkare och soldater i små, ofta gula hus. Sedan revs nästan allt – och stadsdelen fick ett finare namn.",
+  "text_en": "Imagine: posh Östermalm was called Ladugårdslandet – 'the Barn Lands' – until 1885, after the royal farms out here. Craftsmen and soldiers lived in small, often yellow houses. Then almost everything was torn down – and the district got a smarter name.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Ladugårdslandet"
+  ],
+  "merge": false
+ },
+ {
+  "id": "sth-svampen",
+  "city": "Stockholm",
+  "place": "Svampen, Stureplan",
+  "lat": 59.33611,
+  "lon": 18.07278,
+  "r": 70,
+  "kind": "smeknamn",
+  "certainty": "folkmun",
+  "text": "Betongtaket mitt på Stureplan heter Svampen. När det invigdes 1937 kallade Stadshusets arkitekt Ragnar Östberg det för en betongklump som inte passade in. I dag säger stockholmarna bara: vi ses under Svampen.",
+  "text_en": "The concrete canopy in the middle of Stureplan is called Svampen, the Mushroom. When it opened in 1937, City Hall architect Ragnar Östberg called it a lump of concrete that didn't fit in. Today Stockholmers just say: meet you under the Mushroom.",
+  "sources": [
+   "https://www.locationscout.net/sweden/44858-svampen-stureplan",
+   "https://stockholmtourist.blogspot.com/2019/02/stureplan-district.html",
+   "https://sv.wikipedia.org/wiki/Stureplan",
+   "https://sv.wikipedia.org/wiki/Svampen,_Stockholm"
+  ],
+  "keys": [
+   "Svampen"
+  ]
+ },
+ {
+  "id": "sth-kaknastornet",
+  "city": "Stockholm",
+  "place": "Kaknästornet",
+  "lat": 59.335,
+  "lon": 18.12639,
+  "r": 300,
+  "kind": "tradition",
+  "certainty": "fakta",
+  "text": "Kaknästornet kan lysa i olika färger. Premiären var på julafton 2013 klockan tre – precis när Kalle Anka började på tv – då hela tornet lystes upp i julrött.",
+  "text_en": "Kaknäs Tower can be lit up in different colours. The premiere was on Christmas Eve 2013 at three o'clock – exactly when Donald Duck started on TV – when the whole tower glowed Christmas red.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Kaknästornet"
+  ],
+  "add": "Det kan lysa i olika färger. Premiären var på julafton 2013 klockan tre – precis när Kalle Anka började på tv – då hela tornet lystes upp i julrött.",
+  "add_en": "It can light up in different colours. The premiere was on Christmas Eve 2013 at three o'clock – just as Donald Duck started on TV – when the whole tower glowed Christmas red."
+ },
+ {
+  "id": "sth-t-centralen",
+  "city": "Stockholm",
+  "place": "T-Centralen, blå linjen",
+  "lat": 59.33167,
+  "lon": 18.06083,
+  "r": 120,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Stockholms tunnelbana brukar kallas världens längsta konstutställning. Här på blå linjen på T-Centralen målade Per Olof Ultvedt blå rankor på berget – och silhuetter av arbetarna som byggde stationen.",
+  "text_en": "Stockholm's metro is often called the world's longest art exhibition. Here on the blue line at T-Centralen, Per Olof Ultvedt painted blue vines on the bare rock – and silhouettes of the workers who built the station.",
+  "sources": [
+   "https://www.visitstockholm.com/see-do/attractions/art-in-the-subway/",
+   "https://www.visitstockholm.com/art-in-the-subway/t-centralen"
+  ]
+ },
+ {
+  "id": "sth-vasterbron",
+  "city": "Stockholm",
+  "place": "Västerbron",
+  "lat": 59.32444,
+  "lon": 18.02722,
+  "r": 250,
+  "kind": "tradition",
+  "certainty": "fakta",
+  "text": "Västerbron är full av kärlekslås – hänglås som par fäster på räcket som ett tecken på evig kärlek. Och utsikten över Riddarfjärden härifrån hör till stadens bästa.",
+  "text_en": "Västerbron is covered in love locks – padlocks couples fix to the railing as a sign of everlasting love. And the view over Riddarfjärden from here is one of the best in town.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Västerbron"
+  ],
+  "add": "Räcket är fullt av kärlekslås – hänglås som par fäster som ett tecken på evig kärlek.",
+  "add_en": "The railing is full of love locks – padlocks couples attach as a sign of eternal love."
+ },
+ {
+  "id": "sth-kungsholmen",
+  "city": "Stockholm",
+  "place": "Kungsholmen (Munklägret)",
+  "lat": 59.32774,
+  "lon": 18.04249,
+  "r": 200,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Kungsholmen hette en gång Munklägret. Munkar ägde ön och ägnade sig åt jordbruk, fiske och hade till och med ett tegelbruk vid Rålambshov. Först 1645 fick ön sin första bro.",
+  "text_en": "Kungsholmen was once called 'the Monks' Camp'. Monks owned the island, farming, fishing and even running a brickworks at Rålambshov. It only got its first bridge in 1645.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Kungsholmen"
+  ],
+  "merge": false
+ },
+ {
+  "id": "sth-langholmen",
+  "city": "Stockholm",
+  "place": "Långholmen, gamla centralfängelset",
+  "lat": 59.32083,
+  "lon": 18.02611,
+  "r": 150,
+  "kind": "humor",
+  "certainty": "fakta",
+  "text": "Här på Långholmen låg Stockholms stora centralfängelse. I dag är det gamla kronohäktet hotell och vandrarhem – så du kan sova i en före detta cell. Frivilligt, den här gången.",
+  "text_en": "Långholmen was home to Stockholm's big central prison. Today the old jail is a hotel and hostel – so you can sleep in a former cell. Voluntarily, this time.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Långholmens_centralfängelse"
+  ],
+  "merge": false
+ },
+ {
+  "id": "sth-strindbergsmonumentet",
+  "city": "Stockholm",
+  "place": "Strindbergsmonumentet (Titanen), Tegnérlunden",
+  "lat": 59.33832,
+  "lon": 18.05518,
+  "r": 80,
+  "kind": "smeknamn",
+  "certainty": "folkmun",
+  "text": "Uppe i Tegnérlunden sitter en naken jätte: Carl Eldhs monument över August Strindberg, i folkmun kallat Titanen. Strindberg själv bodde sina sista år i Blå tornet alldeles i närheten.",
+  "text_en": "Up in Tegnérlunden sits a naked giant: Carl Eldh's monument to August Strindberg, known as 'the Titan'. Strindberg himself spent his final years in the Blue Tower just nearby.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Strindbergsmonumentet",
+   "https://stockholmskallan.stockholm.se/post/27177"
+  ]
+ },
+ {
+  "id": "sth-prastgatan",
+  "city": "Stockholm",
+  "place": "Prästgatan (Helvetiegränden)",
+  "lat": 59.32625,
+  "lon": 18.06903,
+  "r": 60,
+  "kind": "skröna",
+  "certainty": "hörsägen",
+  "text": "Den norra biten av Prästgatan hette förr Helvetiegränden, efter ett område som kallades Helvetet. Varför? Ingen vet säkert – en teori är att bödeln bodde här.",
+  "text_en": "The northern stretch of Prästgatan used to be called Hell Alley, after an area known as Hell. Why? No one knows for sure – one theory is that the executioner lived here.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/Prästgatan"
+  ]
+ },
+ {
+  "id": "sth-nk",
+  "city": "Stockholm",
+  "place": "NK, Hamngatan",
+  "lat": 59.33294,
+  "lon": 18.06911,
+  "r": 100,
+  "kind": "fakta",
+  "certainty": "fakta",
+  "text": "Den roterande NK-klockan satt först på Telefontornet vid Brunkebergstorg och flyttade hit till taket när tornet revs på 1950-talet. Och här inne fick Sverige sin första rulltrappa.",
+  "text_en": "The rotating NK clock first sat on the Telephone Tower at Brunkebergstorg and moved to this roof when the tower was demolished in the 1950s. And inside, Sweden got its very first escalator.",
+  "sources": [
+   "https://sv.wikipedia.org/wiki/NK",
+   "https://sv.wikipedia.org/wiki/NK-klockan"
   ]
  }
 ]

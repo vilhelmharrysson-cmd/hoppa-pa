@@ -1602,4 +1602,45 @@ body.tabs[data-tab="home"] .near-card,.sugg-sec .fcard,.prog-row{border-radius:v
 .hl-cta{top:-44px}
 .home{gap:var(--sec-gap)}
 .bb-entry-wrap{margin:calc(var(--s-3) - var(--sec-gap)) 0 0}
+
+/* ---------- startsidan, omgjord efter designgenomgången ---------- */
+:root{--c-game-ink:#6b4fbb; --c-blind-ink:#8a6100; --img-fb:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200' preserveAspectRatio='xMidYMax slice'%3E%3Cdefs%3E%3ClinearGradient id='s' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23cfe6ee'/%3E%3Cstop offset='1' stop-color='%23f3efe2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='400' height='200' fill='url%28%23s%29'/%3E%3Ccircle cx='318' cy='60' r='22' fill='%23ffcc33' fill-opacity='1'/%3E%3Cpath fill='%230d2a33' fill-opacity='.16' d='M0 152V118h22v-14h14v14h18V92l10-12 10 12v60h16V110h26v42h12V70h6V50h4v20h6v82h16v-30h30v30h14V98l16-14 16 14v54h22v-38h28v38h14v-24h20v24h18v-46h12l8-12 8 12h10v46h14v-26h22v26z'/%3E%3Cpath fill='%231f6f85' fill-opacity='.25' d='M0 160c40-8 80 8 120 0s80-8 120 0 80 8 120 0 40-4 40-4v44H0z'/%3E%3Cpath fill='%231f6f85' fill-opacity='.35' d='M0 177c40-6 80 6 120 0s80-6 120 0 80 6 120 0 40-3 40-3v26H0z'/%3E%3C/svg%3E")}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){--c-game-ink:#b9a6f2; --c-blind-ink:#ffcc33; --img-fb:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200' preserveAspectRatio='xMidYMax slice'%3E%3Cdefs%3E%3ClinearGradient id='s' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%2316313b'/%3E%3Cstop offset='1' stop-color='%230f1b1f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='400' height='200' fill='url%28%23s%29'/%3E%3Ccircle cx='318' cy='60' r='22' fill='%23e9eef0' fill-opacity='.85'/%3E%3Cpath fill='%23000000' fill-opacity='.35' d='M0 152V118h22v-14h14v14h18V92l10-12 10 12v60h16V110h26v42h12V70h6V50h4v20h6v82h16v-30h30v30h14V98l16-14 16 14v54h22v-38h28v38h14v-24h20v24h18v-46h12l8-12 8 12h10v46h14v-26h22v26z'/%3E%3Cpath fill='%236ab6cb' fill-opacity='.16' d='M0 160c40-8 80 8 120 0s80-8 120 0 80 8 120 0 40-4 40-4v44H0z'/%3E%3Cpath fill='%236ab6cb' fill-opacity='.24' d='M0 177c40-6 80 6 120 0s80-6 120 0 80 6 120 0 40-3 40-3v26H0z'/%3E%3C/svg%3E")} }
+:root[data-theme="dark"]{--c-game-ink:#b9a6f2; --c-blind-ink:#ffcc33; --img-fb:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200' preserveAspectRatio='xMidYMax slice'%3E%3Cdefs%3E%3ClinearGradient id='s' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%2316313b'/%3E%3Cstop offset='1' stop-color='%230f1b1f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='400' height='200' fill='url%28%23s%29'/%3E%3Ccircle cx='318' cy='60' r='22' fill='%23e9eef0' fill-opacity='.85'/%3E%3Cpath fill='%23000000' fill-opacity='.35' d='M0 152V118h22v-14h14v14h18V92l10-12 10 12v60h16V110h26v42h12V70h6V50h4v20h6v82h16v-30h30v30h14V98l16-14 16 14v54h22v-38h28v38h14v-24h20v24h18v-46h12l8-12 8 12h10v46h14v-26h22v26z'/%3E%3Cpath fill='%236ab6cb' fill-opacity='.16' d='M0 160c40-8 80 8 120 0s80-8 120 0 80 8 120 0 40-4 40-4v44H0z'/%3E%3Cpath fill='%236ab6cb' fill-opacity='.24' d='M0 177c40-6 80 6 120 0s80-6 120 0 80 6 120 0 40-3 40-3v26H0z'/%3E%3C/svg%3E")}
+/* reservbild: syns medan fotot laddar och om det inte går att hämta */
+.daily-img{background-image:var(--img-fb)}
+.daily-sec.daily-wait .daily-img{background-image:none}
+/* hjältebilden leder till dagens förslag */
+.hero2:has(.hero2-go:not([hidden])){cursor:pointer}
+.hero2-txt{min-width:0;max-width:100%;box-sizing:border-box}
+.hero2-go{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:center;align-self:flex-start;max-width:100%;box-sizing:border-box;margin-top:14px;border:0;border-radius:16px;padding:8px 8px 8px 14px;background:rgba(255,255,255,.95);color:#0d2a33;font:inherit;text-align:left;box-shadow:0 4px 16px rgba(0,0,0,.22)}
+.hero2-go[hidden]{display:none}
+.hero2-go:active{transform:scale(.98)}
+.hero2-go-k{grid-column:1;grid-row:1;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#5f6e74}
+.hero2-go b{grid-column:1;grid-row:2;font-size:var(--fs-md);font-weight:var(--fw-title);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body .hero2-go .go-arrow{grid-column:2;grid-row:1/3;position:static;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-size:20px;font-weight:800;line-height:1;padding-bottom:2px;box-sizing:border-box}
+/* Sitter du på…? som kompakt rad direkt under Åk/Gå */
+.det-sec{margin-top:calc(var(--s-3) - var(--sec-gap))}
+.det-row{padding:12px 12px 12px 14px;gap:12px}
+.det-ic{flex:none;width:42px;height:42px;border-radius:var(--r-md);display:grid;place-items:center;background:color-mix(in srgb,var(--c-ride) 14%,transparent);color:var(--c-ride);font-size:20px}
+.det-t{flex:1;min-width:0}
+.det-t h2{margin:0;font-size:var(--fs-md);font-weight:var(--fw-title);line-height:1.3}
+.near-empty .det-t p{margin:1px 0 0;font-size:13px;line-height:1.35;color:var(--muted)}
+.det-row .btn{flex:none}
+/* spelen i ett gemensamt kort, två rader */
+.play-card{position:relative;margin-top:calc(var(--s-5) + 14px);background:var(--surface);border-radius:var(--r-lg);box-shadow:var(--shadow)}
+.play-card .hl-entry-wrap,.play-card .bb-entry-wrap{margin:0}
+.play-card .bb-entry-wrap{border-top:1px solid var(--line)}
+.play-card .hl-entry,.play-card .bb-entry{display:flex;align-items:center;gap:14px;min-height:0;padding:14px;border-radius:var(--r-lg);background:transparent;color:var(--ink);box-shadow:none;text-align:left}
+.play-card .hl-art{position:relative;inset:auto;order:-1;flex:none;width:64px;height:64px;border-radius:var(--r-md);background:var(--c-game)}
+.play-card .hl-entry-t{flex:1;min-width:0;max-width:none;text-shadow:none}
+.play-card .hl-entry-k{color:var(--c-game-ink)}
+.play-card .hl-entry-t b,.play-card .bb-entry-t b{font-size:var(--fs-lg);line-height:1.2;letter-spacing:-.01em}
+.play-card .hl-entry-t small,.play-card .bb-entry-t small{font-size:13px;color:var(--muted)}
+.play-card .hl-entry-meta{background:var(--faint);color:var(--muted);margin-top:6px}
+.play-card .hl-entry .go-arrow,.play-card .bb-entry::after{position:static;flex:none;display:grid;place-items:center;width:30px;height:30px;margin:0;border-radius:var(--r-pill);background:var(--faint);color:var(--ink);font-size:20px;font-weight:700;line-height:1;padding-bottom:2px;box-sizing:border-box}
+.play-card .bb-entry::before{display:none}
+.play-card .bb-entry::after{content:"›"}
+.play-card .bb-entry-q{order:-1;width:64px;height:64px;margin:0;border-radius:var(--r-md);font-size:30px;color:var(--accent-ink);background:radial-gradient(circle at 0 50%,var(--surface) 7px,transparent 7.5px),radial-gradient(circle at 100% 50%,var(--surface) 7px,transparent 7.5px),var(--accent)}
+.play-card .bb-entry-k{color:var(--c-blind-ink)}
 </style>

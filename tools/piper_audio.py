@@ -22,6 +22,7 @@ ADIR = os.path.join(ROOT, "public", "audio", SUB)
 LOOK = {"sv": "Titta ut. ", "en": "Look out. "}[LANG]
 WALK_LOOK = {"sv": "Se dig om. ", "en": "Look around. "}[LANG]  # promenader: inget fönster
 def pre(t): return WALK_LOOK if t.get("mode") == "walk" else LOOK
+def pre_l(t, L): return "" if L.get("kind") == "kuriosa" else pre(t)  # kuriosa läses utan "Look out."
 SFX = "" if LANG == "sv" else "_" + LANG
 MODEL = sys.argv[1]
 VOICE_ID = os.path.basename(MODEL).replace(".onnx", "")
@@ -75,7 +76,7 @@ def main():
             if kids(L): jobs.setdefault(key(kids(L)), kids(L))
         if own(t):
             for L in t.get("looks", []):
-                if look(L): jobs.setdefault(key(pre(t) + look(L)), pre(t) + look(L))
+                if look(L): jobs.setdefault(key(pre_l(t, L) + look(L)), pre_l(t, L) + look(L))
             for T in t.get("turns", []):
                 if turn(T): jobs.setdefault(key(turn(T)), turn(T))
     for v in NAV.values():
@@ -105,7 +106,7 @@ def main():
         if own(t):
             for L in t.get("looks", []):
                 if look(L):
-                    k = key(pre(t) + look(L)); L["audio" + SFX] = f"audio/{SUB}/{k}.mp3"
+                    k = key(pre_l(t, L) + look(L)); L["audio" + SFX] = f"audio/{SUB}/{k}.mp3"
                     if k in cat: L["dur" + SFX] = cat[k]
             for T in t.get("turns", []):
                 if turn(T): T["audio" + SFX] = f"audio/{SUB}/{key(turn(T))}.mp3"

@@ -22,6 +22,11 @@ VOICE = "sv-SE-Chirp3-HD-Aoede"
 LOOK = "Titta ut. "
 WALK_LOOK = "Se dig om. "  # på promenader tittar man inte ut genom ett fönster
 def pre(t): return WALK_LOOK if t.get("mode") == "walk" else LOOK
+def look_say(t, L):
+    """Det som läses upp för en "titta ut": kuriosa (tools/kuriosa.py) utan prefix och även på turer med inläst guide."""
+    if not L.get("text"): return None
+    if L.get("kind") == "kuriosa": return L["text"]
+    return pre(t) + L["text"] if not t.get("guide") else None
 URL = "https://texttospeech.googleapis.com/v1/text:synthesize"
 KEY = os.environ.get("GOOGLE_TTS_KEY", "proxy")  # i molnsessionen lägger proxyn till nyckeln
 WORKERS = int(sys.argv[sys.argv.index("--workers") + 1]) if "--workers" in sys.argv else 6
@@ -83,7 +88,7 @@ def main():
             if kids(st): jobs.setdefault(key(kids(st)), kids(st))
         for L in t.get("looks", []):
             if kids(L): jobs.setdefault(key(kids(L)), kids(L))
-            if own(t) and L.get("text"): jobs.setdefault(key(pre(t) + L["text"]), pre(t) + L["text"])
+            if look_say(t, L): jobs.setdefault(key(look_say(t, L)), look_say(t, L))
         for T in t.get("turns", []):  # promenadernas svängar (walk_turns.py), utan prefix
             if own(t) and T.get("text"): jobs.setdefault(key(T["text"]), T["text"])
     for v in NAV.values(): jobs.setdefault(key(v["sv"]), v["sv"])
@@ -128,8 +133,8 @@ def main():
             if kids(st) and have(key(kids(st))): st["kids"]["audio"] = path(key(kids(st)))
         for L in t.get("looks", []):
             if kids(L) and have(key(kids(L))): L["kids"]["audio"] = path(key(kids(L)))
-            if own(t) and L.get("text"):
-                k = key(pre(t) + L["text"])
+            if look_say(t, L):
+                k = key(look_say(t, L))
                 if have(k):
                     L["audio"] = path(k)
                     if k in cat: L["dur"] = cat[k]

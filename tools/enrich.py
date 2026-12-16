@@ -14,6 +14,8 @@ samt public/data/rounds.json.
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from gtfs_build import bare_story  # noqa: E402
+import kuriosa  # noqa: E402
+KURIOSA = kuriosa.load()
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(os.path.dirname(HERE), "public", "data")
@@ -65,7 +67,7 @@ def main():
     KIDS = jload("kids.json", {})
     SIGNS = jload("headsigns.json", {})      # text på fordonens skyltar, från tools/headsign_fetch.py
     ROUNDS = jload("rounds.json", [])
-    n_en = n_tot = n_kids = 0
+    n_en = n_tot = n_kids = n_kur = 0
     stops_by_tour = {}
     index = json.load(open(os.path.join(DATA, "index.json"), encoding="utf8"))
     en_share = {}
@@ -94,9 +96,11 @@ def main():
                 if any(tr): st["tips_en"] = [x or tp[0] for x, tp in zip(tr, st["tips"])]
         # "titta ut" som ligger för långt från linjen för att någonsin utlösas tas bort
         from train_build import track_dist
+        kuriosa.strip(t)
         t["looks"] = [L for L in t.get("looks", []) if track_dist(t["route"], L["lat"], L["lon"]) <= L.get("r", 0) + 50]
         for L in t.get("looks", []):
             if L["text"] in EN: L["text_en"] = EN[L["text"]]
+        n_kur += kuriosa.apply(t, KURIOSA, track_dist)  # smeknamn, skrönor och lokal humor (tools/kuriosa.json)
         n_en += got; n_tot += tot
         en_share[t["id"]] = round(got / tot, 2) if tot else 0
         json.dump(t, open(path, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
@@ -123,7 +127,7 @@ def main():
                     if s.get(f) in EN: s[f + "_en"] = EN[s[f]]
             ok.append(r)
     json.dump(ok, open(os.path.join(DATA, "rounds.json"), "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
-    print(f"Engelska: {n_en} av {n_tot} berättelser · barnversioner: {n_kids} · rundor: {len(ok)} av {len(ROUNDS)}")
+    print(f"Engelska: {n_en} av {n_tot} berättelser · barnversioner: {n_kids} · kuriosa-instick: {n_kur} · rundor: {len(ok)} av {len(ROUNDS)}")
 
 if __name__ == "__main__":
     main()

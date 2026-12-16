@@ -77,7 +77,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}
 </main>
 <script>
 const $=id=>document.getElementById(id);
-const KIND={tips:"Tips",fel:"Fel",berattelse:"Berättelse",bild:"Bild",annat:"Annat",lokal:"Lokal berättare"};
+const KIND={tips:"Tips",fel:"Fel",berattelse:"Berättelse",bild:"Bild",annat:"Annat",lokal:"Lokal berättare",kuriosa:"Kuriosa"};
 const EV={open:"Öppnade turer",start:"Startade simuleringar",gps:"Startade med GPS",offline:"Sparade offline",share:"Delningar",more:"Öppnade Läs mer",alight:"Säg till före",lang_en:"Engelska",kids:"Barnläge",theme:"Temarundor",train:"Valde sitt tåg",voice_listen:"Valde att lyssna",voice_read:"Valde att läsa",voice_on:"Slog på ljudet under turen",voice_off:"Stängde av ljudet under turen",audio_done:"Berättelser lyssnade till slut",audio_cut:"Berättelser avbrutna (Tyst)",listen_again:"Läsare som tryckte Lyssna igen",suggest:"Valde ett förslag på startsidan",postcard:"Skapade vykort"};
 try{ $("key").value=localStorage.getItem("hp_admin")||""; }catch(e){}
 async function api(method,body){

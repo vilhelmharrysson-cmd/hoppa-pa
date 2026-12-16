@@ -1055,5 +1055,159 @@
     }
    ]
   }
+ },
+ "sthlm-stadsturen": {
+  "0": {
+   "pts": [
+    {
+     "name": "Mårten Trotzigs gränd",
+     "lat": 59.32289,
+     "lon": 18.07267,
+     "story": "Välkommen till Gamla stan, där Stockholm började på 1200-talet. Den här trappgränden är stadens smalaste, bara runt nittio centimeter där den är som trängst. Den har fått sitt namn efter Mårten Trotzig, en köpman från Tyskland som handlade med järn och koppar och ägde hus här i början av 1600-talet. Gamla stans gränder är ofta uppkallade efter köpmän och hantverkare som bodde längs dem. Sträck ut armarna, så känner du hur tätt staden en gång var byggd.",
+     "story_en": "Welcome to Gamla stan, the old town where Stockholm began in the 1200s. This stepped lane is the narrowest in the city, only about ninety centimetres at its tightest point. It is named after Mårten Trotzig, a merchant from Germany who traded in iron and copper and owned houses here in the early 1600s. Many of the lanes in Gamla stan are named after merchants and craftsmen who lived along them. Stretch out your arms and feel how tightly the city was once built.",
+     "src": [
+      "Mårten Trotzigs gränd",
+      "Gamla stan"
+     ],
+     "kids": {
+      "t": "Kan du nudda båda väggarna samtidigt?",
+      "t_en": "Can you touch both walls at the same time?"
+     }
+    },
+    {
+     "name": "Stortorget",
+     "lat": 59.32486,
+     "lon": 18.07028,
+     "story": "Stortorget är Stockholms äldsta torg, och här skedde en av de mörkaste händelserna i Sveriges historia. I november 1520 lät den danske kungen Kristian II avrätta minst femtio personer, adelsmän, biskopar och borgare, trots att han lovat dem nåd. Det kallas Stockholms blodbad, och det blev gnistan som fick Gustav Vasa att resa sig mot danskarna. Det röda huset har många vita stenar i fasaden, och enligt en vandringssägen står varje sten för ett avhugget huvud. Det stora huset på torget är Börshuset, med Nobelprismuseet och Svenska Akademien.",
+     "story_en": "Stortorget is Stockholm's oldest square, and one of the darkest events in Swedish history happened here. In November 1520 the Danish king Christian II had at least fifty people executed, nobles, bishops and burghers, despite having promised them mercy. It is known as the Stockholm Bloodbath, and it sparked Gustav Vasa's uprising against the Danes. The red house has many white stones in its facade, and according to legend each stone stands for a severed head. The large building on the square is the Stock Exchange, home to the Nobel Prize Museum and the Swedish Academy.",
+     "src": [
+      "Stortorget, Stockholm",
+      "Stockholms blodbad",
+      "Börshuset"
+     ]
+    },
+    {
+     "name": "Storkyrkan",
+     "lat": 59.32583,
+     "lon": 18.07056,
+     "story": "Storkyrkan är Stockholms äldsta kyrka och har funnits här sedan 1200-talet. Här har kungar krönts och gift sig, senast kronprinsessan Victoria 2010. Inne i kyrkan finns två skatter. Den ena är skulpturen Sankt Göran och draken från 1489, enligt traditionen ett minnesmärke över Sten Stures seger i slaget vid Brunkeberg. Den andra är Vädersolstavlan, som visar himlen över Stockholm en morgon 1535, när flera solar och ringar syntes på himlen. Tavlan i kyrkan är en kopia från 1636, och den är en av de äldsta bilderna av staden.",
+     "story_en": "Storkyrkan, the Great Church, is Stockholm's oldest church and has stood here since the 1200s. Kings have been crowned and married here, most recently Crown Princess Victoria in 2010. Inside are two treasures. One is the sculpture of Saint George and the Dragon from 1489, by tradition a memorial to Sten Sture's victory at the Battle of Brunkeberg. The other is the Sun Dog Painting, showing the sky over Stockholm one morning in 1535, when several suns and halos appeared. The painting in the church is a copy from 1636, and it is one of the oldest pictures of the city.",
+     "src": [
+      "Storkyrkan",
+      "Vädersolstavlan",
+      "Sankt Göran och draken (skulptur)"
+     ],
+     "kids": {
+      "t": "Inne i kyrkan slåss en riddare mot en drake. Vem tror du vinner?",
+      "t_en": "Inside the church a knight is fighting a dragon. Who do you think wins?"
+     }
+    },
+    {
+     "name": "Kungliga slottet",
+     "lat": 59.32694,
+     "lon": 18.07167,
+     "story": "Här låg en gång slottet Tre Kronor, en medeltida borg med ett högt torn. I maj 1697, medan Karl XI låg död i slottet, utbröt en brand som förstörde nästan allt. Arkitekten Nicodemus Tessin den yngre hade redan börjat bygga om, och nu fick han rita ett helt nytt palats i italiensk stil. Bygget tog över femtio år, mest på grund av krig och tomma kassor, och kungafamiljen kunde flytta in först 1754. Slottet har över 1 400 rum och är fortfarande kungens officiella residens. Mitt på dagen kan du se vaktavlösningen på yttre borggården.",
+     "story_en": "The castle of Tre Kronor, a medieval fortress with a tall tower, once stood here. In May 1697, while Karl XI lay dead inside, a fire broke out that destroyed almost everything. The architect Nicodemus Tessin the Younger had already begun rebuilding, and now he designed an entirely new palace in Italian style. Construction took more than fifty years, mostly because of wars and empty coffers, and the royal family could only move in in 1754. The palace has more than 1,400 rooms and is still the king's official residence. Around midday you can watch the changing of the guard in the outer courtyard.",
+     "src": [
+      "Stockholms slott",
+      "Tre Kronor (slott)"
+     ],
+     "kids": {
+      "t": "Slottet har över tusen rum. Hur många rum har ditt hem?",
+      "t_en": "The palace has over a thousand rooms. How many rooms does your home have?"
+     }
+    },
+    {
+     "name": "Riddarhuset",
+     "lat": 59.32593,
+     "lon": 18.06572,
+     "story": "Det eleganta huset med kopparbrunt tak är Riddarhuset, adelns mötesplats, byggt på 1600-talet i holländsk barockstil. Här samlades adeln när riksdagen sammanträdde, och det var Sveriges mäktigaste rum under stormaktstiden. Inne i den stora salen hänger vapensköldarna för nästan alla adliga ätter. På torget framför står Gustav Vasa, kungen som befriade Sverige från danskarna och gjorde Stockholm till huvudstad i ett eget rike. Härifrån tar du buss 3 vidare till Stadshuset.",
+     "story_en": "The elegant building with the copper-brown roof is Riddarhuset, the House of Nobility, built in the 1600s in Dutch Baroque style. This is where the nobility met when parliament was in session, and it was the most powerful room in Sweden during the age of empire. Inside the great hall hang the coats of arms of almost every noble family. On the square in front stands Gustav Vasa, the king who freed Sweden from the Danes and made Stockholm the capital of an independent realm. From here you take bus 3 on to the City Hall.",
+     "src": [
+      "Riddarhuset",
+      "Gustav Vasa"
+     ]
+    }
+   ]
+  },
+  "2": {
+   "pts": [
+    {
+     "name": "Stadshusets borggård och Blå hallen",
+     "lat": 59.32748,
+     "lon": 18.05418,
+     "story": "Stockholms stadshus invigdes på midsommarafton 1923 och är ritat av arkitekten Ragnar Östberg. Det är byggt av ungefär åtta miljoner tegelstenar, och tornet med de tre gyllene kronorna är drygt hundra meter högt. Innanför borggården ligger Blå hallen, där Nobelfesten hålls varje år den 10 december. Trots namnet är hallen inte blå. Östberg tänkte först måla den, men tyckte att det röda teglet var så vackert att han lät det vara. Namnet hade då redan fastnat. På sommaren kan du gå upp i tornet.",
+     "story_en": "Stockholm City Hall was inaugurated on Midsummer's Eve 1923 and was designed by the architect Ragnar Östberg. It is built of about eight million bricks, and the tower with its three golden crowns is just over a hundred metres tall. Beyond the courtyard is the Blue Hall, where the Nobel banquet is held every year on 10 December. Despite its name, the hall is not blue. Östberg first planned to paint it, but found the red brick so beautiful that he left it as it was. By then the name had already stuck. In summer you can climb the tower.",
+     "src": [
+      "Stockholms stadshus",
+      "Blå hallen",
+      "Nobelfesten"
+     ],
+     "kids": {
+      "t": "Blå hallen är inte blå alls. Vilken färg skulle du ha valt?",
+      "t_en": "The Blue Hall isn't blue at all. What colour would you have chosen?"
+     }
+    },
+    {
+     "name": "Utsikten över Riddarfjärden",
+     "lat": 59.3268,
+     "lon": 18.0558,
+     "story": "Gå ner till vattnet i trädgården. Framför dig ligger Riddarfjärden, där Mälaren möter Saltsjön. Till vänster ser du Riddarholmen med Riddarholmskyrkan, där nästan alla kungar sedan 1600-talet ligger begravda, och bakom Gamla stans tak. Till höger reser sig Söders höjder med Monteliusvägen, där du har den bästa utsikten tillbaka mot hit. Stockholm är byggt på en rad öar, och det är därför staden ibland kallas Venedig i norr. Vattnet är så rent att man kan bada mitt i stan.",
+     "story_en": "Walk down to the water in the garden. In front of you is Riddarfjärden, where Lake Mälaren meets the Baltic. To the left is Riddarholmen with its church, where almost every king since the 1600s is buried, and behind it the rooftops of Gamla stan. To the right rise the heights of Södermalm with Monteliusvägen, which has the best view back towards here. Stockholm is built on a string of islands, which is why it is sometimes called the Venice of the North. The water is clean enough to swim in right in the middle of town.",
+     "src": [
+      "Riddarfjärden",
+      "Riddarholmskyrkan",
+      "Monteliusvägen"
+     ]
+    }
+   ]
+  },
+  "5": {
+   "pts": [
+    {
+     "name": "Gröna Lund",
+     "lat": 59.3243,
+     "lon": 18.095,
+     "story": "Gröna Lund öppnade 1883 och är Sveriges äldsta nöjesfält. Det började med en tysk invandrare, Jacob Schultheis, som hyrde marken och satte upp karuseller och gungor. Djurgården var redan då stockholmarnas lekplats, med värdshus, varietéer och söndagsutflykter. År 1897 hölls en stor konst- och industriutställning här på Djurgården, med omkring en och en halv miljon besökare. På sommaren hör du skriken från berg- och dalbanorna ända ut på vattnet, och på kvällarna spelar stora artister på scenen.",
+     "story_en": "Gröna Lund opened in 1883 and is Sweden's oldest amusement park. It began with a German immigrant, Jacob Schultheis, who leased the land and put up carousels and swings. Even then, Djurgården was Stockholm's playground, with inns, variety shows and Sunday outings. In 1897 a great art and industry exhibition was held here on Djurgården, with around one and a half million visitors. In summer you can hear the screams from the roller coasters far out on the water, and in the evenings big artists play on the stage.",
+     "src": [
+      "Gröna Lund",
+      "Allmänna konst- och industriutställningen 1897",
+      "Djurgården"
+     ],
+     "kids": {
+      "t": "Vilken attraktion skulle du våga åka?",
+      "t_en": "Which ride would you dare to go on?"
+     }
+    },
+    {
+     "name": "Vasamuseet",
+     "lat": 59.32807,
+     "lon": 18.09139,
+     "story": "Bakom de höga masterna på taket ligger regalskeppet Vasa. Den 10 augusti 1628 gav sig skeppet ut på sin första resa, Gustav II Adolfs stolthet, med 64 kanoner. Efter knappt en sjömil kantrade det och sjönk mitt i Stockholms hamn, inför hundratals åskådare. Skeppet var för smalt och för tungt upptill. I över 300 år låg det på botten, tills det bärgades 1961. Det bräckta vattnet i Östersjön hade skyddat träet från skeppsmasken, och i dag är det nästan helt bevarat. Vasamuseet är Skandinaviens mest besökta museum.",
+     "story_en": "Behind the tall masts on the roof lies the warship Vasa. On 10 August 1628 the ship set out on her maiden voyage, the pride of Gustav II Adolf, with 64 cannons. After less than a nautical mile she capsized and sank in the middle of Stockholm harbour, in front of hundreds of onlookers. She was too narrow and too top-heavy. For more than 300 years she lay on the seabed, until she was raised in 1961. The brackish water of the Baltic had protected the wood from shipworm, and today she is almost completely preserved. The Vasa Museum is the most visited museum in Scandinavia.",
+     "src": [
+      "Vasamuseet",
+      "Vasa (skepp)"
+     ],
+     "kids": {
+      "t": "Skeppet sjönk på sin allra första resa. Vad tror du att kungen sa?",
+      "t_en": "The ship sank on its very first voyage. What do you think the king said?"
+     }
+    },
+    {
+     "name": "Nordiska museet",
+     "lat": 59.32917,
+     "lon": 18.09333,
+     "story": "Det slottsliknande huset är Nordiska museet, invigt 1907. Det grundades av Artur Hazelius, som oroade sig för att det gamla bondesamhället höll på att försvinna när industrin växte. Han samlade allt från dräkter och möbler till leksaker. År 1891 öppnade han också Skansen här intill, ett av världens första friluftsmuseer, dit han flyttade hela gårdar från olika delar av landet. I museets stora hall sitter Carl Milles staty av Gustav Vasa. Härifrån tar du spårvagn 7 tillbaka in mot stan.",
+     "story_en": "The palace-like building is the Nordic Museum, opened in 1907. It was founded by Artur Hazelius, who worried that the old farming society was disappearing as industry grew. He collected everything from costumes and furniture to toys. In 1891 he also opened Skansen next door, one of the world's first open-air museums, moving whole farmsteads there from different parts of the country. In the museum's great hall sits Carl Milles' statue of Gustav Vasa. From here you take tram 7 back towards the city centre.",
+     "src": [
+      "Nordiska museet",
+      "Artur Hazelius",
+      "Skansen"
+     ]
+    }
+   ]
+  }
  }
 }

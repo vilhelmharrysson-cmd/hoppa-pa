@@ -798,5 +798,195 @@
    "walk": "Promenera längs Husviksvägen tvärs över den bilfria ön till Husvik och Brännö brygga (ca 20 min), där bryggdansen hålls sommartid. Gå sedan samma väg tillbaka till Rödsten. Ön har fina klippor att bada från.",
    "walk_en": "Stroll along Husviksvägen across the car-free island to Husvik and Brännö jetty (about 20 min), where the summer jetty dances are held. Then walk back the same way to Rödsten. The island has lovely rocks to swim from."
   }
+ },
+ "gbg-stadsturen": {
+  "0": {
+   "pts": [
+    {
+     "name": "Gustaf Adolfs torg",
+     "lat": 57.70712,
+     "lon": 11.9666,
+     "story": "Här börjar Göteborg. Statyn föreställer Gustav II Adolf, kungen som grundade staden 1621. Han pekar ner mot marken, och enligt traditionen sa han: Här ska staden ligga. Staden ritades av holländare, med kanaler som i Amsterdam, och de första rådmännen var holländare, tyskar och skottar. Statyn har en egen historia. Den första gjutningen förliste på väg från München, och bärgarlönen och auktionen gjorde den för dyr, så staden beställde en ny. Originalet hamnade till slut i Bremen. Runt torget ligger Rådhuset, Börsen och Stadshuset.",
+     "story_en": "This is where Gothenburg begins. The statue shows Gustav II Adolf, the king who founded the city in 1621. He points at the ground, and tradition says he declared: here the city shall stand. The town was laid out by Dutch engineers, with canals like Amsterdam, and its first councillors were Dutch, German and Scottish. The statue has its own story. The first casting was shipwrecked on its way from Munich, and the salvage claim and auction made it too expensive, so the city ordered a new one. The original eventually ended up in Bremen. Around the square stand the old Town Hall, the Exchange and the City Hall.",
+     "src": [
+      "Gustaf Adolfs torg",
+      "Gustav II Adolf-statyn (Göteborg)"
+     ],
+     "kids": {
+      "t": "Kungen på hästen pekar ner mot marken. Kan du peka på samma ställe som han?",
+      "t_en": "The king on the horse is pointing at the ground. Can you point at the same spot?"
+     }
+    },
+    {
+     "name": "Kronhuset",
+     "lat": 57.70786,
+     "lon": 11.96356,
+     "story": "Det låga tegelhuset med trappgavlar är Kronhuset, ett av Göteborgs äldsta hus, byggt på 1640-talet som förråd för krigsmakten. Här hände något dramatiskt vintern 1660. Kung Karl X Gustav höll riksdag i staden och dog plötsligt. I Kronhusets sal utropades hans son Karl XI till kung, bara fyra år gammal. I dag är huset en festlokal, och i de små bodarna runt gården finns hantverkare och kaféer. Vid jul fylls gården av en julmarknad.",
+     "story_en": "The low brick building with stepped gables is Kronhuset, one of Gothenburg's oldest buildings, put up in the 1640s as a military storehouse. Something dramatic happened here in the winter of 1660. King Karl X Gustav was holding a parliament in the city when he suddenly died. In Kronhuset's hall his son Karl XI was proclaimed king at just four years old. Today the building is used for events, and the small workshops around the courtyard house craftspeople and cafés. At Christmas the yard fills with a market.",
+     "src": [
+      "Kronhuset"
+     ]
+    },
+    {
+     "name": "Ostindiska huset",
+     "lat": 57.70635,
+     "lon": 11.96344,
+     "story": "Det stora huset vid kanalen var högkvarter för Svenska Ostindiska Kompaniet. Mellan 1731 och 1813 seglade kompaniets skepp härifrån till Kanton i Kina, mer än 130 resor, och kom hem med te, porslin och siden. En lyckad resa kunde göra ägarna mycket rika, och pengarna byggde stora delar av staden. Ett av skeppen, Götheborg, gick på grund och sjönk 1745 alldeles utanför hamnen, i sikte från land. I dag är huset Göteborgs stadsmuseum, och en kopia av Götheborg har seglat hela vägen till Kina igen.",
+     "story_en": "The large building on the canal was the headquarters of the Swedish East India Company. Between 1731 and 1813 its ships sailed from here to Canton in China, more than 130 voyages, returning with tea, porcelain and silk. A successful voyage could make the owners very rich, and the money built much of the city. One ship, the Götheborg, ran aground and sank in 1745 just outside the harbour, within sight of land. Today the house is the Gothenburg City Museum, and a replica of the Götheborg has sailed all the way to China again.",
+     "src": [
+      "Ostindiska huset",
+      "Svenska Ostindiska Companiet",
+      "Götheborg (fartyg, 1738)"
+     ],
+     "kids": {
+      "t": "Skeppen var borta i ungefär ett och ett halvt år. Tänk att vänta så länge på att någon ska komma hem!",
+      "t_en": "The ships were away for about a year and a half. Imagine waiting that long for someone to come home!"
+     }
+    },
+    {
+     "name": "Stenpiren",
+     "lat": 57.706419,
+     "lon": 11.957153,
+     "story": "Från kajerna här lämnade hundratusentals svenskar landet. Mellan 1850-talet och 1930 emigrerade över en miljon svenskar till Amerika, och de flesta reste via Göteborg. Båtarna gick först till England, sedan tåg till Liverpool och vidare över Atlanten. Många hade sålt allt de ägde och skulle aldrig se Sverige igen. I dag är Stenpiren en knutpunkt för spårvagnar, bussar och älvfärjor. Härifrån tar du Älvsnabben västerut längs älven.",
+     "story_en": "Hundreds of thousands of Swedes left the country from these quays. Between the 1850s and 1930 more than a million Swedes emigrated to America, and most of them travelled via Gothenburg. The boats first went to England, then by train to Liverpool and on across the Atlantic. Many had sold everything they owned and would never see Sweden again. Today Stenpiren is a hub for trams, buses and river ferries. From here you take the river ferry west along the Göta älv.",
+     "src": [
+      "Stenpiren",
+      "Svensk emigration till Nordamerika"
+     ]
+    }
+   ]
+  },
+  "2": {
+   "pts": [
+    {
+     "name": "Gamla Älvsborg",
+     "lat": 57.68965,
+     "lon": 11.9068,
+     "story": "Här på klipporna låg fästningen Älvsborg. I hundratals år var det Sveriges enda väg ut mot Västerhavet, klämd mellan danska och norska landområden. Danskarna erövrade fästningen två gånger, och båda gångerna fick Sverige köpa tillbaka den. Den andra lösensumman, 1613, var en miljon riksdaler, ofattbart mycket pengar. Hela landet betalade i sex år, med extraskatter på silver och boskap. Lärdomen var att Sverige behövde en riktig stad vid älvens mynning. Åtta år senare grundades Göteborg. I dag finns bara rester kvar av fästningen.",
+     "story_en": "The Älvsborg fortress stood here on the rocks. For hundreds of years this was Sweden's only outlet to the North Sea, squeezed between Danish and Norwegian land. The Danes captured the fortress twice, and both times Sweden had to buy it back. The second ransom, in 1613, was a million riksdaler, an unimaginable sum. The whole country paid for six years, with extra taxes on silver and cattle. The lesson was that Sweden needed a proper city at the river mouth. Eight years later Gothenburg was founded. Today only traces of the fortress remain.",
+     "src": [
+      "Älvsborgs fästning",
+      "Älvsborgs lösen"
+     ]
+    },
+    {
+     "name": "Klippan och Sankta Birgittas kapell",
+     "lat": 57.69092,
+     "lon": 11.90975,
+     "story": "Klippan var en egen liten industriby. Här låg ett sockerbruk och ett porterbryggeri, som skotten David Carnegie köpte 1836. Carnegie Porter finns fortfarande att köpa. Arbetarna och deras familjer bodde i husen runt omkring, och för dem byggdes det lilla vita kapellet, Sankta Birgittas kapell, på 1850-talet. Låga röda och gula hus, gamla stenmagasin och värdshuset gör att det känns som en annan tid här, trots att Älvsborgsbron dånar alldeles ovanför.",
+     "story_en": "Klippan was once its own little industrial village. There was a sugar refinery and a porter brewery here, bought by the Scotsman David Carnegie in 1836. Carnegie Porter can still be bought today. The workers and their families lived in the houses around, and the small white chapel of St Birgitta was built for them in the 1850s. Low red and yellow houses, old stone warehouses and the inn make it feel like another era, even with the Älvsborg Bridge rumbling just overhead.",
+     "src": [
+      "Klippan, Göteborg",
+      "Sankta Birgittas kapell",
+      "D. Carnegie & Co"
+     ]
+    },
+    {
+     "name": "Sjömanshustrun",
+     "lat": 57.6995,
+     "lon": 11.932527,
+     "story": "Uppe på det höga tornet står en kvinna och spanar ut över havet. Göteborgarna kallar henne Sjömanshustrun. Tornet byggdes 1933 till minne av de svenska sjömän som omkom under första världskriget, när neutrala svenska fartyg ändå sänktes av minor och ubåtar. Hon väntar på någon som aldrig kommer hem. Bredvid ligger Sjöfartsmuseet med akvarium, och från backen har du en av de finaste utsikterna över hamnen.",
+     "story_en": "High on top of the tall tower a woman stands gazing out to sea. Gothenburgers call her the Seaman's Wife. The tower was built in 1933 as a memorial to the Swedish seamen who died in the First World War, when neutral Swedish ships were still sunk by mines and submarines. She is waiting for someone who will never come home. Next to it is the Maritime Museum with its aquarium, and from the slope you get one of the best views over the harbour.",
+     "src": [
+      "Sjömanstornet",
+      "Sjöfartsmuseet Akvariet"
+     ],
+     "kids": {
+      "t": "Kvinnan på tornet tittar ut mot havet. Vad tror du att hon ser?",
+      "t_en": "The woman on the tower is looking out to sea. What do you think she can see?"
+     }
+    },
+    {
+     "name": "Gathenhielmska huset",
+     "lat": 57.698642,
+     "lon": 11.934097,
+     "story": "Det gula trähuset med den stora trädgården är ett av Göteborgs få bevarade 1700-talshus av trä. Det byggdes på 1740-talet av en svåger till Lars Gathenhielm, på mark som kungen hade skänkt Lars. Han var kapare, en sorts laglig sjörövare, under Karl XII:s krig. Med kungens tillstånd kapade han fiendens fartyg och blev rik och adlad. Han dog 1718, samma år som kungen. Hans änka Ingela tog över affärerna och blev en av stadens mäktigaste personer. Hela kvarteret med de gamla trähusen runt Stigbergstorget är skyddat i dag.",
+     "story_en": "The yellow wooden house with the big garden is one of the few 18th-century wooden houses left in Gothenburg. It was built in the 1740s by a brother-in-law of Lars Gathenhielm, on land the king had given Lars. He was a privateer, a kind of licensed pirate, during the wars of King Karl XII. With the king's permission he seized enemy ships and became rich and ennobled. He died in 1718, the same year as the king. His widow Ingela took over the business and became one of the most powerful people in the city. The whole area of old wooden houses around Stigbergstorget is protected today.",
+     "src": [
+      "Gathenhielmska huset",
+      "Lars Gathenhielm",
+      "Ingela Gathenhielm"
+     ],
+     "kids": {
+      "t": "Lars var en riktig pirat, men med kungens lov. Vilken skatt skulle du vilja hitta?",
+      "t_en": "Lars was a real pirate, but with the king's permission. What treasure would you like to find?"
+     }
+    }
+   ]
+  },
+  "4": {
+   "pts": [
+    {
+     "name": "Järntorget",
+     "lat": 57.699733,
+     "lon": 11.953047,
+     "story": "Järntorget fick sitt namn av järnet. Här vägdes stångjärn från bruken i Värmland och Bergslagen innan det skeppades ut i världen, och järn var länge Sveriges viktigaste exportvara. Brunnen mitt på torget, från 1927, visar fem kvinnor som står för de fem världsdelar dit järnet såldes. Runt torget växte arbetarrörelsen fram, med Folkets hus och fackföreningarna. I dag är det en livlig plats med teatrar, krogar och spårvagnar åt alla håll.",
+     "story_en": "Järntorget, the Iron Square, is named after iron. Bar iron from the mills of Värmland and Bergslagen was weighed here before being shipped around the world, and iron was long Sweden's most important export. The fountain in the middle, from 1927, shows five women representing the five continents where the iron was sold. The labour movement grew up around this square, with the People's House and the trade unions. Today it is a lively place with theatres, bars and trams heading in every direction.",
+     "src": [
+      "Järntorget, Göteborg",
+      "Järntorgsbrunnen"
+     ]
+    },
+    {
+     "name": "Haga Nygata",
+     "lat": 57.6984,
+     "lon": 11.9575,
+     "story": "Haga var Göteborgs första förstad och länge ett fattigt arbetarkvarter. Husen här kallas landshövdingehus, med bottenvåning av sten och två våningar av trä. Det var ett sätt att bygga billigt men ändå följa brandreglerna, som bara tillät två våningar trä. På 1960- och 70-talen skulle nästan allt rivas. Hagaborna protesterade och ockuperade hus. Det slutade i en kompromiss: en del av de gamla husen räddades, och resten ersattes med nya hus anpassade till miljön. I dag är Haga Nygata Göteborgs mysigaste gata, känd för sina kaféer och kanelbullar stora som en tallrik.",
+     "story_en": "Haga was Gothenburg's first suburb and long a poor working-class district. The houses here are called governor's houses, with a stone ground floor and two floors of wood. It was a way to build cheaply while still following the fire regulations, which allowed only two wooden storeys. In the 1960s and 70s almost everything was to be demolished. Residents protested and occupied buildings. It ended in a compromise: some of the old houses were saved, and the rest were replaced with new buildings designed to fit in. Today Haga Nygata is the city's cosiest street, famous for its cafés and cinnamon buns as big as a plate.",
+     "src": [
+      "Haga, Göteborg",
+      "Landshövdingehus"
+     ],
+     "kids": {
+      "t": "Hagabullen är jättestor. Tror du att du orkar äta en hel?",
+      "t_en": "The Haga bun is enormous. Do you think you could eat a whole one?"
+     }
+    },
+    {
+     "name": "Skansen Kronan",
+     "lat": 57.696024,
+     "lon": 11.955319,
+     "story": "Uppe på berget står Skansen Kronan med en förgylld krona på taket. Fästningen byggdes i slutet av 1600-talet för att skydda staden mot angrepp från land, ritad av fästningsbyggaren Erik Dahlbergh. Tornet har murar som är flera meter tjocka, och en tid var det fängelse. Orkar du gå uppför trapporna får du utsikt över hela staden, ända ut till hamninloppet. Mitt emot, på andra sidan staden, står tvillingen Skansen Lejonet.",
+     "story_en": "On top of the hill stands Skansen Kronan, with a gilded crown on its roof. The fort was built in the late 1600s to protect the city from attack by land, designed by the fortress builder Erik Dahlbergh. The walls are several metres thick, and for a time it served as a prison. If you climb the steps you get a view over the whole city, all the way out to the harbour entrance. On the other side of town stands its twin, Skansen Lejonet.",
+     "src": [
+      "Skansen Kronan"
+     ],
+     "kids": {
+      "t": "Kronan på taket är guldfärgad. Kan du se den härifrån?",
+      "t_en": "The crown on the roof is golden. Can you see it from here?"
+     }
+    }
+   ]
+  },
+  "6": {
+   "pts": [
+    {
+     "name": "Avenyn",
+     "lat": 57.7003,
+     "lon": 11.9748,
+     "story": "Kungsportsavenyn, eller bara Avenyn, är Göteborgs paradgata. Den anlades på 1860-talet när staden växte ut utanför de gamla vallarna, som en bred boulevard efter europeiska förebilder. Längs gatan byggde rika familjer stora stenhus. I dag är det stadens nöjesgata, med uteserveringar, krogar och nattklubbar, och på sommaren är det trångt på trottoarerna. Gatan slutar i en ståtlig trappa upp mot Götaplatsen, som byggdes som slutpunkt för hela stråket.",
+     "story_en": "Kungsportsavenyn, or just the Avenyn, is Gothenburg's grand boulevard. It was laid out in the 1860s when the city grew beyond its old ramparts, as a broad avenue on European models. Wealthy families built large stone houses along it. Today it is the city's entertainment street, with outdoor terraces, restaurants and nightclubs, and in summer the pavements are packed. The street ends in a grand flight of steps up to Götaplatsen, built as the finale of the whole boulevard.",
+     "src": [
+      "Kungsportsavenyn"
+     ]
+    },
+    {
+     "name": "Götaplatsen och Poseidon",
+     "lat": 57.697206,
+     "lon": 11.979561,
+     "story": "Götaplatsen byggdes till jubileumsutställningen 1923, när Göteborg firade 300 år, två år försent. Konstmuseet ligger högst upp, Konserthuset och Stadsteatern på var sin sida. I mitten står Poseidon, havets gud, gjord av Carl Milles och på plats sedan 1931. Han är sju meter hög och har blivit stadens symbol. Enligt en seglivad historia tyckte stadens fäder att han var för väl utrustad, och Milles fick göra honom mindre. Gå runt statyn och döm själv. Konstmuseet har en av Nordens finaste samlingar av nordisk konst.",
+     "story_en": "Götaplatsen was built for the jubilee exhibition of 1923, when Gothenburg celebrated its 300th anniversary, two years late. The Museum of Art is at the top, with the Concert Hall and the City Theatre on either side. In the middle stands Poseidon, god of the sea, made by Carl Milles and in place since 1931. He is seven metres tall and has become the symbol of the city. According to a tenacious story, the city fathers thought he was too well endowed, and Milles had to make him smaller. Walk around the statue and judge for yourself. The Museum of Art has one of the finest collections of Nordic art.",
+     "src": [
+      "Götaplatsen",
+      "Poseidon (Milles)",
+      "Göteborgs konstmuseum"
+     ],
+     "kids": {
+      "t": "Poseidon håller en fisk i handen. Hur stor tror du att fisken är?",
+      "t_en": "Poseidon is holding a fish. How big do you think it is?"
+     }
+    }
+   ]
+  }
  }
 }

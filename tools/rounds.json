@@ -1,5 +1,131 @@
 [
  {
+  "id": "gbg-stadsturen",
+  "city": "Göteborg",
+  "type": "dag",
+  "flag": true,
+  "title": "Göteborgsturen",
+  "title_en": "The Gothenburg Tour",
+  "intro": "Hela Göteborg på en dag, från grundandet 1621 till Liseberg. Kanaler och ostindiefarare, en fästning som kostade en miljon daler, varvskranar, arbetarstaden Haga och kulturtorget Götaplatsen. Du åker spårvagn, buss och älvfärja och går de guidade bitarna till fots.",
+  "intro_en": "All of Gothenburg in one day, from its founding in 1621 to the Liseberg amusement park. Canals and East India ships, a fortress ransomed for a million dalers, shipyard cranes, working-class Haga and the cultural square of Götaplatsen. You ride trams, buses and the river ferry, and walk the guided parts on foot.",
+  "time": "ca 4–5 timmar",
+  "time_en": "about 4–5 hours",
+  "time_note": "med promenaderna och en fikapaus, utan museibesök",
+  "time_note_en": "including the walks and a coffee break, without museum visits",
+  "pitch": "Första gången i Göteborg? Det här är staden i ett nötskal. Du börjar där kungen pekade ut platsen för staden, går förbi Ostindiska huset och tar älvfärjan förbi varven till Klippan, där den gamla fästningen Älvsborg en gång stod. Sedan spårvagn till Järntorget, kanelbulle i Haga, upp till Skansen Kronan och vidare uppför Avenyn till Poseidon på Götaplatsen. Turen slutar vid Liseberg.",
+  "pitch_en": "First time in Gothenburg? This is the city in a nutshell. Start where the king pointed out the site for his new town, pass the East India House and take the river ferry past the shipyards to Klippan, where the old Älvsborg fortress once stood. Then a tram to Järntorget, a cinnamon bun in Haga, a climb to Skansen Kronan and a stroll up the Avenyn to Poseidon on Götaplatsen. The tour ends at Liseberg.",
+  "steps": [
+   {
+    "walk": "Guidad promenad från Brunnsparken förbi Gustaf Adolfs torg, Kronhuset och Ostindiska huset ner till älven vid Stenpiren.",
+    "walk_en": "Guided walk from Brunnsparken past Gustaf Adolfs torg, Kronhuset and the East India House down to the river at Stenpiren.",
+    "at": "Brunnsparken"
+   },
+   {
+    "tour": "goteborg-boat-285-klippans-farjelage",
+    "from": "Stenpiren",
+    "to": "Klippans Färjeläge",
+    "note": "Älvsnabben ingår i samma biljett. Till höger glider Lindholmen och Eriksberg förbi, med den orange Eriksbergskranen. Här byggdes fartyg för hela världen tills varvskrisen på 1970-talet. Till vänster ser du Masthuggskyrkan på berget och framför dig Älvsborgsbron.",
+    "note_en": "The river ferry is included in the same ticket. On your right, Lindholmen and Eriksberg slide past, with the orange Eriksberg crane. Ships for the whole world were built here until the shipyard crisis of the 1970s. On your left is Masthugget Church on its hill, and ahead the Älvsborg Bridge."
+   },
+   {
+    "walk": "Guidad promenad genom Klippan förbi resterna av Gamla Älvsborg, Sjömanshustrun och Gathenhielmska huset upp till Stigbergstorget.",
+    "walk_en": "Guided walk through Klippan past the remains of old Älvsborg fortress, the Seaman's Wife statue and the Gathenhielm house up to Stigbergstorget.",
+    "at": "Klippans Färjeläge"
+   },
+   {
+    "tour": "goteborg-tram-11-komettorget",
+    "from": "Stigbergstorget",
+    "to": "Järntorget",
+    "note": "Spårvagnen rullar genom Masthugget, den gamla sjömansstadsdelen. Namnet kommer av att man här högg master till fartygen.",
+    "note_en": "The tram runs through Masthugget, the old sailors' district. The name means roughly 'mast cutting', from the timber once cut here for ships' masts."
+   },
+   {
+    "walk": "Guidad promenad från Järntorget genom Haga och upp till Skansen Kronan. Ta en fika på Haga Nygata.",
+    "walk_en": "Guided walk from Järntorget through Haga and up to Skansen Kronan. Stop for coffee on Haga Nygata.",
+    "at": "Järntorget"
+   },
+   {
+    "tour": "goteborg-tram-3-virginsgatan",
+    "from": "Hagakyrkan",
+    "to": "Valand",
+    "note": "Genom Vasastaden, stenstaden som växte fram när Göteborg blev rikt på 1800-talet.",
+    "note_en": "Through Vasastaden, the stone-built district that grew up when Gothenburg became wealthy in the 1800s."
+   },
+   {
+    "walk": "Guidad promenad uppför Avenyn till Götaplatsen och Poseidon.",
+    "walk_en": "Guided walk up the Avenyn to Götaplatsen and Poseidon.",
+    "at": "Valand"
+   },
+   {
+    "tour": "goteborg-bus-18-kallebacks-kalla",
+    "from": "Götaplatsen",
+    "to": "Korsvägen",
+    "note": "Sista biten ner till Korsvägen. Här ligger Liseberg, som öppnade 1923 som en del av samma jubileumsutställning som Götaplatsen, och Universeum.",
+    "note_en": "The last short ride down to Korsvägen. This is where you find Liseberg, which opened in 1923 as part of the same jubilee exhibition as Götaplatsen, and the Universeum science centre."
+   }
+  ]
+ },
+ {
+  "id": "sthlm-stadsturen",
+  "city": "Stockholm",
+  "type": "dag",
+  "flag": true,
+  "title": "Stockholmsturen",
+  "title_en": "The Stockholm Tour",
+  "intro": "Stockholm på en dag. Gamla stans gränder och Stockholms blodbad, slottet som byggdes efter branden, Stadshuset där Nobelfesten hålls, färjan till Djurgården och regalskeppet Vasa. Du åker buss, båt och spårvagn och går de guidade bitarna till fots.",
+  "intro_en": "Stockholm in one day. The lanes of Gamla stan and the Stockholm Bloodbath, the palace built after the great fire, the City Hall where the Nobel banquet is held, the ferry to Djurgården and the warship Vasa. You ride buses, a boat and a tram, and walk the guided parts on foot.",
+  "time": "ca 4 timmar",
+  "time_note": "med promenaderna och en fikapaus, utan museibesök",
+  "time_note_en": "including the walks and a coffee break, without museum visits",
+  "pitch": "Första gången i Stockholm? Det här är huvudstaden i ett nötskal. Du går genom Gamla stan från den smalaste gränden till Stortorget, där blodbadet skedde 1520, förbi Storkyrkan och slottet till Riddarhuset. Bussen tar dig till Stadshuset och Blå hallen. Sedan Djurgårdsfärjan över vattnet till Gröna Lund, regalskeppet Vasa och Nordiska museet, och spårvagnen längs Strandvägen in till city.",
+  "pitch_en": "First time in Stockholm? This is the capital in a nutshell. Walk through Gamla stan from the narrowest lane to Stortorget, scene of the Bloodbath of 1520, past the Great Church and the Royal Palace to the House of Nobility. The bus takes you to the City Hall and its Blue Hall. Then the Djurgården ferry across the water to Gröna Lund, the warship Vasa and the Nordic Museum, and the tram along Strandvägen back into the city centre.",
+  "steps": [
+   {
+    "walk": "Guidad promenad genom Gamla stan: Mårten Trotzigs gränd, Stortorget, Storkyrkan, Slottet och Riddarhuset.",
+    "walk_en": "Guided walk through Gamla stan: Mårten Trotzig's Lane, Stortorget, the Great Church, the Royal Palace and the House of Nobility.",
+    "at": "Slussen"
+   },
+   {
+    "tour": "stockholm-bus-3-karolinska-sjukhuset-norra",
+    "from": "Riddarhustorget",
+    "to": "Stadshuset",
+    "note": "Till vänster ligger Riddarholmskyrkan, där nästan alla svenska kungar sedan 1600-talet är begravda.",
+    "note_en": "On your left is Riddarholmen Church, where almost every Swedish monarch since the 1600s is buried."
+   },
+   {
+    "walk": "Guidad promenad runt Stadshuset: borggården, Blå hallen och utsikten över Riddarfjärden.",
+    "walk_en": "Guided walk around the City Hall: the courtyard, the Blue Hall and the view over Riddarfjärden.",
+    "at": "Stadshuset"
+   },
+   {
+    "tour": "stockholm-bus-3-sodersjukhuset",
+    "from": "Stadshuset",
+    "to": "Slussen",
+    "note": "Tillbaka över Vasabron och genom Gamla stan till Slussen. Riksdagshuset ligger på Helgeandsholmen till vänster.",
+    "note_en": "Back across Vasabron and through Gamla stan to Slussen. The Parliament House stands on Helgeandsholmen to your left."
+   },
+   {
+    "tour": "stockholm-boat-82-slussen",
+    "from": "Slussen",
+    "to": "Allmänna gränd",
+    "note": "Djurgårdsfärjan ingår i SL-biljetten. Titta åt vänster mot Skeppsholmen och fullriggaren af Chapman, och framåt mot Gröna Lunds berg- och dalbanor.",
+    "note_en": "The Djurgården ferry is included in the SL ticket. Look left towards Skeppsholmen and the tall ship af Chapman, and ahead to the roller coasters of Gröna Lund."
+   },
+   {
+    "walk": "Guidad promenad på Djurgården förbi Gröna Lund, Vasamuseet och Nordiska museet.",
+    "walk_en": "Guided walk on Djurgården past Gröna Lund, the Vasa Museum and the Nordic Museum.",
+    "at": "Allmänna gränd"
+   },
+   {
+    "tour": "stockholm-tram-7-t-centralen",
+    "from": "Nordiska museet/Vasamuseet",
+    "to": "T-Centralen",
+    "note": "Över Djurgårdsbron och längs Strandvägen, Stockholms paradgata med palatsliknande hus från 1800-talets slut. Förbi Dramaten vid Nybroplan och Kungsträdgården till Sergels torg och T-Centralen.",
+    "note_en": "Across Djurgården Bridge and along Strandvägen, Stockholm's grand waterfront boulevard lined with palatial late-1800s buildings. Past the Royal Dramatic Theatre at Nybroplan and Kungsträdgården to Sergels torg and T-Centralen."
+   }
+  ]
+ },
+ {
   "id": "gbg-varv",
   "city": "Göteborg",
   "type": "tema",

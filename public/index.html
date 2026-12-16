@@ -1661,6 +1661,18 @@ body .hero2-go .go-arrow{position:static;flex:none;display:grid;place-items:cent
 .play-card .bb-entry::after{content:"›"}
 .play-card .bb-entry-q{order:-1;width:64px;height:64px;margin:0;border-radius:var(--r-md);font-size:30px;color:var(--accent-ink);background:radial-gradient(circle at 0 50%,var(--surface) 7px,transparent 7.5px),radial-gradient(circle at 100% 50%,var(--surface) 7px,transparent 7.5px),var(--accent)}
 .play-card .bb-entry-k{color:var(--c-blind-ink)}
+/* Första gången i …? – flaggskeppsrundan för tillresta */
+.first-sec{margin-top:calc(var(--s-3) - var(--sec-gap))}
+.first-sec[hidden]{display:none}
+.first-sec.first-wait{min-height:148px;visibility:hidden}
+.first-card{position:relative;display:flex;align-items:flex-end;gap:12px;width:100%;min-height:148px;box-sizing:border-box;padding:16px 16px 16px 18px;border:0;border-radius:var(--r-lg);background:#0d2a33 center/cover no-repeat;color:#fff;font:inherit;text-align:left;cursor:pointer;box-shadow:var(--shadow);overflow:hidden}
+.first-card:active{transform:scale(.99)}
+.first-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.first-k{font-size:11.5px;font-weight:var(--fw-heavy);letter-spacing:.06em;text-transform:uppercase;color:#ffd23f}
+.first-t b{font-size:var(--fs-xl);font-weight:var(--fw-heavy);line-height:1.15}
+.first-p{font-size:var(--fs-sm);line-height:1.35;color:rgba(255,255,255,.9);max-width:34ch}
+.first-m{margin-top:4px;font-size:var(--fs-xs);font-weight:var(--fw-ui);color:rgba(255,255,255,.78)}
+body .first-card .go-arrow{position:static;flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-size:22px;font-weight:800;line-height:1;padding-bottom:2px;box-sizing:border-box}
 </style>
 <script>try{var t=localStorage.getItem("hp_theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <script>/* sätter startsidans klasser innan sidan ritas, så att innehållet inte hoppar när appen startar */(function(){try{var b=document.body,s=sessionStorage,q=new URLSearchParams(location.search);
@@ -1704,6 +1716,9 @@ if(localStorage.getItem("hp_started"))b.classList.add("hp-started");}catch(e){}}
         <div style="padding:4px 12px 10px"><button class="btn" id="detectStop" type="button">Sluta känna av</button></div>
       </div>
     </div>
+  </section>
+  <section class="sec first-sec first-wait" id="firstSec" data-tab="home" aria-labelledby="firstK">
+    <button type="button" class="first-card" id="firstCard"><span class="first-t"><small class="first-k" id="firstK"></small><b id="firstT"></b><span class="first-p" id="firstP"></span><span class="first-m" id="firstM"></span></span><span class="go-arrow" aria-hidden="true">›</span></button>
   </section>
   <div class="tab-hero" data-tab="ride" data-th="ride"><div class="th-txt"><h1 data-tr>Åk med guide</h1><p data-tr>Spårvagn, buss och båt – med berättelser om det du åker förbi</p></div></div>
   <div class="tab-hero" data-tab="walk" data-th="walk"><div class="th-txt"><h1 data-tr>Gå en promenad</h1><p data-tr>Guidade promenader i din egen takt</p></div></div>
@@ -2568,7 +2583,7 @@ if(localStorage.getItem("hp_started"))b.classList.add("hp-started");}catch(e){}}
 
 <!-- appens skript: tools/js/main.js och modulerna i tools/js/ (make_index.py lägger in dem här) -->
 <script>window.HP_MODS={bb:"js/bb.f3b772a3db.js",exp:"js/exp.06c7497f6e.js",hl:"js/hl.6880f8af91.js",pl:"js/pl.a901a9fa0e.js",ps:"js/ps.5caa885f58.js"};</script>
-<script src="js/main.303bddfcb7.js" defer></script>
+<script src="js/main.efc325dd0b.js" defer></script>
 
 <script>
 if ("serviceWorker" in navigator) {

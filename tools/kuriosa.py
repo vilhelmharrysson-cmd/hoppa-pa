@@ -59,7 +59,8 @@ def strip(t):
 def apply(t, items, dist):
     """dist(route, lat, lon) -> meter från turens väg."""
     strip(t)
-    if t.get("mode") == "place" or not t.get("route"): return 0
+    # fjärrtåget går i tunnel genom städerna och för fort för korta instick, så inga där
+    if t.get("mode") in ("place", "train") or not t.get("route"): return 0
     n = 0
     told = " ".join([st.get("story", "") for st in t.get("stops", [])] + [L.get("text", "") for L in t["looks"]]).lower()
     for K in items:

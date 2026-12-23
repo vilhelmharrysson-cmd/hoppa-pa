@@ -1659,4 +1659,7 @@ body .first-card .go-arrow{position:static;flex:none;display:grid;place-items:ce
 body.bgv.tabs.hem2 :is(dialog,.exp-round-pick) .seg{background:var(--faint)}
 body.bgv.tabs.hem2 :is(dialog,.exp-round-pick) .seg button{color:var(--muted)}
 body.bgv.tabs.hem2 :is(dialog,.exp-round-pick) .seg button[aria-pressed="true"]{color:var(--ink)}
+/* reservkartan (svg) får inte synas när den riktiga kartan är igång: display:block ovan slog annars ut hidden,
+   och då kunde hela sträckan ritas i fel skala ovanpå en inzoomad karta */
+.map-area>svg[hidden]{display:none}
 </style>

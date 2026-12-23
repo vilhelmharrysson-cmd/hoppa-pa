@@ -1,4 +1,32 @@
 "use strict";
+  // ---- Ljudmixning: i app-skalet sänks musik från andra appar (Spotify m.fl.) medan guiden pratar och höjs sedan igen
+  // (native/…/AudioMixPlugin). Allt ljud går via <audio> eller talsyntes, så de kopplas in här en gång. I webbläsaren händer inget.
+  (()=>{
+    let M=null; try{ const C=window.Capacitor; M=C && C.isNativePlatform && C.isNativePlatform() && C.Plugins && C.Plugins.AudioMix || null; }catch(e){}
+    if(!M) return;
+    const on=new Set(); let tm=0, held=false;
+    const sync=()=>{
+      clearTimeout(tm);
+      if(on.size){ if(!held){ held=true; M.duck().catch(()=>{}); } }
+      else if(held) tm=setTimeout(()=>{ if(!on.size && held){ held=false; M.release().catch(()=>{}); } },900); // kort paus mellan klipp: musiken hoppar inte upp och ner
+    };
+    const seen=new WeakSet(), MP=HTMLMediaElement.prototype, play0=MP.play;
+    MP.play=function(){
+      const el=this;
+      if(!seen.has(el)){ seen.add(el); ["pause","ended","emptied","error"].forEach(ev=>el.addEventListener(ev,()=>{ on.delete(el); sync(); })); }
+      const src=el.currentSrc||el.src||"";
+      if(!el.muted && el.volume>0 && !src.startsWith("data:")){ on.add(el); sync(); } // tysta upplåsningsljud räknas inte
+      const r=play0.apply(el,arguments);
+      if(r && r.catch) r.catch(()=>{ if(el.paused){ on.delete(el); sync(); } }); // blockerad uppspelning släpper sänkningen
+      return r;
+    };
+    const ss=window.speechSynthesis;
+    if(ss && ss.speak){
+      const speak0=ss.speak.bind(ss), tok={};
+      ss.speak=u=>{ on.add(tok); sync(); const off=()=>{ if(!ss.speaking && !ss.pending){ on.delete(tok); sync(); } }; try{ u.addEventListener("end",()=>setTimeout(off,50)); u.addEventListener("error",()=>setTimeout(off,50)); }catch(e){} return speak0(u); };
+      const cancel0=ss.cancel.bind(ss); ss.cancel=()=>{ cancel0(); on.delete(tok); sync(); };
+    }
+  })();
   // ---- GPS: i app-skalet (Capacitor, se native/) används bakgrunds-GPS, så att guiden fortsätter med skärmen släckt.
   // I webbläsaren är det vanliga navigator.geolocation. Samma anrop i båda fallen: geoWatch(ok, fel, val) och geoClear(id).
   const GEO_BG=(()=>{ try{ const C=window.Capacitor; return C && C.isNativePlatform && C.isNativePlatform() && C.Plugins && C.Plugins.BackgroundGeolocation || null; }catch(e){ return null; } })();

@@ -1563,21 +1563,6 @@
    }
   },
   {
-   "title": "Näsnaren",
-   "lat": 59.016944,
-   "lon": 16.160833,
-   "km": 135.75,
-   "r": 1800,
-   "text": "Till {sida} breder Näsnaren ut sig. Sjön sänktes en gång, och stora delar av den gamla vattenytan har vuxit igen med vass – i dag är den en rik fågelsjö. På en holme här låg Sjöholms slottsliknande herrgård.",
-   "text_en": "Spread out to your {side} is Näsnaren. The lake was once lowered, and much of its old surface has grown over with reeds, making it a rich spot for birdlife. A palace-like manor, Sjöholm, once stood on an islet here.",
-   "kids": {
-    "t": "Till {sida} ligger sjön Näsnaren. Mycket av sjön har vuxit igen med vass, och nu bor massor av fåglar här!",
-    "q": "Spana: ser du vassen? Kan du se några fåglar?",
-    "t_en": "Over to the {side} is the lake Näsnaren. Much of it has grown over with reeds, and now loads of birds live here!",
-    "q_en": "Spy: can you see the reeds? Can you spot any birds?"
-   }
-  },
-  {
    "title": "Viren",
    "lat": 59.0056,
    "lon": 16.0396,

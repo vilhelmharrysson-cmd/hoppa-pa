@@ -8,7 +8,7 @@ Körs efter gtfs_build.py. Innehållet kommer från tools/train_content.json:
 I "titta ut"-texterna byts {sida}/{side} mot vänster/höger beroende på färdriktning.
 Banans sträckning: tools/train/vsb_route.json (OpenStreetMap, Västra stambanan via Grödingebanan).
 """
-import json, math, os
+import re, json, math, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(os.path.dirname(HERE), "public", "data")
@@ -16,6 +16,8 @@ ROUTE = json.load(open(os.path.join(HERE, "train", "vsb_route.json")))
 SIDE = {"sv": {True: "vänster", False: "höger"}, "en": {True: "left", False: "right"}}
 
 def xy(lat, lon): return (lon * 111320 * math.cos(math.radians(58.5)), lat * 110540)
+
+FAR = 1000  # meter från spåret
 
 def side_left(route, lat, lon):
     """True om punkten ligger till vänster om färdriktningen längs route."""
@@ -68,7 +70,11 @@ def build(C, key, route):
     for k, L in enumerate(C["looks"]):
         left = side_left(route, L["lat"], L["lon"])
         # radien måste nå ut till spåret, annars utlöses "titta ut" aldrig
-        L = dict(L, r=max(L.get("r", 1500), round(track_dist(route, L["lat"], L["lon"]) + 300)))
+        far = track_dist(route, L["lat"], L["lon"])
+        L = dict(L, r=max(L.get("r", 1500), round(far + 300)))
+        if far > FAR:  # mer än en kilometer bort: lova inte att man ser det rakt utanför fönstret
+            L["text"] = re.sub(r"^Till \{sida\}", "En bit bort till {sida}", L["text"])
+            if L.get("text_en"): L["text_en"] = re.sub(r"^(On|To|Out to|Off to) (your|the) \{side\}", "A little way off to your {side}", L["text_en"])
         lk = {"id": f"l{k}", "title": L.get("title", ""), "lat": L["lat"], "lon": L["lon"], "r": L.get("r", 1500),
               "text": L["text"].replace("{sida}", SIDE["sv"][left])}
         if L.get("text_en"): lk["text_en"] = L["text_en"].replace("{side}", SIDE["en"][left])

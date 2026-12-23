@@ -32,8 +32,10 @@ KEY = os.environ.get("GOOGLE_TTS_KEY", "proxy")  # i molnsessionen lägger proxy
 WORKERS = int(sys.argv[sys.argv.index("--workers") + 1]) if "--workers" in sys.argv else 6
 DRY = "--dry-run" in sys.argv
 
+from speak import say_sv  # tankstreck, intervall och tusental skrivna för örat (se speak.py)
+
 def key(text):
-    return hashlib.sha1(f"{VOICE}|{text}".encode()).hexdigest()[:16]
+    return hashlib.sha1(f"{VOICE}|{say_sv(text)}".encode()).hexdigest()[:16]
 
 def request(text):
     body = json.dumps({"input": {"text": text},
@@ -59,7 +61,7 @@ def synth(item):
     out = os.path.join(ADIR, k + ".mp3")
     if os.path.exists(out):
         return k, None
-    wav = request(text)
+    wav = request(say_sv(text))
     with tempfile.NamedTemporaryFile(suffix=".wav") as tmp:
         tmp.write(wav); tmp.flush()
         with wave.open(tmp.name, "rb") as w:

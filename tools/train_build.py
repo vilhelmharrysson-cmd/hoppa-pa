@@ -18,6 +18,7 @@ SIDE = {"sv": {True: "vänster", False: "höger"}, "en": {True: "left", False: "
 def xy(lat, lon): return (lon * 111320 * math.cos(math.radians(58.5)), lat * 110540)
 
 FAR = 1000  # meter från spåret
+FAR_HIDDEN = 2000
 
 def side_left(route, lat, lon):
     """True om punkten ligger till vänster om färdriktningen längs route."""
@@ -72,9 +73,15 @@ def build(C, key, route):
         # radien måste nå ut till spåret, annars utlöses "titta ut" aldrig
         far = track_dist(route, L["lat"], L["lon"])
         L = dict(L, r=max(L.get("r", 1500), round(far + 300)))
-        if far > FAR:  # mer än en kilometer bort: lova inte att man ser det rakt utanför fönstret
+        EN_LEAD = r"^(On|To|Out to|Off to|A little way off to|Some way off to) (your|the) \{side\}"
+        if far > FAR_HIDDEN:  # flera kilometer bort: syns inte från tåget, säg det
+            L["text"] = re.sub(r"^(Till|En bit bort till) \{sida\}", "Några kilometer till {sida}, utom synhåll från tåget,", L["text"])
+            if L.get("text_en"): L["text_en"] = re.sub(EN_LEAD, "A few kilometres off to your {side}, out of sight from the train,", L["text_en"])
+            L["text"] = L["text"].replace(",,", ",")
+            if L.get("text_en"): L["text_en"] = L["text_en"].replace(",,", ",")
+        elif far > FAR:  # mer än en kilometer bort: lova inte att man ser det rakt utanför fönstret
             L["text"] = re.sub(r"^Till \{sida\}", "En bit bort till {sida}", L["text"])
-            if L.get("text_en"): L["text_en"] = re.sub(r"^(On|To|Out to|Off to) (your|the) \{side\}", "A little way off to your {side}", L["text_en"])
+            if L.get("text_en"): L["text_en"] = re.sub(EN_LEAD, "A little way off to your {side}", L["text_en"])
         lk = {"id": f"l{k}", "title": L.get("title", ""), "lat": L["lat"], "lon": L["lon"], "r": L.get("r", 1500),
               "text": L["text"].replace("{sida}", SIDE["sv"][left])}
         if L.get("text_en"): lk["text_en"] = L["text_en"].replace("{side}", SIDE["en"][left])

@@ -1662,4 +1662,7 @@ body.bgv.tabs.hem2 :is(dialog,.exp-round-pick) .seg button[aria-pressed="true"]{
 /* reservkartan (svg) får inte synas när den riktiga kartan är igång: display:block ovan slog annars ut hidden,
    och då kunde hela sträckan ritas i fel skala ovanpå en inzoomad karta */
 .map-area>svg[hidden]{display:none}
+.la-help{flex-shrink:0;width:28px;height:28px;margin-left:4px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:700 14px/1 inherit;cursor:pointer}
+#lookHelp p{margin:0 0 10px;line-height:1.45}
+#lookHelp .actions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
 </style>

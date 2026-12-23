@@ -292,7 +292,19 @@ if(localStorage.getItem("hp_started"))b.classList.add("hp-started");}catch(e){}}
   <div class="look-arrow" id="lookArrow" hidden role="status" aria-live="polite">
     <svg viewBox="0 0 100 100" id="laSvg" aria-hidden="true"><circle cx="50" cy="50" r="46"/><path d="M50 12 L76 50 L60 50 L60 86 L40 86 L40 50 L24 50 Z"/></svg>
     <div><b id="laText">Titta ut</b><small id="laName"></small><small id="laSeat" hidden></small></div>
+    <button class="la-help" id="laHelp" type="button" aria-label="Hur fungerar pilen?">?</button>
   </div>
+  <dialog id="lookHelp" aria-labelledby="lhH">
+    <form method="dialog" class="dlg">
+      <div class="dlg-head"><h2 id="lhH">Så fungerar Titta ut</h2><button class="iconbtn" value="close" aria-label="Stäng"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+      <p id="lhWhy" class="muted" hidden></p>
+      <p id="lhP1">Pilen visar åt vilket håll du ska titta. Appen räknar ut det med telefonens kompass och åt vilket håll du åker.</p>
+      <p id="lhP2">Håll telefonen framför dig med överkanten åt det håll du tittar. Ligger den snett i knät, i fickan eller vrids den, hoppar pilen och appen kan tro att du sitter i sidled eller baklänges.</p>
+      <p id="lhP3">Sitter du baklänges byter appen själv höger och vänster i texterna.</p>
+      <div class="actions"><button class="btn primary" value="close" id="lhOk">Uppfattat</button><button class="btn" value="close" id="lhBack" hidden>Jag sitter baklänges</button><button class="btn" value="close" id="lhOff">Stäng av kompassen</button></div>
+      <p class="muted" id="lhNote">Utan kompassen utgår pilen från att du sitter framlänges och tittar åt färdriktningen.</p>
+    </form>
+  </dialog>
   <div class="navbar" id="navBar" hidden>
     <svg class="nb-ic" id="nbIc" aria-hidden="true"><use href="#i-nav-straight"/></svg>
     <div class="nb-txt"><b id="nbDist"></b><span id="nbText"></span><small id="nbNext"></small></div>

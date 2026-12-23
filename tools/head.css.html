@@ -1655,4 +1655,8 @@ body .hero2-go .go-arrow{position:static;flex:none;display:grid;place-items:cent
 .first-p{font-size:var(--fs-sm);line-height:1.35;color:rgba(255,255,255,.9);max-width:34ch}
 .first-m{margin-top:4px;font-size:var(--fs-xs);font-weight:var(--fw-ui);color:rgba(255,255,255,.78)}
 body .first-card .go-arrow{position:static;flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-size:22px;font-weight:800;line-height:1;padding-bottom:2px;box-sizing:border-box}
+/* vit knapptext gäller bara på den färgade bakgrunden, inte i inställningar och andra vita rutor ovanpå */
+body.bgv.tabs.hem2 :is(dialog,.exp-round-pick) .seg{background:var(--faint)}
+body.bgv.tabs.hem2 :is(dialog,.exp-round-pick) .seg button{color:var(--muted)}
+body.bgv.tabs.hem2 :is(dialog,.exp-round-pick) .seg button[aria-pressed="true"]{color:var(--ink)}
 </style>

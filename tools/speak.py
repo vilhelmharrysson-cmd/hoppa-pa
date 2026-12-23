@@ -6,6 +6,7 @@ Googles svenska röst läser annars ut tecken som "tankstreck" och tappar tråde
   banan – som …    -> banan, som …
   Danderyd–Ullna   -> Danderyd Ullna
   2 140 meter      -> 2140 meter
+  48,9 meter       -> 48 komma 9 meter
 Texter utan sådana tecken blir oförändrade, så deras inspelningar behöver inte göras om.
 """
 import re
@@ -23,10 +24,11 @@ def say_sv(text):
     t = _SPACED.sub(", ", t)
     t = _REST.sub(" ", t)
     t = _THOUSANDS.sub(lambda m: re.sub(r"\D", "", m.group()), t)
+    t = re.sub(r"(\d),(\d)", r"\1 komma \2", t)  # decimalkomma, annars "fyrtioåttanio"
     t = re.sub(r",\s*([,.!?])", r"\1", t)
     t = re.sub(r"  +", " ", t).strip()
     return t
 
 if __name__ == "__main__":
-    for s in ["Den byggdes 1888–1890 av Holm.", "Västra stambanan – banan som binder ihop – genom Sörmland.", "Stockholm Syd–Flemingsberg, 2 140 meter lång.", "runt 45–48 meter.", "”Kom hit” – sa han.", "Det kostade 1 000 000 kronor – mycket pengar."]:
+    for s in ["Den byggdes 1888–1890 av Holm.", "Västra stambanan – banan som binder ihop – genom Sörmland.", "Stockholm Syd–Flemingsberg, 2 140 meter lång.", "runt 45–48 meter.", "48,9 meter hög och 2,5 km lång.", "”Kom hit” – sa han.", "Det kostade 1 000 000 kronor – mycket pengar."]:
         print(say_sv(s))

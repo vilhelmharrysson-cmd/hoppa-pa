@@ -14449,7 +14449,15 @@
     "Gibraltargatan"
    ],
    "web": [],
-   "images": [],
+   "images": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Gibraltargatan_36-42.jpg/1280px-Gibraltargatan_36-42.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Vogler",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Gibraltargatan_36-42.jpg",
+     "title": "Gibraltargatan 36-42"
+    }
+   ],
    "historic": []
   },
   "Doktor Forselius Gata": {
@@ -14459,7 +14467,32 @@
     "Guldheden"
    ],
    "web": [],
-   "images": [],
+   "images": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Aerial_photo_of_Gothenburg_2013-10-27_146.jpg/1280px-Aerial_photo_of_Gothenburg_2013-10-27_146.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Averater",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_Gothenburg_2013-10-27_146.jpg",
+     "title": "Photo taken on a helicopter over Gothenburg",
+     "near": true
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Aerial_photo_of_Gothenburg_2013-10-27_148.jpg/1280px-Aerial_photo_of_Gothenburg_2013-10-27_148.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Averater",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_Gothenburg_2013-10-27_148.jpg",
+     "title": "Photo taken from a helicopter while flying over Gothenburg, Sweden",
+     "near": true
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Aerial_photo_of_Gothenburg_2013-10-27_147.jpg/1280px-Aerial_photo_of_Gothenburg_2013-10-27_147.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Averater",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_Gothenburg_2013-10-27_147.jpg",
+     "title": "Photo taken on a helicopter over Gothenburg",
+     "near": true
+    }
+   ],
    "historic": []
   }
  },

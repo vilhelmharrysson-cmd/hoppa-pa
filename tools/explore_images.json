@@ -2487,6 +2487,13 @@
 }
 },
 "stockholm": {
+"AGA:s optiktorn|59.347|18.156": {
+"credit": "Holger.Ellgaard · CC BY-SA 4.0",
+"file": "AGAs Optiktorn, Lidingö, sept 2021.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:AGAs_Optiktorn,_Liding%C3%B6,_sept_2021.jpg",
+"q": "Q108860945",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/AGAs_Optiktorn%2C_Liding%C3%B6%2C_sept_2021.jpg/960px-AGAs_Optiktorn%2C_Liding%C3%B6%2C_sept_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
 "Abbamuseet|59.325|18.096": {
 "credit": "I99pema · CC BY-SA 3.0",
 "file": "ABBA the Museum, winter 2014 01.JPG",
@@ -2661,6 +2668,13 @@
 "page": "https://commons.wikimedia.org/wiki/File:Anna_Sterky_relief_2012a.jpg",
 "q": "Q10412376",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Anna_Sterky_relief_2012a.jpg/960px-Anna_Sterky_relief_2012a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"Annes hus|59.359|18.122": {
+"credit": "Bengt Oberger · CC BY-SA 4.0",
+"file": "Millesgärden Annes hus.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Millesg%C3%A4rden_Annes_hus.jpg",
+"q": "Q96749430",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Millesg%C3%A4rden_Annes_hus.jpg/960px-Millesg%C3%A4rden_Annes_hus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "Apoteket Korpen|59.326|18.069": {
 "credit": "Lennart af Petersens · Public domain",
@@ -3151,6 +3165,13 @@
 "page": "https://commons.wikimedia.org/wiki/File:Kvarteret_Blocket,_Brevik,_Liding%C3%B6,_aug_2021.jpg",
 "q": "Q108900467",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Kvarteret_Blocket%2C_Brevik%2C_Liding%C3%B6%2C_aug_2021.jpg/960px-Kvarteret_Blocket%2C_Brevik%2C_Liding%C3%B6%2C_aug_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"Blockhusudden|59.321|18.151": {
+"credit": "Holger.Ellgaard · CC BY-SA 3.0",
+"file": "Blockhusudden 2008.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Blockhusudden_2008.jpg",
+"q": "Q10431415",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Blockhusudden_2008.jpg/960px-Blockhusudden_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "Blå tornet|59.339|18.057": {
 "credit": "I99pema · CC BY-SA 4.0",
@@ -3740,6 +3761,20 @@
 "q": "Q10476996",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Drottningholms_slott_vakt_2011z.jpg/960px-Drottningholms_slott_vakt_2011z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
+"Drottningholms slottsteater|59.323|17.885": {
+"credit": "Ernmuhl at lb.wikipedia · CC BY-SA 3.0",
+"file": "Drottlingham2.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Drottlingham2.jpg",
+"q": "Q3058143",
+"src": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Drottlingham2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+},
+"Drottningholms slott|59.322|17.886": {
+"credit": "Pudelek · CC BY-SA 4.0",
+"file": "Drottningholm Palace (by Pudelek) 3.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Drottningholm_Palace_(by_Pudelek)_3.jpg",
+"q": "Q208559",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Drottningholm_Palace_%28by_Pudelek%29_3.jpg/960px-Drottningholm_Palace_%28by_Pudelek%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
 "Drottninghuset|59.338|18.066": {
 "credit": "I99pema · CC BY-SA 4.0",
 "file": "Drottninghuset, Stockholm.jpg",
@@ -4166,6 +4201,13 @@
 "page": "https://commons.wikimedia.org/wiki/File:Finn_Malmgrens_v%C3%A4g_July_2020_01.jpg",
 "q": "Q31899471",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Finn_Malmgrens_v%C3%A4g_July_2020_01.jpg/960px-Finn_Malmgrens_v%C3%A4g_July_2020_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"Finnstugorna|59.358|18.034": {
+"credit": "Holger Ellgaard · CC BY-SA 3.0",
+"file": "Hagaparken Finnstugan.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Hagaparken_Finnstugan.jpg",
+"q": "Q18289783",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Hagaparken_Finnstugan.jpg/960px-Hagaparken_Finnstugan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "Finska borgen|59.336|18.107": {
 "credit": "Holger.Ellgaard · CC BY-SA 3.0",
@@ -5609,6 +5651,13 @@
 "q": "Q10543482",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Wisingska_villan%2C_grunden%2C_juli_2021e.jpg/960px-Wisingska_villan%2C_grunden%2C_juli_2021e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
+"Kappsta|59.341|18.167": {
+"credit": "Public domain",
+"file": "Wisingska villan, ca 1900a.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Wisingska_villan,_ca_1900a.jpg",
+"q": "Q107577074",
+"src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Wisingska_villan%2C_ca_1900a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+},
 "Kaptensgatan|59.333|18.08": {
 "credit": "Siv Rahm · CC BY 1.0",
 "file": "Kaptensgatan, västerut år 1962.jpg",
@@ -6770,6 +6819,13 @@
 "page": "https://commons.wikimedia.org/wiki/File:Stockholm_obelisk_strandv%C3%A4gen.jpg",
 "q": "Q112875872",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Stockholm_obelisk_strandv%C3%A4gen.jpg/960px-Stockholm_obelisk_strandv%C3%A4gen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"Millesgården|59.359|18.121": {
+"credit": "Holger Ellgaard · CC BY-SA 3.0",
+"file": "Guds hand 2007.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Guds_hand_2007.jpg",
+"q": "Q667094",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Guds_hand_2007.jpg/960px-Guds_hand_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "Minan 9|59.337|18.089": {
 "credit": "I99pema · CC BY-SA 3.0",
@@ -8654,6 +8710,13 @@
 "q": "Q2591057",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Sp%C3%A5nga_Kyrka%2C_Vy.jpg/960px-Sp%C3%A5nga_Kyrka%2C_Vy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
+"Spånga|59.38|17.893": {
+"credit": "Public domain",
+"file": "Kommunalkontoret Spånga.png",
+"page": "https://commons.wikimedia.org/wiki/File:Kommunalkontoret_Sp%C3%A5nga.png",
+"q": "Q10676715",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kommunalkontoret_Sp%C3%A5nga.png/960px-Kommunalkontoret_Sp%C3%A5nga.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
 "Spårvagnshallarna|59.341|18.064": {
 "credit": "I99pema · CC BY-SA 3.0",
 "file": "Spårvagnshallarna, 2014.JPG",
@@ -9445,6 +9508,13 @@
 "q": "Q121365957",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Pungpinetorpet_2014_03.jpg/960px-Pungpinetorpet_2014_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
+"Tors fiske|59.318|18.063": {
+"credit": "Holger.Ellgaard · Public domain",
+"file": "Tors fiske 2009.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Tors_fiske_2009.jpg",
+"q": "Q10700342",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Tors_fiske_2009.jpg/960px-Tors_fiske_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
 "Torsviks fyr|59.367|18.115": {
 "credit": "Anders Wändahl · CC BY-SA 3.0",
 "file": "Torsvik lighthouse.JPG",
@@ -9668,6 +9738,13 @@
 "page": "https://commons.wikimedia.org/wiki/File:Storstugan_vid_T%C3%A4by_centrum,_2009.JPG",
 "q": "Q10707905",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Storstugan_vid_T%C3%A4by_centrum%2C_2009.JPG/960px-Storstugan_vid_T%C3%A4by_centrum%2C_2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"Täby centrum|59.444|18.073": {
+"credit": "Ingolf from Berlin , Deutschland · CC BY-SA 2.0",
+"file": "Stockholm - Roslagsbanan - Täby centrum (11125345323).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Stockholm_-_Roslagsbanan_-_T%C3%A4by_centrum_(11125345323).jpg",
+"q": "Q15484805",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Stockholm_-_Roslagsbanan_-_T%C3%A4by_centrum_%2811125345323%29.jpg/960px-Stockholm_-_Roslagsbanan_-_T%C3%A4by_centrum_%2811125345323%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "Täby|59.433|18.083": {
 "credit": "Einarspetz · CC BY-SA 3.0",

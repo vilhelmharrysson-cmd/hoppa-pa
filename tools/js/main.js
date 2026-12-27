@@ -934,8 +934,10 @@
     label(ab,"bell", on ? tr("Säger till före ")+T.stops[S.alight].name : tr("Säg till före"));
     ab.hidden = T.mode==="walk" || S.hopped || (S.started && st.s - S.s < 450 && !on);
     if(S.started && !S.hopped && ng0>=0){
-      const m=T.stops[ng0].s-S.s, mins=Math.max(1,Math.round(m/T.v/60));
-      $("stopCount").textContent=tr("Nästa: ")+T.stops[ng0].name+" · "+(m>=1000?(m/1000).toFixed(1).replace(".",LANG==="en"?".":",")+" km":Math.round(m/10)*10+" m")+" · "+tr("ca ")+mins+" min";
+      // "Nästa" är den faktiska nästa hållplatsen, även om den saknar berättelse (annars verkar den saknas)
+      let nx=ng0; if(T.mode!=="walk"){ const k=T.stops.findIndex(x=>x.s>S.s+30); if(k>=0 && k<ng0) nx=k; }
+      const m=T.stops[nx].s-S.s, mins=Math.max(1,Math.round(m/T.v/60));
+      $("stopCount").textContent=tr("Nästa: ")+T.stops[nx].name+" · "+(m>=1000?(m/1000).toFixed(1).replace(".",LANG==="en"?".":",")+" km":Math.round(m/10)*10+" m")+" · "+tr("ca ")+mins+" min";
     } else $("stopCount").textContent=(T.mode==="walk"?tr("Plats "):tr("Guidad hållplats "))+(guided.indexOf(D)+1)+tr(" av ")+guided.length;
     const chip=$("status"); chip.className="chip";
     const at=nearestStopAt(), ng=nextGuided();

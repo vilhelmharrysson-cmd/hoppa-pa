@@ -1,0 +1,2260 @@
+{
+ "from": "2027-01-01",
+ "_om": "Färdiga hållplatsberättelser (underlag: Wikipedia-ingresser i tools/research/research.json). gtfs_build.py tar med dem först från och med 'from'.",
+ "Göteborg": {
+  "Prinsgatan": {
+   "story": "Stenhuset intill hållplatsen är Viktoriahuset, som stod färdigt 1877 som områdets första stenhus. Här låg Viktoriaskolan fram till 1975, och sedan 1983 visar Hagabion film på husets andra våning, i tre salonger som drivs ideellt. Plantagegatan, som börjar här, hette först Femte Långgatan, eftersom den var den femte av Långgatorna räknat från norr.",
+   "tips": [
+    [
+     "Hagabion",
+     "1 min"
+    ]
+   ],
+   "sources": [
+    "Viktoriahuset, Göteborg",
+    "Hagabion",
+    "Plantagegatan"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Olskrokstorget": {
+   "story": "Olskrokstorget fick sitt namn 1886 efter landeriet Olskroken, och på torget finns två byggnader för fiskförsäljning. Strax intill, på Redbergsvägen, öppnade biografen Quo Vadis 1918. Tre år senare döpte den nye ägaren om den till Östra bio, eftersom religiösa människor klagade på den bibliska kopplingen. Lite längre ner på samma gata ligger funkisbiografen Flamman, som hade 684 platser och i dag är byggnadsminne.",
+   "tips": [
+    [
+     "Flamman",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Olskrokstorget",
+    "Östra bio",
+    "Flamman (Göteborg)"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Ålandsgatan": {
+   "story": "Nära hållplatsen går Chalmerstunneln genom Johanneberg, en spårvägstunnel som öppnade för trafik 2002. Den är 1 050 meter lång och stiger 24 promille. Egentligen är det två parallella tunnlar med ett spår vardera, och mellan dem finns sex tvärtunnlar för evakuering. I teorin kan tre spårvagnar köra där samtidigt, två uppför och en nedför, men i praktiken blir det sällan fler än två.",
+   "tips": [],
+   "sources": [
+    "Chalmerstunneln",
+    "Johanneberg"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Madängsgatan": {
+   "story": "Brämaregården, stadsdelen runt hållplatsen, består främst av landshövdingehus, och år 2001 fanns här 124 stycken. Brämaregårdens kyrka hette tidigare Brämaregårdens kapell och tillhör i dag Lundby församling, som är Göteborgs stifts största både till medlemsantal och folkmängd. Strax intill, på Jägaregatan 6, visade Lundby Bio film från 1932 till 1960.",
+   "tips": [],
+   "sources": [
+    "Brämaregården",
+    "Brämaregårdens kyrka",
+    "Lundby församling, Göteborgs stift",
+    "Lundby Bio"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Sörhallstorget": {
+   "story": "Ute på Rivöfjorden låg förr grundet Hunnebådan, känt för att ostindiefararen Götheborg förliste där 1745. År 1939 fick grundet en fyr. När farleden breddades i början av 2000-talet togs själva grundet bort, men fyrkuren bevarades och står i dag på Eriksberg, en kort promenad härifrån. En bit bort på Lindholmen låg en gång en borg, där kung Magnus Eriksson på 1330-talet bodde växelvis med Bohus fästning.",
+   "tips": [
+    [
+     "Hunnebådan",
+     "7 min"
+    ]
+   ],
+   "sources": [
+    "Hunnebådan",
+    "Eriksberg, Göteborg",
+    "Borgen Lindholmen"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Kustgatan": {
+   "story": "Chapmans torg strax intill fick sitt namn 1939 efter sjökaptenen Charles Chapman, som var verksam i Majorna på 1700-talet. Vid torget ligger Majornas bibliotek, som startade 1902 och är ett av Göteborgs äldsta. En kort promenad bort står Taubehuset från 1796, där Evert Taubes familj bodde från 1906. Huset låg i vägen för Oscarsleden och flyttades 1967 cirka 100 meter, och utanför planterades ett päronträd eftersom Taube hade haft ett sådant utanför sitt fönster.",
+   "tips": [
+    [
+     "Taubehuset",
+     "3 min"
+    ]
+   ],
+   "sources": [
+    "Chapmans torg",
+    "Majornas bibliotek",
+    "Taubehuset"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Jungmansgatan": {
+   "story": "En kort promenad härifrån ligger Slottsskogens högsta punkt, 80 meter över havet, med Utsiktstornet som i folkmun kallas Kikarn. Tornet byggdes 1899 och var egentligen en del av stadens nya vattenförsörjning, för det vilar på ett vattenmagasin som rymmer 780 000 liter. Ritningarna gjordes av arkitekten Adrian C. Peterson tillsammans med sin son Carl Crispin.",
+   "tips": [
+    [
+     "Utsiktstornet i Slottsskogen",
+     "4 min"
+    ]
+   ],
+   "sources": [
+    "Utsiktstornet i Slottsskogen"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Fjällskolan": {
+   "story": "Uppe på berget i närheten ligger Masthuggskyrkan, som har kallats en av de mest urgöteborgska byggnaderna. Den rymmer 1 050 personer, varav 250 på läktarna. Bangatan strax intill har fått namn efter Mathias Dahlströms repslageri, som låg längs gatans västra sida. På Bangatan 21 låg Godtemplarordens hus, och där bildades Göteborgs arbetarekommun i början av 1890-talet.",
+   "tips": [
+    [
+     "Masthuggskyrkan",
+     "3 min"
+    ]
+   ],
+   "sources": [
+    "Masthuggskyrkan",
+    "Bangatan, Göteborg"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Spaldingsgatan": {
+   "story": "Strax intill reser sig Johannebergs vattentorn, ritat av Eugen Thorburn och byggt 1924. År 1995 byggdes det om till bostäder, 24 små lägenheter på 14 våningar, med bara två lägenheter per våning. Översta våningen ligger 134 meter över havet, och länge var det Göteborgs högst belägna bostäder. Rekordet höll tornet ända tills Karlatornet tog över 2023.",
+   "tips": [
+    [
+     "Johannebergs vattentorn",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Johannebergs vattentorn"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Bjurslättsskolan": {
+   "story": "En kort promenad härifrån ligger Flunsåsparken, den enda folkparken i Sverige med fri entré, och så har det varit sedan den öppnade 1982. I samma område står Bjurslättskyrkan, som förr hörde till Svenska kyrkan men sedan 1998 är grekisk-ortodox. En bit bort ligger Wieselgrensplatsen, som fick sitt namn 1944 efter Peter Wieselgren och där Lundby sjukhus finns.",
+   "tips": [
+    [
+     "Flunsåsparken",
+     "5 min"
+    ]
+   ],
+   "sources": [
+    "Flunsåsparken",
+    "Bjurslättskyrkan",
+    "Wieselgrensplatsen"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Sahlgrenska Södra": {
+   "story": "Hållplatsen har fått namn efter Sahlgrenska Universitetssjukhuset, Sveriges största sjukhus med cirka 17 000 anställda. Det bildades 1997, när Sahlgrenska sjukhuset, Östra sjukhuset och Mölndals sjukhus slogs ihop. En bit bort, vid Doktor Fries torg på Guldheden, ligger Guldhedens bibliotek, invigt 1954 i lokaler ritade av arkitekten Sven Brolid. Det ersatte Landala bibliotek, som hade funnits på Karl Gustavsgatan sedan 1913.",
+   "tips": [],
+   "sources": [
+    "Sahlgrenska Universitetssjukhuset",
+    "Guldhedens bibliotek",
+    "Doktor Fries torg"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Sälöfjordsgatan": {
+   "story": "Strax intill ligger Sälöfjordsvallen, hemmaplan för IF Warta, med tre fotbollsplaner och klubbstugan Wartagården. En kort promenad bort ligger Kyrkbytorget, vars hus byggdes 1955 och 1956. Där visade biografen Roxy film från 1956 till 1965, och samma höst som Roxy öppnade fick torget sitt bibliotek. När Kyrkbyns bibliotek renoverades till 60-årsjubileet 2016 bevarades mycket av inredningen och utsmyckningen från 1950-talet.",
+   "tips": [
+    [
+     "Kyrkbyns bibliotek",
+     "5 min"
+    ]
+   ],
+   "sources": [
+    "Sälöfjordsvallen",
+    "Kyrkbytorget",
+    "Roxy (biograf, Göteborg)",
+    "Kyrkbyns bibliotek"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Mildvädersgatan": {
+   "story": "En kort promenad härifrån ligger Vårväderstorget, som fick sitt namn 1957 i en grupp av namn med väder som tema. Torget stod klart 1958, byggt i italiensk stil med terrasser och bågar, och 2023 gjordes det om till ett grönskande trädgårdstorg. Vid torget ligger Biskopsgårdens bibliotek, ett av stadens mest populära med 700 till 800 besökare en vanlig dag. Sedan 2020 är det också romsk läsambassad.",
+   "tips": [
+    [
+     "Vårväderstorget",
+     "4 min"
+    ]
+   ],
+   "sources": [
+    "Vårväderstorget",
+    "Biskopsgårdens bibliotek"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Högsbo": {
+   "story": "En bit bort ligger Axel Dahlströms torg, som sticker ut med ett höghus på 16 våningar som stod klart 1956. På medborgarhuset vid torget sitter ett väggkonstverk av Endre Nemes, lagt som en marmorintarsia, alltså en bild av inlagda bitar av marmor. Närmare hållplatsen ligger Kapplandsgatan, känd för sina röda hus i tre våningar.",
+   "tips": [
+    [
+     "Axel Dahlströms torg",
+     "8 min"
+    ]
+   ],
+   "sources": [
+    "Axel Dahlströms torg",
+    "Kapplandsgatan"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Orustgatan": {
+   "story": "Ovanför Röda sten ligger Sjöbergens koloniområde, nära Älvsborgsbrons södra fäste. Odlingslotterna kom till 1976, men redan på 1930-talet höll man smådjur här. Nere under brofästet ligger Röda Sten konsthall, med samtidskonst på fyra våningar. Och längs Långedragsvägen fanns en gång biografen Olympia, som visade film från 1929 ända till 1971.",
+   "tips": [
+    [
+     "Röda Sten konsthall",
+     "8 min"
+    ]
+   ],
+   "sources": [
+    "Sjöbergens koloniområde",
+    "Röda Sten konsthall",
+    "Olympia, Långedragsvägen"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Gropegårdsgatan": {
+   "story": "En kort promenad härifrån går Hjalmar Brantingsgatan, nästan 4 400 meter lång och en av Göteborgs längsta gator. Vid Frihamnen ligger stadens lägsta punkt på just den gatan, två meter under medelvattenytan. Gatan fick sitt namn 1939 efter statsministern Hjalmar Branting, men hette tidigare bland annat Försänkta gatan. Längs den ligger Lundbybadet, som öppnade 1973.",
+   "tips": [
+    [
+     "Lundbybadet",
+     "7 min"
+    ]
+   ],
+   "sources": [
+    "Hjalmar Brantingsgatan, Göteborg",
+    "Lundbybadet"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Bergsprängaregatan": {
+   "story": "En kort promenad härifrån, på Chalmers campus, står skulpturen Att se sig själv i andra av Emma Ströde-Falk. Tre människor håller varandra i händerna och lutar sig bakåt, så att alla skulle falla om någon släppte taget. Tanken är att visa hur beroende vi är av varandra. Stadsdelen Johanneberg fick för övrigt sitt namn 1920, efter Johannebergs landeri, som i dag ligger i grannstadsdelen Lorensberg.",
+   "tips": [
+    [
+     "Att se sig själv i andra",
+     "8 min"
+    ]
+   ],
+   "sources": [
+    "Att se sig själv i andra (skulptur)",
+    "Johanneberg"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Positivgatan": {
+   "story": "Marconihallen, strax intill, är en ishall med is nästan året runt. Den invigdes 2011 och betalades av Frölunda HC, som kompensation när klubben tog över den upprustade Frölundaborg. En kort promenad bort ligger Frölunda torg med kulturhuset från 1980, där bibliotek, teater och simhall ryms under samma tak. Vid torget står också Arne Jones kopparskulptur Ställbart universum från 1967.",
+   "tips": [
+    [
+     "Frölunda kulturhus",
+     "7 min"
+    ],
+    [
+     "Ställbart universum",
+     "7 min"
+    ]
+   ],
+   "sources": [
+    "Marconihallen",
+    "Frölunda kulturhus",
+    "Ställbart universum"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Ytterby brandstation": {
+   "story": "Ytterby, som också kallas Kungälvs Ytterby, ligger norr om Nordre älv, 22 kilometer norr om Göteborg. Bygden har varit boplats för människor ända sedan järnåldern, och det finns många fornminnen i trakten. Ytterby har sedan 1980 räknats som en del av Kungälvs tätort, med ett kort undantag: åren 2018 till 2020 var Ytterby en egen tätort.",
+   "tips": [],
+   "sources": [
+    "Ytterby"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Sandarna": {
+   "story": "Sandarna kallas också Sanna, och namnet betyder ungefär sandmark eller sandslätt. En kort promenad bort ligger Västra kyrkogården, 45 hektar stor med över 28 500 gravar, där de äldsta delarna invigdes 1888. Åt andra hållet finns Vagnhallen Majorna, där spårvagnar har stått sedan 1921, på 20 spår som tillsammans är 2 700 meter långa.",
+   "tips": [
+    [
+     "Västra kyrkogården",
+     "7 min"
+    ]
+   ],
+   "sources": [
+    "Sandarna",
+    "Sannaplan",
+    "Västra kyrkogården, Göteborg",
+    "Vagnhallen Majorna"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Lundby Gamla Kyrka": {
+   "story": "Här ligger Lundby gamla kyrka, en medeltida kyrka från 1300-talet. Det var den som gav hela stadsdelen Kyrkbyn dess namn. I dag är den en av stiftets populäraste bröllopskyrkor. Vid Kyrkbytorget, en kort promenad härifrån, fanns biografen Roxy, som öppnade i november 1956 men fick stänga redan i mars 1965.",
+   "tips": [
+    [
+     "Lundby gamla kyrka",
+     "1 min"
+    ]
+   ],
+   "sources": [
+    "Lundby gamla kyrka",
+    "Kyrkbyn, Göteborg",
+    "Roxy (biograf, Göteborg)"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Ekmanska": {
+   "story": "Hållplatsen minns Ekmanska sjukhuset, som låg här i Bö och var i bruk från 1910 till 1978. Strax intill ligger Bö herrgård, omnämnd redan 1485 och från början ett skattehemman med en kvarn vid en bäck. År 1746 besöktes herrgården och dess trädgård av Carl von Linné, som beskrev den. Ett päronträd på platsen lär ha planterats av honom.",
+   "tips": [
+    [
+     "Bö herrgård",
+     "3 min"
+    ]
+   ],
+   "sources": [
+    "Ekmanska sjukhuset",
+    "Bö herrgård"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Besebäcksvägen": {
+   "story": "Här i Partille finns två hus som i folkmun fått heta borg och slott. Strax intill, i villastaden Paradiset, ligger Villa Porthälla, byggd 1914 till 1918 för direktör Ernst Harbeck, som ville att den skulle likna en medeltida tysk borg i sten och tegel. Den har 17 rum och har alltid kallats Borgen. En kort promenad bort ligger Partille herrgård, som kallas Slottet, högt med utsikt över Säveåns dalgång.",
+   "tips": [
+    [
+     "Partille herrgård",
+     "5 min"
+    ]
+   ],
+   "sources": [
+    "Villa Porthälla",
+    "Partille herrgård"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Framnäsgatan": {
+   "story": "Vid Framnäsgatan låg Buråsskolan, invigd 1927 och byggd för 700 elever. Redan 1912 bestämde man att Krokslätt skulle få en skola, men första världskriget kom emellan. När den väl stod klar hade den kostat mindre än vad staden beviljat, så det blev pengar över. Gibraltargatan intill fick sitt namn 1886 efter egendomen Gibraltar, och ett förslag om att döpa om den till Gibraltarsgatan röstades ner.",
+   "tips": [],
+   "sources": [
+    "Buråsskolan",
+    "Gibraltargatan"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Kallebäcksvägen": {
+   "story": "Området Almedal har fått sitt namn efter ett litet barn, Alma Buchholtz, som levde 1840 till 1841 och var dotter till en tidigare ägare av egendomen. Namnet följde sedan med Almedahls fabriker, ett textilföretag vid Mölndalsån som grundades 1848. Inte långt härifrån låg också Göteborgs Tändsticksfabrik, dit tillverkningen flyttades från Södertälje från 1907, och som 1913 blev en del av Ivar Kreugers tändsticksbolag.",
+   "tips": [],
+   "sources": [
+    "Almedal",
+    "Almedahls fabriker",
+    "Göteborgs Tändsticksfabrik"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Göteborgs Varv": {
+   "story": "En bit bort, på Hisingen, ligger Fredrikshamns skans. Den byggdes 1645 under Hannibalsfejden, när norska trupper slagit en tillfällig bro över Göta älv för att anfalla Göteborg, och skansen skyddade brofästet. Strax intill hållplatsen ligger Göteborgs Hospitalskyrkogård. Hospitalet hade länge en egen församling, som levde kvar när resten av Nylöse församling upphörde på 1620-talet och fanns ända till 1883.",
+   "tips": [],
+   "sources": [
+    "Fredrikshamns skans",
+    "Göteborgs Hospitalskyrkogård",
+    "Nylöse församling (före 1627)",
+    "Göteborgs hospitalsförsamling"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Galileis Gata": {
+   "story": "Det här är spårvagnens första hållplats i Bergsjön, vid lilla Gärdsås torg. En kort promenad bort, uppradade på en höjd vid infarten från Kortedala, står Siriusgatans sju rader skivhus. Från vissa lägenheter ser man ända ut till Vinga, och med 3 199 boende år 2021 var det Göteborgs folkrikaste gata. När husen rustades 1992 fick antroposofen Fritz Fuchs färgsätta de en gång grå och gula fasaderna i olika ljusa kulörer.",
+   "tips": [],
+   "sources": [
+    "Gärdsås torg",
+    "Siriusgatan"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Kexbageriet": {
+   "story": "En kort promenad härifrån, på Västra gatan, står två av Kungälvs byggnadsminnen nästan vägg i vägg. Schwartzska huset på nummer 21 A är enligt traditionen stadens äldsta hus, daterat till 1632, även om det har förändrats sedan dess. På nummer 19 står Lundholmska huset, ett tvåvåningshus i trä med gråvita fasader och vita knutar. Båda blev byggnadsminnen 1981, med bara ett halvår emellan.",
+   "tips": [
+    [
+     "Schwartzska huset",
+     "6 min"
+    ]
+   ],
+   "sources": [
+    "Schwartzska huset",
+    "Lundholmska huset"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Pärlstickaregatan": {
+   "story": "Strax intill ligger Tåns kyrkogård, invigd 1867 och med omkring 820 gravar. Namnet Tån kommer av ordet tun, marken intill inägorna där man släppte ut kreaturen på bete. En bit bort, vid Lilla Danska vägen, står Skogshyddan, ett trähus som Beatrice Dickson skänkte till Örgryte församling. Samlingssalen fick dekormålningar av Brocke Blückert och Simon Lundell 1927, och sedan 1996 har Katolska skolan huset.",
+   "tips": [],
+   "sources": [
+    "Tåns kyrkogård",
+    "Skogshyddan, Göteborg"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Bergsjödalen": {
+   "story": "Tellusgatan, Merkuriusgatan och Rymdtorget, i den här delen av Bergsjön har gatorna hämtat sina namn från rymden. Norr om Rymdtorget sluttar en stor gräsbacke upp mot trevåningshus i rött tegel från 1966, ritade av Hansson och Kiessling. Mellan husen har ett stort naturparti med furor och berg i dagen fått vara kvar. Bergsjön ligger ungefär åtta kilometer från centrala Göteborg och hade drygt 16 000 invånare år 2013.",
+   "tips": [],
+   "sources": [
+    "Merkuriusgatan",
+    "Tellusgatan",
+    "Bergsjön"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Viadukten": {
+   "story": "Strax intill ligger Göteborgs slakthus, det första kommunala slakthuset i Sverige. De äldsta delarna byggdes 1905, med eget järnvägsspår och slakthallar med löpande band. I närheten går Marieholmsbron över Göta älv, och delen över älven är en svängbro. En kort promenad bort håller Bergslagernas Järnvägssällskap till, en ideell förening med ett hundratal fordon, bland dem körbara restaurerade ånglok.",
+   "tips": [
+    [
+     "Bergslagernas Järnvägssällskap",
+     "6 min"
+    ],
+    [
+     "Världslitteraturhuset",
+     "6 min"
+    ]
+   ],
+   "sources": [
+    "Göteborgs slakthus",
+    "Marieholmsbron",
+    "Bergslagernas Järnvägssällskap"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Björkuddsgatan": {
+   "story": "En kort promenad härifrån, vid Mossen, ligger motionsanläggningen Fysiken. Föregångaren Plastiken var ett tält av belagd väv som hölls uppe av inre övertryck, invigt 1969 som ett provisorium, och redan under höststormen samma år höll det på att sluta illa. Fysiken invigdes 1983, och studenterna hjälpte till att betala med tio kronor extra i terminsavgift.",
+   "tips": [],
+   "sources": [
+    "Fysiken, motionsanläggning"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Oluff Nilssons väg": {
+   "story": "Strax intill stod Partillebohallen, som invigdes 1967 som Porthällaskolans idrottshall. Här spelades handboll, badminton och innebandy, det fanns en bowlinghall, och läktarna hade sittplatser för omkring 1 800 åskådare. Hallen var hemmaplan för handbollsklubben IK Sävehof fram till våren 2016, då Partille Arena tog över. I april 2017 revs Partillebohallen för att ge plats åt en ny kombinerad inomhusarena.",
+   "tips": [],
+   "sources": [
+    "Partillebohallen"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Slakthusgatan": {
+   "story": "Gatan har fått namn av Göteborgs slakthus, som var Sveriges första kommunala slakthus och hade ett eget järnvägsspår. De äldsta delarna byggdes 1905, med slakthallar i stålstomme och ett löpande band. En kort promenad härifrån huserar Bergslagernas Järnvägssällskap, en ideell förening som tar hand om ett hundratal gamla fordon, bland dem ånglok som fortfarande går att köra.",
+   "tips": [
+    [
+     "Bergslagernas Järnvägssällskap",
+     "4 min"
+    ]
+   ],
+   "sources": [
+    "Göteborgs slakthus",
+    "Bergslagernas Järnvägssällskap"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Radiotorget": {
+   "story": "Radiotorget är hjärtat i Järnbrott, en stadsdel som i norr gränsar mot Flatås och Kaverös längs Marconigatan. En bit bort ligger Studio Fredman, en inspelningsstudio som startade 1990, där många av Sveriges framgångsrika metalband har spelat in. Här har bland andra som In Flames, Opeth, Hammerfall och Arch Enemy, och även långväga gäster som norska Dimmu Borgir och brittiska Bring Me the Horizon.",
+   "tips": [],
+   "sources": [
+    "Radiotorget",
+    "Järnbrott",
+    "Studio Fredman"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Eriksbergsdockan": {
+   "story": "Vid kajen reser sig Eriksbergs bockkran, drygt 70 meter hög och nästan 110 meter bred. Den stod klar 1969, kunde lyfta 450 ton och användes när fartyg på upp mot 500 000 ton sattes ihop, i dag är den byggnadsminne.",
+   "tips": [
+    [
+     "Eriksbergs bockkran",
+     "5 min"
+    ],
+    [
+     "Krokängsparken",
+     "3 min"
+    ]
+   ],
+   "sources": [
+    "Eriksbergs bockkran",
+    "Eriksberg, Göteborg",
+    "Krokängsparken"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Ingeborgsgatan": {
+   "story": "Strax intill ligger Skogshyddan, ett trähus i 1920-talsklassicism som Beatrice Dickson skänkte till Örgryte församling. Församlingen byggde ut det till församlingshem, och den stora salen fick dekormålningar 1927. En kort promenad bort finns Östra bio, som öppnade 1918 under namnet Quo Vadis. Bara tre år senare bytte den namn, eftersom religiösa människor klagade på den bibliska kopplingen.",
+   "tips": [
+    [
+     "Östra bio",
+     "8 min"
+    ]
+   ],
+   "sources": [
+    "Skogshyddan, Göteborg",
+    "Östra bio"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Svanegatan": {
+   "story": "Vi är i Ryet, i norra delen av Östra Mölndal, och en kort promenad bort ligger Mölndals Kvarnby vid Mölndalsåns fors. Kring fallen har det funnits både sågverk och textilindustri. Längst upp i Kvarnbygatans backe, på den plats som kallas Mölndals kråka, ligger stadsmuseet. Lite längre bort står Villa Korndal från 1870, byggd åt David Otto Francke, som gjorde Korndals pappersbruk till Sveriges största.",
+   "tips": [
+    [
+     "Mölndals stadsmuseum",
+     "6 min"
+    ]
+   ],
+   "sources": [
+    "Ryet",
+    "Mölndals Kvarnby",
+    "Grevedämmet",
+    "Mölndals stadsmuseum",
+    "Villa Korndal"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Smidesgatan": {
+   "story": "Här på Ringön finns Vagnhallen Ringön, där ett trettiotal spårvagnar kan stå parkerade, och fler platser byggs. En kort promenad bort, i Frihamnen, ligger Allmänna bastun som öppnade 2015. Den står fyra meter över vattnet, och väggarna i omklädningsrummen är byggda av 12 000 återvunna glasflaskor. I en namntävling fick bastun det göteborgska namnet Svettekörka.",
+   "tips": [
+    [
+     "Allmänna bastun",
+     "7 min"
+    ]
+   ],
+   "sources": [
+    "Vagnhallen Ringön",
+    "Allmänna bastun"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Solstrålegatan": {
+   "story": "En kort promenad härifrån, i slutet av en väg genom ett modernt villaområde i Tolered, ligger Torpet Klara. Det är ett gammalt dagsverkstorp med fem byggnader, och under lång tid hade posten inte ens någon adress till det. Sedan 2006 är torpet byggnadsminne. Den stora vägen i närheten, Björlandavägen, är omkring åtta kilometer lång och hette Nya Björlandavägen fram till 1973.",
+   "tips": [
+    [
+     "Torpet Klara",
+     "6 min"
+    ]
+   ],
+   "sources": [
+    "Torpet Klara",
+    "Björlandavägen"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Engdahlsgatan": {
+   "story": "Mossens idrottsplats, en kort promenad bort, invigdes 1959 och har fått namn av naturområdet Mosseberg. I skogsdungen intill häckar den lilla mindre hackspetten. Nära Chalmers står Gibraltar herrgård från 1847, vars gamla förvaltarbostad blev kårhus för studenterna och kallades lopphuset.",
+   "tips": [],
+   "sources": [
+    "Mossens IP",
+    "Gibraltar (herrgård)"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Hinsholmen": {
+   "story": "Namnet Älvsborg finns belagt redan 1366 som Eluesborgh, borgen vid älvens mynning. En kort promenad bort, på Palmsundsgatan, står Bagarens hus, ett vitt fyravåningshus i cement som bagarmästaren Nils August Johansson började bygga 1912. Han beundrade danska slott, och därför kallas huset ibland för Amalienborg. Lite längre bort ligger Långedrag, som en gång var ett eget municipalsamhälle.",
+   "tips": [],
+   "sources": [
+    "Älvsborg (stadsdel)",
+    "Bagarens hus",
+    "Långedrag"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Nobelgatan": {
+   "story": "Strax intill ligger Östra kyrkogården, Göteborgs tredje största, där omkring 150 000 människor har begravts. Många av monumenten minns göteborgare inom handel, industri och sjöfart som med sina donationer var med och byggde staden. En kort promenad bort ligger Härlanda park, det tidigare Centralfängelset Härlanda, i dag byggnadsminne. Och på Sofiagatan låg biografen Saga, som blev livsmedelsbutik 1965 och blev den första i kedjan Sagabutikerna.",
+   "tips": [
+    [
+     "Östra kyrkogården",
+     "3 min"
+    ],
+    [
+     "Härlanda park",
+     "6 min"
+    ]
+   ],
+   "sources": [
+    "Östra kyrkogården, Göteborg",
+    "Härlanda fängelse",
+    "Saga (biograf, Göteborg)"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Gråberget": {
+   "story": "Slottsskogsgatan följer kanten av Gråberget fram till Mariaplan, en kort promenad härifrån. Torget kunde ha hetat Ladugårdstorg, efter Älvsborgs Kungsladugård, men fick 1918 namnet Mariaplan eftersom Mariagatan slutar där. Varför Mariagatan heter som den gör vet ingen. Vid torget låg också biografen Röda sten, som öppnade 1934 och visade film i nästan trettio år.",
+   "tips": [
+    [
+     "Mariaplan",
+     "5 min"
+    ]
+   ],
+   "sources": [
+    "Slottsskogsgatan",
+    "Mariaplan",
+    "Röda sten (biograf)"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Hogenskildsgatan": {
+   "story": "Lunden kallades förr Tjörbostaden och Ranängsbergen, och området motsvarar det gamla Lundens municipalsamhälle. Och uppe i Torp klättrar Ovanskogstrappan uppför berget, mellan två kvarter som heter Fingersvampen och Toppmurklan.",
+   "tips": [],
+   "sources": [
+    "Lunden, Göteborg",
+    "Ovanskogstrappan"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Doktor Westrings Gata": {
+   "story": "Gatorna här på Södra Guldheden har doktorer och systrar i namnen, och strax intill går Syster Bojans Backe. Doktor Allards gata hedrar läkaren som tog initiativ till kostnadsfria badresor till Askim för göteborgska barn. En bit bort, på Doktor Fries torg, står Fina fisken, en skulptur i rostfritt stål av Palle Pernevi från 1961. Konstnären svetsade ihop den själv, och bassängens fem vattenstrålar ska påminna om Lyrön i Bohuslän, där verket tillverkades.",
+   "tips": [
+    [
+     "Fina fisken",
+     "8 min"
+    ]
+   ],
+   "sources": [
+    "Syster Bojans Backe",
+    "Syster Ainas Gata",
+    "Doktor Allards gata",
+    "Doktor Fries torg",
+    "Fina fisken"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Enerbacksgatan": {
+   "story": "Mölndal kan översättas med Kvarndalen, eftersom mölla är ett sydsvenskt ord för kvarn, och det var kraften från Mölndalsfallen som drev kvarnar, pappersbruk och spinnerier. En kort promenad härifrån ligger Kvarnbyn, där Royens gata har fått namn efter tre bröder Roy som utvandrade från Stirling i Skottland på 1780-talet. Grannen Götaforsliden har kallats både Glada gatan och Tysta gatan, och ingen vet varför.",
+   "tips": [
+    [
+     "Mölndalsfallen",
+     "7 min"
+    ],
+    [
+     "Mölndals stadsmuseum",
+     "7 min"
+    ]
+   ],
+   "sources": [
+    "Mölndalsfallen",
+    "Mölndals Kvarnby",
+    "Royens gata",
+    "Götaforsliden"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Welandergatan": {
+   "story": "En kort promenad härifrån leder Ovanskogstrappan, omkring 65 meter lång, från Welandergatan upp till Ovanskogsliden. Kvarteren på var sida om trappan heter Fingersvampen och Toppmurklan. Lite längre bort, i ädellövskogen i Kålltorp, ligger Apslätten, en stor glänta som tidigare kallades Apan eller Kålltorps Apa. Namnet Apslätten blev officiellt först 2012.",
+   "tips": [
+    [
+     "Ovanskogstrappan",
+     "4 min"
+    ],
+    [
+     "Apslätten",
+     "6 min"
+    ]
+   ],
+   "sources": [
+    "Ovanskogstrappan",
+    "Apslätten"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Brunnsgatan": {
+   "story": "Strax intill ligger Atalante, som från 1936 till 1986 var biografen Skansen och sedan dess används för dans och scenkonst. Nära Folke Bernadottes gata står Kvarteret Päronet, ett hus från början av 1900-talet som var ett av Göteborgs modernaste bostadshus när det byggdes. Där fanns personhiss, centralvärme och till och med en särskild hiss för torrklosetterna, och köken hade jungfrukammare.",
+   "tips": [
+    [
+     "Kvarteret Päronet",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Skansen (biograf)",
+    "Kvarteret Päronet",
+    "Folke Bernadottes gata"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Prytzgatan": {
+   "story": "Namnet Bö kommer av det fornvästnordiska ordet bø’r, som betyder gård, och skrevs Bøø redan 1485. En bit bort låg Ekmanska sjukhuset, som var i bruk från 1910 till 1978. I stadsdelens sydvästra del, granne med Liseberg, hade Bröderna Kanold sin choklad- och konfektyrfabrik. Byggnaden är numera ombyggd till kontor.",
+   "tips": [],
+   "sources": [
+    "Bö, Göteborg",
+    "Ekmanska sjukhuset"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Torsgatan": {
+   "story": "En kort promenad härifrån finns två k-märkta veteranfartyg. Bogserbåten Sven byggdes 1897 i Göteborg men hette först Björn och var isbrytande ångbogserare med hemmahamn i Åhus ända till 1963. Skonaren Isolda från 1902 var det sista svenska seglande handelsfartyget i oceanfart och seglade på Västindien, Mexiko och Västafrika. Nära ligger också Bergslagsbanans gamla stationshus, som i folkmun kallas Vita huset.",
+   "tips": [
+    [
+     "Bergslagsbanans stationshus i Göteborg",
+     "6 min"
+    ]
+   ],
+   "sources": [
+    "Bogserbåten Sven",
+    "S/V Isolda",
+    "Bergslagsbanans stationshus i Göteborg"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Strömmensbergsstigen": {
+   "story": "En bit bort går Partihallsförbindelsen, en viadukt på drygt en kilometer som i Göteborgshumorn kallas Röde Orm. En kort promenad härifrån, i Gamlestaden, ligger Nostalgicum, ett museum om vardagen i Sverige på 1950- och 1960-talen. Och Ånäsvägen hade förr ett lustigt namn på backen mot Redbergsplatsen: Nyfikeliden, troligen efter ett hus som på en karta från 1790 heter Nyfika.",
+   "tips": [
+    [
+     "Nostalgicum",
+     "6 min"
+    ]
+   ],
+   "sources": [
+    "Partihallsförbindelsen",
+    "Nostalgicum",
+    "Ånäsvägen"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Smörkärnegatan": {
+   "story": "En kort promenad härifrån, intill Boråsvägen, ligger Kallebäcks källa, även kallad Gustafs källa, med ett hus över källan och ett monument. Den är byggnadsminne sedan 1973, men vattenposten får numera sitt vatten från det vanliga vattennätet. En bit bort, vid Delsjön, finns Kung Rings grav, en hällkista från mellan 2400 och 1800 före Kristus. Namnet kommer från Laurentius Böker, som menade att Ragnvald Knaphövde låg begravd där.",
+   "tips": [
+    [
+     "Kallebäcks källa",
+     "5 min"
+    ],
+    [
+     "Kung Rings grav",
+     "8 min"
+    ]
+   ],
+   "sources": [
+    "Kallebäcks källa",
+    "Kung Rings grav"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Överåsvallen": {
+   "story": "En bit bort i Gårda reser sig två höghus som stod klara 2022. Citygate är 144 meter högt och blev då Nordens högsta kontorshus, och grannen Kineum har fått sitt namn efter grekiskans kineo, att sätta i rörelse. Närmare, på en bro över motorvägen vid Ullevimotet, står Södra porten, en granitskulptur av Claes Hake från 1995. Gullbergsån i Gårda har förresten fått sitt namn efter Gullbergs fästning.",
+   "tips": [],
+   "sources": [
+    "Citygate",
+    "Kineum",
+    "Södra porten",
+    "Gullbergsån"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Gasverket": {
+   "story": "En bit bort reser sig Skansen Lejonet på Gullberget, 57 meter över havet. Skansen byggdes i slutet av 1600-talet av Erik Dahlbergh, och på en gammal gravyr kallas den Leo Gothicus, latin för Göta Lejon. Den är fortfarande en av Sveriges elva salutstationer, där Försvarsmakten skjuter salut på nationaldagen och kungens födelsedag. Inte långt härifrån går Tingstadstunneln under Göta älv, som en del av motorvägen mellan Oslo och Köpenhamn.",
+   "tips": [
+    [
+     "Skansen Lejonet",
+     "9 min"
+    ]
+   ],
+   "sources": [
+    "Skansen Lejonet",
+    "Tingstadstunneln"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Tingvallsvägen": {
+   "story": "Sävenäs har fått sitt namn från Säveån. En bit bort ligger Fräntorp, ett egnahemsområde från 1930-talet där de blivande husägarna själva reste de prefabricerade husen tillsammans. På bergsknallarna Valåsen och Källeberget höggs sten från mitten av 1800-talet, och båda har en liten grotta. I grannområdet Vidkärr hade spårvagnslinje 1 sin ändhållplats i många år, tills linjen förlängdes till Östra sjukhuset 1982.",
+   "tips": [],
+   "sources": [
+    "Sävenäs",
+    "Fräntorp",
+    "Vidkärr"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Månadsgatan": {
+   "story": "Kortedala var Göteborgs första förort och byggdes under 1950-talet på stadens nordöstra utmarker, där det tidigare bara fanns byggnader av torpkaraktär. Vissa bondgårdar stod kvar ända in på 1960-talet. En kort promenad härifrån ligger den serbisk-ortodoxa kyrkan, helgad åt Stefan Dečanski, kung av Serbien 1321 till 1331. Kyrkan tillhörde tidigare Svenska kyrkan och hette då Vårfrukyrkan.",
+   "tips": [
+    [
+     "Helige kung Stefan Dečanskis kyrka",
+     "6 min"
+    ]
+   ],
+   "sources": [
+    "Kortedala",
+    "Helige kung Stefan Dečanskis kyrka, Göteborg"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  }
+ },
+ "Stockholm": {
+  "Wollmar Yxkullsgatan": {
+   "story": "Runt hörnet på Torkel Knutssonsgatan tog klockaren Jonas Petter Malmqvist och hans hustru Johanna 1852 emot några små flickor som saknade tillsyn. När koleran året därpå gjorde flera hundra barn i Stockholm föräldralösa växte hemmet till 21 barn, och 1860 bodde där 79 flickor. Strax intill står också Hartwigska huset, en malmgård från 1759 som senare blev folkskola och i dag är föreningsgård.",
+   "tips": [
+    [
+     "Hartwigska huset",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Malmqvistska barnuppfostringsanstalten",
+    "Hartwigska huset"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Karlbergsvägen": {
+   "story": "På Karlbergsvägen 57 ligger Atlantis Studio, som skivbolaget Metronome byggde 1959 i en nedlagd biograf. Här spelade Abba in flera av sina tidiga hits. Biografer var det gott om i trakten: en kort bit bort på Sankt Eriksgatan öppnade Påfågeln 1927 med 300 platser, och annonsen på öppningsdagen lovade Vasastadens fashionablaste biograf.",
+   "tips": [],
+   "sources": [
+    "Atlantis Studio",
+    "Påfågeln (biograf)"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Sveaplan": {
+   "story": "Vid rondellen Sveaplan ligger Cedersdals malmgård, i nordvästra hörnet av Vanadislunden. Parken har fått namn efter gudinnan Vanadis och är mycket kuperad, eftersom Brunkebergsåsen går rakt igenom den, och högsta punkten når 43 meter över havet. På Idungatan strax intill står Messiaskapellet från 1907, där kyrksalen på tredje våningen rymde 400 platser. I dag är huset ett grekiskt kulturhus.",
+   "tips": [
+    [
+     "Vanadislunden",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Cedersdals malmgård",
+    "Vanadislunden",
+    "Messiaskapellet",
+    "Sveaplan, Stockholm"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Fria Ukrainas plats": {
+   "story": "I Mariebergsparken står Mariebergsstenen, en tre och en halv meter hög sten i ljus marmor från 1953, krönt av en ässja i järnsmide med förgyllda lågor. Den minns allt som en gång fanns här, från Mariebergs porslinsfabrik till artilleriskola och signalregemente. Höghusen runt omkring syns över stora delar av Stockholm, och bostadshuset på Fyrverkarbacken kallas i folkmun Baconhuset för sitt utseende.",
+   "tips": [
+    [
+     "Mariebergsstenen",
+     "1 min"
+    ]
+   ],
+   "sources": [
+    "Mariebergsstenen",
+    "Silvieberg 3"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Universitetet norra": {
+   "story": "Under marken här i Frescati forskade man en gång i acceleratorfysik. Det tidigare Manne Siegbahnlaboratoriet, uppkallat efter nobelpristagaren i fysik 1924, rymmer i dag konsthallen Accelerator, och utställningssalarna är det gamla underjordiska laboratoriet. Strax intill ligger Juristernas hus av Ralph Erskine från 1991, byggt i en halvcirkel runt en gammal ek och med ett tak format som ett böljande landskap med tre toppar och två dalar.",
+   "tips": [
+    [
+     "Accelerator",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Manne Siegbahnlaboratoriet",
+    "Accelerator (konsthall)",
+    "Juristernas hus",
+    "Frescati"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Jarlaplan": {
+   "story": "Jarlaplan är platsen där Birger Jarlsgatan möter Roslagsgatan, som härifrån löper cirka 900 meter norrut till Roslagstull. Strax intill, vid nuvarande Rehnsgatan, stod på 1600-talet väderkvarnen Jan Erss, som också kallades Pärlstickarkvarnen. Den revs först på 1880-talet. Det stora skolhuset vid platsen, Norra Real, har varit skola sedan 1890.",
+   "tips": [],
+   "sources": [
+    "Jarlaplan",
+    "Roslagsgatan",
+    "Jan Erss",
+    "Norra Real"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Johannes skola": {
+   "story": "Alldeles i närheten ligger Roslagstull, stadens gamla tull mot Roslagen, som i folkmun kallades Kattrumpstullen. Det sista tullhuset från 1830 monterades ner på 1960-talet och delarna sparades för att kanske byggas upp igen, men i slutet av 1970-talet upptäckte man att det mesta hade plundrats. I Bellevueparken ligger Paschs malmgård, byggd 1757 åt hovmålaren Johan Pasch och även kallad Paschens fåfänga.",
+   "tips": [
+    [
+     "Paschs malmgård",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Roslagstull",
+    "Paschs malmgård"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Fatbursgatan": {
+   "story": "Under marken här ligger Stockholms södra station, men på platsen fanns en gång Stockholms första järnvägsstation med en stor bangård. 1979 köpte staden marken av Statens Järnvägar för att bygga bostäder, och så växte Södra stationsområdet fram. Ännu tidigare stod väderkvarnen Brinckan i närheten. Den försvann 1884 men lever kvar på några av Josabeth Sjöbergs akvareller från 1850-talet.",
+   "tips": [],
+   "sources": [
+    "Stockholms södra station",
+    "Södra stationsområdet",
+    "Brinckan"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Danviken": {
+   "story": "Kontorshuset Danvikcenter vid trafikplatsen fick 1987 utmärkelsen European Award For Steel Structures. Strax intill, i det gamla industriområdet Henriksborg, låg Rylander och Rudolphs fabrik, som från 1882 tillverkade batterier till vevtelefoner, kolspetsar till båglampor och mikrofonkol. Fabriken lades ner i slutet av 1950-talet, men byggnaden står kvar och är i dag kontorshotell.",
+   "tips": [],
+   "sources": [
+    "Danvikcenter",
+    "Rylander & Rudolphs Fabriks AB",
+    "Henriksdals trafikplats"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Erik Dahlbergsgatan": {
+   "story": "Gatan har fått namn efter greven och fältmarskalken Erik Dahlbergh. Den började förr vid Karlaplan, men 1972 delades den och den södra delen blev Erik Dahlbergsallén. Numreringen fick dock vara kvar, så Erik Dahlbergsgatan börjar med nummer 12 och 19. Från 1952 fram till högertrafikomläggningen 1967 gick här spårvagn, och på Valhallavägen strax intill visade biografen Paraden film från 1932 till 1982.",
+   "tips": [],
+   "sources": [
+    "Erik Dahlbergsgatan, Stockholm",
+    "Paraden (biograf)"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Fridhemsgatan": {
+   "story": "Strax intill lyser Tuloskylten med sitt Tag alltid Tulo, reklam för en halstablett. I Sportpalatset en bit bort byggde Abba 1978 sin egen studio i en före detta biograf, betald med intäkterna från fyra av gruppens låtar, bland dem Dancing Queen. Redan första hösten kom Led Zeppelin dit för att spela in, och senare följde bland andra Genesis och Ramones. En kraftigt höjd hyra tvingade bort studion 2004.",
+   "tips": [],
+   "sources": [
+    "Tuloskylten",
+    "Polar Studios",
+    "Sportpalatset, Stockholm"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Krukmakargatan": {
+   "story": "Mellan Krukmakargatan och Sankt Paulsgatan, i kvarteret Hagen, stod en gång två väderkvarnar, Stora och Lilla Tuna. De finns dokumenterade från 1670-talet men försvinner ur källorna under 1800-talet. Strax intill ligger Sankt Paulsparken, som först var skolgård och sedan en stängslad fotbollsplan innan den byggdes om till park mellan 2019 och 2023.",
+   "tips": [
+    [
+     "Sankt Paulsparken",
+     "1 min"
+    ]
+   ],
+   "sources": [
+    "Stora och Lilla Tuna",
+    "Sankt Paulsparken",
+    "Krukmakargatan"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Rådhuset": {
+   "story": "Stockholms rådhus stod färdigt 1915 och räknas som ett av nationalromantikens huvudverk. I parken utanför står Justitiabrunnen, där Justitia balanserar på ett jordklot. Hennes svärd och balansvåg stals på 1950-talet och ersattes med nya först vid restaureringen 2023 till 2024. Granne är Piperska muren, en malmgård som fått namn efter den höga muren av roslagssandsten som Christina Piper lät bygga 1702.",
+   "tips": [
+    [
+     "Justitiabrunnen",
+     "1 min"
+    ],
+    [
+     "Piperska muren",
+     "1 min"
+    ]
+   ],
+   "sources": [
+    "Stockholms rådhus",
+    "Justitiabrunnen",
+    "Piperska muren"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Marieberg": {
+   "story": "Högst upp på DN-skrapan, cirka 80 meter upp, sitter den rörliga DN-skylten som lyst över Stockholm sedan 1964. Den finns i två exemplar, en på östsidan och en på västsidan. Nedanför, vid Rålambsvägen 17, står Stig Blombergs skulptur Friheten vår lösen från 1951: en tidningspojke omgiven av allt från vikingaskepp och en runsten till brevduvor och en kvinna som talar i telefon. Titeln är ett citat ur Dagens Nyheters första nummer 1864.",
+   "tips": [
+    [
+     "Friheten vår lösen",
+     "1 min"
+    ]
+   ],
+   "sources": [
+    "DN-skylten",
+    "Friheten vår lösen"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Banérgatan": {
+   "story": "Breitenfeldsgatan, strax intill, har fått namn efter slaget vid Breitenfeld under trettioåriga kriget. Den är en återvändsgata på bara 100 meter, men ett gångvalv leder genom ett av husen till Valhallavägen.",
+   "tips": [],
+   "sources": [
+    "Breitenfeldsgatan"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Wivalliusgatan": {
+   "story": "På Wivalliusgatan 25 står Villa Adolfsberg, byggd 1851 som sommarnöje åt Jonas Adolf Walldén, som ägde och var chefredaktör för Stockholms Dagblad. För att slippa rivas flyttades villan 1959 cirka 100 meter västerut till platsen där den står i dag. En kort promenad härifrån sitter den rörliga DN-skylten högst upp på DN-skrapan, och den har lyst över stora delar av Stockholm sedan 1964.",
+   "tips": [
+    [
+     "Villa Adolfsberg",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Villa Adolfsberg",
+    "DN-skylten"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Gjuteribacken": {
+   "story": "En kort bit härifrån går Sturegatan, huvudgatan i centrala Sundbyberg med affärer, restauranger och Folkets hus. Den hette ursprungligen Storgatan men döptes i slutet av 1800-talet om efter Sten Sture den äldre, ett namnbyte på bara några bokstäver. Strax intill, i Lilla Alby, står Alby kyrka, en kulturminnesmärkt kyrka som togs ur bruk och såldes 2013.",
+   "tips": [],
+   "sources": [
+    "Sturegatan, Sundbyberg",
+    "Alby kyrka, Uppland",
+    "Lilla Alby"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Arbetargatan": {
+   "story": "Igeldammsgatan, strax intill, har ett namn med en lite kladdig bakgrund. Här odlade Apotekarsocieteten blodiglar i så kallade igeldammar, och 1835 placerades 40 000 blodiglar ut i parkens två dammar. I hörnet av Arbetargatan och Sankt Göransgatan står Sankt Görans församlingshus, ritat av Cyrillus Johansson och byggt 1928 till 1929. Kvarterets äldsta hus är den före detta Kungsholms folkskola från 1889.",
+   "tips": [],
+   "sources": [
+    "Igeldammsgatan",
+    "Sankt Görans församlingshus",
+    "Kvarteret Herden"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Linnégatan": {
+   "story": "I Humlegården, en kort promenad härifrån, fanns på 1860-talet Kreutzbergs menageri med björnar, hyenor, tigrar och leoparder. Dit levererades 1862 den unga elefanten Pepita, som möjligen var Europas första afrikanska elefant. I dag möts man i stället av Linnémonumentet av Frithiof Kjellberg, avtäckt 1885 och omgivet av en plantering med 21 000 växter. Huset i hörnet här, färdigt 1959, var en gång gruvbolaget Bolidens huvudkontor och är sedan 2010 hotell.",
+   "tips": [
+    [
+     "Linnémonumentet",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Kreutzbergs menageri",
+    "Linnémonumentet",
+    "Rotundan 3"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Nordenflychtsvägen": {
+   "story": "Gatan är uppkallad efter Hedvig Charlotta Nordenflycht, poet på 1700-talet, och fick sitt namn 1930. Strax intill ligger Nelly Sachs park, en kuperad kvarterspark med berg i dagen. Här skulle det på 1880-talet ha byggts en villastad, Hornsbergs villastad, men projektet blev ingen framgång och området fylldes i stället med kontor och industri. Nere vid vattnet står Stora Bryggeriet, ett gammalt ölbryggeri där läkemedel i dag tillverkas.",
+   "tips": [
+    [
+     "Nelly Sachs park",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Nordenflychtsvägen",
+    "Nelly Sachs park",
+    "Stora Bryggeriet"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Säfflegatan": {
+   "story": "Farsta är en kuperad stadsdel, och just här kring Säfflegatan ligger marken 53 meter över havet, alltså betydligt högre än Farsta centrum en bit bort. Det moderna Farsta planerades redan på 1940-talet och byggdes under andra halvan av 1950-talet. Tunnelbanan kom hit 1958, först till en provisorisk station, och den nuvarande stationen på en viadukt över torgen invigdes 1960. Fram till 1971 var Farsta slutstation på linjen.",
+   "tips": [
+    [
+     "Farsta Centrum",
+     "3 min"
+    ]
+   ],
+   "sources": [
+    "Farsta",
+    "Farsta (tunnelbanestation)"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Surbrunnsgatan": {
+   "story": "Parken här intill heter Monica Zetterlunds park, men kallas också kort och gott Zetterlunden. En kort promenad bort, på Birger Jarlsgatan, ligger Kristi förklarings ortodoxa kyrka, vars kyrkorum byggdes 1905 till 1907 och blev byggnadsminne 1999. Runt hörnet börjar Lärkstaden, där husen i kvarteret Lövsångaren uppfördes 1912 till 1913. Fågelnamnet på kvarteret är ingen slump i ett område som heter Lärkstaden.",
+   "tips": [
+    [
+     "Monica Zetterlunds park",
+     "1 min"
+    ],
+    [
+     "Kristi förklarings ortodoxa kyrka",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Monica Zetterlunds park",
+    "Kristi förklarings ortodoxa kyrka, Stockholm",
+    "Lövsångaren 2",
+    "Lövsångaren 7"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Karlavägen": {
+   "story": "Tössebageriet, en bit längre bort på Karlavägen, grundades 1920 av Helga Södermark. Smeknamnet Tösse fick hon under studietiden efter sin hemsocken i Dalsland, och där hade hon lärt sig baka i kyrkans kök. Här i kvarteren hade den hemliga underrättelseorganisationen C-byrån verksamhet under andra världskriget, och bokstaven C kom från chefen Carl Peterséns förnamn. Biografen Puck vid Sibyllegatan döptes efter Shakespeares figur ur En midsommarnattsdröm.",
+   "tips": [
+    [
+     "Tössebageriet",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Tössebageriet",
+    "C-byrån",
+    "Puck (biograf)"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Östra Finnbodavägen": {
+   "story": "Mellan 1884 och 1991 låg Finnboda varv här nedanför, och på berget ovanför bodde varvets folk. Brukssamhället för arbetare och tjänstemän byggdes mellan 1876 och 1920 och revs till största delen i slutet av 1970-talet. Flera av varvets hus står kvar och får inte rivas. I ångmaskinverkstaden, där man en gång monterade ångmaskiner till fartygen, säljs i dag möbler, och det gamla marketenteriet kallas fortfarande Markan.",
+   "tips": [
+    [
+     "Finnboda varvs ångmaskinverkstad",
+     "1 min"
+    ]
+   ],
+   "sources": [
+    "Finnboda",
+    "Finnboda varvs brukssamhälle",
+    "Finnboda varvs ångmaskinverkstad",
+    "Finnboda varvs marketenteri"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Åkeshovsvägen": {
+   "story": "Längre bort på Åkeshovsvägen, intill Åkeshovs slott och Judarskogen, ligger Äppelvikens ridskola. Namnet är ett minne från förr, för när ridskolan grundades 1920 låg den vid Stora Mossen nära Äppelviken, och först 1986 flyttade den hit. En annan granne en bit bort är Kristofferskolan, en waldorfskola där eleverna gör sina egna läroböcker. Närmare hållplatsen delar en folkhögskola och en högskola på campus.",
+   "tips": [],
+   "sources": [
+    "Äppelvikens ridskola",
+    "Kristofferskolan",
+    "Bromma folkhögskola"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Bergshamra centrum": {
+   "story": "Nere vid Stocksundet, en kort promenad härifrån, står Villa Björkhagen från 1854. Den är mycket välbevarad och har enligt kommunen ett omistligt kulturhistoriskt värde. Högre upp reser sig Bergshamra vattentorn, även kallat Svedenreservoaren, byggt 1951 och med sitt läge och karakteristiska utseende ett välkänt landmärke ända in i Danderyd. Över sundet går tunnelbanans bro mot Danderyds kommun.",
+   "tips": [
+    [
+     "Bergshamra vattentorn",
+     "3 min"
+    ],
+    [
+     "Villa Björkhagen",
+     "3 min"
+    ]
+   ],
+   "sources": [
+    "Villa Björkhagen",
+    "Bergshamra vattentorn",
+    "Stocksundsbron (tunnelbana)"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Pipersgatan": {
+   "story": "Gatan leder mot Piperska muren, en malmgård från 1600-talet som hovmannen Carl Piper köpte 1694 för 9 000 daler kopparmynt. Hans hustru Christina Piper lät 1702 bygga en hög mur av roslagssandsten, och det var muren som gav hela gården dess namn i folkmun. Strax intill låg biografen Vidi från 1929. Den döptes om till Ritz för att passa ägarens kedja, där alla biografnamn började på Ri.",
+   "tips": [
+    [
+     "Piperska muren",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Piperska muren",
+    "Ritz (biograf)"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Celsiusgatan": {
+   "story": "Inedalsgatan, en kort promenad härifrån, har ett romantiskt namnursprung, för egendomen Inedal döptes av affärsmannen Johan Wilhelm Smitt efter hustrun Eufrosyne, som kallades Ina. Smitt anlade ett sockerbruk på platsen, baserat på betor i de gamla tobaksplanteringarna, men det blev ingen framgång. Vid gatan hittade man 1882 också en vikingatida skatt med bland annat arabiska mynt. Grubbens gata minns i sin tur familjen Grubb, som ägde området på 1700-talet.",
+   "tips": [],
+   "sources": [
+    "Inedalsgatan",
+    "Grubbens gata"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Hakberget": {
+   "story": "Det långa tegelkomplexet här intill byggdes 1959 för Konstfack, som stannade till 2004. Arkitekten Gösta Åbergh valde rött tegel, mörkt glas och profilerad aluminium, och arkitekturhistoriker har kallat det en av Stockholms vackraste byggnader från 1950-talet. Budgeten var stram och bygget blev aldrig helt färdigt, bland annat kom de yttre murarna aldrig till. Lindarängsvägen härifrån går ungefär där gränsen mellan Nationalstadsparkens norra och södra del löper.",
+   "tips": [
+    [
+     "Tre vapen 2",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Tre vapen 2",
+    "Lindarängsvägen"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Mjärdgränd": {
+   "story": "Under Hammarby kanal, en kort promenad härifrån, byggs en ny tunnelbanestation. Den blir den första i Stockholm där plattformen ligger under vatten, och den väntas öppna 2030 med en uppgång vid Vintertullstorget. Torget fick sitt namn 1979 efter Hammarby vintertull, den stadstull som resande passerade när de kom över Hammarby sjö. Mitt på torget sitter bronsskulpturen Vinterfågel av Göran Lange från 1992.",
+   "tips": [
+    [
+     "Vintertullstorget",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Hammarby kanal (tunnelbanestation)",
+    "Vintertullstorget",
+    "Vinterfågel"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Vårby källa": {
+   "story": "Hållplatsen har fått namn efter Vårby källa, en hälsobrunn som fick särskilt kungligt privilegium 1709. Vattnet kommer från en utlöpare av Uppsalaåsen, och källan i parken räknas i dag som ett fornminne. 1932 anlades en mineralvattenfabrik här som blev känd som Wårby Hälsobrunn, och bryggeriet i närheten var det sista stora i Stockholms län när produktionen lades ner 2013. Ner mot Mälaren ligger Vårby strandbad.",
+   "tips": [
+    [
+     "Vårby källa",
+     "2 min"
+    ],
+    [
+     "Vårby strandbad",
+     "1 min"
+    ]
+   ],
+   "sources": [
+    "Vårby källa",
+    "Spendrups bryggeri, Vårby",
+    "Vårby strandbad"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Dalvägen": {
+   "story": "Djupt här under, 35 meter ner, byggs tunnelbanestationen Arenastaden. Den blir slutstation för en ny gren av gröna linjen och väntas öppna under fjärde kvartalet 2029, med en uppgång mot Dalvägen och Strawberry Arena. En bit bort ligger Solna station, 5,1 kilometer norr om Stockholms central vid norra mynningen av de 500 meter långa Solnatunnlarna. Där stannar inte bara pendeltåg utan även vissa snabbtåg till Göteborg.",
+   "tips": [],
+   "sources": [
+    "Arenastaden (tunnelbanestation)",
+    "Solna station"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Oxenstiernsgatan": {
+   "story": "I TV-huset här intill, invigt 1967, var studiorna planerade för färg-TV redan från början. Det första programmet som spelades in var en barnserie om Mumintrollet, med bland andra Gösta Ekman, och den började sändas på TV2:s öppningskväll den 5 december 1969. Samma höst togs studio 1 i bruk, då Europas största TV-studio. Taptogatan i närheten fick sitt namn 1952, för här har många tapton blåsts genom åren.",
+   "tips": [],
+   "sources": [
+    "TV-huset, Stockholm",
+    "Taptogatan"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "S:t Görans sjukhus": {
+   "story": "Kvarteren kring hållplatsen har länge handlat om vård. Akutsjukhuset Sankt Göran ligger här, nära Sankt Görans kyrka. I hörnet av Sankt Göransgatan och Welanders väg låg Lilla Hemmet, även kallat Welanderhemmet, ett vårdhem för barn som fötts med syfilis. Det höga huset strax intill uppfördes 1953 som vård- och ålderdomshem efter ritningar av Ture Ryberg och är i dag grönmärkt av Stadsmuseet som särskilt värdefullt.",
+   "tips": [],
+   "sources": [
+    "Sankt Görans sjukhus",
+    "Lilla Hemmet",
+    "Glaven 8"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Åsögatan": {
+   "story": "Inne i Vita bergen, en kort promenad härifrån, ligger Pionen, en ledningsplats för det civila försvaret från kalla kriget, 30 meter ner i urberget. Sedan 2007 är den ombyggd till datahall. Uppe i parken står ett litet trähus från 1700-talet som under många år var Hasse Alfredsons och Tage Danielssons skrivstuga. Och vid Nytorget, åt andra hållet, står Bror Hjorths skulptur Lek sedan 1935.",
+   "tips": [
+    [
+     "Svenska Ords skrivstuga",
+     "3 min"
+    ],
+    [
+     "Nytorget",
+     "3 min"
+    ]
+   ],
+   "sources": [
+    "Pionen",
+    "Svenska Ords skrivstuga",
+    "Lek (skulptur)",
+    "Nytorget"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Golfvägen": {
+   "story": "En kort promenad bort, ovanför sluttningen ner mot Edsviken, står Sjukhuseken. Den naturminnesmärkta eken har fått sitt namn av grannen Danderyds sjukhus och hör till de grövsta naturminnesekarna i hela Stockholms län. Åt andra hållet slår golfspelarna ut. Stockholms Golfklubb bildades 1904 och har sedan 1932 sin artonhålsbana vid Kevinge gård.",
+   "tips": [
+    [
+     "Sjukhuseken",
+     "9 min"
+    ]
+   ],
+   "sources": [
+    "Sjukhuseken",
+    "Stockholms Golfklubb",
+    "Danderyds sjukhus (tunnelbanestation)"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Mandelparken": {
+   "story": "Vid Alsnögatan ligger Hovings malmgård, uppförd 1770 av färgaren Carl Gustaf Hoving. Mellan 1842 och 1848 bodde tidningsmannen Lars Johan Hierta här, och gården var sedan en del av Liljeholmens stearinfabrik ända till 1971. Ett stenkast bort finns Tengdahlsparken, ritad av Holger Blom på 1930-talet. Barnen delades in efter ålder, de minsta fick Koltbarnens lekplats och de större en Skrammelplats med plaskdamm och dusch.",
+   "tips": [
+    [
+     "Tengdahlsparken",
+     "4 min"
+    ]
+   ],
+   "sources": [
+    "Hovings malmgård",
+    "Tengdahlsparken",
+    "Alsnögatan"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Kungsholms kyrka": {
+   "story": "Granne med kyrkan står Kungsholms församlingshus, byggt 1900 till 1902 i gotländsk kalksten under höga tak av skiffer och koppar, med skulpterade små änglar under takfoten. Huset rymde också stora bostäder med upp till nio rum och kök. Pipersgatan intill minns grevinnan Christina Piper, som lät resa en hög stenmur kring sin trädgård. Muren revs 1839, men kvarteret heter fortfarande Piperska muren.",
+   "tips": [],
+   "sources": [
+    "Kungsholms församlingshus",
+    "Pipersgatan"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Sofiaskolan": {
+   "story": "Sofia skola invigdes 1910 och blev den sista monumentala skolbyggnaden i Stockholm. Nedanför Sofia kyrka ligger Barnängens kolonilotter, anlagda 1906 som några av de första i staden, efter en idé som Anna Lindhagen hade hittat i Danmark. Namnet Barnängen kommer från ett barnhem som Danvikens hospital anlade här i slutet av 1500-talet. Intill står Hyddan, en missionshydda från 1880 där det i dag finns en konstsmidesverkstad.",
+   "tips": [
+    [
+     "Barnängens koloniträdgårdar",
+     "3 min"
+    ],
+    [
+     "Missionshyddan i Vitabergsparken",
+     "3 min"
+    ]
+   ],
+   "sources": [
+    "Sofia skola",
+    "Barnängens koloniträdgårdsförening",
+    "Missionshyddan i Vitabergsparken"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Norrtullsgatan": {
+   "story": "Det stora komplexet vid Norrtullsgatan 14 invigdes 1886 som en mönsteranläggning för Allmänna Barnhuset. Sedan blev det barnsjukhus, därefter åldrings- och mentalvård, och i dag ljuder musik i korridorerna, eftersom musikskolan Lilla Akademien har flyttat in.",
+   "tips": [],
+   "sources": [
+    "Norrtulls sjukhus",
+    "Lilla Akademien"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Garnisonen": {
+   "story": "Gustaf Adolfskyrkan en bit härifrån invigdes 1892 som garnisonskyrka för Svea livgarde, ett minne av soldaterna som en gång präglade kvarteren. I Bromska palatset vid Narvavägen bor den franske ambassadören, för huset har ägts av franska staten sedan 1921. Och Tysta gatan, 120 meter gatsten, har fått sitt namn av att husen i båda ändar sticker ut och gör infarterna så smala att bullret stannar ute.",
+   "tips": [
+    [
+     "Gustaf Adolfskyrkan",
+     "3 min"
+    ],
+    [
+     "Tysta gatan",
+     "3 min"
+    ]
+   ],
+   "sources": [
+    "Gustaf Adolfskyrkan",
+    "Bromska palatset",
+    "Tysta gatan"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Hunnebergsvägen": {
+   "story": "Alviks medborgarhus vid Gustavslundsvägen byggdes 1939 till 1940 och invigdes 1941, då med bibliotek och föreningslokaler. Salarna heter Brommasalen, Nockebysalen, Mossen och Biblan. Den största, Brommasalen, är en festsal med 364 platser, populär för dansgalor och danskurser. Ett udda faktum om grannen tunnelbanestationen Alvik: den ligger egentligen i Traneberg, precis på gränsen.",
+   "tips": [
+    [
+     "Alviks medborgarhus",
+     "3 min"
+    ]
+   ],
+   "sources": [
+    "Alviks medborgarhus",
+    "Alvik (tunnelbanestation)"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Danvikshemsvägen": {
+   "story": "Ovanför reser sig Henriksdalsberget med Henriksdalsringen, byggd 1964 till 1969 efter ritningar av bröderna Erik och Tore Ahlsén. När bygget var klart flyttade de själva dit. De ockragula fasaderna valdes för att passa ihop med Södermalm, och siluetten liknar en borg. Nedanför låg industriområdet Henriksborg, som anses uppkallat efter Henrik Österman, ålderman bland notfiskarna, som köpte marken 1765.",
+   "tips": [
+    [
+     "Trolldalen",
+     "4 min"
+    ]
+   ],
+   "sources": [
+    "Henriksdalsberget",
+    "Henriksborg"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Sagavägen": {
+   "story": "Huset i hörnet av Vasavägen och Sagavägen är Sagateatern, byggt 1908 och även känt som Villa Japan, en före detta biograf som i dag är teater med ungdomsverksamhet. Hela området växte fram som Lidingö villastad, bildad 1906. Samma år köpte bolaget Vattängens gård vid Stockholmsvägen, som blev dess allra första kontor. Centralpalatset, ritat av Alf Landén, kom några år senare, 1912 till 1913.",
+   "tips": [],
+   "sources": [
+    "Sagateatern, Lidingö",
+    "Vattängens gård",
+    "Centralpalatset, Lidingö"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Cirkelvägen": {
+   "story": "Stockholms stad köpte egendomen Gubbängen 1908 av lantbrukaren Albin Arvidsson, men det dröjde ända till 1940-talet innan husen började byggas. Tunnelbanan kom den 1 oktober 1950, då sträckan Slussen till Hökarängen invigdes. Vid stationen står två bronsskulpturer av Ragnhild Alexandersson från 1994, med det passande namnet Väktare. Lingvägen här slingrar sig från Skogskyrkogården nästan ända fram till Farsta.",
+   "tips": [],
+   "sources": [
+    "Gubbängen",
+    "Gubbängen (tunnelbanestation)",
+    "Lingvägen"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Gubbängen": {
+   "story": "När förorterna byggdes skulle de klara sig själva med all service, även en egen biograf. Vid Gubbängstorget öppnade biografen City den 15 april 1953, ritad på HSB:s arkitektkontor precis som resten av centrum. Den lades ner tjugo år senare. Men salongen fick nytt liv, sedan år 2000 spelas det teater där, på Moment teater, som 2008 belönades med Svenska Dagbladets Thaliapris för sitt arbete med klassiker.",
+   "tips": [],
+   "sources": [
+    "Biograf City",
+    "Moment teater",
+    "Gubbängstorget"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Uppfartsvägen": {
+   "story": "En kort bit bort ligger Solparken, omgiven av hyreshus från början av 1900-talet, och granarna här har vuxit sig högre än husen runtomkring. År 2005 anlades en stensatt bäck som renar regnvattnet från Råsundavägen innan det rinner vidare mot Råstasjön. Filmälskare kan känna igen gångtunneln under Råsundavägen, den syns i en scen i Beck, Den svaga länken.",
+   "tips": [
+    [
+     "Solparken",
+     "3 min"
+    ]
+   ],
+   "sources": [
+    "Solparken"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Vårbergsvägen": {
+   "story": "Där Skärholmens centrum ligger i dag fanns en gång Smista gård, även kallad Smesta. Gården hade anor från åtminstone 800-talet, och människor bodde i trakten redan på 200-talet, under romersk järnålder. På 1700- och 1800-talen var Smista en utgård till Vårby gård. Strax intill ligger Röda Korsets folkhögskola, där vissa kurser är resande och delvis hålls i ett annat land.",
+   "tips": [],
+   "sources": [
+    "Smista gård",
+    "Röda Korsets folkhögskola"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Lövsångarvägen": {
+   "story": "Segeltorp ligger i Huddinge kommuns nordvästra hörn på gränsen mot Stockholm. Kommundelen består av fem delområden med namn som Jakobslund, Smista, Juringe, Kråkvik och Kolartorp. Den mest kända grannen, Kungens kurva, hörde faktiskt till Segeltorp ända till 2018, då den blev en egen kommundel. En bit bort ligger Jakobslundsvägens radhus från 1963 till 1965, klassade som särskilt värdefull kulturmiljö.",
+   "tips": [],
+   "sources": [
+    "Segeltorp (kommundel)",
+    "Jakobslundsvägens radhusområde"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Stadshagsplan": {
+   "story": "Den lilla parken Stadshagsplan ligger på Kungsholmens högsta naturliga punkt, 52 meter över havet, med utsikt mot Karlbergs slott och Vasastan. Här invigdes 1885 en av stadens tidiga vattenreservoarer, Vattenborgen, som revs 1934. Nedanför berget, vid Igeldammsgatan, finns ett skyddsrum från andra världskriget som i fredstid är parkeringshus. Och tunnelbanestationen Stadshagen användes som provplats för tekniker till de nya grottstationerna.",
+   "tips": [
+    [
+     "Stadshagsberget",
+     "1 min"
+    ]
+   ],
+   "sources": [
+    "Stadshagsberget",
+    "Skyddsrummet Igeldammsgaraget",
+    "Stadshagen (tunnelbanestation)"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Voltavägen": {
+   "story": "I Ulvsunda industriområde låg Flygtekniska försöksanstalten, en statlig myndighet som forskade och gjorde försök inom flygteknik tills den uppgick i Totalförsvarets forskningsinstitut vid årsskiftet 2000 och 2001. En bit bort går Huvudstabron över till Solna, i folkmun kallad Prippsbron. Och i Ulvsundadepån, klar 2014, finns verkstad och plats för 60 ledspårvagnar till Tvärbanan och Nockebybanan.",
+   "tips": [],
+   "sources": [
+    "Flygtekniska försöksanstalten",
+    "Huvudstabron",
+    "Ulvsundadepån"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Finnbergsvägen": {
+   "story": "Kvarnholmen var en gång en ö, Hästholmen, skild från fastlandet av Hästholmssundet. Sundet fylldes igen i slutet av 1970-talet, men Nacka kommun har planer på att gräva upp en kanal så att Kvarnholmen åter blir en ö. Bron dit, Kvarnholmsbron, invigdes redan 1924. Tre Kronors väg på ön har fått sitt namn efter Qvarnaktiebolaget Tre Kronor, som började sin verksamhet här 1898.",
+   "tips": [],
+   "sources": [
+    "Hästholmssundet",
+    "Kvarnholmsbron",
+    "Tre Kronors väg"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Cylindervägen": {
+   "story": "Nacka Strand hette fram till omkring 1988 Augustendal. Strax intill reser sig Jarlabergs vattentorn, Nacka kommuns yngsta och högsta. Det stod klart 1987 och är 47,5 meter högt, och en bit bort ligger Tornvillan från 1889, i dag konferens- och festvåning. Nackas industrihistoria är lång, den började när Gustav Vasa lät anlägga en hammarsmedja vid Nacka ström på 1550-talet.",
+   "tips": [
+    [
+     "Jarlabergs vattentorn",
+     "3 min"
+    ]
+   ],
+   "sources": [
+    "Nacka Strand",
+    "Jarlaberg",
+    "Tornvillan",
+    "Nacka kommun"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Värsta allé": {
+   "story": "Under Spånga rinner Bällstaån i en tunnel som är ungefär 1,4 kilometer lång. Ån börjar på ett berg i Viksjö och är 10,5 kilometer lång, men faller bara omkring 10 meter på hela vägen, så någon forsande sträcka finns inte. Längre ner korsar den Solvalla travbana på längden och blir en del av grönområdet mitt i banan, innan den mynnar ut i Bällstaviken.",
+   "tips": [],
+   "sources": [
+    "Bällstaån"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Gränsgatan": {
+   "story": "Här går gränsen mellan Solna och Sundbyberg, och strax intill låg Spårvägens Råsundaanläggning, en verkstad som byggdes kring 1910. Samtidigt uppfördes kvarteren Boken och Björken med bostäder för spårvägens personal. Spårvägen lade ner verksamheten 1959, och de sista vagnhallarna revs 1985. Kontorsområdet Solna Business Park bredvid hette förr Virebergs industriområde, på mark som en gång hörde till Huvudsta gård.",
+   "tips": [],
+   "sources": [
+    "Spårvägens Råsundaanläggning",
+    "Solna Business Park"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Apoteket Tärnan": {
+   "story": "Mitt i Lidingö centrum växte Lidingö villastad fram efter 1906. Centralpalatset i hörnet av Kyrkvägen byggdes 1912 till 1913 efter ritningar av Alf Landén, medan grannen Vasaborgen fick vänta. Den planerades redan 1913 men stod klar först tio år senare. Några minuter bort ligger Sagateatern från 1908, i dag teater för unga, men också känd under ett mer exotiskt namn: Villa Japan.",
+   "tips": [
+    [
+     "Sagateatern",
+     "3 min"
+    ]
+   ],
+   "sources": [
+    "Centralpalatset, Lidingö",
+    "Vasaborgen, Lidingö",
+    "Sagateatern, Lidingö",
+    "Lidingö centrum"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Pilgatan": {
+   "story": "Vid John Ericssonsgatan, strax intill, står Kollektivhuset från 1935, ritat av Sven Markelius i samarbete med Alva Myrdal. Tanken var att utbildad personal skulle sköta barnen, även nattetid, och att ett stort centralkök skulle laga maten åt de boende. Sedan 1992 är huset byggnadsminne. Kvarteret intill heter Mullbärsträdet, ett minne av den blomstrande trädgården vid Permanska malmgården från 1670-talet.",
+   "tips": [
+    [
+     "Kollektivhuset",
+     "1 min"
+    ]
+   ],
+   "sources": [
+    "Kollektivhuset, John Ericssonsgatan",
+    "Permanska malmgården"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Värmdövägen": {
+   "story": "Marken runt Henriksdalshamnen är gammal sjöbotten som blev torrlagd när Hammarbyleden byggdes. Den sanka marken ansågs olämplig för Henriksdals reningsverk, så verket byggdes i stället inne i Henriksdalsberget. Från 1920-talet låg varvet Hammarbyverken här. Strax intill finns Anders Franzéns park, invigd 2014 och nominerad till Årets Stockholmsbyggnad året därpå.",
+   "tips": [
+    [
+     "Anders Franzéns park",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Henriksdalshamnen",
+    "Henriksdals reningsverk",
+    "Anders Franzéns park"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Dalagatan": {
+   "story": "I 60 år bodde Astrid Lindgren på Dalagatan 46, mittemot Vasaparken, och sedan 2006 heter parkens kant här Astrid Lindgrens terrass. Hennes familj ville inte att Dalagatan skulle byta namn. I bottenvåningen ligger Wasahof, som fick sitt första tillstånd för öl och vin redan 1899 och då hette Matvarukafé 46:an. Lite längre ner längs gatan knäar ett bronsbarn på en jordglob av marmor i Eastmanfontänen från 1936.",
+   "tips": [
+    [
+     "Astrid Lindgrens terrass",
+     "1 min"
+    ],
+    [
+     "Eastmanfontänen",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Astrid Lindgrens terrass",
+    "Wasahof",
+    "Eastmanfontänen"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Grankottevägen": {
+   "story": "En bit bort, i Bo vid Kyrkviken, hölls 1925 bostadsutställningen Bygge och Bo. Flera av tidens ledande arkitekter ritade villorna, som byggdes efter en stadsplan av Sven Markelius. I samma område, vid Askrikegatan, finns något betydligt äldre: en vikingatida hällristning med runor, inristad direkt i berget. Även Rudboda kyrka, som en gång var kyrka för Rudboda, Bo och Elfvik, ligger en kort promenad härifrån.",
+   "tips": [
+    [
+     "Runristningen vid Askrikegatan",
+     "8 min"
+    ]
+   ],
+   "sources": [
+    "Bygge och Bo-utställningen i Lidingö 1925",
+    "Upplands runinskrifter Fv1986;84",
+    "Rudboda kyrka"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Lilla Frösunda": {
+   "story": "Hållplatsen har fått namn efter herrgården Lilla Frösunda, men grannen Stora Frösunda är mer iögonfallande. Huset byggdes 1783 och fick sitt slottsliknande utseende på 1890-talet. Vid gården står också en runsten. Bostadsområdet Ballongberget en kort bit bort har ett ovanligt namnursprung: det minns det ballongkompani i Fälttelegrafkåren som fanns i Frösunda under första halvan av 1900-talet.",
+   "tips": [
+    [
+     "Stora Frösunda",
+     "3 min"
+    ],
+    [
+     "Runstenen vid Stora Frösunda",
+     "5 min"
+    ]
+   ],
+   "sources": [
+    "Lilla Frösunda",
+    "Stora Frösunda",
+    "Upplands runinskrifter 121",
+    "Ballongberget"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Kungsbroplan": {
+   "story": "Kungsbroplan fick sitt namn 1902, på förslag av Alfred Nordensson, som ägde huset i hörnet mot Fleminggatan. Här låg länge slipsföretaget Amanda Christensen, och titta upp mot femte våningen, där firmanamnet fortfarande syns på fasaden. På nummer 3 reser sig Hasse W. Tullbergs tryckeri och förlagshus i jugendstil. En bit bort, på Kungsholmsgatan, låg biografen Ritz med 608 platser, varav 130 på balkongen.",
+   "tips": [],
+   "sources": [
+    "Kungsbroplan, Stockholm",
+    "Ritz (biograf)"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Nätgränd": {
+   "story": "Strax intill ligger Hammarby IP, som också kallas Kanalplan. Bara en kort bit bort finns Stora Blecktornet, där arkitekten Ferdinand Boberg och hans hustru Anna bodde 1930 till 1935. Namnet har inget med plåt att göra utan kommer från ett blektorn, en byggnad där man blekte tyger, som hörde till klädesfabriken Barnängens manufaktur. Hela bostadsområdet runt omkring har fått sitt namn därifrån.",
+   "tips": [
+    [
+     "Stora Blecktornet",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Hammarby IP",
+    "Stora Blecktornet",
+    "Blecktornsområdet"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Vikingagatan": {
+   "story": "Bara några steg härifrån ligger Atlantis Studio på Karlbergsvägen 57, byggd 1959 av skivbolaget Metronome i en nedlagd biograf. Här spelade Abba in flera av sina tidiga hits. Granne är Günters korv, där Günter Schwarz på 1980-talet började servera ovanligt smakrika korvar i baguette med egen chimichurrisås och hojhojsås. Lite längre bort ligger Birkagården från 1912, Sveriges första hemgård.",
+   "tips": [
+    [
+     "Günters korv",
+     "1 min"
+    ]
+   ],
+   "sources": [
+    "Atlantis Studio",
+    "Günters korv",
+    "Birkagården"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Olof Dalins väg": {
+   "story": "Där Kristinebergs IP, i folkmun Krillan, ligger i dag fanns en gång Hornsbergsvelodromen, en cykelbana under bar himmel. Och söder om Lindhagensgatan låg från 1909 koloniträdgården Iris-Hornsberg.",
+   "tips": [
+    [
+     "Kristinebergs strandpark",
+     "1 min"
+    ]
+   ],
+   "sources": [
+    "Hornsbergsvelodromen",
+    "Kristinebergs IP",
+    "Iris-Hornsbergs trädgårdskoloni"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Hallonbergsvägen": {
+   "story": "Tunnelbanestationen Hallonbergen ligger 28 meter under marken och är utsmyckad med barnteckningar och plåtskulpturer av Elis Eriksson och Gösta Wallmark. Mellan Hallonbergen och Kista finns också Kymlinge, en station som aldrig tagits i bruk. En bit bort i Lilla Ursvik tillverkade bröderna Graham hissar från 1906, och deras egnahem står i kvarteren Apelsinen, Ananasen, Bananen och Blåbäret.",
+   "tips": [
+    [
+     "Hallonbergens tunnelbanestation",
+     "4 min"
+    ]
+   ],
+   "sources": [
+    "Hallonbergen (tunnelbanestation)",
+    "Lilla Ursvik"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Boforsgatan": {
+   "story": "En kort promenad härifrån ner mot sjön Magelungen står Elliotska villan, en stor gulputsad villa byggd 1905 till 1910 för grosshandlaren Bror Samuel Elliot. Den är en av få kvarvarande villor i Södertörns villastad, och en stentrappa leder ner till stranden. I närheten ligger jugendvillan Vilohemmet från 1903, som syns långt över Ågestabron, och Farsta strandbad med sandstrand och brygga.",
+   "tips": [
+    [
+     "Elliotska villan",
+     "6 min"
+    ],
+    [
+     "Farsta strandbad",
+     "6 min"
+    ]
+   ],
+   "sources": [
+    "Elliotska villan",
+    "Vilohemmet, Farsta",
+    "Farsta strandbad"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Jetverkstäderna": {
+   "story": "Här låg Linta by, en by som fanns i 1100 år, från 500-talet till slutet av 1600-talet. En kort promenad bort ligger byns gravfält, Brommas största, med närmare hundra gravar, de flesta från vikingatiden. Vid Kvarnbacksvägen står Gliastenen, en runsten från 1000-talet. Den restes troligen till minne av mannen som byggde en bro över sankmarken mellan Linta och grannbyn Glia.",
+   "tips": [
+    [
+     "Linta gravfält",
+     "4 min"
+    ],
+    [
+     "Gliastenen",
+     "5 min"
+    ]
+   ],
+   "sources": [
+    "Linta by",
+    "Linta gravfält",
+    "Gliastenen"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Danviksklippan": {
+   "story": "Genom Henriksdalsberget här intill går Henriksdalstunneln, 337 meter lång, där Saltsjöbanans tåg har gått sedan 1893. Nere vid vattnet ligger Anders Franzéns park, som invigdes 2014.",
+   "tips": [
+    [
+     "Anders Franzéns park",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Henriksdalstunneln",
+    "Anders Franzéns park"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Vanadisvägen": {
+   "story": "Vanadisvägen fick sitt namn 1885 efter gudinnan Vanadis, alltså Freja, och här gick spårvagnar mellan 1925 och 1967. Norrtullsgatan strax intill har i sin tur gett namn åt Elin Wägners roman Norrtullsligan från 1908, om fyra kontorsarbetande kvinnor som delar en tvårummare.",
+   "tips": [],
+   "sources": [
+    "Vanadisvägen",
+    "Norrtullsgatan"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Huvudsta torg": {
+   "story": "En kort promenad härifrån, nära Solna centrum, ligger Skytteholmsberget, i folkmun kallat Slaktarbacken. Det är en ekbevuxen bergknalle med Bengt Amundins bronsskulptur Fröet från 1961. Här stod tidigare Skyttepaviljongen, som brandkåren brände ner 1949. På 1940-talet fanns planer på att bygga Solnas stadshus uppe på berget, men stadsplanen godkändes aldrig.",
+   "tips": [
+    [
+     "Skytteholmsberget",
+     "6 min"
+    ]
+   ],
+   "sources": [
+    "Skytteholmsberget"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Vällingbydepån": {
+   "story": "Vällingby Centrum, en kort promenad härifrån, var en internationell förebild för det moderna centrumet när det stod klart 1954. Mellan 2008 och 2017 hette det Vällingby City, innan det gamla namnet kom tillbaka. Intill ligger Västerortskyrkan från 1956, en sluten byggnad med brant pulpettak. Inne lutar väggarna av obehandlad betong dramatiskt, och betongen skiftar i färg efter hur formbrädorna sög upp vatten när den härdade.",
+   "tips": [
+    [
+     "Västerortskyrkan",
+     "4 min"
+    ],
+    [
+     "Vällingby Centrum",
+     "4 min"
+    ]
+   ],
+   "sources": [
+    "Vällingby Centrum",
+    "Västerortskyrkan"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Hersbyholm": {
+   "story": "Hersby är kärnan i Lidingö villastad, som stadsplanerades 1907 av Per Olof Hallman, och nästan alla vägar och villor ligger kvar enligt planen. Strax intill står Telefonvillan, ritad av Ivar Callmander och tagen i bruk 1911 som telefon-, post- och telegrafstation. En bit bort ligger Elverket, ett kraftverk från 1910 som lades ner på 1970-talet, och sedan 2013 hörs musik i stället för generatorer, för där har Lidingö Musikskola sina lokaler.",
+   "tips": [],
+   "sources": [
+    "Hersby",
+    "Telefonvillan",
+    "Elverket, Lidingö"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Odenvägen": {
+   "story": "Kvarteret Holmia bildades 1906 och har fortfarande en välbevarad miljö från tidigt 1900-tal, med villor i nationalromantik och jugend. Här ligger Lidingö museum, i före detta Villa Fornboda från 1907, med utställningar om öns 1900-tal och en sekelskiftessalong. Museet sköts av Lidingö hembygdsförening, vars logotyp, ett vikingaskepp, ritades 1931 av konstnären Einar Nerman, som bodde på Hersbyholms gård.",
+   "tips": [
+    [
+     "Lidingö museum",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Kvarteret Holmia",
+    "Lidingö museum",
+    "Lidingö hembygdsförening"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Askängsbacken": {
+   "story": "En kort promenad härifrån, vid Bällstaåns mynning i Bällstaviken, ligger Pråmholmen, som inte är någon vanlig ö. Den har bildats av ett gammalt lastfartyg som sjönk där, troligen på 1950-talet, och med tiden har vraket stuckit upp ur vattnet och vuxit igen. Lite längre bort ligger Marabouparken, en öppen park med skulpturer och en konsthall, där samlingen redan på 1970-talet hade vuxit till sexton konstverk.",
+   "tips": [
+    [
+     "Pråmholmen",
+     "5 min"
+    ],
+    [
+     "Marabouparken",
+     "6 min"
+    ]
+   ],
+   "sources": [
+    "Pråmholmen",
+    "Marabouparken",
+    "Konst i Marabouparken"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Tallbacken": {
+   "story": "Sicklasjön, strax intill, hette tidigare Långsjön. Sjön delas av två kommuner: den norra och östra delen hör till Nacka och den södra till Stockholm. En bit bort ligger Sickla Köpkvarter med 168 butiker och restauranger. Där finns också Nackas kulturhus Dieselverkstaden, med bibliotek, biograf, konsthall, scener och Stockholms läns museum, allt under samma tak.",
+   "tips": [
+    [
+     "Sicklasjön",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Sicklasjön",
+    "Sickla Köpkvarter"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Blickagången": {
+   "story": "Här i Flemingsberg läser runt 20 000 studenter, många av dem vid Södertörns högskola. Högskolan forskar mycket om Östersjön och Östeuropa och ger ut tidskriften Baltic Worlds, som har prenumeranter i ett femtiotal länder. Den har också regeringens uppdrag att utbilda lärare i romani chib. Strax intill ligger högskolebiblioteket, som även är öppet för allmänheten.",
+   "tips": [],
+   "sources": [
+    "Flemingsberg",
+    "Södertörns högskola",
+    "Södertörns högskolebibliotek"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Svandammsplan": {
+   "story": "Svandammsplan fick sitt namn 1938, och mellan 1927 och 1938 stannade spårvagnar vid en hållplats med samma namn. Intill ligger Svanhagen, som i folkmun kallas Svandammsparken eller Svanis. Plaskdammen fylls med vatten på sommaren, men vår och höst blir den innebandyrink. En bit bort ligger LM-staden, där Olle Engkvist byggde ett tusental lägenheter 1938 till 1940, enligt egen beskrivning på löpande band, men omvänt.",
+   "tips": [
+    [
+     "Svanhagen",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Svandammsplan",
+    "Svanhagen",
+    "LM-staden"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Ekholmsvägen": {
+   "story": "En bit bort, i nordöstra delen av Kungens kurva, låg en gång torpet Norrtorp under Vårby gård, med rötter från tidigt 1600-tal. Stugan hade ett rum och kök, och takhöjden inne var bara 1,60 meter. Huset fungerade bland annat som kennel innan det revs på 1950-talet. Lite längre bort ligger Gula huset i Skärholmens centrum från 1970-talet, med runda hörn, utskjutande fönster och varmgula fasader.",
+   "tips": [],
+   "sources": [
+    "Norrtorp, Huddinge",
+    "Gula huset, Skärholmen"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Svitiodsvägen": {
+   "story": "Djursholm har ända sedan grundandet 1889 präglats av villor på stora tomter. Kommunens förvaltning sitter i Djursholms slott. Några av de allra första villorna finns kvar här omkring. Villa Ugglebo från mitten av 1890-talet är ett av de bäst bevarade exemplen på den nordiska trästilen, och Villa Enblom, även kallad Villa Arken, ritades 1891 av arkitekten Rudolf Enblom som både bostad och ateljé åt sig själv.",
+   "tips": [],
+   "sources": [
+    "Djursholm",
+    "Villa Enblom",
+    "Villa Ugglebo, Djursholm"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Vantörs kyrka": {
+   "story": "Det mesta i Vantör växte fram i takt med tunnelbanan på 1950- och 1960-talen. Vid Högdalens tunnelbanestation, en kort promenad härifrån, finns en detalj för den uppmärksamme. Sett från ingången går spåret till vänster mot Hässelby strand och spåret till höger mot Hagsätra. Spåret i mitten leder inte till någon station alls, utan till vagnhallen där tågen ställs undan.",
+   "tips": [],
+   "sources": [
+    "Vantörs stadsdelsområde",
+    "Högdalen (tunnelbanestation)"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Drottningvägen": {
+   "story": "I rondellen vid infarten till Lidingö, strax intill, står skulpturen Till en annan värld. Carl Milles gjorde bara en 66 centimeter hög skiss i brons, och den blev aldrig färdig i full skala under hans livstid. År 2008 skannades skissen in i dator och förstorades till en 240 centimeter hög kopia. En bit bort ligger Sagateatern i en byggnad från 1908, som också är känd som Villa Japan.",
+   "tips": [
+    [
+     "Till en annan värld",
+     "2 min"
+    ]
+   ],
+   "sources": [
+    "Till en annan värld",
+    "Sagateatern, Lidingö"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Bohusgatan": {
+   "story": "Folksamhuset, strax intill, reser sig 27 våningar över Skanstull och har varit försäkringsbolagets huvudkontor sedan det stod klart 1960. Stadsmuseet kallar det ett omistligt inslag i Stockholms siluett. Titta också mot taket på Åhléns i hörnet av Götgatan och Ringvägen. Där sitter Åhlénsklockan, en klotformad neonklocka som 2017 vann Stadsmuseets tävling Lysande skylt.",
+   "tips": [],
+   "sources": [
+    "Folksamhuset",
+    "Åhlénsklockan",
+    "Åhléns Skanstull"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Millesgården": {
+   "story": "På Millesgårdens nedre terrass, strax intill, ligger Annes hus från 1951, byggt åt intendenten Anne Hedmark. Carl och Olga Milles bodde också där vid sommarbesök. Estrid Ericsson och Josef Frank inredde huset med möbler från Svenskt Tenn, och i dag är det museum med 1950-talsmiljön bevarad. När Milles skulptur Indian med kanot restes i Detroit 1960 tyckte en styrelseman att den var för naken, så den fick ett höftskynke.",
+   "tips": [
+    [
+     "Annes hus",
+     "1 min"
+    ]
+   ],
+   "sources": [
+    "Annes hus",
+    "Indian med kanot"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Magelungsskolan": {
+   "story": "Kring sekelskiftet 1900 var det här en del av Södertörns villastad, och några av de stora trävillorna står kvar nära Magelungen. Marö 5 är en rödfärgad villa från 1908 till 1912 med mansardtak och utsikt över sjön. Villa Kolmo från 1904 används av en konstnärsförening och kallas därför Ateljéhuset. Lite längre bort ligger Farsta strands tunnelbanestation, den sydligaste i hela nätet.",
+   "tips": [],
+   "sources": [
+    "Marö 5",
+    "Villa Kolmo",
+    "Farsta strand (tunnelbanestation)",
+    "Farsta strand"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Furuvägen": {
+   "story": "En kort promenad härifrån står Vattentornet i Tornparken, Sundbybergs viktigaste landmärke, ritat av Ivar Tengbom och färdigt 1912. Cisternen rymde 400 kubikmeter vatten. I parken finns en dansbana som var mycket populär på 1940- och 1950-talen. Tulegatan intill har fått namn efter det mytologiska Thule, eftersom gatan förr var den nordligaste gränsen för det bebyggda Sundbyberg.",
+   "tips": [
+    [
+     "Vattentornet i Sundbyberg",
+     "3 min"
+    ]
+   ],
+   "sources": [
+    "Vattentornet i Sundbyberg",
+    "Tornparken",
+    "Tulegatan, Sundbyberg"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Barnängsbryggan": {
+   "story": "Hammarby sjö, alldeles här, har fått sitt namn efter egendomen Hammarby gård, som låg söder om sjön. Sjön är en del av Hammarbyleden, farleden mellan Saltsjön och Mälaren. När leden byggdes ingick tre klaffbroar, Danviksbron, Skansbron och Liljeholmsbron, som invigdes mellan 1922 och 1928. Strax intill ligger Anna Lindhs park, som tidigare hette Vintertullsparken.",
+   "tips": [],
+   "sources": [
+    "Hammarby sjö",
+    "Hammarbyleden",
+    "Anna Lindhs park, Stockholm"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Vegagatan": {
+   "story": "Sundbybergs museum, en kort promenad härifrån, berättar om Sveriges första förstad. Där finns delar av runstenen U 78, som försvann från Råsta på 1700-talet, men två bitar dök upp i Ursvik, och tack vare en teckning från 1600-talet kunde hela texten återskapas. Duvbo tunnelbanestation ligger intill men har ingen uppgång i Duvbo, för där visade sig marken vara sank, och plattformen ligger 10,3 meter under havsytan.",
+   "tips": [
+    [
+     "Sundbybergs museum",
+     "3 min"
+    ]
+   ],
+   "sources": [
+    "Sundbybergs museum",
+    "Upplands runinskrifter 78",
+    "Duvbo (tunnelbanestation)"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Risingeplan": {
+   "story": "En bit bort ligger Tensta tunnelbanestation, där konstnären Helga Henschen gestaltat temat En ros till invandrarna, med dikter på flera språk, djur och blommor. Mellan plattformarna sitter fåglar på klipphyllan, och ordet syskonskap står på 18 tavlor på 18 språk. Ännu lite längre bort ligger Spånga kyrka, en av länets äldsta. Tornet och kyrkans västra del har daterats till mitten av 1100-talet.",
+   "tips": [
+    [
+     "Spånga kyrka",
+     "7 min"
+    ]
+   ],
+   "sources": [
+    "Tensta (tunnelbanestation)",
+    "Spånga kyrka"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  },
+  "Rindögatan": {
+   "story": "På Furusundsgatan, strax intill, står YK-huset från 1939, byggt som kollektivhus för Yrkeskvinnornas Klubb med barnstuga, restaurang och gymnastiksal. Samma år öppnade biografen Gärdet på Erik Dahlbergsgatan, och den forna salongen används i dag som kontor och tevestudio. En kort bit bort ligger Kavallerikasernen, vars stallar i dag rymmer Livgardets beridna högvakt och polisens hästar.",
+   "tips": [],
+   "sources": [
+    "YK-huset",
+    "Gärdet (biograf)",
+    "Livgardets Kavallerikasern",
+    "Furusundsgatan"
+   ],
+   "web": [],
+   "images": [],
+   "historic": []
+  }
+ }
+}

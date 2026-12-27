@@ -343,6 +343,19 @@ def main():
     # Kunskapsbanken (places_extra.json) fylls på med research; handskrivna texter går före.
     extra_path = os.path.join(HERE, "places_extra.json")
     extra = json.load(open(extra_path, encoding="utf8")) if os.path.exists(extra_path) else {}
+    # Färdigskrivna texter som väntar på ett datum (places_pending.json, {"from": "ÅÅÅÅ-MM-DD", stad: {...}}):
+    # tas med först från och med det datumet, så att inläsningen hamnar i en ny månads gratiskvot hos Google.
+    pend_path = os.path.join(HERE, "places_pending.json")
+    if os.path.exists(pend_path):
+        import datetime
+        pend = json.load(open(pend_path, encoding="utf8"))
+        if datetime.date.today().isoformat() >= pend.get("from", "9999"):
+            for city in ("Göteborg", "Stockholm"):
+                for k, v in pend.get(city, {}).items():
+                    extra.setdefault(city, {}).setdefault(k, v)
+            print("places_pending.json: tar med", sum(len(pend.get(c, {})) for c in ("Göteborg", "Stockholm")), "väntande texter")
+        else:
+            print("places_pending.json: väntar till", pend.get("from"))
     GBG_PLACES = _normlib(extra.get("Göteborg", {})) | _normlib(_G["places"])
     STH_PLACES = _normlib(extra.get("Stockholm", {})) | _normlib(_STH)
     for city, lib in (("Göteborg", GBG_PLACES), ("Stockholm", STH_PLACES)):

@@ -32,7 +32,6 @@ lib/
   vt.mjs                /api/vt – Västtrafik (Planera Resa v4, Störning v1), kräver nyckel
   sl.mjs                /api/sl – SL via Trafiklab (öppna API:er, ingen nyckel)
 functions/api/          tunna omslag för Cloudflare Pages (huvudvärd)
-netlify/functions/      tunna omslag för Netlify (reserv)
 tools/                  källor och byggskript för turer och sidan
 ```
 
@@ -62,8 +61,7 @@ Kör första gången via **Actions → Uppdatera linjer → Run workflow**.
    **Autentiseringsnyckel** (developer.vasttrafik.se → din applikation). Publicera sedan om
    (Deployments → senaste → Retry deployment), så att funktionerna får nyckeln.
 
-Sajten hamnar på `https://<projektnamn>.pages.dev`. Netlify-inställningarna (`netlify.toml`) finns
-kvar som reserv.
+Sajten hamnar på `https://<projektnamn>.pages.dev`.
 
 Applikationen i Västtrafiks utvecklarportal ska prenumerera på **Planera Resa v4** och
 **Störning v1**.

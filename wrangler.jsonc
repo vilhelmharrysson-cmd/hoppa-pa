@@ -13,6 +13,7 @@
   },
   // Resenärernas tips/felrapporter och anonym statistik. Databasen skapas automatiskt vid första deploy.
   // Granskningssidan /admin.html kräver hemligheten ADMIN_KEY (Settings → Variables and Secrets).
+  // Mejl när något nytt kommit in: hemligheterna RESEND_API_KEY (från resend.com) och NOTIFY_EMAIL (samma adress som Resend-kontot). Se lib/notify.mjs.
   "d1_databases": [{ "binding": "DB", "database_name": "hoppa-pa" }],
   // Bilder till inspelade promenader ("Spela in en promenad") lagras i R2-hinken hoppa-pa-bilder.
   // Saknas hinken svarar bilduppladdningen 503 och appen skickar promenaden utan bilder (de ligger kvar i telefonen).

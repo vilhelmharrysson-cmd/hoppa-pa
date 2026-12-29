@@ -10,15 +10,15 @@ import * as walks from "./lib/walks_ugc.mjs";
 import * as ps from "./lib/place_stories.mjs";
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const { pathname } = new URL(request.url);
     if (pathname === "/api/vt") return vt.handle(request, env);
     if (pathname === "/api/sl") return sl.handle(request, env);
     if (pathname === "/api/trv") return trv.handle(request, env);
     if (pathname === "/api/rt") return rt.handle(request, env);
-    if (pathname === "/api/walk" || pathname === "/api/walk/photo" || pathname === "/api/walk/route" || pathname.startsWith("/api/admin/walk")) return walks.handle(request, env);
-    if (pathname === "/api/ps" || pathname.startsWith("/api/ps/") || pathname === "/api/admin/ps") return ps.handle(request, env);
-    if (["/api/feedback", "/api/ugc", "/api/stories", "/api/hit", "/api/rate", "/api/ratings", "/api/listen", "/api/admin", "/api/hl", "/api/vote", "/api/feedback/audio", "/api/admin/fbaudio"].includes(pathname)) return ugc.handle(request, env);
+    if (pathname === "/api/walk" || pathname === "/api/walk/photo" || pathname === "/api/walk/route" || pathname.startsWith("/api/admin/walk")) return walks.handle(request, env, ctx);
+    if (pathname === "/api/ps" || pathname.startsWith("/api/ps/") || pathname === "/api/admin/ps") return ps.handle(request, env, ctx);
+    if (["/api/feedback", "/api/ugc", "/api/stories", "/api/hit", "/api/rate", "/api/ratings", "/api/listen", "/api/admin", "/api/hl", "/api/vote", "/api/feedback/audio", "/api/admin/fbaudio"].includes(pathname)) return ugc.handle(request, env, ctx);
     return env.ASSETS.fetch(request);
   },
 };

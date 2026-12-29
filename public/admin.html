@@ -98,10 +98,11 @@ function table(title,rows,label){
 // ---- Felrapportens sammanhang: vad guiden berättade senast, var resenären var och hur appen användes ----
 function parseCtx(s){ if(!s) return null; try{ return JSON.parse(s); }catch(e){ return null; } }
 const agoTxt=s=>s==null?"":s<90?"för "+s+" s sedan":s<5400?"för "+Math.round(s/60)+" min sedan":"för "+Math.round(s/3600)+" h sedan";
-const recTxt=r=>(r.k==="look"?"Titta ut":"Berättelse")+": "+(r.title||"?")+(r.id?" ("+r.id+")":"")+(r.ago!=null?", "+agoTxt(r.ago):"");
+const recTxt=r=>(r.k==="look"?"Titta ut":r.k==="explore"?"Utforska":"Berättelse")+": "+(r.title||"?")+(r.id?" ("+r.id+")":"")+(r.ago!=null?", "+agoTxt(r.ago):"");
 function techTxt(x){
   const MODE={gps:"riktig GPS",sim:"simulering"}, SEAT={fram:"framlänges",bak:"baklänges"};
-  return [x.mode&&(MODE[x.mode]||x.mode), x.acc!=null&&"GPS ±"+x.acc+" m", x.kmh!=null&&x.kmh+" km/h", x.head!=null&&"riktning "+x.head+"°",
+  const VIEW={home:"från startsidan",explore:"i Utforska",tour:"under en tur"};
+  return [x.view&&(VIEW[x.view]||x.view), x.mode&&(MODE[x.mode]||x.mode), x.acc!=null&&"GPS ±"+x.acc+" m", x.kmh!=null&&x.kmh+" km/h", x.head!=null&&"riktning "+x.head+"°",
     x.fixAgo!=null&&x.fixAgo>20&&"senaste GPS "+agoTxt(x.fixAgo), x.seat&&(SEAT[x.seat]||x.seat), x.compass!=null&&(x.compass?"kompass på":"kompass av"),
     x.s!=null&&"läge "+(x.s/1000).toFixed(1)+" km längs turen", x.lang, x.v&&"version "+x.v].filter(Boolean).join(" · ");
 }

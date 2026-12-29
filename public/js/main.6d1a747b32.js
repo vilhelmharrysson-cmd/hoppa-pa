@@ -137,7 +137,7 @@
     "Avsluta inspelningen först.":"Finish the recording first.","(Röstmeddelande)":"(Voice message)","Skickar ljudet…":"Sending the audio…",
     "Rapporten kom fram, men inte ljudet. Skriv gärna några ord nästa gång.":"The report arrived, but not the audio. Please add a few words next time.",
     "Fel fakta i texten":"Wrong facts in the text","Platsen syns inte härifrån":"The place can't be seen from here","Fel sida, vänster och höger är omkastade":"Wrong side, left and right are swapped",
-    "Berättelsen kom för tidigt eller för sent":"The story came too early or too late","Rösten läser fel eller konstigt":"The voice reads it wrong or oddly","Något i appen fungerar inte":"Something in the app isn't working"});
+    "Berättelsen kom för tidigt eller för sent":"The story came too early or too late","Rösten läser fel eller konstigt":"The voice reads it wrong or oddly","Något i appen fungerar inte":"Something in the app isn't working","Startsidan":"Home","Utforska fritt":"Explore freely"});
   Object.assign(EN_UI,{"Steg ":"Step ","Visa var jag är":"Show where I am","Följ fordonet":"Follow the vehicle","runda":"round","rundor":"rounds","Rundor":"Rounds","steg":"steps","Guldstämpel! Du har gjort hela rundan ":"Gold stamp! You completed the whole round ","Samla stämplar för linjer, promenader och rundor":"Collect stamps for lines, walks and rounds","sedan ":"then ","sista steget":"last step","Nästa steg ›":"Next step ›","steg ":"step ","åkning":"ride","åkningar":"rides","promenad":"walk","promenader":"walks"," till fots":" on foot","tillbaka till ":"back to ","till ":"to ","Guidad promenad, ":"Guided walk, ","punkt":"point","punkter":"points","Mer tid? Promenaden ":"More time? The walk "," börjar här":" starts here","Sparläge på. Skärmen blir svart när du inte rör telefonen.":"Battery saver on. The screen goes black when you're not touching the phone.","Batteriet är på ":"Battery at ","Ny stämpel: ":"New stamp: ","Guldstämpel! Du har åkt hela ":"Gold stamp! You've ridden the whole of ","Västra stambanan":"Western Main Line","stämpel":"stamp","stämplar":"stamps","guld":"gold","Samla en stämpel för varje linje du åker":"Collect a stamp for every line you ride","linjer":"lines","linje":"line","runda från ":"loop from ","Runda":"Loop","Start och mål: ":"Start and finish: ","Runda från och till ":"Loop from and back to ","Hit kommer du med ":"Getting there: ","Gå om ":"Leave in ",", går om ":", departs in ","Till ":"To ","Punkter på promenaden":"Points on the walk","Alla guidade hållplatser":"All guided stops","Gå nu":"Go now"," min promenad":" min walk","läge ":"stand ","sen ":"then ","Linje ":"Line ","Starta turen":"Start the tour","Fler hållplatser i närheten":"More stops nearby","Gångtid längs gator och gångvägar. Tryck på en riktning för att starta turen.":"Walking time along streets and paths. Tap a direction to start the tour.","Punkt ":"Stop ","Redo att gå":"Ready to walk","Tack för betyget!":"Thanks for rating!","Kunde inte skicka just nu.":"Couldn't send right now.","så här långt":"so far","Promenad":"Walk","Promenader":"Walks","Spökvandring":"Ghost walk","Promenad härifrån: ":"Walk from here: ","Spökvandring härifrån: ":"Ghost walk from here: ","Start: ":"Start: ","Mål: ":"Finish: ","Nära ":"Near ","promenaden":"the walk"," från promenaden. Den börjar vid ":" from the walk. It starts at ","från ":"from ","Tryck för att byta riktning":"Tap to switch direction","Byt riktning":"Switch direction","Byt riktning, till ":"Switch direction, to ","Sök på linjenummer, hållplats eller en plats du vill till. Prova:":"Search for a line number, a stop or a place you want to go. Try:","Hållplats":"Stop","Sevärdhet":"Sight","åk med:":"take:","Inga träffar för ”":"No results for “","”. Prova ett linjenummer eller en plats, till exempel ":"”. Try a line number or a place, for example ","Sparläge":"Battery saver","på":"on","är på. Öppna inställningar":"is on. Open settings","Den här turen har ingen inläst röst än, så texten visas.":"This tour has no recorded voice yet, so the text is shown.","Texten kommer i god tid före varje hållplats.":"The text appears well before each stop.","Med hörlurar kan du titta ut medan guiden berättar.":"With headphones you can look out while the guide talks.","tåget":"the train","Berättelsen":"Your story","Ditt meddelande":"Your message","Berättelsen behöver vara minst 80 tecken.":"The story needs at least 80 characters.","Fyll i rubrik och vem som berättar.":"Add a headline and who is telling it.","Kryssa i rutan om att texten får visas.":"Tick the box to agree that the text may be shown.","Lokal berättare":"Local storyteller","Berättat av ":"Told by ","Läs mer hos ":"Read more at ","I dag":"Today","Pågår till ":"On until ","Källa: ":"Source: ","hållplatser":"stops","Spårvagnar":"Trams","Båtar":"Boats","Flygbussarna":"Flygbussarna airport coaches","Tåg":"Train","Bussar":"Buses","i":"in","hela sträckan":"the whole way","en bit":"part of the way"});
   Object.assign(EN_UI,{"Du verkar ha gått av vägen":"You seem to have left the route","Pilen visar vägen tillbaka":"The arrow points back to the route","Vägen ligger åt ":"The route is to the ","norr":"north","nordost":"northeast","öster":"east","sydost":"southeast","söder":"south","sydväst":"southwest","väster":"west","nordväst":"northwest","Fortsätt rakt fram":"Continue straight ahead","Sedan: ":"Then: ","Nu":"Now"});
   Object.assign(EN_UI,{"Kuriosa":"Local lore","Dagens förslag":"Today's pick","öppnar vägbeskrivning i kartan":"opens directions in the map","Turen":"The tour"});
@@ -2260,7 +2260,7 @@
     try{
       const r=await fetch("/api/ugc?city="+encodeURIComponent(city));
       if(!r.ok || !(r.headers.get("content-type")||"").includes("json")){ ugcOk=false; $("fbBtn").hidden=true; $("betaReport").hidden=true; return; }
-      ugcOk=true; ugcTips[city]=await r.json(); $("fbBtn").hidden=false; $("betaReport").hidden=false;
+      ugcOk=true; ugcTips[city]=await r.json(); $("fbBtn").hidden=false;
       const ul=$("tipList"); ul.dataset.k=""; if(T) render();
     }catch(e){}
   }
@@ -2320,15 +2320,24 @@
   let fbStop=null;
   // Felrapportens sammanhang: vad guiden berättade/visade senast, ungefär var man var och hur appen användes.
   // Positionen avrundas till cirka 100 meter och skickas bara med rapporter som resenären själv skickar.
-  function fbCtx(){
+  function fbCtx(view,ep){
     const now=Date.now(), r3=x=>Math.round(x*1000)/1000;
+    if(view!=="tour"){
+      const c={v:"", view, lang:LANG};
+      c.v=((([...document.scripts].map(x=>x.src).find(x=>/main\.\w+\.js/.test(x))||"").match(/main\.(\w+)\.js/))||[])[1]||"";
+      if(view==="explore"){
+        if(ep) c.recent=[{k:"explore",id:ep[3]?ep[3]+"#"+ep[4]:"",title:ep[0],ago:EXP.playing===expKey(ep)?0:undefined}];
+        if(EXP.pos){ c.lat=r3(EXP.pos.lat); c.lon=r3(EXP.pos.lon); if(EXP.acc!=null) c.acc=Math.round(EXP.acc); if(EXP.posAt) c.fixAgo=Math.round((now-EXP.posAt)/1000); }
+      }
+      return c;
+    }
     const ver=((([...document.scripts].map(x=>x.src).find(x=>/main\.\w+\.js/.test(x))||"").match(/main\.(\w+)\.js/))||[])[1]||"";
     const recent=(S.hist||[]).slice(0,3).map(h=>{
       const o={k:h.kind, title:h.title, ago:Math.round((now-(h.t||now))/1000)};
       if(h.kind==="look"){ const L=T.looks[h.i]; if(L){ o.id=L.id||("look"+h.i); o.text=(h.text||"").slice(0,300); } }
       else o.text=(h.text||"").slice(0,160);
       return o; });
-    const c={v:ver, mode:S.mode, lang:LANG, recent, s:Math.round(S.s||0)};
+    const c={v:ver, view:"tour", mode:S.mode, lang:LANG, recent, s:Math.round(S.s||0)};
     if(T.mode!=="walk") c.seat=seat();
     try{ c.compass=!!compassOn(); }catch(e){}
     if(S.mode==="gps" && S.gps){ c.lat=r3(S.gps.lat); c.lon=r3(S.gps.lon);
@@ -2339,14 +2348,19 @@
     return c;
   }
   // "Rapportera fel" öppnar dialogen direkt som felrapport, utan listan med alla sorters tips
+  // var rapporten skickas från: en tur, Utforska eller startsidan
+  const fbView=()=>document.body.dataset.view==="tour" && T ? "tour" : document.body.dataset.view==="explore" ? "explore" : "home";
   function fbOpen(kind){
-    const st=T.stops[S.curD]; fbStop=st;
+    const v=fbView(); if(v!=="tour") kind="fel";
+    const st=v==="tour" ? T.stops[S.curD] : null; fbStop=st;
     const err=kind==="fel";
     if(err) $("fbKind").value="fel"; else if($("fbKind").dataset.err) $("fbKind").value="tips";
     $("fbKind").dataset.err=err?"1":"";
     $("fbKind").closest("label").hidden=err;
     $("fbH").textContent=err ? tr("Rapportera fel") : tr("Tipsa eller rapportera");
-    $("fbWhere").textContent=st.name+" · "+nameOf(T)+tr(" mot ")+dest(T);
+    const ep=v==="explore" && $("expNow") && !$("expNow").hidden ? $("expNow")._p : null;
+    $("fbWhere").textContent= v==="tour" ? (st?st.name+" · ":"")+nameOf(T)+tr(" mot ")+dest(T)
+      : v==="explore" ? tr("Utforska fritt")+(ep?" · "+ep[0]:"") : tr("Startsidan")+" · "+(savedCity()||"");
     $("fbMsg").textContent=""; $("fbSend").disabled=false; fbLocalToggle();
     if(err) $("fbTextL").textContent=tr("Vad är fel? Skriv, prata in eller välj ovan");
     $("fbQuick").hidden=!err; $("fbVoice").hidden=!err || !window.MediaRecorder;
@@ -2356,7 +2370,7 @@
     $("feedback").showModal();
   }
   // Betaknappen: alltid synlig under turen, så att det är lätt att rapportera precis när något blir fel
-  $("betaReport").addEventListener("click",()=>{ hit("beta_report",T&&T.id); fbOpen("fel"); });
+  $("betaReport").addEventListener("click",()=>{ hit("beta_report",fbView()==="tour"?T.id:fbView()); fbOpen("fel"); });
   // Snabbval fyller i texten (och tar bort den igen vid nytt tryck)
   $("fbQuick").addEventListener("click",e=>{ const b=e.target.closest(".chip"); if(!b) return;
     const q=tr(b.dataset.q), ta=$("fbText"), on=b.getAttribute("aria-pressed")!=="true"; b.setAttribute("aria-pressed",String(on));
@@ -2398,12 +2412,16 @@
       if($("fbTitle").value.trim().length<3 || $("fbBy").value.trim().length<2){ $("fbMsg").textContent=tr("Fyll i rubrik och vem som berättar."); return; }
       if(!$("fbConsent").checked){ $("fbMsg").textContent=tr("Kryssa i rutan om att texten får visas."); return; }
     }
-    const st=fbStop||T.stops[S.curD]; $("fbSend").disabled=true; $("fbMsg").textContent=tr("Skickar…");
+    const v=fbView(), ep=v==="explore" && $("expNow") && !$("expNow").hidden ? $("expNow")._p : null;
+    const st=v==="tour" ? (fbStop||T.stops[S.curD]) : null; $("fbSend").disabled=true; $("fbMsg").textContent=tr("Skickar…");
+    const city=v==="tour" ? T.city : v==="explore" ? (EXP.city||savedCity()||"") : (savedCity()||"");
+    const tourId=v==="tour" ? T.id : v==="explore" ? "utforska" : "startsidan";
+    const stopName=st ? st.name : ep ? ep[0] : "";
     try{
       const r=await fetch("/api/feedback",{method:"POST",headers:{"content-type":"application/json"},
-        body:JSON.stringify({kind:$("fbKind").value,city:T.city,tour:T.id,stop:st.name,text,contact:$("fbContact").value,
+        body:JSON.stringify({kind:$("fbKind").value,city,tour:tourId,stop:stopName,text,contact:$("fbContact").value,
           title:$("fbTitle").value, byline:$("fbBy").value, link:$("fbLink").value.trim(), consent:$("fbConsent").checked, lang:LANG,
-          ctx:local?undefined:fbCtx(), audio:voice?{type:FBR.type,bytes:FBR.blob.size}:undefined})});
+          ctx:local?undefined:fbCtx(v,ep), audio:voice?{type:FBR.type,bytes:FBR.blob.size}:undefined})});
       const j=await r.json().catch(()=>({}));
       if(!r.ok) throw new Error(j.error||"fel");
       if(voice && j.id && j.t){ $("fbMsg").textContent=tr("Skickar ljudet…");
@@ -2455,7 +2473,7 @@
     ["#fbByL","text","Told by (shown in the app), e.g. your name and local society"],
     ["#fbLinkL","text","Link for more (optional)"],
     ["#fbConsentL","text","I wrote this text myself (or have the right to share it) and agree that it is shown in Hoppa på under my name."],
-    ["#betaReport span","text","Report"],["#fbRec span","text","Record instead"],["#fbRecDel","text","Remove"],
+    ["#betaReport span","text","Report a problem"],["#betaReport","aria-label","Report a problem (beta)"],["#fbRec span","text","Record instead"],["#fbRecDel","text","Remove"],
     ["#fbQuick [data-q='Fel fakta i texten']","text","Wrong facts"],["#fbQuick [data-q='Platsen syns inte härifrån']","text","Can't see it"],
     ["#fbQuick [data-q='Fel sida, vänster och höger är omkastade']","text","Wrong side"],["#fbQuick [data-q='Berättelsen kom för tidigt eller för sent']","text","Wrong timing"],
     ["#fbQuick [data-q='Rösten läser fel eller konstigt']","text","Odd pronunciation"],["#fbQuick [data-q='Något i appen fungerar inte']","text","App problem"],

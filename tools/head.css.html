@@ -1665,12 +1665,15 @@ body.bgv.tabs.hem2 :is(dialog,.exp-round-pick) .seg button[aria-pressed="true"]{
 .la-help{flex-shrink:0;width:28px;height:28px;margin-left:4px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:700 14px/1 inherit;cursor:pointer}
 #lookHelp p{margin:0 0 10px;line-height:1.45}
 #lookHelp .actions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
-.beta-report{position:fixed;z-index:35;right:max(12px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 92px);display:flex;align-items:center;gap:6px;
-  background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:9px 14px 9px 12px;font:inherit;font-weight:700;font-size:15px;
-  box-shadow:0 6px 18px rgba(0,0,0,.18);cursor:pointer}
-.beta-report .ic{width:18px;height:18px;color:#c0392b}
-.beta-report small{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;background:var(--accent,#ffd23f);color:#1a1a1a;border-radius:6px;padding:1px 5px}
-body:not([data-view="tour"]) .beta-report{display:none}
+/* Beta: flik på högra kanten, mitt på skärmen, i alla huvudvyer – så att det alltid är ett tryck bort att rapportera */
+.beta-report{position:fixed;z-index:50;right:0;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;
+  writing-mode:vertical-rl;background:#c0392b;color:#fff;border:0;border-radius:14px 0 0 14px;padding:16px 9px 16px 8px;font:inherit;font-weight:700;font-size:14px;letter-spacing:.02em;
+  box-shadow:-3px 4px 14px rgba(0,0,0,.25);cursor:pointer;padding-right:max(9px,env(safe-area-inset-right,0px))}
+.beta-report span{transform:rotate(180deg)}
+.beta-report .ic{width:18px;height:18px}
+.beta-report:active{background:#a93226}
+body:not([data-view="tour"]):not([data-view="home"]):not([data-view="explore"]) .beta-report{display:none}
+.beta-report[hidden]{display:none}
 .fb-quick{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 10px}
 .fb-quick .chip{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
 .fb-quick .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}

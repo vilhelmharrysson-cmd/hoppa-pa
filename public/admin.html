@@ -95,6 +95,38 @@ function table(title,rows,label){
   if(!rows.length){ const tr=document.createElement("tr"); const a=document.createElement("td"); a.textContent="Inget ännu"; a.className="muted"; tr.append(a); t.append(tr); }
   box.append(t); return box;
 }
+// ---- Felrapportens sammanhang: vad guiden berättade senast, var resenären var och hur appen användes ----
+function parseCtx(s){ if(!s) return null; try{ return JSON.parse(s); }catch(e){ return null; } }
+const agoTxt=s=>s==null?"":s<90?"för "+s+" s sedan":s<5400?"för "+Math.round(s/60)+" min sedan":"för "+Math.round(s/3600)+" h sedan";
+const recTxt=r=>(r.k==="look"?"Titta ut":"Berättelse")+": "+(r.title||"?")+(r.id?" ("+r.id+")":"")+(r.ago!=null?", "+agoTxt(r.ago):"");
+function techTxt(x){
+  const MODE={gps:"riktig GPS",sim:"simulering"}, SEAT={fram:"framlänges",bak:"baklänges"};
+  return [x.mode&&(MODE[x.mode]||x.mode), x.acc!=null&&"GPS ±"+x.acc+" m", x.kmh!=null&&x.kmh+" km/h", x.head!=null&&"riktning "+x.head+"°",
+    x.fixAgo!=null&&x.fixAgo>20&&"senaste GPS "+agoTxt(x.fixAgo), x.seat&&(SEAT[x.seat]||x.seat), x.compass!=null&&(x.compass?"kompass på":"kompass av"),
+    x.s!=null&&"läge "+(x.s/1000).toFixed(1)+" km längs turen", x.lang, x.v&&"version "+x.v].filter(Boolean).join(" · ");
+}
+function ctxBox(x){
+  const d=document.createElement("div"); d.className="meta"; d.style.margin="6px 0";
+  const r=x.recent||[];
+  if(r.length){ const g=document.createElement("div"); const b=document.createElement("b"); b.textContent="Gäller troligen: "; g.append(b,document.createTextNode(recTxt(r[0]))); d.append(g);
+    if(r[0].text){ const q=document.createElement("div"); q.className="text"; q.style.fontStyle="italic"; q.textContent="”"+r[0].text+"”"; d.append(q); }
+    if(r.length>1){ const o=document.createElement("div"); o.textContent="Innan dess: "+r.slice(1).map(recTxt).join(" · "); d.append(o); } }
+  else { const g=document.createElement("div"); g.textContent="Guiden hade inte berättat något ännu."; d.append(g); }
+  const tt=document.createElement("div"); tt.textContent=techTxt(x);
+  if(x.lat!=null && x.lon!=null){ const a=document.createElement("a"); a.href="https://www.openstreetmap.org/?mlat="+x.lat+"&mlon="+x.lon+"#map=15/"+x.lat+"/"+x.lon; a.target="_blank"; a.rel="noopener"; a.textContent="Visa på karta";
+    tt.append(document.createTextNode(" · "),a); }
+  d.append(tt); return d;
+}
+function reportText(it,x){
+  const L=["Felrapport #"+it.id+" ("+new Date(it.created).toLocaleString("sv-SE")+")",
+    "Tur: "+(it.tour||"?")+" · "+(it.city||"")+" · närmaste hållplats: "+(it.stop||"?"),
+    "Resenären skrev: "+it.text+(it.abytes?" (+ röstmeddelande, lyssna i granskningen)":"")];
+  if(x){ (x.recent||[]).forEach((r,i)=>{ L.push((i?"Innan dess: ":"Senast: ")+recTxt(r)); if(r.text) L.push("  Text: "+r.text); });
+    L.push("Teknik: "+techTxt(x));
+    if(x.lat!=null) L.push("Position (cirka 100 m): "+x.lat+", "+x.lon); }
+  else L.push("(Inget sammanhang – rapporten skickades från en äldre version av appen.)");
+  return L.join("\n");
+}
 async function load(){
   $("msg").textContent="Hämtar…";
   try{
@@ -109,6 +141,15 @@ async function load(){
       m.append(k, document.createTextNode([it.city,it.stop,it.tour,new Date(it.created).toLocaleString("sv-SE")].filter(Boolean).join(" · ")+(it.contact?" · "+it.contact:"")));
       const t=document.createElement("div"); t.className="text"; t.textContent=it.text;
       c.append(m,t);
+      const ctx=parseCtx(it.ctx);
+      if(ctx) c.append(ctxBox(ctx));
+      if(it.abytes){ const w=document.createElement("div"); w.className="bar"; w.style.margin="6px 0";
+        const b=document.createElement("button"); b.type="button"; b.textContent="▶ Lyssna på röstmeddelandet";
+        b.onclick=async()=>{ b.disabled=true; try{ const k=$("key").value;
+          const r=await fetch("/api/admin/fbaudio?id="+it.id,{headers:{"x-admin-key":k}}); if(!r.ok) throw new Error("kunde inte hämta ljudet");
+          const au=document.createElement("audio"); au.controls=true; au.src=URL.createObjectURL(await r.blob()); w.replaceChildren(au); au.play().catch(()=>{}); }
+          catch(e){ b.disabled=false; alert(e.message); } };
+        w.append(b); c.append(w); }
       let edit=null, eTitle=null, eBy=null;
       if(it.kind==="lokal"){
         const l=document.createElement("div"); l.className="meta";
@@ -128,6 +169,9 @@ async function load(){
         b.onclick=async()=>{ b.disabled=true; try{ await api("POST",{id:it.id,status,reply:edit?edit.value:null,title:eTitle?eTitle.value:null,byline:eBy?eBy.value:null}); c.remove(); }catch(e){ b.disabled=false; alert(e.message); } }; bar.append(b); };
       if(it.kind==="tips"||it.kind==="lokal") act(it.status==="ok"?"Spara ändringar":"Godkänn och visa","ok","ok"); else act("Markera åtgärdad","klar","ok");
       act("Avvisa","nej","no");
+      const cp=document.createElement("button"); cp.type="button"; cp.textContent="Kopiera rapport";
+      cp.onclick=async()=>{ try{ await navigator.clipboard.writeText(reportText(it,ctx)); cp.textContent="Kopierad"; setTimeout(()=>cp.textContent="Kopiera rapport",1500); }catch(e){ prompt("Kopiera:",reportText(it,ctx)); } };
+      bar.append(cp);
       if(it.status!=="ny") act("Tillbaka till nya","ny");
       c.append(bar); box.append(c);
     });

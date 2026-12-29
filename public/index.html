@@ -1683,6 +1683,19 @@ body.bgv.tabs.hem2 :is(dialog,.exp-round-pick) .seg button[aria-pressed="true"]{
 .la-help{flex-shrink:0;width:28px;height:28px;margin-left:4px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:700 14px/1 inherit;cursor:pointer}
 #lookHelp p{margin:0 0 10px;line-height:1.45}
 #lookHelp .actions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
+.beta-report{position:fixed;z-index:35;right:max(12px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 92px);display:flex;align-items:center;gap:6px;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:9px 14px 9px 12px;font:inherit;font-weight:700;font-size:15px;
+  box-shadow:0 6px 18px rgba(0,0,0,.18);cursor:pointer}
+.beta-report .ic{width:18px;height:18px;color:#c0392b}
+.beta-report small{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;background:var(--accent,#ffd23f);color:#1a1a1a;border-radius:6px;padding:1px 5px}
+body:not([data-view="tour"]) .beta-report{display:none}
+.fb-quick{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 10px}
+.fb-quick .chip{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
+.fb-quick .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.fb-voice{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 10px}
+.fb-voice #fbRec.on{background:#c0392b;color:#fff;border-color:#c0392b}
+.fb-voice audio{height:36px;max-width:220px;vertical-align:middle}
+.linkbtn{background:none;border:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer;padding:4px}
 </style>
 <script>try{var t=localStorage.getItem("hp_theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <script>/* sätter startsidans klasser innan sidan ritas, så att innehållet inte hoppar när appen startar */(function(){try{var b=document.body,s=sessionStorage,q=new URLSearchParams(location.search);
@@ -1849,6 +1862,7 @@ if(localStorage.getItem("hp_started"))b.classList.add("hp-started");}catch(e){}}
 <!-- ================= Turen ================= -->
 <canvas class="snow" id="snow" aria-hidden="true" hidden></canvas>
 <main class="tour-view" id="tourView">
+  <button class="beta-report" id="betaReport" type="button" hidden><svg class="ic" aria-hidden="true"><use href="#i-flag"/></svg><span>Rapportera</span><small>Beta</small></button>
 <h1 class="sr-only" data-tr>Turen</h1>
   <header class="topbar">
     <a class="iconbtn" href="#" id="backBtn" aria-label="Tillbaka till linjerna"><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg></a>
@@ -2549,13 +2563,27 @@ if(localStorage.getItem("hp_started"))b.classList.add("hp-started");}catch(e){}}
       <p class="muted small" id="fbLocalHelp">Kan du något om platsen som resenärerna borde få höra? Skriv det som du skulle berätta det för en vän på bussen, gärna 400–1500 tecken. Godkända berättelser visas under Läs mer, med ditt namn. <a href="/bidra.html" target="_blank">Har du många berättelser?</a></p>
       <label class="field"><span id="fbTitleL">Rubrik</span><input id="fbTitle" maxlength="80"></label>
     </div>
-    <label class="field"><span id="fbTextL">Ditt meddelande</span><textarea id="fbText" rows="5" maxlength="2000" required></textarea></label>
+    <div class="fb-quick" id="fbQuick" hidden>
+      <button type="button" class="chip" data-q="Fel fakta i texten">Fel fakta</button>
+      <button type="button" class="chip" data-q="Platsen syns inte härifrån">Syns inte</button>
+      <button type="button" class="chip" data-q="Fel sida, vänster och höger är omkastade">Fel sida</button>
+      <button type="button" class="chip" data-q="Berättelsen kom för tidigt eller för sent">Fel tidpunkt</button>
+      <button type="button" class="chip" data-q="Rösten läser fel eller konstigt">Konstigt uttal</button>
+      <button type="button" class="chip" data-q="Något i appen fungerar inte">Appen krånglar</button>
+    </div>
+    <div class="fb-voice" id="fbVoice" hidden>
+      <button type="button" class="btn" id="fbRec"><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg><span>Prata in i stället</span></button>
+      <span class="muted small" id="fbRecT" hidden></span>
+      <span id="fbRecGot" hidden><audio id="fbRecPlay" controls preload="metadata"></audio><button type="button" class="linkbtn" id="fbRecDel">Ta bort</button></span>
+    </div>
+    <label class="field"><span id="fbTextL">Ditt meddelande</span><textarea id="fbText" rows="5" maxlength="2000"></textarea></label>
     <div id="fbLocal2" hidden>
       <label class="field"><span id="fbByL">Berättat av (visas i appen), t.ex. namn och förening</span><input id="fbBy" maxlength="80" autocomplete="name"></label>
       <label class="field"><span id="fbLinkL">Länk till mer (valfritt)</span><input id="fbLink" type="url" maxlength="200" placeholder="https://"></label>
       <label class="check"><input type="checkbox" id="fbConsent"> <span id="fbConsentL">Jag har skrivit texten själv (eller har rätt att dela den) och godkänner att den visas i Hoppa på med mitt namn.</span></label>
     </div>
     <label class="field"><span>E-post (valfritt, om du vill ha svar)</span><input id="fbContact" type="email" maxlength="120" autocomplete="email"></label>
+    <p class="muted small" id="fbCtxNote">Med rapporten skickas också ungefär var du är och vad guiden berättade senast, så att vi hittar felet.</p>
     <p class="muted small" id="fbNote">Allt granskas innan det syns i appen. Tips som godkänns visas för andra resenärer, utan namn.</p>
     <div class="actions"><button class="btn primary" type="button" id="fbSend">Skicka</button><span class="muted" id="fbMsg" aria-live="polite"></span></div>
   </form>
@@ -2605,7 +2633,7 @@ if(localStorage.getItem("hp_started"))b.classList.add("hp-started");}catch(e){}}
 
 <!-- appens skript: tools/js/main.js och modulerna i tools/js/ (make_index.py lägger in dem här) -->
 <script>window.HP_MODS={bb:"js/bb.f3b772a3db.js",exp:"js/exp.06c7497f6e.js",hl:"js/hl.6880f8af91.js",pl:"js/pl.a901a9fa0e.js",ps:"js/ps.5caa885f58.js"};</script>
-<script src="js/main.452a3c7608.js" defer></script>
+<script src="js/main.88d0d285a2.js" defer></script>
 
 <script>
 if ("serviceWorker" in navigator) {

@@ -163,6 +163,7 @@ if(localStorage.getItem("hp_started"))b.classList.add("hp-started");}catch(e){}}
 <!-- ================= Turen ================= -->
 <canvas class="snow" id="snow" aria-hidden="true" hidden></canvas>
 <main class="tour-view" id="tourView">
+  <button class="beta-report" id="betaReport" type="button" hidden><svg class="ic" aria-hidden="true"><use href="#i-flag"/></svg><span>Rapportera</span><small>Beta</small></button>
 <h1 class="sr-only" data-tr>Turen</h1>
   <header class="topbar">
     <a class="iconbtn" href="#" id="backBtn" aria-label="Tillbaka till linjerna"><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg></a>
@@ -863,13 +864,27 @@ if(localStorage.getItem("hp_started"))b.classList.add("hp-started");}catch(e){}}
       <p class="muted small" id="fbLocalHelp">Kan du något om platsen som resenärerna borde få höra? Skriv det som du skulle berätta det för en vän på bussen, gärna 400–1500 tecken. Godkända berättelser visas under Läs mer, med ditt namn. <a href="/bidra.html" target="_blank">Har du många berättelser?</a></p>
       <label class="field"><span id="fbTitleL">Rubrik</span><input id="fbTitle" maxlength="80"></label>
     </div>
-    <label class="field"><span id="fbTextL">Ditt meddelande</span><textarea id="fbText" rows="5" maxlength="2000" required></textarea></label>
+    <div class="fb-quick" id="fbQuick" hidden>
+      <button type="button" class="chip" data-q="Fel fakta i texten">Fel fakta</button>
+      <button type="button" class="chip" data-q="Platsen syns inte härifrån">Syns inte</button>
+      <button type="button" class="chip" data-q="Fel sida, vänster och höger är omkastade">Fel sida</button>
+      <button type="button" class="chip" data-q="Berättelsen kom för tidigt eller för sent">Fel tidpunkt</button>
+      <button type="button" class="chip" data-q="Rösten läser fel eller konstigt">Konstigt uttal</button>
+      <button type="button" class="chip" data-q="Något i appen fungerar inte">Appen krånglar</button>
+    </div>
+    <div class="fb-voice" id="fbVoice" hidden>
+      <button type="button" class="btn" id="fbRec"><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg><span>Prata in i stället</span></button>
+      <span class="muted small" id="fbRecT" hidden></span>
+      <span id="fbRecGot" hidden><audio id="fbRecPlay" controls preload="metadata"></audio><button type="button" class="linkbtn" id="fbRecDel">Ta bort</button></span>
+    </div>
+    <label class="field"><span id="fbTextL">Ditt meddelande</span><textarea id="fbText" rows="5" maxlength="2000"></textarea></label>
     <div id="fbLocal2" hidden>
       <label class="field"><span id="fbByL">Berättat av (visas i appen), t.ex. namn och förening</span><input id="fbBy" maxlength="80" autocomplete="name"></label>
       <label class="field"><span id="fbLinkL">Länk till mer (valfritt)</span><input id="fbLink" type="url" maxlength="200" placeholder="https://"></label>
       <label class="check"><input type="checkbox" id="fbConsent"> <span id="fbConsentL">Jag har skrivit texten själv (eller har rätt att dela den) och godkänner att den visas i Hoppa på med mitt namn.</span></label>
     </div>
     <label class="field"><span>E-post (valfritt, om du vill ha svar)</span><input id="fbContact" type="email" maxlength="120" autocomplete="email"></label>
+    <p class="muted small" id="fbCtxNote">Med rapporten skickas också ungefär var du är och vad guiden berättade senast, så att vi hittar felet.</p>
     <p class="muted small" id="fbNote">Allt granskas innan det syns i appen. Tips som godkänns visas för andra resenärer, utan namn.</p>
     <div class="actions"><button class="btn primary" type="button" id="fbSend">Skicka</button><span class="muted" id="fbMsg" aria-live="polite"></span></div>
   </form>

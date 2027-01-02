@@ -12274,7 +12274,15 @@
     "Prillan, Kungälvs kommun"
    ],
    "web": [],
-   "images": [],
+   "images": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Harestads_kyrka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "User Tor Svensson",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Harestads_kyrka.jpg",
+     "title": "Harestads kyrka"
+    }
+   ],
    "historic": []
   },
   "Nereby": {
@@ -12305,7 +12313,15 @@
     "Kyrkeby, Kungälvs kommun"
    ],
    "web": [],
-   "images": [],
+   "images": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Harestads_kyrka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "User Tor Svensson",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Harestads_kyrka.jpg",
+     "title": "Harestads kyrka"
+    }
+   ],
    "historic": []
   },
   "Gunnesby Bro": {
